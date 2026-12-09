@@ -14,6 +14,10 @@ The initial [source index](CATALOG.json) records six foundational collections (U
 
 See [ROADMAP.md](ROADMAP.md) and [PRESERVATION.md](PRESERVATION.md) for recovery gates and mirror policy. Existing Pages URL and project anchors remain unchanged. No research from third parties is copied by this change.
 
+## Research monorepo — ARCHIVE-002
+
+The [recovery index](research/) retains 108 distinct historical DOI identifiers and 15 unidentified listing candidates as local metadata. The 86 ORCID work groups are transcribed from owner-supplied terminal output; the raw export is not included or independently checksummed. The source-pinned foundation remains in CATALOG.json. The monorepo separates bibliographic observations, actual artifact bytes, and evidence; recovery candidates are not equivalent to unique or accessible publications. See [research/README.md](research/README.md).
+
 ## What this is
 
 The constellation is a reviewed snapshot of the organisation's public projects, maintained as an explicit **whitelist**. As of 30 October 2026, all 100 public repositories are represented: 99 project nodes plus this directory's own repository, linked through the Source controls. Descriptions, categories and editorial placement are reviewed when refreshing the catalog.

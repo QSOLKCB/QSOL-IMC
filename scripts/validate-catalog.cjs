@@ -69,3 +69,5 @@ console.log("Validated 6 source collections and 15 historical DOI references; no
 const motto = "QSOL-IMC — Research Sovereignty by Design";
 assert.ok(html.includes('<p class="archive-motto">' + motto + '</p>'), "Institutional motto missing from homepage");
 for (const file of ["README.md", "PRESERVATION.md"]) assert.ok(fs.readFileSync(file, "utf8").includes(motto), "Institutional motto missing from " + file);
+
+require("./validate-research.cjs");
