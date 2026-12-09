@@ -1,0 +1,21 @@
+# Research monorepo
+
+QSOL-IMC — Research Sovereignty by Design.
+
+- `records.json`: stable local record IDs, source observations and distinct publication, availability, editorial and custody fields.
+- `index.html`: deterministic static view of the registry; offline search requires no network.
+- `artifacts/`: source-pinned documents and provenance manifests, separate from original publication custody.
+
+The first recovery includes the 86 ORCID groups from an owner-provided transcript, original public catalogue references, selective historical scholarly metadata and Academia discovery candidates. The raw ORCID export remains with the owner. No private context file, library identifier or personal correspondence is included. Four identifiers are held for editorial review without titles; two reserved identifiers are not declared published. Different identifiers are not conflated. Conflicting labels are retained as source observations; identical titles alone do not prove identity. Unidentified listings are discovery candidates, not distinct confirmed works. Preserve author order and contributor attribution when originals are obtained; no author claims are inferred from listing labels.
+
+## Local workflow
+
+From repository root:
+
+```sh
+bun scripts/render-research.cjs
+bun scripts/validate-catalog.cjs
+uv run --no-project python -m http.server 8000
+```
+
+Existing CI invokes the same checks via Node until a separately verified Bun migration. No runtime dependencies or network calls are required for browsing. External links are optional. New record IDs are append-only; do not recycle them. Before admitting manuscripts, inspect rights, attribution and privacy; record immutable source identity, original bytes, checksum and license. Do not rewrite historical documents or treat source documentation as a recovered publisher deposit. No personal-dispute material belongs in the public scientific library.

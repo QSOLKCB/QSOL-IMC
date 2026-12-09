@@ -1,0 +1,94 @@
+{
+  "schema": "qsol.research.artifacts.v1",
+  "scope": "Exact source document and repository license copies, not independently recovered publisher deposits.",
+  "artifacts": [
+    {
+      "path": "research/artifacts/UFT-ID-3.0/bb745ce65abbfafd569e182a455504292f70be27/docs/ZENODO-OVERVIEW.md",
+      "source_repository": "QSOLKCB/UFT-ID-3.0",
+      "source_commit": "bb745ce65abbfafd569e182a455504292f70be27",
+      "source_path": "docs/ZENODO-OVERVIEW.md",
+      "source_git_blob": "3ad429e84b355cd42ba817ed3c177b19ce5777e4",
+      "sha256": "008f35ba74c820ab683ccd83e591de08da507f625a39008173f850743e640a00",
+      "size": 8049,
+      "license": "MIT",
+      "kind": "source-document"
+    },
+    {
+      "path": "research/artifacts/UFT-ID-3.0/bb745ce65abbfafd569e182a455504292f70be27/LICENSE",
+      "source_repository": "QSOLKCB/UFT-ID-3.0",
+      "source_commit": "bb745ce65abbfafd569e182a455504292f70be27",
+      "source_path": "LICENSE",
+      "source_git_blob": "fbf3c76b9815faca9dd7a7846e6de532d3c2f155",
+      "sha256": "848bce75fc595f347fc64d1c59c25c18e64b15e12743edbddf9dcbd3b5dc077c",
+      "size": 1126,
+      "license": "MIT",
+      "kind": "license"
+    },
+    {
+      "path": "research/artifacts/UFF/596cd732df61587aa1a9801cad1ec13483b1347f/docs/NONCLAIM_CALIBRATION.md",
+      "source_repository": "QSOLKCB/UFF",
+      "source_commit": "596cd732df61587aa1a9801cad1ec13483b1347f",
+      "source_path": "docs/NONCLAIM_CALIBRATION.md",
+      "source_git_blob": "c8ad51d6119e970a60f441e92d23452a10c1f8dd",
+      "sha256": "dd96c21678eae575de2b808b3b8816ce64456b049fe4f66c54e3d7effd9a900f",
+      "size": 4555,
+      "license": "Apache-2.0",
+      "kind": "source-document"
+    },
+    {
+      "path": "research/artifacts/UFF/596cd732df61587aa1a9801cad1ec13483b1347f/LICENSE",
+      "source_repository": "QSOLKCB/UFF",
+      "source_commit": "596cd732df61587aa1a9801cad1ec13483b1347f",
+      "source_path": "LICENSE",
+      "source_git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357,
+      "license": "Apache-2.0",
+      "kind": "license"
+    },
+    {
+      "path": "research/artifacts/SONIFICATION/2ca65c6540d7051a77ed571b83f5a9df453094ec/docs/ETQ_V3_EVENT_PROTOCOL.md",
+      "source_repository": "QSOLKCB/SONIFICATION",
+      "source_commit": "2ca65c6540d7051a77ed571b83f5a9df453094ec",
+      "source_path": "docs/ETQ_V3_EVENT_PROTOCOL.md",
+      "source_git_blob": "a2229558e4d5a20315415eeb4e443fd3b9bc053b",
+      "sha256": "bc468224a035cade2f8092465820b736b9ba7b2780dd8006a1a9240fe1b9cb27",
+      "size": 10800,
+      "license": "MPL-2.0",
+      "kind": "source-document"
+    },
+    {
+      "path": "research/artifacts/SONIFICATION/2ca65c6540d7051a77ed571b83f5a9df453094ec/LICENSE",
+      "source_repository": "QSOLKCB/SONIFICATION",
+      "source_commit": "2ca65c6540d7051a77ed571b83f5a9df453094ec",
+      "source_path": "LICENSE",
+      "source_git_blob": "52d135112eeb402d23eeabbcd23513d389553ddd",
+      "sha256": "32ee9dbf6196874fc9d406c54a888a6c4cbb9aa4a7f35b46befeaff43a78fe85",
+      "size": 16727,
+      "license": "MPL-2.0",
+      "kind": "license"
+    },
+    {
+      "path": "research/artifacts/SPECTRAL/9287041aebf93b7d33a5bea0a138c7f79024c596/E8_Spectral_Algebraics_PresetPack.md",
+      "source_repository": "QSOLKCB/SPECTRAL",
+      "source_commit": "9287041aebf93b7d33a5bea0a138c7f79024c596",
+      "source_path": "E8_Spectral_Algebraics_PresetPack.md",
+      "source_git_blob": "c22e17785d9d74fa6f72aeb9682c25e9853c7439",
+      "sha256": "86070b5e8885a1485054ff3c35cec2b085364e6f6d672337257e52e2fd4572c1",
+      "size": 3010,
+      "license": "MIT",
+      "kind": "source-document"
+    },
+    {
+      "path": "research/artifacts/SPECTRAL/9287041aebf93b7d33a5bea0a138c7f79024c596/LICENSE",
+      "source_repository": "QSOLKCB/SPECTRAL",
+      "source_commit": "9287041aebf93b7d33a5bea0a138c7f79024c596",
+      "source_path": "LICENSE",
+      "source_git_blob": "dd98972e9c44df350487fe63f6e9a97c93ef1ab1",
+      "sha256": "a6b756449377a6d3b14d4038d18a0c6d2be954095ae10c137983c97ec034cd6d",
+      "size": 2115,
+      "license": "MIT",
+      "kind": "license"
+    }
+  ]
+}

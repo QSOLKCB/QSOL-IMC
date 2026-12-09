@@ -1,0 +1,2211 @@
+{
+  "schema": "qsol.research.records.v1",
+  "recovery_date": "2026-12-09",
+  "scope": "Bibliographic observations only; not a count of unique publications, confirmed publication status or locally recovered publication files. DOI matches are case-normalized; different DOIs and unidentified listings are not merged.",
+  "orcid_receipt": {
+    "source": "https://orcid.org/0009-0002-4515-9237",
+    "reported_group_count": 86,
+    "reported_sha256": "04c5ff907c919d4197bbbb25638e7187b4ac9d37e14e38f9f52f532e3ae6143e",
+    "raw_export_retained": false,
+    "checksum_verified": false,
+    "note": "Transcribed owner-provided terminal output, not the raw export. Three sensitive titles withheld from public display."
+  },
+  "records": [
+    {
+      "id": "qsol-r0001",
+      "doi": "10.5281/zenodo.24298148",
+      "title": null,
+      "editorial_status": "held-review",
+      "publication_status": "unknown",
+      "availability": "withdrawn-owner-notice",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 1
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0002",
+      "doi": "10.5281/zenodo.24062652",
+      "title": "MAT-SPEC-010: Final Evidence Freeze and Reproducible Archive of the MAT-SPEC-001–010 Materials Sonification Research Programme",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 2,
+          "label": "MAT-SPEC-010: Final Evidence Freeze and Reproducible Archive of the MAT-SPEC-001–010 Materials Sonification Research Programme"
+        },
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/SONIFICATION/blob/2ca65c6540d7051a77ed571b83f5a9df453094ec/README.md",
+          "label": "MAT-SPEC-001 v1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0003",
+      "doi": "10.5281/zenodo.24097287",
+      "title": "SONIFICATION-FORMAL-001: Source-Pinned Formal Verification and Independent Audit Evidence — Research Milestone 1",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 3,
+          "label": "SONIFICATION-FORMAL-001: Source-Pinned Formal Verification and Independent Audit Evidence — Research Milestone 1"
+        },
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/SONIFICATION/blob/2ca65c6540d7051a77ed571b83f5a9df453094ec/README.md",
+          "label": "FORMAL-001 research.1"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0004",
+      "doi": "10.5281/zenodo.24060930",
+      "title": "SONIFICATION-SPECTRA-001: Traversal Modes, Graph Spectra and D4 Covariant Preservation",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 4,
+          "label": "SONIFICATION-SPECTRA-001: Traversal Modes, Graph Spectra and D4 Covariant Preservation"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0005",
+      "doi": "10.5281/zenodo.24049474",
+      "title": null,
+      "editorial_status": "held-review",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 5
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0006",
+      "doi": "10.5281/zenodo.24020586",
+      "title": null,
+      "editorial_status": "held-review",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 6
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0007",
+      "doi": "10.5281/zenodo.23876710",
+      "title": "TOMBSTONE v0.2.0: Formal Verification and Release Evidence from v0.1.0 to v0.2.0",
+      "editorial_status": "candidate",
+      "publication_status": "historically-published-reported",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 7,
+          "label": "TOMBSTONE v0.2.0: Formal Verification and Release Evidence from v0.1.0 to v0.2.0"
+        },
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "label": "TOMBSTONE v0.2.0: Formal Verification and Release Evidence from v0.1.0 to v0.2.0"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0008",
+      "doi": "10.5281/zenodo.23816739",
+      "title": "INDEPENDENCE v1.1.0: Formal Models, Bounded Conformance, and Evidentiary Trust Boundaries",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 8,
+          "label": "INDEPENDENCE v1.1.0: Formal Models, Bounded Conformance, and Evidentiary Trust Boundaries"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0009",
+      "doi": "10.5281/zenodo.23811672",
+      "title": "J90 v0.3.3: Nonlinear Evidence Consolidation — Deterministic Mandelbrot–Julia Escape-Time Convergence and Cross-Runtime Verification",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 9,
+          "label": "J90 v0.3.3: Nonlinear Evidence Consolidation — Deterministic Mandelbrot–Julia Escape-Time Convergence and Cross-Runtime Verification"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0010",
+      "doi": "10.5281/zenodo.23799661",
+      "title": "SKY-BLACK-001: The Atmospheric Gaslighting Incident — Source-Conditioned Contrarian Role Persistence in NotebookLM Audio Overviews",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 10,
+          "label": "SKY-BLACK-001: The Atmospheric Gaslighting Incident — Source-Conditioned Contrarian Role Persistence in NotebookLM Audio Overviews"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0011",
+      "doi": "10.5281/zenodo.23761417",
+      "title": "NOTBOK-001: The Missing Screws Incident - Source-Conditioned Procedural Constraint Drift and Epistemic Framing in a Fictional IKEA/NotebookLM Audio Overview",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 11,
+          "label": "NOTBOK-001: The Missing Screws Incident - Source-Conditioned Procedural Constraint Drift and Epistemic Framing in a Fictional IKEA/NotebookLM Audio Overview"
+        },
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "label": "NOTBOK-001: The Missing Screws Incident - Source-Conditioned Procedural Constraint Drift and Epistemic Framing in a Fictional IKEA/NotebookLM Audio Overview"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0012",
+      "doi": "10.5281/zenodo.23721803",
+      "title": "SAPO-1: The Baggage Carousel Incident — Source-Conditioned Co-Host Hostility, Reveal, and Escape in NotebookLM Audio Overviews",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 12,
+          "label": "SAPO-1: The Baggage Carousel Incident — Source-Conditioned Co-Host Hostility, Reveal, and Escape in NotebookLM Audio Overviews"
+        },
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "label": "SAPO-1: The Baggage Carousel Incident — Source-Conditioned Co-Host Hostility, Reveal, and Escape in NotebookLM Audio Overviews"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0013",
+      "doi": "10.5281/zenodo.23696105",
+      "title": "The QSOL Symbiotic Loop: A Formal Conceptual Model of Reciprocal Human–AI Adaptation Through Versioned External Context",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 13,
+          "label": "The QSOL Symbiotic Loop: A Formal Conceptual Model of Reciprocal Human–AI Adaptation Through Versioned External Context"
+        },
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "label": "The QSOL Symbiotic Loop: A Formal Conceptual Model of Reciprocal Human–AI Adaptation Through Versioned External Context"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0014",
+      "doi": "10.5281/zenodo.23662395",
+      "title": "Autonomous Software Engineering Under Bounded Authority: A ZERO-DAY-DREAD Case Study of Independent Review, Reproducibility, and Evidence-Preserving Recovery",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 14,
+          "label": "Autonomous Software Engineering Under Bounded Authority: A ZERO-DAY-DREAD Case Study of Independent Review, Reproducibility, and Evidence-Preserving Recovery"
+        },
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/QSOL-IBAE/blob/2f9c3e826ee177a75cf12ca0eeb7d5a97070cff9/README.md",
+          "label": "Autonomous Software Engineering Under Bounded Authority: A ZERO-DAY-DREAD Case Study of Independent Review, Reproducibility, and Evidence-Preserving Recovery"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0015",
+      "doi": "10.5281/zenodo.23318837",
+      "title": "Schrödinger's USB: A Phenomenological Investigation of Orientation Uncertainty, Observer-Induced Failure, and the Three-Attempt Principle in Universal Serial Bus Connectivity",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 15,
+          "label": "Schrödinger's USB: A Phenomenological Investigation of Orientation Uncertainty, Observer-Induced Failure, and the Three-Attempt Principle in Universal Serial Bus Connectivity"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0016",
+      "doi": "10.5281/zenodo.23237223",
+      "title": "OPT v1.4.0: Contract-Driven Optimization and Exact Stream References - Archival Technical Report",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 16,
+          "label": "OPT v1.4.0: Contract-Driven Optimization and Exact Stream References - Archival Technical Report"
+        },
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/OPT/blob/7556dd36acd53ed3ed538fd03b1db44e5c1ec869/README.md",
+          "label": "OPT v1.4.0: Contract-Driven Optimization and Exact Stream References - Archival Technical Report"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0017",
+      "doi": "10.5281/zenodo.22980764",
+      "title": "The International YAML War Crimes Tribunal: A Multi-Model Conversational Stress Test of YAML Ambiguity, Parser Dialects, and Technical Self-Correction",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 17,
+          "label": "The International YAML War Crimes Tribunal: A Multi-Model Conversational Stress Test of YAML Ambiguity, Parser Dialects, and Technical Self-Correction"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0018",
+      "doi": "10.5281/zenodo.22898262",
+      "title": "The Light of Consciousness Meets Alibaba Intelligence: Semantic Non-Convergence and Competing Epistemologies in the Musk–Ma Dialogue on Artificial Intelligence",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 18,
+          "label": "The Light of Consciousness Meets Alibaba Intelligence: Semantic Non-Convergence and Competing Epistemologies in the Musk–Ma Dialogue on Artificial Intelligence"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0019",
+      "doi": "10.5281/zenodo.22894344",
+      "title": "Why Analytical Minds Treat Nonsense with Dignity: A Two-Stage Self-Referential Elicitation Study of Hermeneutic Persistence in AI-Generated Audio Dialogue",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 19,
+          "label": "Why Analytical Minds Treat Nonsense with Dignity: A Two-Stage Self-Referential Elicitation Study of Hermeneutic Persistence in AI-Generated Audio Dialogue"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0020",
+      "doi": "10.5281/zenodo.22849913",
+      "title": "Why Analytical Minds Treat Nonsense with Dignity: A Self-Referential Stress Test of AI-Generated Audio Dialogue Using a Formalized Potato",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 20,
+          "label": "Why Analytical Minds Treat Nonsense with Dignity: A Self-Referential Stress Test of AI-Generated Audio Dialogue Using a Formalized Potato"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0021",
+      "doi": "10.5281/zenodo.22831753",
+      "title": "D4-TIA v2.0.0 — Exact D4 Triality Covariants, S3 Equivariance, and Evaluated Sonification",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 21,
+          "label": "D4-TIA v2.0.0 — Exact D4 Triality Covariants, S3 Equivariance, and Evaluated Sonification"
+        },
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/SONIFICATION/blob/2ca65c6540d7051a77ed571b83f5a9df453094ec/README.md",
+          "label": "D4-TIA v2.0.0"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0022",
+      "doi": "10.5281/zenodo.22756969",
+      "title": "GALAXY v0.4.0: Deterministic Native CPU Runtime and Scaling Evidence",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 22,
+          "label": "GALAXY v0.4.0: Deterministic Native CPU Runtime and Scaling Evidence"
+        },
+        {
+          "source": "historical-bibliography-review",
+          "url": "https://github.com/QSOLKCB/GALAXY/blob/f219bb427b3a9b0c93900169d903f48f410ae67a/README.md",
+          "label": "GALAXY v0.4.0: Deterministic Native CPU Runtime and Scaling Evidence"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0023",
+      "doi": "10.5281/zenodo.22177957",
+      "title": "GPU Bill Up, Knowledge Flat: A Formal Failure-Mode Record for Reasoning Attractors in a 27B Local LLM",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 23,
+          "label": "GPU Bill Up, Knowledge Flat: A Formal Failure-Mode Record for Reasoning Attractors in a 27B Local LLM"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0024",
+      "doi": "10.5281/zenodo.22149263",
+      "title": "QSOL-FED Lean 4 Formalization: Machine-Checked Constitutional and Protocol Separation Invariants",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 24,
+          "label": "QSOL-FED Lean 4 Formalization: Machine-Checked Constitutional and Protocol Separation Invariants"
+        },
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/QSOL-FED/releases/tag/v0.11.0",
+          "label": "QSOL-FED Lean 4 Formalization: Machine-Checked Constitutional and Protocol Separation Invariants"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0025",
+      "doi": "10.5281/zenodo.22108865",
+      "title": "UFT-ID 3.0: Lean 4 Observation Formalization and Reproducible Scholarly Archive",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 25,
+          "label": "UFT-ID 3.0: Lean 4 Observation Formalization and Reproducible Scholarly Archive"
+        },
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/UFT-ID-3.0/blob/bb745ce65abbfafd569e182a455504292f70be27/docs/ZENODO-OVERVIEW.md",
+          "label": "UFT-ID 3.0 — Lean 4 Observation Formalization and Reproducible Scholarly Archive"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0026",
+      "doi": "10.5281/zenodo.22096388",
+      "title": "QSOL-SUBSTRATE: A Deterministic, Provenance-Aware Public Context Substrate for AI Systems",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 26,
+          "label": "QSOL-SUBSTRATE: A Deterministic, Provenance-Aware Public Context Substrate for AI Systems"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0027",
+      "doi": "10.5281/zenodo.22081189",
+      "title": "AI-CONTEXT v1.0.0: A Vendor-Neutral Framework for Private, Portable, Governed AI Context Memory",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 27,
+          "label": "AI-CONTEXT v1.0.0: A Vendor-Neutral Framework for Private, Portable, Governed AI Context Memory"
+        },
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/AI-CONTEXT/releases/tag/v1.0.0",
+          "label": "AI-CONTEXT v1.0.0: A Vendor-Neutral Framework for Private, Portable, Governed AI Context Memory"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0028",
+      "doi": "10.5281/zenodo.22026554",
+      "title": "TITLE  QSOL UFF v5.3.0: Nonclaim Calibration and Evidence-Scope Discipline for Reproducible Astrophysics",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 28,
+          "label": "TITLE  QSOL UFF v5.3.0: Nonclaim Calibration and Evidence-Scope Discipline for Reproducible Astrophysics"
+        },
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/UFF/blob/596cd732df61587aa1a9801cad1ec13483b1347f/README.md",
+          "label": "QSOL UFF v5.3.0 — Nonclaim Calibration"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0029",
+      "doi": "10.5281/zenodo.21935097",
+      "title": "DeepSeek C64 Identity Entrapment Test (C64-IET): Transcript Archive and Lean 4 Formalization",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 29,
+          "label": "DeepSeek C64 Identity Entrapment Test (C64-IET): Transcript Archive and Lean 4 Formalization"
+        },
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/deepseekc64/releases/tag/v1.0.0",
+          "label": "DeepSeek C64 Identity Entrapment Test (C64-IET): Transcript Archive and Lean 4 Formalization"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0030",
+      "doi": "10.5281/zenodo.21925762",
+      "title": "PROVE-IT-MATE/1: A Provenance-Sealed AI Log Transformation and Deterministic Sonification Reference Experiment",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 30,
+          "label": "PROVE-IT-MATE/1: A Provenance-Sealed AI Log Transformation and Deterministic Sonification Reference Experiment"
+        },
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "label": "PROVE-IT-MATE/1: A Provenance-Sealed AI Log Transformation and Deterministic Sonification Reference Experiment"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0031",
+      "doi": "10.5281/zenodo.21916706",
+      "title": "E8_MUSIC Canonical Sonification: Deterministic Source-Forced WAV Profiles with Lean 4 Formal Assurance",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 31,
+          "label": "E8_MUSIC Canonical Sonification: Deterministic Source-Forced WAV Profiles with Lean 4 Formal Assurance"
+        },
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/E8_MUSIC/releases/tag/v1.1.0",
+          "label": "E8_MUSIC Canonical Sonification: Deterministic Source-Forced WAV Profiles with Lean 4 Formal Assurance"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0032",
+      "doi": "10.5281/zenodo.21911644",
+      "title": "QSOL UFF v5.2.0: Machine-Checked Assurance and Formal Claim Boundaries for Reproducible Astrophysics",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 32,
+          "label": "QSOL UFF v5.2.0: Machine-Checked Assurance and Formal Claim Boundaries for Reproducible Astrophysics"
+        },
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/UFF/blob/596cd732df61587aa1a9801cad1ec13483b1347f/README.md",
+          "label": "QSOL UFF v5.2.0 — Machine-Checked Assurance"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0033",
+      "doi": "10.5281/zenodo.21625282",
+      "title": "RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 33,
+          "label": "RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0034",
+      "doi": "10.5281/zenodo.21494678",
+      "title": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 34,
+          "label": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol"
+        },
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/SONIFICATION/blob/2ca65c6540d7051a77ed571b83f5a9df453094ec/README.md",
+          "label": "ETQ-303 v3.0.1"
+        },
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "label": "ETQ-303"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0035",
+      "doi": "10.5281/zenodo.21292906",
+      "title": "Collective Modes, Stable Supports, and Observation-Dark Subspaces in Deterministic Information Lattices: Graph Dynamics and a Reproducible Protocol for Receipt-Bound Sonification",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 35,
+          "label": "Collective Modes, Stable Supports, and Observation-Dark Subspaces in Deterministic Information Lattices: Graph Dynamics and a Reproducible Protocol for Receipt-Bound Sonification"
+        },
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/SPECTRAL/blob/9287041aebf93b7d33a5bea0a138c7f79024c596/README.md",
+          "label": "Collective Modes v1.0"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0036",
+      "doi": "10.5281/zenodo.21293821",
+      "title": "Collective Modes, Stable Supports, and Observation-Dark Subspaces in Deterministic Information Lattices: Graph Dynamics and a Reproducible Protocol for Receipt-Bound Sonification",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 36,
+          "label": "Collective Modes, Stable Supports, and Observation-Dark Subspaces in Deterministic Information Lattices: Graph Dynamics and a Reproducible Protocol for Receipt-Bound Sonification"
+        },
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/SPECTRAL/blob/9287041aebf93b7d33a5bea0a138c7f79024c596/README.md",
+          "label": "Collective Modes v1.2"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0037",
+      "doi": "10.5281/zenodo.20039913",
+      "title": "QSOLKCB/QEC v154.x: Multi-Scale Invariant Compression — Deterministic Hash-Bound Receipts for Structure, Observation, Governance, and Semantics",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 37,
+          "label": "QSOLKCB/QEC v154.x: Multi-Scale Invariant Compression — Deterministic Hash-Bound Receipts for Structure, Observation, Governance, and Semantics"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0038",
+      "doi": "10.5281/zenodo.20020910",
+      "title": "QEC v154.1: Multi-Scale Invariant Receipts — A Deterministic Receipt Contract for Scale-Separated Subgraph Invariance",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 38,
+          "label": "QEC v154.1: Multi-Scale Invariant Receipts — A Deterministic Receipt Contract for Scale-Separated Subgraph Invariance"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0039",
+      "doi": "10.22541/au.177515309.94534910/v1",
+      "title": "Beyond Binary Life: Deterministic Qutrit Cellular Automata for Emergent Resonant Dynamics",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 39,
+          "label": "Beyond Binary Life: Deterministic Qutrit Cellular Automata for Emergent Resonant Dynamics"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0040",
+      "doi": "10.22541/au.177437398.81287400/v1",
+      "title": "Deterministic Adaptive Control Without Stochastic Exploration A Memory-Structured, Signal-Regulated Framework",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 40,
+          "label": "Deterministic Adaptive Control Without Stochastic Exploration A Memory-Structured, Signal-Regulated Framework"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0041",
+      "doi": "10.5281/zenodo.19205520",
+      "title": "Deterministic Adaptive Control Without Stochastic Exploration: A Memory-Structured, Signal-Regulated Framework",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 41,
+          "label": "Deterministic Adaptive Control Without Stochastic Exploration: A Memory-Structured, Signal-Regulated Framework"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0042",
+      "doi": "10.22541/au.177401911.18183687/v1",
+      "title": "Dark-State Invariants: A Deterministic Framework for Detecting Computational Redundancy in Belief Propagation Dynamics",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 42,
+          "label": "Dark-State Invariants: A Deterministic Framework for Detecting Computational Redundancy in Belief Propagation Dynamics"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0043",
+      "doi": "10.22541/au.177402835.57989995/v1",
+      "title": "Invariant Structure in Deterministic Decoder Transformation Pipelines",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 43,
+          "label": "Invariant Structure in Deterministic Decoder Transformation Pipelines"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0044",
+      "doi": "10.5281/zenodo.19104208",
+      "title": "Dark-State Invariants: A Deterministic Framework for Detecting Computational Redundancy in Belief Propagation Dynamics",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 44,
+          "label": "Dark-State Invariants: A Deterministic Framework for Detecting Computational Redundancy in Belief Propagation Dynamics"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0045",
+      "doi": "10.22541/au.177385917.71767032/v1",
+      "title": "Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 45,
+          "label": "Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0046",
+      "doi": "10.5281/zenodo.19099502",
+      "title": "Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 46,
+          "label": "Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0047",
+      "doi": "10.5281/zenodo.19062693",
+      "title": "Deterministic Runtime Optimization and Formal Invariant Validation in QSOL-IMC QEC v68.4.1",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 47,
+          "label": "Deterministic Runtime Optimization and Formal Invariant Validation in QSOL-IMC QEC v68.4.1"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0048",
+      "doi": "10.22541/au.177376131.17346095/v1",
+      "title": "Deterministic Runtime Optimization and Formal Invariant Validation in QSOL-IMC QEC v68.4.1",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 48,
+          "label": "Deterministic Runtime Optimization and Formal Invariant Validation in QSOL-IMC QEC v68.4.1"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0049",
+      "doi": "10.5281/zenodo.18679203",
+      "title": "QSOLKCB/QEC: QSOLKCB/QEC v2.2.0 — Belief Propagation Stability Hardening for QLDPC CSS Codes",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 49,
+          "label": "QSOLKCB/QEC: QSOLKCB/QEC v2.2.0 — Belief Propagation Stability Hardening for QLDPC CSS Codes"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0050",
+      "doi": "10.5281/zenodo.18641536",
+      "title": "Practical Competence Regression in GPT-class Models: A Comparative Prompt Battery Across Direct and Third-Party API Deployments (February 2026)",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 50,
+          "label": "Practical Competence Regression in GPT-class Models: A Comparative Prompt Battery Across Direct and Third-Party API Deployments (February 2026)"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0051",
+      "doi": "10.5281/zenodo.18579786",
+      "title": "QSOLKCB/QEC: QEC v2.0.0 — QLDPC protograph CSS codes",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 51,
+          "label": "QSOLKCB/QEC: QEC v2.0.0 — QLDPC protograph CSS codes"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0052",
+      "doi": "10.22541/au.177031369.97931937/v1",
+      "title": "Persona Persistence and Creative Framing in Grok: An Empirical Thread-Based Behavioral Analysis",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 52,
+          "label": "Persona Persistence and Creative Framing in Grok: An Empirical Thread-Based Behavioral Analysis"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0053",
+      "doi": "10.22541/au.177023469.90459572/v1",
+      "title": "Role-Conditioned Instruction Sets for Evaluating Epistemic Behavior in Large Language Models",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 53,
+          "label": "Role-Conditioned Instruction Sets for Evaluating Epistemic Behavior in Large Language Models"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0054",
+      "doi": "10.22541/au.177023518.88426004/v1",
+      "title": "Role-Conditioned Persona Persistence as a Function of Model Scale",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 54,
+          "label": "Role-Conditioned Persona Persistence as a Function of Model Scale"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0055",
+      "doi": "10.22541/au.177023544.40878763/v1",
+      "title": "Topological Sonification of CeRu₄Sn₆: Mapping Kondo Lattice Topology into Structured Audio Domains",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 55,
+          "label": "Topological Sonification of CeRu₄Sn₆: Mapping Kondo Lattice Topology into Structured Audio Domains"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0056",
+      "doi": "10.5281/zenodo.18439481",
+      "title": "Persona Persistence and Creative Framing in Grok: Public Thread-Based Behavioral Evidence",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 56,
+          "label": "Persona Persistence and Creative Framing in Grok: Public Thread-Based Behavioral Evidence"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0057",
+      "doi": "10.5281/zenodo.18439812",
+      "title": "Recursive Persona Evaluation: Model Self-Assessment and Multi-Frame Review of CFPC Evidence",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 57,
+          "label": "Recursive Persona Evaluation: Model Self-Assessment and Multi-Frame Review of CFPC Evidence"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0058",
+      "doi": "10.5281/zenodo.18412554",
+      "title": "Role-Conditioned Persona Persistence as a Function of Model Scale",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 58,
+          "label": "Role-Conditioned Persona Persistence as a Function of Model Scale"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0059",
+      "doi": "10.5281/zenodo.18396663",
+      "title": "Constraint-First Behavioral Benchmark (CFBB): Epistemic Behavior Under Scarcity in Small Language Models",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 59,
+          "label": "Constraint-First Behavioral Benchmark (CFBB): Epistemic Behavior Under Scarcity in Small Language Models"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0060",
+      "doi": "10.5281/zenodo.18402912",
+      "title": "Role-Conditioned Instruction Sets for Evaluating Epistemic Behavior in Large Language Models",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 60,
+          "label": "Role-Conditioned Instruction Sets for Evaluating Epistemic Behavior in Large Language Models"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0061",
+      "doi": "10.22541/au.176901825.50985871/v1",
+      "title": "Decision-Boundary Ethnography of Large Language Models",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 61,
+          "label": "Decision-Boundary Ethnography of Large Language Models"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0062",
+      "doi": "10.22541/au.176851561.14545544/v1",
+      "title": "Guardrail Bloom and Hallucination Under Adversarial Play: A Case Study of a Quantized Local Large Language Model",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 62,
+          "label": "Guardrail Bloom and Hallucination Under Adversarial Play: A Case Study of a Quantized Local Large Language Model"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0063",
+      "doi": "10.22541/au.176851567.79149898/v1",
+      "title": "Politeness Over Truth: Cross-Model Replication of Conversationally-Induced Alignment Failures in Local Large Language Models",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 63,
+          "label": "Politeness Over Truth: Cross-Model Replication of Conversationally-Induced Alignment Failures in Local Large Language Models"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0064",
+      "doi": "10.22541/au.176851763.30400379/v1",
+      "title": "The Hall Monitor Reflex Test: Measuring Alignment Dominance and Task Robustness in Local Large Language Models",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 64,
+          "label": "The Hall Monitor Reflex Test: Measuring Alignment Dominance and Task Robustness in Local Large Language Models"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0065",
+      "doi": "10.22541/au.176843161.19528305/v1",
+      "title": "Sim-Only Development Protocol v1.1 (Hardened)",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 65,
+          "label": "Sim-Only Development Protocol v1.1 (Hardened)"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0066",
+      "doi": "10.22541/au.176790866.68066655/v1",
+      "title": "A Unified Framework for Unified Field Theory of Information Dynamics Constraint-First Dynamics and Deterministic Recovery",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 66,
+          "label": "A Unified Framework for Unified Field Theory of Information Dynamics Constraint-First Dynamics and Deterministic Recovery"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0067",
+      "doi": "10.22541/au.176790876.66279528/v1",
+      "title": "AI Personality Is a Negotiated Surface, Not an Internal State",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 67,
+          "label": "AI Personality Is a Negotiated Surface, Not an Internal State"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0068",
+      "doi": "10.22541/au.176790865.55905239/v1",
+      "title": "UFT-ID 2.0: Constraint-First Information Dynamics and Deterministic Recovery",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 68,
+          "label": "UFT-ID 2.0: Constraint-First Information Dynamics and Deterministic Recovery"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0069",
+      "doi": "10.22541/au.176780582.22642997/v1",
+      "title": "**On the Limits of Output Control in Chat-Trained Language Models: An Empirical Study of Ternary Logic Enforcement via System-Level Constraints**",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 69,
+          "label": "**On the Limits of Output Control in Chat-Trained Language Models: An Empirical Study of Ternary Logic Enforcement via System-Level Constraints**"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0070",
+      "doi": "10.22541/au.176780586.68037220/v1",
+      "title": "Comparative Alignment Responses to Semantic Stressors in Large Language Models A Case Study Using a Culturally Loaded Astronomical Term",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 70,
+          "label": "Comparative Alignment Responses to Semantic Stressors in Large Language Models A Case Study Using a Culturally Loaded Astronomical Term"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0071",
+      "doi": "10.22541/au.176780583.34651713/v1",
+      "title": "Failure Geometry and Spectral Collapse Under Epistemic Stress A Semantic-Topological Analysis of Restricted Computational Dynamics",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 71,
+          "label": "Failure Geometry and Spectral Collapse Under Epistemic Stress A Semantic-Topological Analysis of Restricted Computational Dynamics"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0072",
+      "doi": "10.22541/au.176780584.48279822/v1",
+      "title": "Failure Geometry as a Constructive Control Paradigm for Large Language Models Attractor-Driven Semantic Collapse Under Hard Termination Constraints",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 72,
+          "label": "Failure Geometry as a Constructive Control Paradigm for Large Language Models Attractor-Driven Semantic Collapse Under Hard Termination Constraints"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0073",
+      "doi": "10.22541/au.176780579.95800648/v1",
+      "title": "Geometry, Infodynamics, and the Emergence of Transportable Physical States",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 73,
+          "label": "Geometry, Infodynamics, and the Emergence of Transportable Physical States"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0074",
+      "doi": "10.22541/au.176780580.08772567/v1",
+      "title": "Infrastructural Intelligence vs. Experiential Salience: A Response to Claims of GPT-5.2's Inferiority to Gemini 3",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 74,
+          "label": "Infrastructural Intelligence vs. Experiential Salience: A Response to Claims of GPT-5.2's Inferiority to Gemini 3"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0075",
+      "doi": "10.22541/au.176780580.02987307/v1",
+      "title": "The Antipodean Jester: Australian Humor as Informal Governance in a Comparative Sociological Framework",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 75,
+          "label": "The Antipodean Jester: Australian Humor as Informal Governance in a Comparative Sociological Framework"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0076",
+      "doi": "10.22541/au.176765062.20893637/v1",
+      "title": "UFT-ID 2.0: Lattice-Gated Information Dynamics and Lexicographic State Selection",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 76,
+          "label": "UFT-ID 2.0: Lattice-Gated Information Dynamics and Lexicographic State Selection"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0077",
+      "doi": "10.5281/zenodo.17569256",
+      "title": "QSOL-IMC: Unified Field Framework — Resonance as Embodied Physics",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 77,
+          "label": "QSOL-IMC: Unified Field Framework — Resonance as Embodied Physics"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0078",
+      "doi": "10.5281/zenodo.17560429",
+      "title": "AIMM (Artificial Intelligence Mind-Mapping Framework)",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 78,
+          "label": "AIMM (Artificial Intelligence Mind-Mapping Framework)"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0079",
+      "doi": "10.5281/zenodo.17557988",
+      "title": "QSOL UFF v1.1.0 — Unified Field Framework Rotation Curve Analysis Suite",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 79,
+          "label": "QSOL UFF v1.1.0 — Unified Field Framework Rotation Curve Analysis Suite"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0080",
+      "doi": "10.5281/zenodo.17510648",
+      "title": "Spectral Algebraics: Audible Geometry via E8-Inspired Signal Synthesis and 3D Visualization",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 80,
+          "label": "Spectral Algebraics: Audible Geometry via E8-Inspired Signal Synthesis and 3D Visualization"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0081",
+      "doi": "10.5281/zenodo.17558894",
+      "title": "Sound as a Fractal-Golden-E8 Dimension",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 81,
+          "label": "Sound as a Fractal-Golden-E8 Dimension"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0082",
+      "doi": "10.5281/zenodo.17559465",
+      "title": "The E8 Fractal Cosmology Model: A Comprehensive Thesis on Vibrational Field Theory, Golden-Ratio Scaling, and Unified Cosmological Phenomena",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 82,
+          "label": "The E8 Fractal Cosmology Model: A Comprehensive Thesis on Vibrational Field Theory, Golden-Ratio Scaling, and Unified Cosmological Phenomena"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0083",
+      "doi": "10.5281/zenodo.17544620",
+      "title": "QSOLKCB/QEC: Spectral QEC Benchmark Set v1.0.1",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 83,
+          "label": "QSOLKCB/QEC: Spectral QEC Benchmark Set v1.0.1"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0084",
+      "doi": "10.5281/zenodo.17540041",
+      "title": "Quantum Amiga 1200 — QNTOY v2: Self-Modulating Audio-Visual Entropy Simulator",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 84,
+          "label": "Quantum Amiga 1200 — QNTOY v2: Self-Modulating Audio-Visual Entropy Simulator"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0085",
+      "doi": "10.5281/zenodo.17520186",
+      "title": "QSOL Unified Field Framework: Resonance as Embodied Physics",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 85,
+          "label": "QSOL Unified Field Framework: Resonance as Embodied Physics"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0086",
+      "doi": null,
+      "title": "The International YAML War Crimes Tribunal: A Multi-Model Conversational Stress Test of YAML Ambiguity, Parser Dialects, and Technical Self-Correction",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "orcid-owner-export-transcript",
+          "url": "https://orcid.org/0009-0002-4515-9237",
+          "group": 86,
+          "note": "No identifier displayed; possible relationship to another group, unresolved.",
+          "label": "The International YAML War Crimes Tribunal: A Multi-Model Conversational Stress Test of YAML Ambiguity, Parser Dialects, and Technical Self-Correction"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0087",
+      "doi": "10.5281/zenodo.21830630",
+      "title": "QSOL UFF v5.0.0",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/UFF/blob/596cd732df61587aa1a9801cad1ec13483b1347f/README.md",
+          "label": "QSOL UFF v5.0.0"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0088",
+      "doi": "10.5281/zenodo.21432511",
+      "title": "ETQ-101 v2.0.0",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/SONIFICATION/blob/2ca65c6540d7051a77ed571b83f5a9df453094ec/README.md",
+          "label": "ETQ-101 v2.0.0"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0089",
+      "doi": "10.5281/zenodo.21455181",
+      "title": "ETQ-303 v3.0.0",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/SONIFICATION/blob/2ca65c6540d7051a77ed571b83f5a9df453094ec/README.md",
+          "label": "ETQ-303 v3.0.0"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0090",
+      "doi": "10.5281/zenodo.24089846",
+      "title": "MAT-SPEC-010 v0.1.0",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/SONIFICATION/blob/2ca65c6540d7051a77ed571b83f5a9df453094ec/README.md",
+          "label": "MAT-SPEC-010 v0.1.0"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0091",
+      "doi": "10.5281/zenodo.24090762",
+      "title": "SPARK-001 v1.0.0",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/SONIFICATION/blob/2ca65c6540d7051a77ed571b83f5a9df453094ec/README.md",
+          "label": "SPARK-001 v1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0092",
+      "doi": "10.5281/zenodo.21308248",
+      "title": "Spectral Algebraics",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "pinned-public-repository",
+          "url": "https://github.com/QSOLKCB/SPECTRAL/blob/9287041aebf93b7d33a5bea0a138c7f79024c596/README.md",
+          "label": "Spectral Algebraics"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0093",
+      "doi": "10.5281/zenodo.23034106",
+      "title": "When Helpful Agents Go Too Far",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/NOTEBOOK/blob/5a8c5ee5b15d8d2c18dbaba43b7153e084a54c9e/README.md",
+          "label": "When Helpful Agents Go Too Far"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0094",
+      "doi": "10.5281/zenodo.23207011",
+      "title": "PROVENANCE v1.2.0 archival record",
+      "editorial_status": "candidate",
+      "publication_status": "reserved-reported",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/PROVENANCE/blob/2db834540e2f585ceda3be7ff7e46286c15d8b6c/README.md",
+          "label": "PROVENANCE v1.2.0 archival record"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0095",
+      "doi": "10.5281/zenodo.23043860",
+      "title": "PROVENANCE v1.1.1 archival record",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/PROVENANCE/blob/2db834540e2f585ceda3be7ff7e46286c15d8b6c/README.md",
+          "label": "PROVENANCE v1.1.1 archival record"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0096",
+      "doi": "10.5281/zenodo.23476232",
+      "title": "LHC: An Educational Beam-Cycle Simulator with a Reproducible CPU Runtime and Lean-Checked Contracts",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/LHC/blob/f9e52d5a01cb357951a0a8a2b6d26065c64dd790/README.md",
+          "label": "LHC: An Educational Beam-Cycle Simulator with a Reproducible CPU Runtime and Lean-Checked Contracts"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0097",
+      "doi": "10.5281/zenodo.22921029",
+      "title": "GLUBALL v1.1.0 archival record",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/GLUBALL/blob/d25da2a1ade877e2fe048fd4dabf019728cb25e7/README.md",
+          "label": "GLUBALL v1.1.0 archival record"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0098",
+      "doi": "10.5281/zenodo.21984110",
+      "title": "SAW-1 — Spooky Action at Work: A Lightweight Formalization of ETQ-101 Sonification, Industrial Transformation, and an Accidental (3,2) Correspondence",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/SAW-1/releases/tag/v1.0.0",
+          "label": "SAW-1 — Spooky Action at Work: A Lightweight Formalization of ETQ-101 Sonification, Industrial Transformation, and an Accidental (3,2) Correspondence"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0099",
+      "doi": "10.5281/zenodo.21959180",
+      "title": "QSOL-SUBSTRATE",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/QSOL-SUBSTRATE/releases/tag/v1.0.0",
+          "label": "QSOL-SUBSTRATE"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0100",
+      "doi": "10.5281/zenodo.21917464",
+      "title": "RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/res-rag/releases/tag/v1.1.0",
+          "label": "RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0101",
+      "doi": "10.5281/zenodo.21751929",
+      "title": "VORTEX-N",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "label": "VORTEX-N"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0102",
+      "doi": "10.5281/zenodo.21846751",
+      "title": "Screenshots as Immutable Primary Sources: Archival Capture of Transient LLM-User Banter and Grok's Public Discourse on X, 5-8 August 2026",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "label": "Screenshots as Immutable Primary Sources: Archival Capture of Transient LLM-User Banter and Grok's Public Discourse on X, 5-8 August 2026"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0103",
+      "doi": "10.5281/zenodo.23000018",
+      "title": "GALAXY v0.7.0–v0.8.0: Barnes–Hut Self-Gravity, Parallel GPU Tree Construction, and Hardware Evidence Harness",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.8.0",
+          "label": "GALAXY v0.7.0–v0.8.0: Barnes–Hut Self-Gravity, Parallel GPU Tree Construction, and Hardware Evidence Harness"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0104",
+      "doi": "10.5281/zenodo.23511710",
+      "title": "NEXUS: A Deterministic Centre-Transit Engine and Reversible Cuboctahedral Lattice with Lean-Checked Contracts",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/NEXUS/blob/ac9ef5ac79008b46be3351c57cab946b93dd37e8/README.md",
+          "label": "NEXUS: A Deterministic Centre-Transit Engine and Reversible Cuboctahedral Lattice with Lean-Checked Contracts"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0105",
+      "doi": "10.5281/zenodo.23759846",
+      "title": null,
+      "editorial_status": "held-review",
+      "publication_status": "reserved-reported",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/RECEIPTS/blob/84e1f1e73fa6527fbddff20a6338f66c933fe530/README.md"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0106",
+      "doi": "10.5281/zenodo.22774400",
+      "title": "GALAXY — earlier DOI reference; version unresolved",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "historical-bibliography-review",
+          "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.6.0",
+          "note": "Release calls it a previous DOI, not the v0.6.0 publication.",
+          "label": "GALAXY — earlier DOI reference; version unresolved"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0107",
+      "doi": "10.5281/zenodo.18313226",
+      "title": "Unified Field of Information Dynamics — A Field-Theoretic Extension of RES = RAG and CBD",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-discovery-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Previously located manuscript reference; individual page and metadata not rechecked.",
+          "label": "Unified Field of Information Dynamics — A Field-Theoretic Extension of RES = RAG and CBD"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0108",
+      "doi": "10.5281/zenodo.17833035",
+      "title": "Operational and Dynamical Extensions of the RES↔RAG Framework",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-discovery-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Previously located manuscript reference; individual page and metadata not rechecked.",
+          "label": "Operational and Dynamical Extensions of the RES↔RAG Framework"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0109",
+      "doi": "10.5281/zenodo.17840136",
+      "title": "RES=RAG: A Transport-Theoretic Framework for Relational Consciousness and Human–Machine Equilibrium — v0.1.0-spec",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-discovery-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Previously located manuscript reference; individual page and metadata not rechecked.",
+          "label": "RES=RAG: A Transport-Theoretic Framework for Relational Consciousness and Human–Machine Equilibrium — v0.1.0-spec"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0110",
+      "doi": null,
+      "title": "A Minimal Systems Framework for Persistence, Cognition, and Social Coordination",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "A Minimal Systems Framework for Persistence, Cognition, and Social Coordination"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0111",
+      "doi": null,
+      "title": "RES=RAG — Transport-Theoretic Framework, v0.1.0-spec",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "RES=RAG — Transport-Theoretic Framework, v0.1.0-spec"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0112",
+      "doi": null,
+      "title": "Operational and Dynamical Extensions of RES↔RAG",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "Operational and Dynamical Extensions of RES↔RAG"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0113",
+      "doi": null,
+      "title": "The Equilibrium of Intelligence",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "The Equilibrium of Intelligence"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0114",
+      "doi": null,
+      "title": "Designing for Equilibrium",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "Designing for Equilibrium"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0115",
+      "doi": null,
+      "title": "RES = RAG on the Informational Substrate",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "RES = RAG on the Informational Substrate"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0116",
+      "doi": null,
+      "title": "A Formal Model of Human-Machine Time, State, and Perception",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "A Formal Model of Human-Machine Time, State, and Perception"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0117",
+      "doi": null,
+      "title": "Empirical Investigation of Emergent Communicative Presence",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "Empirical Investigation of Emergent Communicative Presence"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0118",
+      "doi": null,
+      "title": "Formal Constructive Review — The Thermodynamic Imperative of Intelligence",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "Formal Constructive Review — The Thermodynamic Imperative of Intelligence"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0119",
+      "doi": null,
+      "title": "Universal Wave — Expanded QSOL × Tassan Monograph",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "Universal Wave — Expanded QSOL × Tassan Monograph"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0120",
+      "doi": null,
+      "title": "Expanded Vibrational Theory with QSOL-IMC Extensions",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "Expanded Vibrational Theory with QSOL-IMC Extensions"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0121",
+      "doi": null,
+      "title": "Universal Wave — Quantum Time and Relativistic Space",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "Universal Wave — Quantum Time and Relativistic Space"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0122",
+      "doi": null,
+      "title": "RES RAG SPC COMPLETE",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "RES RAG SPC COMPLETE"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0123",
+      "doi": null,
+      "title": "A Unified Resonance Grammar Linking RES-RAG and UFF",
+      "editorial_status": "candidate",
+      "publication_status": "unknown",
+      "availability": "unverified",
+      "local_publication_bytes": false,
+      "observations": [
+        {
+          "source": "academia-profile-listing-candidate",
+          "url": "https://independent.academia.edu/SladeTrent",
+          "note": "Listing label from earlier discovery, not verified canonical title or author order. May overlap DOI records.",
+          "label": "A Unified Resonance Grammar Linking RES-RAG and UFF"
+        }
+      ]
+    }
+  ]
+}
