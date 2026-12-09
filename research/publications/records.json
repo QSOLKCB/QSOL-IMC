@@ -1,0 +1,1015 @@
+{
+  "schema": "qsol.reconstruction.public-metadata.v1",
+  "source_inventory_sha256": "711ff96b6ac20ac178c9e2cf770d5b34db376eaaeac78b27df8874fe410aa2b6",
+  "scope": "Selected creator-ORCID-matched metadata candidates from the private audit; no rights or scientific certification.",
+  "records": [
+    {
+      "id": "qsol-r0034",
+      "doi": "10.5281/zenodo.21494678",
+      "title": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol",
+      "authors": [
+        "Slade, Trent"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/zenodo-live-records.json",
+        "pointer": null,
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.21494678",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-07-22",
+      "resource_type": null,
+      "version": "v3.0.1",
+      "baseline_record_id": "qsol-r0034",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0039",
+      "doi": "10.22541/au.177515309.94534910/v1",
+      "title": "Beyond Binary Life: Deterministic Qutrit Cellular Automata for Emergent Resonant Dynamics",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/0",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.177515309.94534910/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-04-02",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0039",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0040",
+      "doi": "10.22541/au.177437398.81287400/v1",
+      "title": "Deterministic Adaptive Control Without Stochastic Exploration A Memory-Structured, Signal-Regulated Framework",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/16",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.177437398.81287400/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-03-24",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0040",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0042",
+      "doi": "10.22541/au.177401911.18183687/v1",
+      "title": "Dark-State Invariants: A Deterministic Framework for Detecting Computational Redundancy in Belief Propagation Dynamics",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/5",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.177401911.18183687/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-03-20",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0042",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0043",
+      "doi": "10.22541/au.177402835.57989995/v1",
+      "title": "Invariant Structure in Deterministic Decoder Transformation Pipelines",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/21",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.177402835.57989995/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-03-20",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0043",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0045",
+      "doi": "10.22541/au.177385917.71767032/v1",
+      "title": "Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/10",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.177385917.71767032/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-03-18",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0045",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0046",
+      "doi": "10.5281/zenodo.19099502",
+      "title": "Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0",
+      "authors": [
+        "Slade, Trent"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/datacite-author-query.json",
+        "pointer": "/data/44",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.19099502",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-03-18",
+      "resource_type": "Report",
+      "version": "v68.5.0",
+      "baseline_record_id": "qsol-r0046",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0048",
+      "doi": "10.22541/au.177376131.17346095/v1",
+      "title": "Deterministic Runtime Optimization and Formal Invariant Validation in QSOL-IMC QEC v68.4.1",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/3",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.177376131.17346095/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-03-17",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0048",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0052",
+      "doi": "10.22541/au.177031369.97931937/v1",
+      "title": "Persona Persistence and Creative Framing in Grok: An Empirical Thread-Based Behavioral Analysis",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/6",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.177031369.97931937/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-02-05",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0052",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0053",
+      "doi": "10.22541/au.177023469.90459572/v1",
+      "title": "Role-Conditioned Instruction Sets for Evaluating Epistemic Behavior in Large Language Models",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/15",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.177023469.90459572/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-02-04",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0053",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0054",
+      "doi": "10.22541/au.177023518.88426004/v1",
+      "title": "Role-Conditioned Persona Persistence as a Function of Model Scale",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/25",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.177023518.88426004/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-02-04",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0054",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0055",
+      "doi": "10.22541/au.177023544.40878763/v1",
+      "title": "Topological Sonification of CeRu₄Sn₆: Mapping Kondo Lattice Topology into Structured Audio Domains",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/18",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.177023544.40878763/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-02-04",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0055",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0061",
+      "doi": "10.22541/au.176901825.50985871/v1",
+      "title": "Decision-Boundary Ethnography of Large Language Models",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/23",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176901825.50985871/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-21",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0061",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0062",
+      "doi": "10.22541/au.176851561.14545544/v1",
+      "title": "Guardrail Bloom and Hallucination Under Adversarial Play: A Case Study of a Quantized Local Large Language Model",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/2",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176851561.14545544/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-15",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0062",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0063",
+      "doi": "10.22541/au.176851567.79149898/v1",
+      "title": "Politeness Over Truth: Cross-Model Replication of Conversationally-Induced Alignment Failures in Local Large Language Models",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/8",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176851567.79149898/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-15",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0063",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0064",
+      "doi": "10.22541/au.176851763.30400379/v1",
+      "title": "The Hall Monitor Reflex Test: Measuring Alignment Dominance and Task Robustness in Local Large Language Models",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/4",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176851763.30400379/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-15",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0064",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0065",
+      "doi": "10.22541/au.176843161.19528305/v1",
+      "title": "Sim-Only Development Protocol v1.1 (Hardened)",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/7",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176843161.19528305/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-14",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0065",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0066",
+      "doi": "10.22541/au.176790866.68066655/v1",
+      "title": "A Unified Framework for Unified Field Theory of Information Dynamics Constraint-First Dynamics and Deterministic Recovery",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/13",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176790866.68066655/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-08",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0066",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0067",
+      "doi": "10.22541/au.176790876.66279528/v1",
+      "title": "AI Personality Is a Negotiated Surface, Not an Internal State",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/20",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176790876.66279528/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-08",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0067",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0068",
+      "doi": "10.22541/au.176790865.55905239/v1",
+      "title": "UFT-ID 2.0: Constraint-First Information Dynamics and Deterministic Recovery",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/24",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176790865.55905239/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-08",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0068",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0069",
+      "doi": "10.22541/au.176780582.22642997/v1",
+      "title": "**On the Limits of Output Control in Chat-Trained Language Models: An Empirical Study of Ternary Logic Enforcement via System-Level Constraints**",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/11",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176780582.22642997/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-07",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0069",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0070",
+      "doi": "10.22541/au.176780586.68037220/v1",
+      "title": "Comparative Alignment Responses to Semantic Stressors in Large Language Models A Case Study Using a Culturally Loaded Astronomical Term",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/12",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176780586.68037220/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-07",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0070",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0071",
+      "doi": "10.22541/au.176780583.34651713/v1",
+      "title": "Failure Geometry and Spectral Collapse Under Epistemic Stress A Semantic-Topological Analysis of Restricted Computational Dynamics",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/19",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176780583.34651713/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-07",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0071",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0072",
+      "doi": "10.22541/au.176780584.48279822/v1",
+      "title": "Failure Geometry as a Constructive Control Paradigm for Large Language Models Attractor-Driven Semantic Collapse Under Hard Termination Constraints",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/9",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176780584.48279822/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-07",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0072",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0073",
+      "doi": "10.22541/au.176780579.95800648/v1",
+      "title": "Geometry, Infodynamics, and the Emergence of Transportable Physical States",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/17",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176780579.95800648/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-07",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0073",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0074",
+      "doi": "10.22541/au.176780580.08772567/v1",
+      "title": "Infrastructural Intelligence vs. Experiential Salience: A Response to Claims of GPT-5.2's Inferiority to Gemini 3",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/22",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176780580.08772567/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-07",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0074",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0075",
+      "doi": "10.22541/au.176780580.02987307/v1",
+      "title": "The Antipodean Jester: Australian Humor as Informal Governance in a Comparative Sociological Framework",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/14",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176780580.02987307/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-07",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0075",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0076",
+      "doi": "10.22541/au.176765062.20893637/v1",
+      "title": "UFT-ID 2.0: Lattice-Gated Information Dynamics and Lexicographic State Selection",
+      "authors": [
+        "Trent Slade"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/crossref-author-query.json",
+        "pointer": "/body/message/items/1",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.22541/au.176765062.20893637/v1",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-01-05",
+      "resource_type": "posted-content",
+      "version": null,
+      "baseline_record_id": "qsol-r0076",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0078",
+      "doi": "10.5281/zenodo.17560429",
+      "title": "AIMM (Artificial Intelligence Mind-Mapping Framework)",
+      "authors": [
+        "Slade, Trent"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/datacite-author-query.json",
+        "pointer": "/data/380",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.17560429",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2025-11-09",
+      "resource_type": "Software",
+      "version": "2.0.0",
+      "baseline_record_id": "qsol-r0078",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0081",
+      "doi": "10.5281/zenodo.17558894",
+      "title": "Sound as a Fractal-Golden-E8 Dimension",
+      "authors": [
+        "Slade, Trent"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/datacite-author-query.json",
+        "pointer": "/data/293",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.17558894",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2025-11-08",
+      "resource_type": "Preprint",
+      "version": null,
+      "baseline_record_id": "qsol-r0081",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0082",
+      "doi": "10.5281/zenodo.17559465",
+      "title": "The E8 Fractal Cosmology Model: A Comprehensive Thesis on Vibrational Field Theory, Golden-Ratio Scaling, and Unified Cosmological Phenomena",
+      "authors": [
+        "Slade, Trent"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/datacite-author-query.json",
+        "pointer": "/data/109",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.17559465",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2025-11-08",
+      "resource_type": "Software",
+      "version": "1.0.0",
+      "baseline_record_id": "qsol-r0082",
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0124",
+      "doi": "10.5281/zenodo.20020909",
+      "title": "QEC v154.1: Multi-Scale Invariant Receipts — A Deterministic Receipt Contract for Scale-Separated Subgraph Invariance",
+      "authors": [
+        "Slade, Trent"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/datacite-author-query.json",
+        "pointer": "/data/52",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.20020909",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-05-04",
+      "resource_type": "Preprint",
+      "version": "v154.1",
+      "baseline_record_id": null,
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0125",
+      "doi": "10.5281/zenodo.20039912",
+      "title": "QSOLKCB/QEC v154.x: Multi-Scale Invariant Compression — Deterministic Hash-Bound Receipts for Structure, Observation, Governance, and Semantics",
+      "authors": [
+        "Slade, Trent"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/datacite-author-query.json",
+        "pointer": "/data/55",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.20039912",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-05-05",
+      "resource_type": "Preprint",
+      "version": "v154.4",
+      "baseline_record_id": null,
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0126",
+      "doi": "10.5281/zenodo.21404223",
+      "title": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol",
+      "authors": [
+        "Slade, Trent"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/datacite-author-query.json",
+        "pointer": "/data/0",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.21404223",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-07-22",
+      "resource_type": "Software",
+      "version": "v3.0.1",
+      "baseline_record_id": null,
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0127",
+      "doi": "10.5281/zenodo.21830629",
+      "title": "QSOL UFF v5.1.0: Defense-in-Depth Trust, Witness, Calibration, and Telemetry for Reproducible Astrophysics",
+      "authors": [
+        "Slade, Trent"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/datacite-author-query.json",
+        "pointer": "/data/9",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.21830629",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-08-07",
+      "resource_type": "Software",
+      "version": "v5.1.0",
+      "baseline_record_id": null,
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0128",
+      "doi": "10.5281/zenodo.21984109",
+      "title": "SAW-1 — Spooky Action at Work: A Lightweight Formalization of ETQ-101 Sonification, Industrial Transformation, and an Accidental (3,2) Correspondence",
+      "authors": [
+        "Slade, Trent"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/datacite-author-query.json",
+        "pointer": "/data/20",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.21984109",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-08-17",
+      "resource_type": "Text",
+      "version": "v1.0.1",
+      "baseline_record_id": null,
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0129",
+      "doi": "10.5281/zenodo.22108864",
+      "title": "UFT-ID 3.0: Lean 4 Observation Formalization and Reproducible Scholarly Archive",
+      "authors": [
+        "Slade, Trent"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/datacite-author-query.json",
+        "pointer": "/data/13",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.22108864",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-08-26",
+      "resource_type": "Software",
+      "version": "3.0.0",
+      "baseline_record_id": null,
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0130",
+      "doi": "10.5281/zenodo.22273908",
+      "title": "OPT v1.4.0: Contract-Driven Optimization and Exact Stream References - Archival Technical Report",
+      "authors": [
+        "Slade, Trent"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/datacite-author-query.json",
+        "pointer": "/data/28",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.22273908",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-10-08",
+      "resource_type": "Software",
+      "version": "v1.4.0",
+      "baseline_record_id": null,
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0131",
+      "doi": "10.5281/zenodo.23876709",
+      "title": "TOMBSTONE v0.2.0: Formal Verification and Release Evidence from v0.1.0 to v0.2.0",
+      "authors": [
+        "SLADE, TRENT"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/datacite-author-query.json",
+        "pointer": "/data/26",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.23876709",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-11-02",
+      "resource_type": "Software",
+      "version": "0.2.0",
+      "baseline_record_id": null,
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    },
+    {
+      "id": "qsol-r0132",
+      "doi": "10.5281/zenodo.24090761",
+      "title": "SPARK-001 v1.0.0: Formally Verified Bounded Numerical and Provenance Kernel — SONIFICATION / QSOL-IMC",
+      "authors": [
+        "SLADE, TRENT"
+      ],
+      "attribution": {
+        "status": "registry-orcid-match",
+        "source": "metadata/source-snapshots/datacite-author-query.json",
+        "pointer": "/data/27",
+        "creator_index": 0,
+        "creator_orcid": "0009-0002-4515-9237",
+        "source_record_id": "doi:10.5281/zenodo.24090761",
+        "verification_scope": "captured registry metadata, not live authentication or ownership"
+      },
+      "publication_date": "2026-11-10",
+      "resource_type": "Software",
+      "version": "1.0.0",
+      "baseline_record_id": null,
+      "editorial_status": "metadata-review-candidate",
+      "local_publication_bytes": false,
+      "redistribution_status": "not-reviewed",
+      "review_status": "not-certified"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "10.5281/zenodo.21404223",
+      "to": "10.5281/zenodo.21494678",
+      "type": "HasVersion",
+      "pointer": "/data/0"
+    }
+  ]
+}

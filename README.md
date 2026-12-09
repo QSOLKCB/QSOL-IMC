@@ -18,6 +18,10 @@ See [ROADMAP.md](ROADMAP.md) and [PRESERVATION.md](PRESERVATION.md) for recovery
 
 The [recovery index](research/) retains 108 distinct historical DOI identifiers and 15 unidentified listing candidates as local metadata. The 86 ORCID work groups are transcribed from owner-supplied terminal output; the raw export is not included or independently checksummed. The source-pinned foundation remains in CATALOG.json. The monorepo separates bibliographic observations, actual artifact bytes, and evidence; recovery candidates are not equivalent to unique or accessible publications. See [research/README.md](research/README.md).
 
+## Reconstructed bibliography — ARCHIVE-002B
+
+[Selected creator-ORCID-matched metadata](research/publications/) separates 40 attribution-screened metadata candidates from the historical recovery index. The offline audit classified all 1,142 DOI identities from the supplied inventory; only 563 match exact creator ORCID/name in captured registry data without detected byline conflict. A relationship is not authorship. Existing candidate records and research bytes are unchanged; all new original artifacts remain outside the public archive pending review.
+
 ## Preservation observatory
 
 [ZENODO-001 — DOI state-transition chronology](research/evidence/ZENODO-001/): a bounded, owner-transcript-supported observation of eight Findable-to-Registered state changes within 34 seconds on 1 December 2026. Raw API responses remain private; the observation does not establish a complainant, moderation mechanism or scientific verdict.
