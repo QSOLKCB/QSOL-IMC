@@ -1,0 +1,48 @@
+ZENODO-001 — technical transcript excerpt
+Observation date: 2026-12-09 (owner terminal)
+Source: owner-supplied terminal output; transcribed into the archive.
+Shell prompt and unrelated material omitted. No raw JSON or header bytes are represented by this excerpt.
+
+24298148: HTTP 200
+24097287: HTTP 200
+21494678: HTTP 200
+22831753: HTTP 200
+21308248: HTTP 200
+22108865: HTTP 200
+22026554: HTTP 200
+23876710: HTTP 200
+21308248.json: OK
+21494678.json: OK
+22026554.json: OK
+22108865.json: OK
+22831753.json: OK
+23876710.json: OK
+24097287.json: OK
+24298148.json: OK
+21308248.headers: OK
+21494678.headers: OK
+22026554.headers: OK
+22108865.headers: OK
+22831753.headers: OK
+23876710.headers: OK
+24097287.headers: OK
+24298148.headers: OK
+
+=== DOI STATE CHANGE CHRONOLOGY ===
+
+2026-07-11T10:36:54Z https://doi.org/10.5281/zenodo.21308248 findable
+2026-07-22T13:25:38Z https://doi.org/10.5281/zenodo.21494678 findable
+2026-08-20T10:01:35Z https://doi.org/10.5281/zenodo.22026554 findable
+2026-08-26T15:19:59Z https://doi.org/10.5281/zenodo.22108865 findable
+2026-09-18T14:28:06Z https://doi.org/10.5281/zenodo.22831753 findable
+2026-11-02T07:07:30Z https://doi.org/10.5281/zenodo.23876710 findable
+2026-11-10T04:54:22Z https://doi.org/10.5281/zenodo.24097287 findable
+2026-11-17T05:26:47Z https://doi.org/10.5281/zenodo.24298148 findable
+2026-12-01T09:13:24Z https://doi.org/10.5281/zenodo.22026554 ['findable', 'registered']
+2026-12-01T09:13:25Z https://doi.org/10.5281/zenodo.21308248 ['findable', 'registered']
+2026-12-01T09:13:31Z https://doi.org/10.5281/zenodo.23876710 ['findable', 'registered']
+2026-12-01T09:13:40Z https://doi.org/10.5281/zenodo.22831753 ['findable', 'registered']
+2026-12-01T09:13:44Z https://doi.org/10.5281/zenodo.22108865 ['findable', 'registered']
+2026-12-01T09:13:44Z https://doi.org/10.5281/zenodo.24298148 ['findable', 'registered']
+2026-12-01T09:13:57Z https://doi.org/10.5281/zenodo.21494678 ['findable', 'registered']
+2026-12-01T09:13:58Z https://doi.org/10.5281/zenodo.24097287 ['findable', 'registered']

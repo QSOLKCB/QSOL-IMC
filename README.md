@@ -18,6 +18,10 @@ See [ROADMAP.md](ROADMAP.md) and [PRESERVATION.md](PRESERVATION.md) for recovery
 
 The [recovery index](research/) retains 108 distinct historical DOI identifiers and 15 unidentified listing candidates as local metadata. The 86 ORCID work groups are transcribed from owner-supplied terminal output; the raw export is not included or independently checksummed. The source-pinned foundation remains in CATALOG.json. The monorepo separates bibliographic observations, actual artifact bytes, and evidence; recovery candidates are not equivalent to unique or accessible publications. See [research/README.md](research/README.md).
 
+## Preservation observatory
+
+[ZENODO-001 — DOI state-transition chronology](research/evidence/ZENODO-001/): a bounded, owner-transcript-supported observation of eight Findable-to-Registered state changes within 34 seconds on 1 December 2026. Raw API responses remain private; the observation does not establish a complainant, moderation mechanism or scientific verdict.
+
 ## Academic standards
 
 [Academic Standards](ACADEMIC_STANDARDS.md) · [Public charter](standards/) · [Review receipt template](standards/review-template.json). Evidence before ego: the same standards apply to our work and external work. The policy is an internal editorial charter, not external accreditation; existing recovery records retain their status.
