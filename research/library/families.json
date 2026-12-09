@@ -1,0 +1,476 @@
+{
+  "schema": "qsol.library.public-families.v1",
+  "scope": "Declared version observations only; singleton is unresolved, not a distinct work.",
+  "source_inventory_sha256": "711ff96b6ac20ac178c9e2cf770d5b34db376eaaeac78b27df8874fe410aa2b6",
+  "counts": {
+    "attributed_dois": 40,
+    "families": 39,
+    "multi_identifier_families": 1,
+    "singleton_families": 38,
+    "relationship_observations": 1,
+    "attributed_links": 1,
+    "context_only": 0,
+    "self_references": 0,
+    "source_not_attributed": 0,
+    "programmes": 11,
+    "distinct_works": null
+  },
+  "programmes": [
+    {
+      "id": "qec",
+      "title": "Quantum error correction and decoder invariants",
+      "members": [
+        "qsol-r0042",
+        "qsol-r0043",
+        "qsol-r0045",
+        "qsol-r0046",
+        "qsol-r0048",
+        "qsol-r0124",
+        "qsol-r0125"
+      ],
+      "source_collection": {
+        "id": "qec",
+        "repository": "QEC",
+        "commit": "27bbc798c4e38138ca5b0fff70b15c3271a1917d"
+      }
+    },
+    {
+      "id": "uft-id",
+      "title": "Information dynamics and geometry",
+      "members": [
+        "qsol-r0066",
+        "qsol-r0068",
+        "qsol-r0073",
+        "qsol-r0076",
+        "qsol-r0129"
+      ],
+      "source_collection": {
+        "id": "uft-id-3-0",
+        "repository": "UFT-ID-3.0",
+        "commit": "bb745ce65abbfafd569e182a455504292f70be27"
+      }
+    },
+    {
+      "id": "uff",
+      "title": "Astrophysics and cosmology",
+      "members": [
+        "qsol-r0082",
+        "qsol-r0127"
+      ],
+      "source_collection": {
+        "id": "uff",
+        "repository": "UFF",
+        "commit": "596cd732df61587aa1a9801cad1ec13483b1347f"
+      }
+    },
+    {
+      "id": "sonification",
+      "title": "Sonification and audible geometry",
+      "members": [
+        "qsol-r0055",
+        "qsol-r0081",
+        "qsol-r0128",
+        "qsol-r0132"
+      ],
+      "source_collection": {
+        "id": "sonification",
+        "repository": "SONIFICATION",
+        "commit": "2ca65c6540d7051a77ed571b83f5a9df453094ec"
+      }
+    },
+    {
+      "id": "etq",
+      "title": "Exact event protocols",
+      "members": [
+        "qsol-r0034",
+        "qsol-r0126"
+      ],
+      "source_collection": null
+    },
+    {
+      "id": "ai-behaviour",
+      "title": "Language model behaviour and alignment",
+      "members": [
+        "qsol-r0052",
+        "qsol-r0053",
+        "qsol-r0054",
+        "qsol-r0061",
+        "qsol-r0062",
+        "qsol-r0063",
+        "qsol-r0064",
+        "qsol-r0067",
+        "qsol-r0069",
+        "qsol-r0070",
+        "qsol-r0071",
+        "qsol-r0072",
+        "qsol-r0074"
+      ],
+      "source_collection": null
+    },
+    {
+      "id": "formal-engineering",
+      "title": "Formal methods and reproducible engineering",
+      "members": [
+        "qsol-r0065",
+        "qsol-r0130",
+        "qsol-r0131"
+      ],
+      "source_collection": null
+    },
+    {
+      "id": "cellular-automata",
+      "title": "Cellular automata and emergent dynamics",
+      "members": [
+        "qsol-r0039"
+      ],
+      "source_collection": null
+    },
+    {
+      "id": "adaptive-control",
+      "title": "Deterministic adaptive control",
+      "members": [
+        "qsol-r0040"
+      ],
+      "source_collection": null
+    },
+    {
+      "id": "ai-tools",
+      "title": "AI tooling",
+      "members": [
+        "qsol-r0078"
+      ],
+      "source_collection": null
+    },
+    {
+      "id": "social-research",
+      "title": "Sociology and cultural studies",
+      "members": [
+        "qsol-r0075"
+      ],
+      "source_collection": null
+    }
+  ],
+  "families": [
+    {
+      "id": "family-qsol-r0034",
+      "programme": "etq",
+      "members": [
+        "qsol-r0034",
+        "qsol-r0126"
+      ],
+      "relationships": [
+        {
+          "from": "10.5281/zenodo.21404223",
+          "to": "10.5281/zenodo.21494678",
+          "type": "HasVersion",
+          "pointer": "/data/0",
+          "disposition": "attributed-link"
+        }
+      ]
+    },
+    {
+      "id": "family-qsol-r0039",
+      "programme": "cellular-automata",
+      "members": [
+        "qsol-r0039"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0040",
+      "programme": "adaptive-control",
+      "members": [
+        "qsol-r0040"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0042",
+      "programme": "qec",
+      "members": [
+        "qsol-r0042"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0043",
+      "programme": "qec",
+      "members": [
+        "qsol-r0043"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0045",
+      "programme": "qec",
+      "members": [
+        "qsol-r0045"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0046",
+      "programme": "qec",
+      "members": [
+        "qsol-r0046"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0048",
+      "programme": "qec",
+      "members": [
+        "qsol-r0048"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0052",
+      "programme": "ai-behaviour",
+      "members": [
+        "qsol-r0052"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0053",
+      "programme": "ai-behaviour",
+      "members": [
+        "qsol-r0053"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0054",
+      "programme": "ai-behaviour",
+      "members": [
+        "qsol-r0054"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0055",
+      "programme": "sonification",
+      "members": [
+        "qsol-r0055"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0061",
+      "programme": "ai-behaviour",
+      "members": [
+        "qsol-r0061"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0062",
+      "programme": "ai-behaviour",
+      "members": [
+        "qsol-r0062"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0063",
+      "programme": "ai-behaviour",
+      "members": [
+        "qsol-r0063"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0064",
+      "programme": "ai-behaviour",
+      "members": [
+        "qsol-r0064"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0065",
+      "programme": "formal-engineering",
+      "members": [
+        "qsol-r0065"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0066",
+      "programme": "uft-id",
+      "members": [
+        "qsol-r0066"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0067",
+      "programme": "ai-behaviour",
+      "members": [
+        "qsol-r0067"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0068",
+      "programme": "uft-id",
+      "members": [
+        "qsol-r0068"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0069",
+      "programme": "ai-behaviour",
+      "members": [
+        "qsol-r0069"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0070",
+      "programme": "ai-behaviour",
+      "members": [
+        "qsol-r0070"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0071",
+      "programme": "ai-behaviour",
+      "members": [
+        "qsol-r0071"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0072",
+      "programme": "ai-behaviour",
+      "members": [
+        "qsol-r0072"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0073",
+      "programme": "uft-id",
+      "members": [
+        "qsol-r0073"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0074",
+      "programme": "ai-behaviour",
+      "members": [
+        "qsol-r0074"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0075",
+      "programme": "social-research",
+      "members": [
+        "qsol-r0075"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0076",
+      "programme": "uft-id",
+      "members": [
+        "qsol-r0076"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0078",
+      "programme": "ai-tools",
+      "members": [
+        "qsol-r0078"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0081",
+      "programme": "sonification",
+      "members": [
+        "qsol-r0081"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0082",
+      "programme": "uff",
+      "members": [
+        "qsol-r0082"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0124",
+      "programme": "qec",
+      "members": [
+        "qsol-r0124"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0125",
+      "programme": "qec",
+      "members": [
+        "qsol-r0125"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0127",
+      "programme": "uff",
+      "members": [
+        "qsol-r0127"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0128",
+      "programme": "sonification",
+      "members": [
+        "qsol-r0128"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0129",
+      "programme": "uft-id",
+      "members": [
+        "qsol-r0129"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0130",
+      "programme": "formal-engineering",
+      "members": [
+        "qsol-r0130"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0131",
+      "programme": "formal-engineering",
+      "members": [
+        "qsol-r0131"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "family-qsol-r0132",
+      "programme": "sonification",
+      "members": [
+        "qsol-r0132"
+      ],
+      "relationships": []
+    }
+  ]
+}

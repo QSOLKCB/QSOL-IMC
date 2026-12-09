@@ -1,0 +1,855 @@
+[
+  {
+    "id": "qsol-r0034",
+    "type": "document",
+    "title": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol",
+    "author": [
+      {
+        "literal": "Slade, Trent"
+      }
+    ],
+    "DOI": "10.5281/zenodo.21494678",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          22
+        ]
+      ]
+    },
+    "version": "v3.0.1",
+    "URL": "https://doi.org/10.5281/zenodo.21494678"
+  },
+  {
+    "id": "qsol-r0039",
+    "type": "manuscript",
+    "title": "Beyond Binary Life: Deterministic Qutrit Cellular Automata for Emergent Resonant Dynamics",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.177515309.94534910/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          2
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.177515309.94534910/v1"
+  },
+  {
+    "id": "qsol-r0040",
+    "type": "manuscript",
+    "title": "Deterministic Adaptive Control Without Stochastic Exploration A Memory-Structured, Signal-Regulated Framework",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.177437398.81287400/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          24
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.177437398.81287400/v1"
+  },
+  {
+    "id": "qsol-r0042",
+    "type": "manuscript",
+    "title": "Dark-State Invariants: A Deterministic Framework for Detecting Computational Redundancy in Belief Propagation Dynamics",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.177401911.18183687/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          20
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.177401911.18183687/v1"
+  },
+  {
+    "id": "qsol-r0043",
+    "type": "manuscript",
+    "title": "Invariant Structure in Deterministic Decoder Transformation Pipelines",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.177402835.57989995/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          20
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.177402835.57989995/v1"
+  },
+  {
+    "id": "qsol-r0045",
+    "type": "manuscript",
+    "title": "Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.177385917.71767032/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          18
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.177385917.71767032/v1"
+  },
+  {
+    "id": "qsol-r0046",
+    "type": "report",
+    "title": "Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0",
+    "author": [
+      {
+        "literal": "Slade, Trent"
+      }
+    ],
+    "DOI": "10.5281/zenodo.19099502",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          18
+        ]
+      ]
+    },
+    "version": "v68.5.0",
+    "URL": "https://doi.org/10.5281/zenodo.19099502"
+  },
+  {
+    "id": "qsol-r0048",
+    "type": "manuscript",
+    "title": "Deterministic Runtime Optimization and Formal Invariant Validation in QSOL-IMC QEC v68.4.1",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.177376131.17346095/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          17
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.177376131.17346095/v1"
+  },
+  {
+    "id": "qsol-r0052",
+    "type": "manuscript",
+    "title": "Persona Persistence and Creative Framing in Grok: An Empirical Thread-Based Behavioral Analysis",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.177031369.97931937/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          5
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.177031369.97931937/v1"
+  },
+  {
+    "id": "qsol-r0053",
+    "type": "manuscript",
+    "title": "Role-Conditioned Instruction Sets for Evaluating Epistemic Behavior in Large Language Models",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.177023469.90459572/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          4
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.177023469.90459572/v1"
+  },
+  {
+    "id": "qsol-r0054",
+    "type": "manuscript",
+    "title": "Role-Conditioned Persona Persistence as a Function of Model Scale",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.177023518.88426004/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          4
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.177023518.88426004/v1"
+  },
+  {
+    "id": "qsol-r0055",
+    "type": "manuscript",
+    "title": "Topological Sonification of CeRu₄Sn₆: Mapping Kondo Lattice Topology into Structured Audio Domains",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.177023544.40878763/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          4
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.177023544.40878763/v1"
+  },
+  {
+    "id": "qsol-r0061",
+    "type": "manuscript",
+    "title": "Decision-Boundary Ethnography of Large Language Models",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176901825.50985871/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          21
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176901825.50985871/v1"
+  },
+  {
+    "id": "qsol-r0062",
+    "type": "manuscript",
+    "title": "Guardrail Bloom and Hallucination Under Adversarial Play: A Case Study of a Quantized Local Large Language Model",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176851561.14545544/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          15
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176851561.14545544/v1"
+  },
+  {
+    "id": "qsol-r0063",
+    "type": "manuscript",
+    "title": "Politeness Over Truth: Cross-Model Replication of Conversationally-Induced Alignment Failures in Local Large Language Models",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176851567.79149898/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          15
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176851567.79149898/v1"
+  },
+  {
+    "id": "qsol-r0064",
+    "type": "manuscript",
+    "title": "The Hall Monitor Reflex Test: Measuring Alignment Dominance and Task Robustness in Local Large Language Models",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176851763.30400379/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          15
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176851763.30400379/v1"
+  },
+  {
+    "id": "qsol-r0065",
+    "type": "manuscript",
+    "title": "Sim-Only Development Protocol v1.1 (Hardened)",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176843161.19528305/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          14
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176843161.19528305/v1"
+  },
+  {
+    "id": "qsol-r0066",
+    "type": "manuscript",
+    "title": "A Unified Framework for Unified Field Theory of Information Dynamics Constraint-First Dynamics and Deterministic Recovery",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176790866.68066655/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          8
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176790866.68066655/v1"
+  },
+  {
+    "id": "qsol-r0067",
+    "type": "manuscript",
+    "title": "AI Personality Is a Negotiated Surface, Not an Internal State",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176790876.66279528/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          8
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176790876.66279528/v1"
+  },
+  {
+    "id": "qsol-r0068",
+    "type": "manuscript",
+    "title": "UFT-ID 2.0: Constraint-First Information Dynamics and Deterministic Recovery",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176790865.55905239/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          8
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176790865.55905239/v1"
+  },
+  {
+    "id": "qsol-r0069",
+    "type": "manuscript",
+    "title": "**On the Limits of Output Control in Chat-Trained Language Models: An Empirical Study of Ternary Logic Enforcement via System-Level Constraints**",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176780582.22642997/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176780582.22642997/v1"
+  },
+  {
+    "id": "qsol-r0070",
+    "type": "manuscript",
+    "title": "Comparative Alignment Responses to Semantic Stressors in Large Language Models A Case Study Using a Culturally Loaded Astronomical Term",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176780586.68037220/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176780586.68037220/v1"
+  },
+  {
+    "id": "qsol-r0071",
+    "type": "manuscript",
+    "title": "Failure Geometry and Spectral Collapse Under Epistemic Stress A Semantic-Topological Analysis of Restricted Computational Dynamics",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176780583.34651713/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176780583.34651713/v1"
+  },
+  {
+    "id": "qsol-r0072",
+    "type": "manuscript",
+    "title": "Failure Geometry as a Constructive Control Paradigm for Large Language Models Attractor-Driven Semantic Collapse Under Hard Termination Constraints",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176780584.48279822/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176780584.48279822/v1"
+  },
+  {
+    "id": "qsol-r0073",
+    "type": "manuscript",
+    "title": "Geometry, Infodynamics, and the Emergence of Transportable Physical States",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176780579.95800648/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176780579.95800648/v1"
+  },
+  {
+    "id": "qsol-r0074",
+    "type": "manuscript",
+    "title": "Infrastructural Intelligence vs. Experiential Salience: A Response to Claims of GPT-5.2's Inferiority to Gemini 3",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176780580.08772567/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176780580.08772567/v1"
+  },
+  {
+    "id": "qsol-r0075",
+    "type": "manuscript",
+    "title": "The Antipodean Jester: Australian Humor as Informal Governance in a Comparative Sociological Framework",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176780580.02987307/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176780580.02987307/v1"
+  },
+  {
+    "id": "qsol-r0076",
+    "type": "manuscript",
+    "title": "UFT-ID 2.0: Lattice-Gated Information Dynamics and Lexicographic State Selection",
+    "author": [
+      {
+        "literal": "Trent Slade"
+      }
+    ],
+    "DOI": "10.22541/au.176765062.20893637/v1",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          5
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.22541/au.176765062.20893637/v1"
+  },
+  {
+    "id": "qsol-r0078",
+    "type": "software",
+    "title": "AIMM (Artificial Intelligence Mind-Mapping Framework)",
+    "author": [
+      {
+        "literal": "Slade, Trent"
+      }
+    ],
+    "DOI": "10.5281/zenodo.17560429",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          9
+        ]
+      ]
+    },
+    "version": "2.0.0",
+    "URL": "https://doi.org/10.5281/zenodo.17560429"
+  },
+  {
+    "id": "qsol-r0081",
+    "type": "manuscript",
+    "title": "Sound as a Fractal-Golden-E8 Dimension",
+    "author": [
+      {
+        "literal": "Slade, Trent"
+      }
+    ],
+    "DOI": "10.5281/zenodo.17558894",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          8
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.5281/zenodo.17558894"
+  },
+  {
+    "id": "qsol-r0082",
+    "type": "software",
+    "title": "The E8 Fractal Cosmology Model: A Comprehensive Thesis on Vibrational Field Theory, Golden-Ratio Scaling, and Unified Cosmological Phenomena",
+    "author": [
+      {
+        "literal": "Slade, Trent"
+      }
+    ],
+    "DOI": "10.5281/zenodo.17559465",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          8
+        ]
+      ]
+    },
+    "version": "1.0.0",
+    "URL": "https://doi.org/10.5281/zenodo.17559465"
+  },
+  {
+    "id": "qsol-r0124",
+    "type": "manuscript",
+    "title": "QEC v154.1: Multi-Scale Invariant Receipts — A Deterministic Receipt Contract for Scale-Separated Subgraph Invariance",
+    "author": [
+      {
+        "literal": "Slade, Trent"
+      }
+    ],
+    "DOI": "10.5281/zenodo.20020909",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          4
+        ]
+      ]
+    },
+    "version": "v154.1",
+    "URL": "https://doi.org/10.5281/zenodo.20020909"
+  },
+  {
+    "id": "qsol-r0125",
+    "type": "manuscript",
+    "title": "QSOLKCB/QEC v154.x: Multi-Scale Invariant Compression — Deterministic Hash-Bound Receipts for Structure, Observation, Governance, and Semantics",
+    "author": [
+      {
+        "literal": "Slade, Trent"
+      }
+    ],
+    "DOI": "10.5281/zenodo.20039912",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          5
+        ]
+      ]
+    },
+    "version": "v154.4",
+    "URL": "https://doi.org/10.5281/zenodo.20039912"
+  },
+  {
+    "id": "qsol-r0126",
+    "type": "software",
+    "title": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol",
+    "author": [
+      {
+        "literal": "Slade, Trent"
+      }
+    ],
+    "DOI": "10.5281/zenodo.21404223",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          22
+        ]
+      ]
+    },
+    "version": "v3.0.1",
+    "URL": "https://doi.org/10.5281/zenodo.21404223"
+  },
+  {
+    "id": "qsol-r0127",
+    "type": "software",
+    "title": "QSOL UFF v5.1.0: Defense-in-Depth Trust, Witness, Calibration, and Telemetry for Reproducible Astrophysics",
+    "author": [
+      {
+        "literal": "Slade, Trent"
+      }
+    ],
+    "DOI": "10.5281/zenodo.21830629",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          7
+        ]
+      ]
+    },
+    "version": "v5.1.0",
+    "URL": "https://doi.org/10.5281/zenodo.21830629"
+  },
+  {
+    "id": "qsol-r0128",
+    "type": "document",
+    "title": "SAW-1 — Spooky Action at Work: A Lightweight Formalization of ETQ-101 Sonification, Industrial Transformation, and an Accidental (3,2) Correspondence",
+    "author": [
+      {
+        "literal": "Slade, Trent"
+      }
+    ],
+    "DOI": "10.5281/zenodo.21984109",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          17
+        ]
+      ]
+    },
+    "version": "v1.0.1",
+    "URL": "https://doi.org/10.5281/zenodo.21984109"
+  },
+  {
+    "id": "qsol-r0129",
+    "type": "software",
+    "title": "UFT-ID 3.0: Lean 4 Observation Formalization and Reproducible Scholarly Archive",
+    "author": [
+      {
+        "literal": "Slade, Trent"
+      }
+    ],
+    "DOI": "10.5281/zenodo.22108864",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          26
+        ]
+      ]
+    },
+    "version": "3.0.0",
+    "URL": "https://doi.org/10.5281/zenodo.22108864"
+  },
+  {
+    "id": "qsol-r0130",
+    "type": "software",
+    "title": "OPT v1.4.0: Contract-Driven Optimization and Exact Stream References - Archival Technical Report",
+    "author": [
+      {
+        "literal": "Slade, Trent"
+      }
+    ],
+    "DOI": "10.5281/zenodo.22273908",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          8
+        ]
+      ]
+    },
+    "version": "v1.4.0",
+    "URL": "https://doi.org/10.5281/zenodo.22273908"
+  },
+  {
+    "id": "qsol-r0131",
+    "type": "software",
+    "title": "TOMBSTONE v0.2.0: Formal Verification and Release Evidence from v0.1.0 to v0.2.0",
+    "author": [
+      {
+        "literal": "SLADE, TRENT"
+      }
+    ],
+    "DOI": "10.5281/zenodo.23876709",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          2
+        ]
+      ]
+    },
+    "version": "0.2.0",
+    "URL": "https://doi.org/10.5281/zenodo.23876709"
+  },
+  {
+    "id": "qsol-r0132",
+    "type": "software",
+    "title": "SPARK-001 v1.0.0: Formally Verified Bounded Numerical and Provenance Kernel — SONIFICATION / QSOL-IMC",
+    "author": [
+      {
+        "literal": "SLADE, TRENT"
+      }
+    ],
+    "DOI": "10.5281/zenodo.24090761",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          10
+        ]
+      ]
+    },
+    "version": "1.0.0",
+    "URL": "https://doi.org/10.5281/zenodo.24090761"
+  }
+]

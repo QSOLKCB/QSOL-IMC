@@ -77,3 +77,5 @@ require("./validate-standards.cjs");
 require("./validate-withdrawal.cjs");
 
 require("./validate-reconstruction.cjs");
+
+require("./validate-library.cjs");

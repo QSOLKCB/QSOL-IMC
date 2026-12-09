@@ -1,0 +1,123 @@
+{
+  "schema": "qsol.library.programmes.v1",
+  "scope": "Editorial thematic filing, not version equivalence or scientific certification.",
+  "programmes": [
+    {
+      "id": "qec",
+      "title": "Quantum error correction and decoder invariants",
+      "source_collection": "qec",
+      "members": [
+        "qsol-r0042",
+        "qsol-r0043",
+        "qsol-r0045",
+        "qsol-r0046",
+        "qsol-r0048",
+        "qsol-r0124",
+        "qsol-r0125"
+      ]
+    },
+    {
+      "id": "uft-id",
+      "title": "Information dynamics and geometry",
+      "source_collection": "uft-id-3-0",
+      "members": [
+        "qsol-r0066",
+        "qsol-r0068",
+        "qsol-r0073",
+        "qsol-r0076",
+        "qsol-r0129"
+      ]
+    },
+    {
+      "id": "uff",
+      "title": "Astrophysics and cosmology",
+      "source_collection": "uff",
+      "members": [
+        "qsol-r0082",
+        "qsol-r0127"
+      ]
+    },
+    {
+      "id": "sonification",
+      "title": "Sonification and audible geometry",
+      "source_collection": "sonification",
+      "members": [
+        "qsol-r0055",
+        "qsol-r0081",
+        "qsol-r0128",
+        "qsol-r0132"
+      ]
+    },
+    {
+      "id": "etq",
+      "title": "Exact event protocols",
+      "source_collection": null,
+      "members": [
+        "qsol-r0034",
+        "qsol-r0126"
+      ]
+    },
+    {
+      "id": "ai-behaviour",
+      "title": "Language model behaviour and alignment",
+      "source_collection": null,
+      "members": [
+        "qsol-r0052",
+        "qsol-r0053",
+        "qsol-r0054",
+        "qsol-r0061",
+        "qsol-r0062",
+        "qsol-r0063",
+        "qsol-r0064",
+        "qsol-r0067",
+        "qsol-r0069",
+        "qsol-r0070",
+        "qsol-r0071",
+        "qsol-r0072",
+        "qsol-r0074"
+      ]
+    },
+    {
+      "id": "formal-engineering",
+      "title": "Formal methods and reproducible engineering",
+      "source_collection": null,
+      "members": [
+        "qsol-r0065",
+        "qsol-r0130",
+        "qsol-r0131"
+      ]
+    },
+    {
+      "id": "cellular-automata",
+      "title": "Cellular automata and emergent dynamics",
+      "source_collection": null,
+      "members": [
+        "qsol-r0039"
+      ]
+    },
+    {
+      "id": "adaptive-control",
+      "title": "Deterministic adaptive control",
+      "source_collection": null,
+      "members": [
+        "qsol-r0040"
+      ]
+    },
+    {
+      "id": "ai-tools",
+      "title": "AI tooling",
+      "source_collection": null,
+      "members": [
+        "qsol-r0078"
+      ]
+    },
+    {
+      "id": "social-research",
+      "title": "Sociology and cultural studies",
+      "source_collection": null,
+      "members": [
+        "qsol-r0075"
+      ]
+    }
+  ]
+}

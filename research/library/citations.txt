@@ -1,0 +1,79 @@
+Slade, Trent (2026-07-22). ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol [version v3.0.1]. DOI: 10.5281/zenodo.21494678.
+
+Trent Slade (2026-04-02). Beyond Binary Life: Deterministic Qutrit Cellular Automata for Emergent Resonant Dynamics. DOI: 10.22541/au.177515309.94534910/v1.
+
+Trent Slade (2026-03-24). Deterministic Adaptive Control Without Stochastic Exploration A Memory-Structured, Signal-Regulated Framework. DOI: 10.22541/au.177437398.81287400/v1.
+
+Trent Slade (2026-03-20). Dark-State Invariants: A Deterministic Framework for Detecting Computational Redundancy in Belief Propagation Dynamics. DOI: 10.22541/au.177401911.18183687/v1.
+
+Trent Slade (2026-03-20). Invariant Structure in Deterministic Decoder Transformation Pipelines. DOI: 10.22541/au.177402835.57989995/v1.
+
+Trent Slade (2026-03-18). Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0. DOI: 10.22541/au.177385917.71767032/v1.
+
+Slade, Trent (2026-03-18). Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0 [version v68.5.0]. DOI: 10.5281/zenodo.19099502.
+
+Trent Slade (2026-03-17). Deterministic Runtime Optimization and Formal Invariant Validation in QSOL-IMC QEC v68.4.1. DOI: 10.22541/au.177376131.17346095/v1.
+
+Trent Slade (2026-02-05). Persona Persistence and Creative Framing in Grok: An Empirical Thread-Based Behavioral Analysis. DOI: 10.22541/au.177031369.97931937/v1.
+
+Trent Slade (2026-02-04). Role-Conditioned Instruction Sets for Evaluating Epistemic Behavior in Large Language Models. DOI: 10.22541/au.177023469.90459572/v1.
+
+Trent Slade (2026-02-04). Role-Conditioned Persona Persistence as a Function of Model Scale. DOI: 10.22541/au.177023518.88426004/v1.
+
+Trent Slade (2026-02-04). Topological Sonification of CeRu₄Sn₆: Mapping Kondo Lattice Topology into Structured Audio Domains. DOI: 10.22541/au.177023544.40878763/v1.
+
+Trent Slade (2026-01-21). Decision-Boundary Ethnography of Large Language Models. DOI: 10.22541/au.176901825.50985871/v1.
+
+Trent Slade (2026-01-15). Guardrail Bloom and Hallucination Under Adversarial Play: A Case Study of a Quantized Local Large Language Model. DOI: 10.22541/au.176851561.14545544/v1.
+
+Trent Slade (2026-01-15). Politeness Over Truth: Cross-Model Replication of Conversationally-Induced Alignment Failures in Local Large Language Models. DOI: 10.22541/au.176851567.79149898/v1.
+
+Trent Slade (2026-01-15). The Hall Monitor Reflex Test: Measuring Alignment Dominance and Task Robustness in Local Large Language Models. DOI: 10.22541/au.176851763.30400379/v1.
+
+Trent Slade (2026-01-14). Sim-Only Development Protocol v1.1 (Hardened). DOI: 10.22541/au.176843161.19528305/v1.
+
+Trent Slade (2026-01-08). A Unified Framework for Unified Field Theory of Information Dynamics Constraint-First Dynamics and Deterministic Recovery. DOI: 10.22541/au.176790866.68066655/v1.
+
+Trent Slade (2026-01-08). AI Personality Is a Negotiated Surface, Not an Internal State. DOI: 10.22541/au.176790876.66279528/v1.
+
+Trent Slade (2026-01-08). UFT-ID 2.0: Constraint-First Information Dynamics and Deterministic Recovery. DOI: 10.22541/au.176790865.55905239/v1.
+
+Trent Slade (2026-01-07). **On the Limits of Output Control in Chat-Trained Language Models: An Empirical Study of Ternary Logic Enforcement via System-Level Constraints**. DOI: 10.22541/au.176780582.22642997/v1.
+
+Trent Slade (2026-01-07). Comparative Alignment Responses to Semantic Stressors in Large Language Models A Case Study Using a Culturally Loaded Astronomical Term. DOI: 10.22541/au.176780586.68037220/v1.
+
+Trent Slade (2026-01-07). Failure Geometry and Spectral Collapse Under Epistemic Stress A Semantic-Topological Analysis of Restricted Computational Dynamics. DOI: 10.22541/au.176780583.34651713/v1.
+
+Trent Slade (2026-01-07). Failure Geometry as a Constructive Control Paradigm for Large Language Models Attractor-Driven Semantic Collapse Under Hard Termination Constraints. DOI: 10.22541/au.176780584.48279822/v1.
+
+Trent Slade (2026-01-07). Geometry, Infodynamics, and the Emergence of Transportable Physical States. DOI: 10.22541/au.176780579.95800648/v1.
+
+Trent Slade (2026-01-07). Infrastructural Intelligence vs. Experiential Salience: A Response to Claims of GPT-5.2's Inferiority to Gemini 3. DOI: 10.22541/au.176780580.08772567/v1.
+
+Trent Slade (2026-01-07). The Antipodean Jester: Australian Humor as Informal Governance in a Comparative Sociological Framework. DOI: 10.22541/au.176780580.02987307/v1.
+
+Trent Slade (2026-01-05). UFT-ID 2.0: Lattice-Gated Information Dynamics and Lexicographic State Selection. DOI: 10.22541/au.176765062.20893637/v1.
+
+Slade, Trent (2025-11-09). AIMM (Artificial Intelligence Mind-Mapping Framework) [version 2.0.0]. DOI: 10.5281/zenodo.17560429.
+
+Slade, Trent (2025-11-08). Sound as a Fractal-Golden-E8 Dimension. DOI: 10.5281/zenodo.17558894.
+
+Slade, Trent (2025-11-08). The E8 Fractal Cosmology Model: A Comprehensive Thesis on Vibrational Field Theory, Golden-Ratio Scaling, and Unified Cosmological Phenomena [version 1.0.0]. DOI: 10.5281/zenodo.17559465.
+
+Slade, Trent (2026-05-04). QEC v154.1: Multi-Scale Invariant Receipts — A Deterministic Receipt Contract for Scale-Separated Subgraph Invariance [version v154.1]. DOI: 10.5281/zenodo.20020909.
+
+Slade, Trent (2026-05-05). QSOLKCB/QEC v154.x: Multi-Scale Invariant Compression — Deterministic Hash-Bound Receipts for Structure, Observation, Governance, and Semantics [version v154.4]. DOI: 10.5281/zenodo.20039912.
+
+Slade, Trent (2026-07-22). ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol [version v3.0.1]. DOI: 10.5281/zenodo.21404223.
+
+Slade, Trent (2026-08-07). QSOL UFF v5.1.0: Defense-in-Depth Trust, Witness, Calibration, and Telemetry for Reproducible Astrophysics [version v5.1.0]. DOI: 10.5281/zenodo.21830629.
+
+Slade, Trent (2026-08-17). SAW-1 — Spooky Action at Work: A Lightweight Formalization of ETQ-101 Sonification, Industrial Transformation, and an Accidental (3,2) Correspondence [version v1.0.1]. DOI: 10.5281/zenodo.21984109.
+
+Slade, Trent (2026-08-26). UFT-ID 3.0: Lean 4 Observation Formalization and Reproducible Scholarly Archive [version 3.0.0]. DOI: 10.5281/zenodo.22108864.
+
+Slade, Trent (2026-10-08). OPT v1.4.0: Contract-Driven Optimization and Exact Stream References - Archival Technical Report [version v1.4.0]. DOI: 10.5281/zenodo.22273908.
+
+SLADE, TRENT (2026-11-02). TOMBSTONE v0.2.0: Formal Verification and Release Evidence from v0.1.0 to v0.2.0 [version 0.2.0]. DOI: 10.5281/zenodo.23876709.
+
+SLADE, TRENT (2026-11-10). SPARK-001 v1.0.0: Formally Verified Bounded Numerical and Provenance Kernel — SONIFICATION / QSOL-IMC [version 1.0.0]. DOI: 10.5281/zenodo.24090761.

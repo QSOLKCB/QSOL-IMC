@@ -1,0 +1,31 @@
+{
+  "schema": "qsol.library.receipt.v1",
+  "scope": "Private audit counts independently calculated locally; public selection unchanged.",
+  "private_audit_sha256": "75bb9ecc2cc45162c8d03fcd12fe197953b4e3881db6856c64bdc424654d7c7b",
+  "inventory_sha256": "711ff96b6ac20ac178c9e2cf770d5b34db376eaaeac78b27df8874fe410aa2b6",
+  "private_counts": {
+    "attributed_dois": 563,
+    "families": 562,
+    "multi_identifier_families": 1,
+    "singleton_families": 561,
+    "relationship_observations": 528,
+    "attributed_links": 1,
+    "context_only": 519,
+    "self_references": 2,
+    "source_not_attributed": 6
+  },
+  "public_counts": {
+    "attributed_dois": 40,
+    "families": 39,
+    "multi_identifier_families": 1,
+    "singleton_families": 38,
+    "relationship_observations": 1,
+    "attributed_links": 1,
+    "context_only": 0,
+    "self_references": 0,
+    "source_not_attributed": 0,
+    "programmes": 11,
+    "distinct_works": null
+  },
+  "original_manuscripts_admitted": 0
+}
