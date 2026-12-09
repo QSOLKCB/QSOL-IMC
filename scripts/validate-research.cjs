@@ -10,3 +10,11 @@ const catalog=JSON.parse(fs.readFileSync("CATALOG.json","utf8"));for(const c of 
 assert.equal(fs.readFileSync("research/index.html","utf8"),render(data),"Stale research index; regenerate using bun scripts/render-research.cjs");
 assert.ok(fs.readFileSync("index.html","utf8").includes('href="research/"'));
 console.log("Research recovery:",dois.size,"unique DOI references;",data.records.length-dois.size,"unidentified candidates; 86 ORCID groups represented");
+
+const crypto=require("node:crypto");
+const manifest=JSON.parse(fs.readFileSync("research/artifacts/manifest.json","utf8"));
+assert.equal(manifest.schema,"qsol.research.artifacts.v1");
+const artifactPaths=new Set();
+for(const a of manifest.artifacts){assert.match(a.path,/^research\/artifacts\/[A-Za-z0-9_.-]+\/[a-f0-9]{40}\/(?:[A-Za-z0-9_.-]+\/)*[A-Za-z0-9_.-]+$/);assert.ok(!a.path.split("/").includes(".."));assert.ok(!artifactPaths.has(a.path));artifactPaths.add(a.path);assert.equal(a.path,"research/artifacts/"+a.source_repository.split("/")[1]+"/"+a.source_commit+"/"+a.source_path);const bytes=fs.readFileSync(a.path);assert.equal(bytes.length,a.size);assert.equal(crypto.createHash("sha256").update(bytes).digest("hex"),a.sha256);assert.equal(crypto.createHash("sha1").update(Buffer.concat([Buffer.from("blob "+bytes.length),Buffer.from([0]),bytes])).digest("hex"),a.source_git_blob);}
+assert.equal(fs.readFileSync("research/artifacts/SHA256SUMS","utf8"),manifest.artifacts.map(a=>a.sha256+"  "+a.path).join("\n")+"\n");
+console.log("Validated",manifest.artifacts.length,"retained artifact and license byte identities");
