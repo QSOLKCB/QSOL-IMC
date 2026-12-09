@@ -1,6 +1,6 @@
 # ARCHIVE-003A — The Scholarly Archaeologist
 
-Dependency-free Python 3.11+ collector for DataCite public metadata and activity history. Read-only GET; no credentials, browser automation, publisher downloads or account changes. All private outputs belong outside the repository. No fresh network calls in CI.
+Dependency-free Python 3.11+ collector for DataCite public metadata and activity history. Read-only GET; no credentials, browser automation, publisher downloads or account changes. The CLI refuses output paths inside the repository, including symlink-resolved paths. All private outputs belong outside the repository. No fresh network calls in CI.
 
 ## Local commands (run from repository root)
 
@@ -28,7 +28,7 @@ The activity replay reports historical creator snapshots and state transitions, 
 
 ## Admission checklist
 
-Use the private replay to review same-DOI creator snapshots, byline conflicts, concept/version links and source chronology. For new public records preserve stable IDs, exact author order, source pointers and review status; verify the projection against the source evidence. Historical activities are a new evidence class, not yet supported by the existing public admission validator. Do not manually relabel them as live registry evidence. For PDFs compare the printed byline and identifier, verify original bytes, check rights, coauthor roles and privacy, and obtain a human admission receipt. No automatic copying of ZIPs or PDFs.
+The replay output includes a private review queue grouped by exact DOI, with current and historical matches, conflicts, unresolved identities and explicit non-admission flags. It also retains the collection selection and plan digest. Use it to review same-DOI creator snapshots, byline conflicts, concept/version links and source chronology. For new public records preserve stable IDs, exact author order, source pointers and review status; verify the projection against the source evidence. Historical activities are a new evidence class, not yet supported by the existing public admission validator. Do not manually relabel them as live registry evidence. For PDFs compare the printed byline and identifier, verify original bytes, check rights, coauthor roles and privacy, and obtain a human admission receipt. No automatic copying of ZIPs or PDFs.
 
 ## Tests
 

@@ -95,6 +95,25 @@ class HarvestTests(unittest.TestCase):
         self.assertFalse(a["continuous_from_creation"])
         self.assertEqual(a["creator_snapshots"], [])
 
+    def test_gap_does_not_propagate_creator(self):
+        a = h.history([activity(1, "create", {"creators": C}), activity(3, "update", {})])
+        self.assertFalse(a["continuous_from_creation"])
+        self.assertEqual([x["version"] for x in a["creator_snapshots"]], [1])
+
+    def test_review_queue_is_not_admission(self):
+        result = {"jobs": [{"kind": "activities", "doi": D, "complete": True,
+                            "capture_result": "complete",
+                            "creator_snapshots": [{"status": "registry-orcid-match"}],
+                            "state_transitions": []}]}
+        row = h.review_queue(result)[0]
+        self.assertEqual(row["review_status"], "historical-or-partial-match-review")
+        self.assertFalse(row["public_admission"])
+        self.assertTrue(row["redistribution_review_required"])
+
+    def test_private_output_rejects_repository(self):
+        with self.assertRaises(ValueError):
+            h.private_output(Path(h.__file__).parent / "private.json")
+
     def test_plan(self):
         audit = {"schema": "qsol.reconstruction.audit.v1", "target_orcid": h.TARGET,
                  "inventory_sha256": "fixture", "records": [

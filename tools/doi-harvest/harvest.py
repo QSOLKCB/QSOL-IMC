@@ -182,11 +182,11 @@ def collect_job(out, first, kind, expected, max_pages, request, pause):
     return {"kind": kind, "doi": expected, "first": first, "pages": pages,
             "result": result, "observed": len(seen), "total": total}
 
-def collect(out, jobs, max_pages=20, request=fetch, pause=time.sleep):
+def collect(out, jobs, max_pages=20, request=fetch, pause=time.sleep, selection=None):
     out = Path(out)
     out.mkdir(mode=0o700, parents=False, exist_ok=False)
     receipt = {"schema": "qsol.harvest.capture.v1", "started_utc": datetime.now(timezone.utc).isoformat(),
-               "jobs": [], "planned_jobs": len(jobs)}
+               "jobs": [], "planned_jobs": len(jobs), "selection": selection}
     for i, (kind, d, url) in enumerate(jobs):
         folder = f"job-{i+1:04d}"
         (out / folder).mkdir()
@@ -255,9 +255,13 @@ def history(data):
         version, action, c = a["version"], a["action"], a["changes"]
         if type(version) is not int or version != previous + 1:
             continuous = False
+            creators = None
         previous = version
         if action == "create" and version == 1:
             creators = c.get("creators")
+        elif action == "create":
+            continuous = False
+            creators = None
         elif action == "update" and "creators" in c:
             pair = c["creators"]
             if not isinstance(pair, list) or len(pair) != 2 or pair[0] != creators:
@@ -265,9 +269,10 @@ def history(data):
                 creators = None
             else:
                 creators = pair[1]
-        elif action not in ("update", "create"):
+        elif action != "update":
             continuous = False
-        if creators is not None:
+            creators = None
+        if creators is not None and continuous:
             snapshots.append({"activity": r["id"], "version": version,
                               "status": creator_status(creators), "creators": creators})
         state = c.get("aasm_state")
@@ -302,11 +307,52 @@ def replay(root):
                      "capture_result": j["result"], **result})
     return {"schema": "qsol.harvest.replay.v1", "capture_receipt_sha256": digest(raw),
             "planned_jobs": receipt["planned_jobs"], "observed_jobs": len(jobs),
+            "selection": receipt.get("selection"),
             "scope": "Private evidence for editorial review, not admission or ownership.", "jobs": jobs}
+
+def review_queue(result):
+    """Group evidence by exact DOI; a match is a review candidate, never admission."""
+    rows = {}
+    def row(d):
+        return rows.setdefault(d, {"doi": d, "current": [], "historical": [],
+                                   "capture_results": [], "state_transitions": []})
+    for job in result["jobs"]:
+        if job["doi"] is not None:
+            row(job["doi"])["capture_results"].append(
+                {"kind": job["kind"], "complete": job["complete"], "result": job["capture_result"]})
+        if job["kind"] == "activities":
+            r = row(job["doi"])
+            r["historical"].extend(job["creator_snapshots"])
+            r["state_transitions"].extend(job["state_transitions"])
+        else:
+            for record in job["records"]:
+                row(record["doi"])["current"].append(
+                    {"complete": job["complete"], **record})
+    for r in rows.values():
+        statuses = {x["status"] for x in r["current"] + r["historical"]}
+        if "conflict" in statuses or ("registry-orcid-match" in statuses and "unverified" in statuses):
+            status = "attribution-review-conflict"
+        elif any(x["status"] == "registry-orcid-match" and x["complete"] for x in r["current"]):
+            status = "current-registry-match-review"
+        elif "registry-orcid-match" in statuses:
+            status = "historical-or-partial-match-review"
+        else:
+            status = "unresolved"
+        r["review_status"] = status
+        r["public_admission"] = False
+        r["redistribution_review_required"] = True
+    return [rows[d] for d in sorted(rows)]
 
 def discovery_url():
     return HOST + "/dois?" + urlencode({"query": 'creators.nameIdentifiers.nameIdentifier:"' + TARGET + '"',
                                        "page[size]": 100, "page[cursor]": 1})
+
+def private_output(path):
+    # The current Pages workflow publishes the repository tree; keep private
+    # captures and plans outside it, including symlink-resolved paths.
+    repo = Path(__file__).resolve().parents[2]
+    if path.resolve().is_relative_to(repo):
+        raise ValueError("private output must be outside the repository")
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
@@ -329,24 +375,28 @@ def main():
     a.add_argument("--input", type=Path, required=True)
     a.add_argument("--output", type=Path, required=True)
     args = p.parse_args()
+    private_output(args.output)
     if args.command == "plan":
         result = plan(args.audit, args.receipt)
         write(args.output, result)
         print("Context observations:", result["context_observations"], "unique targets:", len(result["targets"]))
     elif args.command == "replay":
         result = replay(args.input)
+        result["review_queue"] = review_queue(result)
         write(args.output, result)
         print("Verified jobs:", result["observed_jobs"], "/", result["planned_jobs"])
     else:
         if not 1 <= args.max_pages <= 100:
             p.error("max-pages must be 1..100")
+        selection = None
         if args.command == "discover":
             jobs = [("discover", None, discovery_url())]
         else:
             if not 1 <= args.limit <= 50 or args.offset < 0:
                 p.error("limit must be 1..50 and offset nonnegative")
             if args.plan:
-                doc = json.loads(args.plan.read_bytes())
+                plan_raw = args.plan.read_bytes()
+                doc = json.loads(plan_raw)
                 if doc["schema"] != "qsol.harvest.plan.v1":
                     p.error("invalid plan")
                 targets = doc["targets"]
@@ -356,9 +406,11 @@ def main():
             selected = targets[args.offset:args.offset + args.limit]
             if not selected:
                 p.error("empty batch")
+            selection = {"plan_sha256": digest(plan_raw) if args.plan else None,
+                         "offset": args.offset, "targets": selected}
             jobs = [(kind, d, endpoint(d, kind == "activities"))
                     for d in selected for kind in ("record", "activities")]
-        result = collect(args.output, jobs, args.max_pages)
+        result = collect(args.output, jobs, args.max_pages, selection=selection)
         print("Captured jobs:", len(result["jobs"]), "/", result["planned_jobs"])
         if len(result["jobs"]) != result["planned_jobs"] or any(j["result"] != "complete" for j in result["jobs"]):
             return 2
