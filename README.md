@@ -4,6 +4,8 @@
 
 Read the research. Inspect the sources. Verify the evidence.
 
+**Software licence:** [MPL 2.0](LICENSE). [Licensing and attribution policy](LICENSING.md) explains the scope of the source notices and the separate rights of research materials. Original source notices must be preserved under the licence; citation and research admission remain distinct.
+
 The Sovereign Research Archive evolves the existing public front door into an independent research catalogue while preserving the 99-project Constellation directory.
 
 **Pages URL:** https://qsolkcb.github.io/QSOL-IMC/

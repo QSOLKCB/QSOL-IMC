@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MPL-2.0
+// Copyright (c) 2026 Trent Slade / QSOL-IMC
 "use strict";
 const input=document.getElementById("research-search");
 const items=[...document.querySelectorAll(".recovery article")];

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MPL-2.0
+// Copyright (c) 2026 Trent Slade / QSOL-IMC
 "use strict";
 const fs=require("node:fs"),crypto=require("node:crypto"),assert=require("node:assert/strict"),{graph}=require("./library-families.cjs");
 const [input,output]=process.argv.slice(2);if(!input||!output)throw Error("usage: bun scripts/index-private-families.cjs PRIVATE-AUDIT.json PRIVATE-FAMILIES.json");

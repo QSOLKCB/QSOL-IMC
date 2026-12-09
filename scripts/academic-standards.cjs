@@ -1,9 +1,14 @@
+// SPDX-License-Identifier: MPL-2.0
+// Copyright (c) 2026 Trent Slade / QSOL-IMC
 "use strict";
 function renderStandards(p){
  const esc=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
  const intro="Evidence before ego. These are QSOL-IMC's internal editorial and research standards, not accreditation or certification by an external body.";
  const md="# "+p.title+"\n\n**"+p.motto+"**\n\nVersion "+p.version+" · Proposed "+p.proposed_date+"\n\n"+intro+"\n\n"+p.principles.map(x=>`## ${x.id} — ${x.title}\n\n${x.requirement}`).join("\n\n")+"\n\n## Admission checklist\n\n"+p.checks.map(x=>`- ${x.title}${x.allow_not_applicable?" (not applicable only with a documented reason)":""}.`).join("\n")+"\n\n"+p.review_policy.decision+"\n\n"+p.review_policy.legacy+"\n\n## Corrections and review\n\n"+p.review_policy.correction+"\n";
  const html=`<!doctype html>
+<!-- SPDX-License-Identifier: MPL-2.0
+Copyright (c) 2026 Trent Slade / QSOL-IMC
+Archive infrastructure only; embedded research content and metadata retain their own rights. -->
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="QSOL-IMC academic standards for attribution, reproducibility and fair review."><title>Academic Standards | QSOL-IMC</title><link rel="stylesheet" href="../styles.css"></head><body><main class="terminal-shell standards">
 <header class="panel index"><nav aria-label="Archive navigation"><a href="../">Archive home</a> · <a href="../research/">Research library</a></nav><p class="section-code">GOVERNANCE / VERSION ${esc(p.version)}</p><h1>${esc(p.title)}</h1><p class="archive-motto">${esc(p.motto)}</p><p>${esc(intro)}</p><p>Proposed ${esc(p.proposed_date)} · <a href="policy.json">Machine-readable policy</a> · <a href="../ACADEMIC_STANDARDS.md">Text charter</a></p></header>
 <section class="panel index archive-section" aria-label="Twelve principles"><div class="archive-grid">${p.principles.map(x=>`<article class="archive-card" id="${esc(x.id)}"><p class="section-code">${esc(x.id)}</p><h2>${esc(x.title)}</h2><p>${esc(x.requirement)}</p></article>`).join("\n")}</div></section>
