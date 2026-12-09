@@ -1,0 +1,48 @@
+{
+  "schema": "qsol.academic-review.v1",
+  "policy_version": "1.0.0",
+  "record_id": "",
+  "scope": "",
+  "checks": [
+    {
+      "id": "identity",
+      "state": "unknown",
+      "evidence": ""
+    },
+    {
+      "id": "attribution",
+      "state": "unknown",
+      "evidence": ""
+    },
+    {
+      "id": "provenance",
+      "state": "unknown",
+      "evidence": ""
+    },
+    {
+      "id": "rights",
+      "state": "unknown",
+      "evidence": ""
+    },
+    {
+      "id": "privacy",
+      "state": "unknown",
+      "evidence": ""
+    },
+    {
+      "id": "claims",
+      "state": "unknown",
+      "evidence": ""
+    },
+    {
+      "id": "reproducibility",
+      "state": "unknown",
+      "evidence": ""
+    },
+    {
+      "id": "corrections",
+      "state": "unknown",
+      "evidence": ""
+    }
+  ]
+}

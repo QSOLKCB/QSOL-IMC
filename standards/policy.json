@@ -1,0 +1,122 @@
+{
+  "schema": "qsol.academic-standards.v1",
+  "version": "1.0.0",
+  "proposed_date": "2026-12-09",
+  "title": "Academic Standards",
+  "motto": "QSOL-IMC — Research Sovereignty by Design",
+  "principles": [
+    {
+      "id": "AS-001",
+      "title": "Intellectual honesty and scope",
+      "requirement": "State research questions, methods, assumptions, limitations and nonclaims. Distinguish established results, new proofs, executable observations, conjectures, conceptual models, creative work and satire. A DOI does not establish peer review."
+    },
+    {
+      "id": "AS-002",
+      "title": "Prior art and novelty",
+      "requirement": "Search relevant literature and implementations before asserting novelty. Separate established mathematical operations, original notation, new applications, algorithmic or engineering contributions and genuinely new mathematical results. Cite the closest known prior art; qualify priority when the search is incomplete."
+    },
+    {
+      "id": "AS-003",
+      "title": "Authorship and attribution",
+      "requirement": "Preserve original author order and declared contributions. Credit collaborators, source repositories, dependencies, data, quotations and derivative work. Distinguish authorship of a paper from authorship of particular code. Disclose material AI assistance; human authors retain responsibility. AI output is not independent scholarly authority."
+    },
+    {
+      "id": "AS-004",
+      "title": "Provenance and chronology",
+      "requirement": "Record immutable source commits, release identities, artifact hashes and independently recorded dates where available. Distinguish publication, version, recovery and verification dates. A hash identifies bytes; a timestamp or signature is not proof of mathematical originality, correctness or legal ownership."
+    },
+    {
+      "id": "AS-005",
+      "title": "Mathematical and formal assurance",
+      "requirement": "State definitions, domains, hypotheses and conclusions. Separate established lemmas from new results. Name proof dependencies, axioms, toolchain and unproved obligations. A machine-checked theorem establishes its encoded proposition under its assumptions, not automatically implementation correctness or physical truth."
+    },
+    {
+      "id": "AS-006",
+      "title": "Reproducibility and evidence",
+      "requirement": "Record inputs, versions, commands, environments, seeds, expected and observed outcomes and relevant negative results. Separate executed checks from inferred or proposed checks. Report uncertainty, sample scope and performance conditions. Enable replication where rights, safety and privacy permit."
+    },
+    {
+      "id": "AS-007",
+      "title": "Calibrated empirical claims",
+      "requirement": "Distinguish existence, robustness, genericity, prevalence, empirical support and physical truth. Synthetic observations do not establish real-world effects without independent validation. Define metrics and calibration before interpreting them; report counterexamples and alternative explanations."
+    },
+    {
+      "id": "AS-008",
+      "title": "Publication and review status",
+      "requirement": "Preserve historical identifiers without asserting current availability. Distinguish metadata-only records, source-document copies and original publication bytes. Record preprint, internal review, independent review and formal publication separately; self-review, automated checks and AI review are not independent academic peer review."
+    },
+    {
+      "id": "AS-009",
+      "title": "Rights, consent and privacy",
+      "requirement": "Verify redistribution rights per artifact; a software license does not automatically cover every dataset or manuscript. Preserve required notices and coauthor rights. Keep private correspondence, restricted material and personal-dispute evidence outside the public archive. Do not bypass access controls."
+    },
+    {
+      "id": "AS-010",
+      "title": "Corrections and version integrity",
+      "requirement": "Correct errors openly with dated, linked notices and reasons. Preserve original scientific versions where lawful and appropriate; do not silently replace them. When privacy, security or legal obligations require restriction, retain a safe public tombstone and permitted evidence privately."
+    },
+    {
+      "id": "AS-011",
+      "title": "Fair criticism and accountable review",
+      "requirement": "Assess claims rather than personalities. Apply identical evidentiary criteria to QSOL-IMC and external research. Record specific evidence, scope, conflicts and uncertainty; invite substantive correction. An allegation is not a finding. Seek independent human review where feasible and disclose when unavailable. Do not infer misconduct from disagreement or similarity alone."
+    },
+    {
+      "id": "AS-012",
+      "title": "Research sovereignty and accessibility",
+      "requirement": "Keep authoritative records and verified offline backups independently of distribution hosts. Prefer open formats, inspectable methods and portable publication. Platform decisions are not scientific verdicts. Decisions affecting access should be scoped, reasoned, documented and open to reconsideration without silently deleting unrelated research."
+    }
+  ],
+  "checks": [
+    {
+      "id": "identity",
+      "title": "Bibliographic identity and version",
+      "allow_not_applicable": false
+    },
+    {
+      "id": "attribution",
+      "title": "Authorship, contributor credit and prior art",
+      "allow_not_applicable": false
+    },
+    {
+      "id": "provenance",
+      "title": "Source identity, custody and integrity",
+      "allow_not_applicable": false
+    },
+    {
+      "id": "rights",
+      "title": "Permission and license obligations",
+      "allow_not_applicable": false
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy, consent and sensitive material",
+      "allow_not_applicable": false
+    },
+    {
+      "id": "claims",
+      "title": "Claim scope, evidence and review status",
+      "allow_not_applicable": false
+    },
+    {
+      "id": "reproducibility",
+      "title": "Reproduction instructions or justified inapplicability",
+      "allow_not_applicable": true
+    },
+    {
+      "id": "corrections",
+      "title": "Versioning and correction route",
+      "allow_not_applicable": false
+    }
+  ],
+  "review_policy": {
+    "states": [
+      "pass",
+      "fail",
+      "unknown",
+      "not-applicable"
+    ],
+    "decision": "All required checks must pass for structural review readiness; a permitted not-applicable check requires a documented reason. A receipt is not authorization, peer review or scientific certification. Human editorial approval is separate.",
+    "legacy": "Existing catalogue entries retain their current status. No retrospective admission, authorship, peer-review or rights certification is implied. New admissions and material changes require a scoped review receipt and human editorial review.",
+    "correction": "Submit a repository issue or pull request with the record ID, version, exact claim or metadata field, supporting references and proposed correction. Do not post private or sensitive evidence publicly. Editors should document the outcome and seek independent review where practicable."
+  }
+}
