@@ -38,3 +38,5 @@ for(const e of lib.relationships){assert.ok(dois.has(e.from)&&dois.has(e.to)&&e.
 for(const [p,h] of Object.entries(renderLibrary(lib)))assert.equal(fs.readFileSync(root+p,"utf8"),h,p);
 assert.ok(fs.readFileSync("index.html","utf8").includes('href="research/publications/"'));
 console.log("Reconstruction: 13 synthetic attribution cases, 40 metadata candidates, separate historical bibliography; no manuscript admission.");
+
+const legacyConflict=baseline.records.find(r=>r.doi==="10.5281/zenodo.18439481");assert.ok(legacyConflict.attribution_warning);assert.ok(!dois.has(legacyConflict.doi));assert.ok(fs.readFileSync("research/index.html","utf8").includes(legacyConflict.attribution_warning));assert.ok(!fs.readFileSync("research/index.html","utf8").includes('href="https://doi.org/'+legacyConflict.doi+'"'));
