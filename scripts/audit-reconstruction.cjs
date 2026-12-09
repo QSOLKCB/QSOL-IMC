@@ -30,7 +30,7 @@ function classify(r){
   }
   if(o.source===pdf&&arr(o.authors).length&&!o.authors.some(target))conflicts.push('printed-byline-omits-target');
  }
- const original=arr(r.source_observations).filter(o=>o.source===pdf&&arr(o.authors).length);
+ const original=arr(r.source_observations).filter(o=>doi&&normDoi(o.doi_as_reported)===doi&&o.source===pdf&&arr(o.authors).length);
  if(original.length&&evidence.length&&original.some(o=>o.authors.map(name).join('|')!==evidence[0].authors.map(name).join('|')))conflicts.push('printed-byline-differs');
  if(new Set(bylines).size>1)conflicts.push('registry-bylines-differ');
  const status=!doi?'no-doi':conflicts.length?'conflict':evidence.length?'registry-orcid-match':named?'registry-name-only':self?'orcid-self-listed':relationship?'relationship-only':'unverified';
@@ -43,5 +43,6 @@ function audit(d){
  if(rows.length!==d.counts.bibliographic_and_candidate_records||dois.size!==d.counts.distinct_normalized_doi_identifiers||baselines.size!==d.counts.historical_baseline_records_reconciled)throw Error('count mismatch');
  return {schema:'qsol.reconstruction.audit.v1',target_orcid:ORCID,counts:{records:rows.length,dois:dois.size,baseline_ids:baselines.size,...counts,held:rows.filter(r=>r.held_review).length,eligible_for_editorial_review:rows.filter(r=>r.status==='registry-orcid-match'&&!r.held_review).length},records:rows};
 }
-module.exports={audit,classify};
+const isRegistrySource=source=>dc.has(source)||source===cr||source===zen;
+module.exports={audit,classify,isRegistrySource};
 if(require.main===module){const [input,output]=process.argv.slice(2);if(!input||!output)throw Error('usage: node audit-reconstruction.cjs INVENTORY.json PRIVATE-AUDIT.json');const bytes=fs.readFileSync(input),r=audit(JSON.parse(bytes));r.inventory_sha256=crypto.createHash('sha256').update(bytes).digest('hex');fs.writeFileSync(output,JSON.stringify(r,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify(r.counts,null,2));}

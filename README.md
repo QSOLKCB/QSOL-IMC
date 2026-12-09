@@ -20,7 +20,7 @@ The [recovery index](research/) retains 108 distinct historical DOI identifiers 
 
 ## Reconstructed bibliography — ARCHIVE-002B
 
-[Selected creator-ORCID-matched metadata](research/publications/) separates 40 attribution-screened metadata candidates from the historical recovery index. The offline audit classified all 1,142 DOI identities from the supplied inventory; only 562 match exact creator ORCID/name in captured registry data without detected byline conflict. A relationship is not authorship. Existing candidate records and research bytes are unchanged; all new original artifacts remain outside the public archive pending review.
+[Selected creator-ORCID-matched metadata](research/publications/) separates 40 attribution-screened metadata candidates from the historical recovery index. The offline audit classified all 1,142 DOI identities from the supplied inventory; only 563 match exact creator ORCID/name in captured registry data without detected byline conflict. A relationship is not authorship. Existing candidate records and research bytes are unchanged; all new original artifacts remain outside the public archive pending review.
 
 ## Preservation observatory
 
