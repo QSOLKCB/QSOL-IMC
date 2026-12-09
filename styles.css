@@ -145,3 +145,6 @@ kbd { font: inherit; border: 1px solid var(--line); padding: 2px 4px; color: var
 .archive-sha { font-size: 12px; overflow-wrap: anywhere; }
 .archive-note { color: var(--muted); }
 @media (max-width: 760px) { .archive-grid { grid-template-columns: 1fr; } }
+
+/* Institutional motto: visible without scripts, portable with the static site. */
+.archive-motto { margin: 24px 0 0; color: var(--amber); font-size: clamp(14px, 1.8vw, 19px); font-weight: bold; line-height: 1.45; overflow-wrap: anywhere; }
