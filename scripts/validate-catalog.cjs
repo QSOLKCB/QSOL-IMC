@@ -71,3 +71,5 @@ assert.ok(html.includes('<p class="archive-motto">' + motto + '</p>'), "Institut
 for (const file of ["README.md", "PRESERVATION.md"]) assert.ok(fs.readFileSync(file, "utf8").includes(motto), "Institutional motto missing from " + file);
 
 require("./validate-research.cjs");
+
+require("./validate-standards.cjs");

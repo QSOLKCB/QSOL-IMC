@@ -369,7 +369,7 @@ function drawBackgroundStars(context, width, height) {
     const radius = random() < 0.88 ? 0.55 : 1.05;
     const alpha = 0.12 + random() * 0.34;
     context.beginPath();
-    context.fillStyle = `rgba(239, 182, 94, ${alpha})`;
+    context.fillStyle = `rgba(112, 221, 234, ${alpha})`;
     context.arc(x, y, radius, 0, Math.PI * 2);
     context.fill();
   }
@@ -386,7 +386,7 @@ function drawConnections(context, points) {
 
   context.save();
   context.lineWidth = 0.65;
-  context.strokeStyle = "rgba(189, 141, 77, 0.14)";
+  context.strokeStyle = "rgba(106, 149, 223, 0.14)";
 
   for (const group of groups.values()) {
     const ordered = [...group].sort((a, b) => hashString(a.repo.name) - hashString(b.repo.name));
@@ -409,21 +409,21 @@ function drawNodes(context, points) {
 
   for (const point of points) {
     context.beginPath();
-    context.fillStyle = "rgba(239, 182, 94, 0.92)";
+    context.fillStyle = "rgba(112, 221, 234, 0.92)";
     context.shadowBlur = 12;
-    context.shadowColor = "rgba(239, 182, 94, 0.32)";
+    context.shadowColor = "rgba(112, 221, 234, 0.32)";
     context.arc(point.x, point.y, 2.2, 0, Math.PI * 2);
     context.fill();
 
     context.beginPath();
-    context.strokeStyle = "rgba(255, 210, 122, 0.32)";
+    context.strokeStyle = "rgba(155, 189, 255, 0.32)";
     context.lineWidth = 0.7;
     context.arc(point.x, point.y, 5.4, 0, Math.PI * 2);
     context.stroke();
 
     if (labelNodes) {
       context.shadowBlur = 0;
-      context.fillStyle = "rgba(249, 228, 195, 0.58)";
+      context.fillStyle = "rgba(231, 240, 250, 0.58)";
       context.font = "10px ui-monospace, monospace";
       context.fillText(point.repo.name, point.x + 9, point.y - 6);
     }

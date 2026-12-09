@@ -18,6 +18,10 @@ See [ROADMAP.md](ROADMAP.md) and [PRESERVATION.md](PRESERVATION.md) for recovery
 
 The [recovery index](research/) retains 108 distinct historical DOI identifiers and 15 unidentified listing candidates as local metadata. The 86 ORCID work groups are transcribed from owner-supplied terminal output; the raw export is not included or independently checksummed. The source-pinned foundation remains in CATALOG.json. The monorepo separates bibliographic observations, actual artifact bytes, and evidence; recovery candidates are not equivalent to unique or accessible publications. See [research/README.md](research/README.md).
 
+## Academic standards
+
+[Academic Standards](ACADEMIC_STANDARDS.md) · [Public charter](standards/) · [Review receipt template](standards/review-template.json). Evidence before ego: the same standards apply to our work and external work. The policy is an internal editorial charter, not external accreditation; existing recovery records retain their status.
+
 ## What this is
 
 The constellation is a reviewed snapshot of the organisation's public projects, maintained as an explicit **whitelist**. As of 30 October 2026, all 100 public repositories are represented: 99 project nodes plus this directory's own repository, linked through the Source controls. Descriptions, categories and editorial placement are reviewed when refreshing the catalog.
@@ -25,7 +29,7 @@ The constellation is a reviewed snapshot of the organisation's public projects, 
 The public site provides:
 
 - 99 curated repository links
-- amber monochrome workstation interface with static scanlines and an orbital field monitor
+- graphite and spectral-cyan research interface, readable system typography and a deterministic orbital field monitor
 - four editorial priority groups, with flagship work first
 - short, searchable descriptions for every project
 - deterministic constellation background generated from repository names
