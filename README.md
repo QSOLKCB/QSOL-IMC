@@ -1,10 +1,16 @@
-# QSOL-IMC Constellation
+# QSOL-IMC Sovereign Research Archive
 
-**One signal. 99 project nodes.**
+**Read the research. Inspect the sources. Verify the evidence.**
 
-QSOL-IMC Constellation is the curated public front door for QSOL-IMC work hosted in the `QSOLKCB` GitHub organisation.
+The Sovereign Research Archive evolves the existing public front door into an independent research catalogue while preserving the 99-project Constellation directory.
 
 **Pages URL:** https://qsolkcb.github.io/QSOL-IMC/
+
+## Research archive — foundation
+
+The initial [source index](CATALOG.json) records six foundational collections (UFT-ID-3.0, UFF, QEC, QSOLQEC, SONIFICATION and SPECTRAL) at exact source commits with fifteen historical DOI references taken from their READMEs or scholarly archive documents. These are source references, not recovered publication copies or verified DOI availability. Original names are retained as source labels, not asserted canonical bibliographic titles. The source index also includes a pending-review queue covering every remaining project in the original flagship and research groups; other directory groups and newer repositories require subsequent review.
+
+See [ROADMAP.md](ROADMAP.md) and [PRESERVATION.md](PRESERVATION.md) for recovery gates and mirror policy. Existing Pages URL and project anchors remain unchanged. No research from third parties is copied by this change.
 
 ## What this is
 
@@ -125,5 +131,5 @@ The catalog keeps public projects discoverable through reviewed descriptions, fi
 
 ---
 
-`QSOL-IMC // CONSTELLATION`  
+`QSOL-IMC // SOVEREIGN RESEARCH ARCHIVE`  
 No frameworks · no build step · no trackers · just signal.

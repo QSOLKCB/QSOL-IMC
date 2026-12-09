@@ -132,3 +132,16 @@ kbd { font: inherit; border: 1px solid var(--line); padding: 2px 4px; color: var
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media (forced-colors: active) { .crt-noise, #sky { display: none; } .filter-button.is-active { outline: 2px solid ButtonText; outline-offset: -4px; } }
+
+/* Sovereign archive: retain the original amber terminal and project directory. */
+.archive-section { margin-top: 30px; }
+.archive-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.archive-card { min-width: 0; padding: 20px; border: 1px solid var(--line); background: #120f0b; }
+.archive-card h3 { color: var(--amber); margin: 8px 0; font-size: 24px; }
+.archive-card h4 { margin-bottom: 6px; }
+.archive-card a { color: var(--amber); overflow-wrap: anywhere; }
+.archive-card ul { padding-left: 20px; }
+.archive-card li { margin: 6px 0; }
+.archive-sha { font-size: 12px; overflow-wrap: anywhere; }
+.archive-note { color: var(--muted); }
+@media (max-width: 760px) { .archive-grid { grid-template-columns: 1fr; } }

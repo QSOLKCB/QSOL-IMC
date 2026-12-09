@@ -30,3 +30,38 @@ for (const group of groups) assert.ok(html.includes(`href="#group-${group.id}"`)
 assert.ok(html.includes(`${repos.length} PROJECT NODES`), "Hero count is stale");
 assert.ok(html.includes(`${repos.length} curated project nodes`), "Social preview count is stale");
 console.log(`Validated ${repos.length} described projects in ${groups.length} exhaustive priority groups.`);
+
+const archive = JSON.parse(fs.readFileSync("CATALOG.json", "utf8"));
+assert.equal(archive.schema, "qsol-archive.source-index.v1");
+assert.equal(archive.collections.length, 6);
+assert.equal(new Set(archive.collections.map(c => c.repository)).size, archive.collections.length);
+assert.equal(new Set(archive.collections.map(c => c.id)).size, archive.collections.length);
+const dois = new Set();
+for (const collection of archive.collections) {
+  assert.ok(names.includes(collection.repository));
+  assert.match(collection.commit, /^[0-9a-f]{40}$/);
+  assert.match(collection.tree, /^[0-9a-f]{40}$/);
+  assert.ok(html.includes('id="collection-' + collection.id + '"'));
+  assert.ok(html.includes(collection.commit));
+  for (const record of collection.records) {
+    assert.match(record.doi, /^10\.5281\/zenodo\.\d+$/);
+    assert.equal(record.status, "unverified");
+    assert.ok(!dois.has(record.doi));
+    dois.add(record.doi);
+    assert.ok(html.includes('href="https://doi.org/' + record.doi + '"'));
+  }
+  for (const source of collection.sources) {
+    assert.equal(source.status, "source-reference");
+    assert.ok(html.includes('https://github.com/QSOLKCB/' + collection.repository + '/blob/' + collection.commit + '/' + source.path));
+  }
+}
+assert.equal(dois.size, 15);
+const admitted = new Set(archive.collections.map(c => c.repository));
+const expectedQueue = groups.filter(g => ['flagship', 'research'].includes(g.id)).flatMap(g => g.names.filter(name => !admitted.has(name)).map(repository => ({repository, priority_group: g.id, status: 'pending-review'})));
+assert.deepEqual(archive.review_queue, expectedQueue);
+for (const entry of archive.review_queue) assert.ok(html.includes('href="https://github.com/QSOLKCB/' + entry.repository + '"'));
+assert.ok(html.includes(`${archive.collections.length} SOURCE-PINNED COLLECTIONS / ${dois.size} HISTORICAL DOI REFERENCES`));
+assert.ok(html.includes('id="constellation-index"'));
+assert.ok(html.includes('id="research-collections"'));
+assert.ok(html.includes('href="CATALOG.json"'));
+console.log("Validated 6 source collections and 15 historical DOI references; no DOI availability claim.");
