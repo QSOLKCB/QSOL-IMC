@@ -1,123 +1,194 @@
-# QSOL-IMC Sovereign Research Archive
+# ![QSOL-IMC Sovereign Research Archive — Research Sovereignty by Design](assets/qsol-archive-banner.svg)
+
+**Trent Slade** · Founder, QSOL-IMC · Independent Researcher · Adelaide, Australia  
+**ORCID:** [0009-0002-4515-9237](https://orcid.org/0009-0002-4515-9237)
 
 **QSOL-IMC — Research Sovereignty by Design**
 
 Read the research. Inspect the sources. Verify the evidence.
 
-**Software licence:** [MPL 2.0](LICENSE). [Licensing and attribution policy](LICENSING.md) explains the scope of the source notices and the separate rights of research materials. Original source notices must be preserved under the licence; citation and research admission remain distinct.
+[Enter the archive](https://qsolkcb.github.io/QSOL-IMC/) · [Living Library](https://qsolkcb.github.io/QSOL-IMC/research/library/) · [CI status](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/validate.yml) · [MPL 2.0](LICENSE)
 
-The Sovereign Research Archive evolves the existing public front door into an independent research catalogue while preserving the 99-project Constellation directory.
+## The Sovereign Research Archive
 
-**Pages URL:** https://qsolkcb.github.io/QSOL-IMC/
+QSOL-IMC is an independent, multidisciplinary research initiative spanning mathematics, computational physics, quantum error correction, formal verification, information dynamics, artificial intelligence, reproducible software and scientific sonification.
 
-## Research archive — foundation
+This repository is the research archive and public front door: a source-pinned, offline-capable library with persistent local publication identities, provenance receipts, an explicit academic standards charter, historical DOI reconstruction and a curated project directory. Research and software development continue in their respective source repositories.
 
-The initial [source index](CATALOG.json) records six foundational collections (UFT-ID-3.0, UFF, QEC, QSOLQEC, SONIFICATION and SPECTRAL) at exact source commits with fifteen historical DOI references taken from their READMEs or scholarly archive documents. These are source references, not recovered publication copies or verified DOI availability. Original names are retained as source labels, not asserted canonical bibliographic titles. The source index also includes a pending-review queue covering every remaining project in the original flagship and research groups; other directory groups and newer repositories require subsequent review.
+The website is native HTML, CSS and JavaScript. It needs no build step, database, third-party scripts, fonts, analytics or mandatory remote runtime services. The public GitHub Pages site can be mirrored locally from the same source tree.
 
-See [ROADMAP.md](ROADMAP.md) and [PRESERVATION.md](PRESERVATION.md) for recovery gates and mirror policy. Existing Pages URL and project anchors remain unchanged. No research from third parties is copied by this change.
+## Explore the archive
 
-## Research monorepo — ARCHIVE-002
+| Resource | Purpose |
+| --- | --- |
+| [Sovereign Research Archive](https://qsolkcb.github.io/QSOL-IMC/) | Main research portal and 99-node project directory |
+| [Living Library](research/library/) | Browse publication families and research programmes; search titles, authors, ORCID, DOI and versions |
+| [Reconstructed bibliography](research/publications/) | Selected creator-name and ORCID-matched metadata, individual publication pages and source pointers |
+| [Historical recovery index](research/) | Historical candidate records, including unresolved and held identities |
+| [Retained source documents](research/artifacts/) | Original source-pinned documents with byte-identity and licence receipts |
+| [Preservation Observatory](research/evidence/ZENODO-001/) | Historical DOI state-transition observations |
+| [Academic Standards](standards/) | Editorial charter, review policy and admission boundaries |
+| [DOI-HARVEST](tools/doi-harvest/README.md) | Read-only DataCite metadata and activity collection, offline replay and private review |
+| [Source index](CATALOG.json) | Six pinned foundational collections and pending-review queue |
 
-The [recovery index](research/) retains 108 distinct historical DOI identifiers and 15 unidentified listing candidates as local metadata. The 86 ORCID work groups are transcribed from owner-supplied terminal output; the raw export is not included or independently checksummed. The source-pinned foundation remains in CATALOG.json. The monorepo separates bibliographic observations, actual artifact bytes, and evidence; recovery candidates are not equivalent to unique or accessible publications. See [research/README.md](research/README.md).
+## Current evidence snapshot
 
-## The Scholarly Archaeologist — ARCHIVE-003A
+Following ARCHIVE-003A and LICENSE-001 (December 2026):
 
-[DOI-HARVEST local guide](tools/doi-harvest/README.md): read-only DataCite discovery, direct DOI and activity collection, private lineage plan, hash-verified offline replay. No network required by the static archive or tests. Original manuscripts and additional public metadata remain behind the existing editorial gate.
+| Measure | Count |
+| --- | ---: |
+| Curated project nodes | 99 |
+| Source-pinned foundational collections | 6 |
+| Historical recovery candidates | 123 |
+| Historical DOI references in recovery index | 108 |
+| Unidentified historical listing candidates | 15 |
+| DOI identifiers in supplied recovery inventory | 1,142 |
+| Exact creator name and ORCID matches in captured metadata | 563 |
+| Selected public bibliography DOI identities | 40 |
+| Public declared-link family groups | 39 |
+| Editorial research programmes/topics | 11 |
+| Private version relationship observations | 528 |
+| Context-only DOI targets awaiting attribution investigation | 519 |
+| Retained original source documents and licence files | 8 |
+| Newly admitted recovered manuscripts | 0 |
 
-## The Living Library — ARCHIVE-003
+Sources: [reconstruction receipt](research/publications/receipt.json), [Living Library receipt](research/library/receipt.json), [artifact manifest](research/artifacts/manifest.json) and [source index](CATALOG.json).
 
-[Browse programmes and publication families](research/library/): 40 selected DOI identities, 39 declared-link groups, 11 editorial programmes/topics, offline search and citation exports. The private family index covers 563 attributed DOI identities without claiming a distinct-work count. No new public admissions.
+These are counts of different evidence classes, not additive totals. DOI counts include concept and version identifiers, software, datasets and preprints. A family singleton is not proof of a distinct work. Creator matching is association evidence from captured registry metadata, not independently authenticated authorship, legal ownership, current DOI availability or scientific validation. The private inventory and private audit are not deployed. All 165 original recovered files reported by the producer require redistribution review.
 
-## Reconstructed bibliography — ARCHIVE-002B
+## Milestones
 
-[Selected creator-ORCID-matched metadata](research/publications/) separates 40 attribution-screened metadata candidates from the historical recovery index. The offline audit classified all 1,142 DOI identities from the supplied inventory; only 563 match exact creator ORCID/name in captured registry data without detected byline conflict. A relationship is not authorship. Existing candidate records and research bytes are unchanged; all new original artifacts remain outside the public archive pending review.
+| Mission | Result |
+| --- | --- |
+| ARCHIVE-001 — Foundation | Six source-pinned collections, 15 historical DOI references and 99 curated project nodes |
+| ARCHIVE-002 — The Great Recovery | Historical catalogue and immutable source-document custody; 86 ORCID work groups transcribed from owner-supplied output, raw export not independently checksummed |
+| ARCHIVE-002A — Academic Standards | Twelve editorial principles, eight admission checks and transparent corrections policy |
+| ZENODO-001 — Preservation Observatory | Eight transcript-supported Findable-to-Registered transitions over 34 seconds on 1 December 2026 |
+| ARCHIVE-002B — The Reconstruction | Full captured-inventory attribution audit; 40 selected public records; corrected 563-match receipt |
+| ARCHIVE-003 — The Living Library | Family index, editorial programmes, offline search and CSL-JSON/plain-text citation exports |
+| ARCHIVE-003A — The Scholarly Archaeologist | Normalised author aliases, ORCID search, bounded DataCite discovery and historical replay, private lineage plan and review queue |
+| LICENSE-001 — Attribution and Provenance | MPL-2.0 source headers, generated-page notices, separate research rights and automated licensing validation |
+| ARCHIVE-004 — Research Sovereignty | Planned: deterministic distribution, offline restore, root/subpath and endurance validation, owner acceptance |
 
-## Preservation observatory
+See [ROADMAP.md](ROADMAP.md) and [PRESERVATION.md](PRESERVATION.md). Milestones are development stages, not a claim that proposed release tags already exist. Live metadata recovery and rights-reviewed manuscript admission remain outstanding.
 
-[ZENODO-001 — DOI state-transition chronology](research/evidence/ZENODO-001/): a bounded, owner-transcript-supported observation of eight Findable-to-Registered state changes within 34 seconds on 1 December 2026. Raw API responses remain private; the observation does not establish a complainant, moderation mechanism or scientific verdict.
+## Local preview
 
-## Academic standards
+Clone once, then serve the static archive on loopback:
 
-[Academic Standards](ACADEMIC_STANDARDS.md) · [Public charter](standards/) · [Review receipt template](standards/review-template.json). Evidence before ego: the same standards apply to our work and external work. The policy is an internal editorial charter, not external accreditation; existing recovery records retain their status.
+```bash
+git clone https://github.com/QSOLKCB/QSOL-IMC.git
+cd QSOL-IMC
+uv run --no-project python -m http.server 8000 --bind 127.0.0.1
+```
 
-## What this is
+Open `http://127.0.0.1:8000/` or `http://127.0.0.1:8000/research/library/`. Python 3 can be used directly instead of uv. After cloning, local preview does not require internet access; external reference links do. No JavaScript build tool is needed.
 
-The constellation is a reviewed snapshot of the organisation's public projects, maintained as an explicit **whitelist**. As of 30 October 2026, all 100 public repositories are represented: 99 project nodes plus this directory's own repository, linked through the Source controls. Descriptions, categories and editorial placement are reviewed when refreshing the catalog.
+## Verify and regenerate
 
-The public site provides:
+Run from the repository root. Bun is the preferred local JavaScript runner; the existing CI retains Node-compatible validation. Python 3.11+ and the standard library are sufficient for DOI-HARVEST.
 
-- 99 curated repository links
-- graphite and spectral-cyan research interface, readable system typography and a deterministic orbital field monitor
-- four editorial priority groups, with flagship work first
-- short, searchable descriptions for every project
-- deterministic constellation background generated from repository names
-- instant repository and description search
-- field/category filtering
-- random-node navigation
-- one-click sharing of the constellation URL
-- responsive layouts for desktop and mobile
-- keyboard shortcuts (`/` to search, `Esc` to clear)
-- reduced-motion support
-- zero third-party JavaScript, fonts, analytics or trackers
-- zero build step
+```bash
+bun scripts/validate-catalog.cjs
+bun scripts/validate-licensing.cjs
+
+uv run --no-project python -m unittest discover \
+  -s tools/doi-harvest -p 'test_*.py' -v
+
+bun scripts/render-library.cjs
+bun scripts/validate-catalog.cjs
+```
+
+The catalogue gate checks the 99-node directory, source collection coverage, retained artifact byte identities, standards receipts, withdrawal chronology, reconstruction, generated publication and library views, search regressions and licensing notices. Both existing validation and Pages deployment workflows invoke the catalogue gate and Python fixtures.
+
+The most recent merged baseline for this documentation update is [`b9a8dc6171d367287b68ded22cf7b722580759b9`](https://github.com/QSOLKCB/QSOL-IMC/commit/b9a8dc6171d367287b68ded22cf7b722580759b9). Its [validation run](https://github.com/QSOLKCB/QSOL-IMC/actions/runs/48329172972) and [Pages deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/runs/48329172510) completed successfully. This is a historical verification receipt, not a live CI badge. Real-browser endurance and independent backup restoration remain separate acceptance gates.
+
+## Scholarly archaeology — private recovery workflow
+
+Keep recovery inputs and outputs outside the public repository. The collector rejects output paths inside the repository.
+
+```bash
+mkdir -p ~/QSOL-RECOVERY/datacite
+
+uv run --no-project python tools/doi-harvest/harvest.py plan \
+  --audit ~/QSOL-RECOVERY/academia/ARCHIVE-002B-ATTRIBUTION-AUDIT-CORRECTED.json \
+  --output ~/QSOL-RECOVERY/datacite/lineage-plan.json
+
+uv run --no-project python tools/doi-harvest/harvest.py collect \
+  --plan ~/QSOL-RECOVERY/datacite/lineage-plan.json \
+  --limit 10 --offset 0 \
+  --output ~/QSOL-RECOVERY/datacite/lineage-batch-001
+
+uv run --no-project python tools/doi-harvest/harvest.py replay \
+  --input ~/QSOL-RECOVERY/datacite/lineage-batch-001 \
+  --output ~/QSOL-RECOVERY/datacite/lineage-batch-001-replay.json
+```
+
+The plan and replay are offline; collection explicitly contacts DataCite. Each capture preserves response bodies, serialised headers and SHA-256 receipts. A 404 does not establish withdrawal or deletion; 429 stops a batch. Activity gaps cannot carry cached creators forward. Exit 2 means incomplete collection, not necessarily a tool defect. Use a fresh output path for each run. See the [full guide](tools/doi-harvest/README.md) for discovery, pagination and replay boundaries.
+
+The 519 private targets are not additional attributed works. Historical matches and all original manuscripts require separate human review; the public admission validator does not yet accept historical activities as a registry evidence class.
+
+## Research integrity and citation
+
+[Academic Standards](ACADEMIC_STANDARDS.md) · [Review receipt template](standards/review-template.json) · [Preservation policy](PRESERVATION.md)
+
+Evidence before ego. The internal charter applies to QSOL-IMC and external work alike; it is not external accreditation. Preserve author order, contributor roles, source identifiers, versions, uncertainty and corrections.
+
+For citation of the archive itself:
+
+> Slade, Trent (2026). *QSOL-IMC Sovereign Research Archive: Research Sovereignty by Design*. QSOL-IMC. https://qsolkcb.github.io/QSOL-IMC/
+
+Researcher identity: [ORCID 0009-0002-4515-9237](https://orcid.org/0009-0002-4515-9237). Cite individual research works separately using their recorded creators and DOI identities. [CSL-JSON](research/library/citations.csl.json) and [plain-text citations](research/library/citations.txt) are generated from the selected public bibliography.
+
+## Licensing and attribution
+
+The original archive infrastructure is distributed under [MPL 2.0](LICENSE).
+
+```text
+SPDX-License-Identifier: MPL-2.0
+Copyright (c) 2026 Trent Slade / QSOL-IMC
+```
+
+Applicable source notices are preserved under MPL 2.0 section 3.4. No additional visible branding requirement is imposed. Other contributors' accurate notices remain intact. The generated HTML and SVG infrastructure carry notices; original research, metadata, manuscripts, datasets and third-party material retain their applicable rights and attribution.
+
+See the [Licensing and attribution policy](LICENSING.md). A software licence does not establish ownership of mathematical ideas or confer permission to redistribute recovered research.
 
 ## Repository structure
 
 ```text
 .
-├── .github/workflows/
-│   ├── pages.yml                   # GitHub Pages deployment
-│   └── validate.yml                # syntax/catalog/static checks
-├── assets/
-│   └── qsol-constellation.svg      # favicon / constellation mark
-├── .nojekyll
-├── app.js                          # curated repository whitelist + UI logic
-├── effects.css                     # starfield / content layering
-├── index.html                      # site structure
-├── styles.css                      # amber workstation styling
-├── scripts/validate-catalog.cjs     # catalog and priority validation
+├── .github/workflows/         # existing validation and Pages deployment
+├── assets/                    # original SVG banner and constellation mark
+├── index.html                 # research portal
+├── app.js                     # reviewed directory and interaction
+├── styles.css                 # graphite / spectral-cyan design
+├── effects.css
+├── CATALOG.json               # source-pinned research index
+├── research/
+│   ├── records.json           # historical candidates
+│   ├── artifacts/             # preserved source documents and licences
+│   ├── publications/          # selected metadata and landing pages
+│   ├── library/               # families, programmes, search and citations
+│   └── evidence/ZENODO-001/   # state-transition chronology
+├── standards/                 # policy and review template
+├── scripts/                   # validation, rendering and private replay
+├── tools/doi-harvest/         # standard-library Python collector and tests
+├── ACADEMIC_STANDARDS.md
+├── PRESERVATION.md
+├── ROADMAP.md
+├── LICENSING.md
 ├── LICENSE
 └── README.md
 ```
 
-## Maintaining the constellation
+## Maintaining the project directory
 
-The authoritative public whitelist lives in `REPOS` inside [`app.js`](app.js).
+The public directory is an explicit reviewed whitelist, not a live GitHub repository count. The 30 October 2026 refresh represented the then-current 100 public repositories: 99 project nodes plus this archive repository. New repositories are not added automatically.
 
-To add a repository, add one object:
+The authoritative entries live in `REPOS` in [`app.js`](app.js). Add one factual description and one category (Research, Physics, AI, Security, Audio or Games), then add the same name to exactly one `PROJECT_GROUPS.names` array. Update reviewed counts in the validator, homepage and README together. Editorial priority is not a scientific quality score. The directory retains searchable descriptions, category filters, random navigation, keyboard shortcuts, responsive layout and reduced-motion support. Visitors make no GitHub API requests.
 
-```js
-{ name: "REPOSITORY-NAME", category: "Research", description: "A short, factual description of what it does." }
-```
-
-Add the same name to exactly one `PROJECT_GROUPS.names` array in `app.js`. Group order and name order define importance; filtering preserves that order. Update the reviewed count in `scripts/validate-catalog.cjs`, the static counts in `index.html`, and this README.
-
-Supported categories are currently:
-
-- `Research`
-- `Physics`
-- `AI`
-- `Security`
-- `Audio`
-- `Games`
-
-The repository URL is generated locally as `https://github.com/QSOLKCB/<name>`; the site does **not** call the GitHub API in visitors' browsers.
-
-`Validate Constellation` checks JavaScript syntax, enforces 99 unique described entries, validates categories and exhaustive priority groups, and confirms the referenced assets exist. Both PR validation and Pages deployment run the same catalog check.
-
-```sh
-node --check app.js
-node scripts/validate-catalog.cjs
-```
-
-### Editorial order
-
-1. **Flagship projects** — foundational research, major platforms, and signature music work.
-2. **Research & foundations** — supporting models, formalisation, experiments, and ethics.
-3. **Systems & tools** — context, orchestration, security, and supporting applications.
-4. **Sound, play & experiments** — audio labs, games, visualisation, and software satire.
-
-Priority is an editorial navigation choice, not a scientific quality score or a GitHub popularity ranking. Rank numbers remain stable when searching or filtering.
+<details>
+<summary>Historical catalogue refreshes</summary>
 
 ### Catalog refresh — 30 October 2026
 
@@ -137,27 +208,14 @@ Compared the existing catalog with all public QSOLKCB repositories (including th
 
 Descriptions are concise editorial summaries of each repository’s public GitHub description, supplemented by its README where metadata was ambiguous. They describe project purpose without treating proposals as completed capabilities. The res-rag entry credits Jean-Charles Tassan’s framework. Category corrections follow those same sources. No private repositories are included, and visitors still make no GitHub API requests.
 
-## Local preview
+</details>
 
-No Node.js, package manager or build tool is required.
+## Distribution
 
-```bash
-python3 -m http.server 8000
-```
-
-Then open `http://localhost:8000/`.
-
-## GitHub Pages
-
-`.github/workflows/pages.yml` deploys the repository root whenever `main` changes. It uses GitHub's official Pages actions and requests only the permissions needed for deployment.
-
-For a brand-new Pages repository, GitHub may require **Settings → Pages → Source → GitHub Actions** to be selected once. After that, merges to `main` deploy automatically.
-
-## Design principle
-
-The catalog keeps public projects discoverable through reviewed descriptions, field filters and editorial ordering. The explicit list records the reviewed scope; newly public repositories can be included in the next catalog refresh.
+The existing Pages workflow publishes the repository root after successful static checks on main. Private recovery material belongs in a separate directory or archive, never in the public repository. Independent hosting and backup restoration are planned under ARCHIVE-004.
 
 ---
 
-`QSOL-IMC // SOVEREIGN RESEARCH ARCHIVE`  
+**QSOL-IMC — Research Sovereignty by Design**
+
 No frameworks · no build step · no trackers · just signal.
