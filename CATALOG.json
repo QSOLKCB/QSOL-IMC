@@ -1,8 +1,134 @@
 {
   "schema": "qsol-archive.source-index.v1",
   "observed_on": "2026-12-09",
-  "scope": "Initial source references, not locally preserved publication bytes. Labels are from repository README DOI badges; DOI availability and canonical metadata not checked.",
+  "scope": "Initial source references, not locally preserved publication bytes. DOI labels are from repository READMEs or named source documents; availability and canonical metadata not checked. Review queue is not an admitted collection.",
   "collections": [
+    {
+      "id": "uft-id-3-0",
+      "repository": "UFT-ID-3.0",
+      "commit": "bb745ce65abbfafd569e182a455504292f70be27",
+      "tree": "a044fafbc10f331981b984b879d4bbab4fb6f9c2",
+      "summary": "Constraint-governed information dynamics, observation, deterministic recovery, finite counterexamples and selected Lean formalization; not a confirmed physical theory.",
+      "records": [
+        {
+          "label": "UFT-ID 3.0 — Lean 4 Observation Formalization and Reproducible Scholarly Archive",
+          "doi": "10.5281/zenodo.22108865",
+          "status": "unverified",
+          "metadata_source": "docs/ZENODO-OVERVIEW.md"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Scholarly archive overview and release provenance",
+          "path": "docs/ZENODO-OVERVIEW.md",
+          "status": "source-reference"
+        },
+        {
+          "label": "Finite results and counterexamples",
+          "path": "theory/FINITE_RESULTS.md",
+          "status": "source-reference"
+        },
+        {
+          "label": "Citation metadata",
+          "path": "CITATION.cff",
+          "status": "source-reference"
+        }
+      ]
+    },
+    {
+      "id": "uff",
+      "repository": "UFF",
+      "commit": "596cd732df61587aa1a9801cad1ec13483b1347f",
+      "tree": "271784c2389accf31466df1d3b43e91041e7b72c",
+      "summary": "Reproducible astrophysics model fitting, survey-aware falsification and formal claim-boundary assurance; distinguishes diagnostic evidence from physical claims.",
+      "records": [
+        {
+          "label": "QSOL UFF v5.3.0 — Nonclaim Calibration",
+          "doi": "10.5281/zenodo.22026554",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        },
+        {
+          "label": "QSOL UFF v5.2.0 — Machine-Checked Assurance",
+          "doi": "10.5281/zenodo.21911644",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        },
+        {
+          "label": "QSOL UFF v5.0.0",
+          "doi": "10.5281/zenodo.21830630",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UFF-SLFA paper (PDF)",
+          "path": "papers/UFF_SLFA_v1.0.0.pdf",
+          "status": "source-reference"
+        },
+        {
+          "label": "Sky lattice falsification protocol",
+          "path": "docs/SKY_LATTICE_FALSIFICATION_PROTOCOL.md",
+          "status": "source-reference"
+        },
+        {
+          "label": "Nonclaim calibration",
+          "path": "docs/NONCLAIM_CALIBRATION.md",
+          "status": "source-reference"
+        }
+      ]
+    },
+    {
+      "id": "qec",
+      "repository": "QEC",
+      "commit": "27bbc798c4e38138ca5b0fff70b15c3271a1917d",
+      "tree": "256aa5a6bc60105ff5bd634ba3ecc6c0947262d9",
+      "summary": "Deterministic quantum error-correction software, exact finite-code models, classical syndrome-transport experiments and replayable evidence.",
+      "records": [],
+      "sources": [
+        {
+          "label": "Benchmark report (PDF)",
+          "path": "archive/reports/QEC_Benchmark_Report.pdf",
+          "status": "source-reference"
+        },
+        {
+          "label": "Capabilities and limitations",
+          "path": "docs/CAPABILITIES.md",
+          "status": "source-reference"
+        },
+        {
+          "label": "Citation and attribution",
+          "path": "docs/CITATION_AND_ATTRIBUTION.md",
+          "status": "source-reference"
+        }
+      ]
+    },
+    {
+      "id": "qsolqec",
+      "repository": "QSOLQEC",
+      "commit": "723b35d1321df53fb646ffe4d458fa4737558efb",
+      "tree": "397cacb51e5e03f808e75de20929c6960f18b4da",
+      "summary": "Experimental classical emulation and analysis of quantum and qudit computation; explicitly separates exploratory work from mature QEC admission.",
+      "records": [],
+      "sources": [
+        {
+          "label": "Amplitude memory wall challenge",
+          "path": "docs/AMPLITUDE_MEMORY_WALL_CHALLENGE.md",
+          "status": "source-reference"
+        },
+        {
+          "label": "Dense qudit oracle",
+          "path": "docs/QUDIT_DENSE_ORACLE.md",
+          "status": "source-reference"
+        },
+        {
+          "label": "Noise and decoder modules",
+          "path": "docs/NOISE_DECODER_MODULES.md",
+          "status": "source-reference"
+        }
+      ]
+    },
     {
       "id": "sonification",
       "repository": "SONIFICATION",
@@ -120,6 +246,208 @@
           "status": "source-reference"
         }
       ]
+    }
+  ],
+  "review_queue": [
+    {
+      "repository": "GALAXY",
+      "priority_group": "flagship",
+      "status": "pending-review"
+    },
+    {
+      "repository": "QSOL-MESH",
+      "priority_group": "flagship",
+      "status": "pending-review"
+    },
+    {
+      "repository": "OPT",
+      "priority_group": "flagship",
+      "status": "pending-review"
+    },
+    {
+      "repository": "QSOL-NEXUS",
+      "priority_group": "flagship",
+      "status": "pending-review"
+    },
+    {
+      "repository": "PSYCLE-LINUX",
+      "priority_group": "flagship",
+      "status": "pending-review"
+    },
+    {
+      "repository": "E8_MUSIC",
+      "priority_group": "flagship",
+      "status": "pending-review"
+    },
+    {
+      "repository": "res-rag",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "CTC",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "QSOL-GEO-REASON",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "QSOL-SEMANTIC-RELAY",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "ETHICS",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "QSOL-MORPH",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "QSOL-QEC-BRIDGE",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "NS",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "NS-SIM",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "NS-LLM",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "YANG-MILLS",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "NEXUS",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "LHC",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "Trinite",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "QSOL-SYNTHESIS",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "CONSTRAINT-SHIFT",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "NOTEBOOK",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "RECEIPTS",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "E8",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "COSMO",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "TFT",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "QAI-UFT",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "RSH",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "igm",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "substratism",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "AUSTRALIAN-FOR-AIS",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "BLOCH",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "TAS",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "synergetics",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "synergetics-viz",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "synergetics2",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "phalpern",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "coin",
+      "priority_group": "research",
+      "status": "pending-review"
+    },
+    {
+      "repository": "GLUBALL",
+      "priority_group": "research",
+      "status": "pending-review"
     }
   ]
 }

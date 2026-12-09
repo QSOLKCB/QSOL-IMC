@@ -5,7 +5,7 @@ Use the existing QSOL-IMC site and its existing Pages URL. Release versions belo
 | Mission | Target | Gate |
 | --- | --- | --- |
 | ARCHIVE-001 — Foundation | v0.1.0 | Research-first homepage, source index, preserved 99-project directory, existing Pages pipeline, portable relative local paths. |
-| ARCHIVE-002 — Recovery | v0.2.0 | Inspect SONIFICATION and SPECTRAL, recover publication metadata and rights-cleared bytes, SHA-256 per artifact, stable local IDs, distinguish source pointers from local copies; verify each DOI individually. |
+| ARCHIVE-002 — Recovery | v0.2.0 | Inspect the six initial collections and the remaining original flagship and research projects, then review other directory groups and newer repositories; recover publication metadata and rights-cleared bytes, SHA-256 per artifact, stable local IDs, distinguish source pointers from local copies; verify each DOI individually. |
 | ARCHIVE-003 — Living Library | v0.3.0 | Accessible publication pages, offline search, version histories, citation exports, browser tests and explicit claim boundaries. |
 | ARCHIVE-004 — Research Sovereignty | v1.0.0 | Deterministic static distribution, local backup restore, bounded 1,000-cycle fixture verification, root/subpath hosting checks and owner acceptance. |
 

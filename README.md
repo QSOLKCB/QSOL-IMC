@@ -8,7 +8,7 @@ The Sovereign Research Archive evolves the existing public front door into an in
 
 ## Research archive — foundation
 
-The initial [source index](CATALOG.json) records two foundational collections, SONIFICATION and SPECTRAL, at exact source commits with eleven historical DOI references taken from their READMEs. These are source references, not recovered publication copies or verified DOI availability. Original names are retained as source labels, not asserted canonical bibliographic titles.
+The initial [source index](CATALOG.json) records six foundational collections (UFT-ID-3.0, UFF, QEC, QSOLQEC, SONIFICATION and SPECTRAL) at exact source commits with fifteen historical DOI references taken from their READMEs or scholarly archive documents. These are source references, not recovered publication copies or verified DOI availability. Original names are retained as source labels, not asserted canonical bibliographic titles. The source index also includes a pending-review queue covering every remaining project in the original flagship and research groups; other directory groups and newer repositories require subsequent review.
 
 See [ROADMAP.md](ROADMAP.md) and [PRESERVATION.md](PRESERVATION.md) for recovery gates and mirror policy. Existing Pages URL and project anchors remain unchanged. No research from third parties is copied by this change.
 
