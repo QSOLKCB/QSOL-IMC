@@ -18,6 +18,10 @@ See [ROADMAP.md](ROADMAP.md) and [PRESERVATION.md](PRESERVATION.md) for recovery
 
 The [recovery index](research/) retains 108 distinct historical DOI identifiers and 15 unidentified listing candidates as local metadata. The 86 ORCID work groups are transcribed from owner-supplied terminal output; the raw export is not included or independently checksummed. The source-pinned foundation remains in CATALOG.json. The monorepo separates bibliographic observations, actual artifact bytes, and evidence; recovery candidates are not equivalent to unique or accessible publications. See [research/README.md](research/README.md).
 
+## The Scholarly Archaeologist — ARCHIVE-003A
+
+[DOI-HARVEST local guide](tools/doi-harvest/README.md): read-only DataCite discovery, direct DOI and activity collection, private lineage plan, hash-verified offline replay. No network required by the static archive or tests. Original manuscripts and additional public metadata remain behind the existing editorial gate.
+
 ## The Living Library — ARCHIVE-003
 
 [Browse programmes and publication families](research/library/): 40 selected DOI identities, 39 declared-link groups, 11 editorial programmes/topics, offline search and citation exports. The private family index covers 563 attributed DOI identities without claiming a distinct-work count. No new public admissions.
