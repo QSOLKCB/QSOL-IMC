@@ -42,7 +42,7 @@ for (const collection of archive.collections) {
   assert.ok(html.includes('id="collection-' + collection.id + '"'));
   assert.ok(html.includes(collection.commit));
   for (const record of collection.records) {
-    assert.match(record.doi, /^10\\.5281\\/zenodo\\.\\d+$/);
+    assert.match(record.doi, /^10\.5281\/zenodo\.\d+$/);
     assert.equal(record.status, "unverified");
     assert.ok(!dois.has(record.doi));
     dois.add(record.doi);
