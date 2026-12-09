@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MPL-2.0
+// Copyright (c) 2026 Trent Slade / QSOL-IMC
 "use strict";
 // Search aliases are independent of the exact registered byline.
 const query=document.getElementById("library-query"),programme=document.getElementById("library-programme"),count=document.getElementById("library-count"),sections=[...document.querySelectorAll("section[data-programme]")];

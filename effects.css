@@ -1,3 +1,6 @@
+/* SPDX-License-Identifier: MPL-2.0
+ * Copyright (c) 2026 Trent Slade / QSOL-IMC
+ */
 /* Layering kept separate so the animated/painted field never falls behind the page canvas. */
 #sky {
   z-index: 0;

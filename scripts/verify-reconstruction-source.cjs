@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MPL-2.0
+// Copyright (c) 2026 Trent Slade / QSOL-IMC
 "use strict";
 const fs=require("node:fs"),crypto=require("node:crypto"),assert=require("node:assert/strict");
 const {audit}=require("./audit-reconstruction.cjs");

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MPL-2.0
+# Copyright (c) 2026 Trent Slade / QSOL-IMC
 """Read-only DataCite collection and offline scholarly evidence replay."""
 import argparse
 import hashlib
