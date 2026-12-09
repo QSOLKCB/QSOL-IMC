@@ -1,6 +1,8 @@
 # QSOL-IMC Sovereign Research Archive
 
-**Read the research. Inspect the sources. Verify the evidence.**
+**QSOL-IMC — Research Sovereignty by Design**
+
+Read the research. Inspect the sources. Verify the evidence.
 
 The Sovereign Research Archive evolves the existing public front door into an independent research catalogue while preserving the 99-project Constellation directory.
 
