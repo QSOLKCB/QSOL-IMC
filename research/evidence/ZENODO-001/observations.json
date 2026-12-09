@@ -1,0 +1,156 @@
+{
+  "schema": "qsol.doi-state-observation.v1",
+  "study": "ZENODO-001",
+  "observed_date": "2026-12-09",
+  "source": {
+    "kind": "owner-supplied-terminal-transcript",
+    "endpoint_template": "https://api.datacite.org/dois/{doi}/activities",
+    "raw_responses_retained_in_repository": false,
+    "raw_response_hashes_independently_verified": false,
+    "selection": "Eight deliberately selected known DOI identifiers; not random or exhaustive.",
+    "reported_http_ok": 8,
+    "reported_response_checksum_pass": 8,
+    "reported_header_checksum_pass": 8
+  },
+  "records": [
+    {
+      "doi": "10.5281/zenodo.22026554",
+      "label": "UFF v5.3.0",
+      "initial_state_observation": {
+        "time": "2026-08-20T10:01:35Z",
+        "state": "findable"
+      },
+      "transition": {
+        "time": "2026-12-01T09:13:24Z",
+        "from": "findable",
+        "to": "registered"
+      },
+      "http_status_reported": 200,
+      "response_checksum_reported": "OK",
+      "header_checksum_reported": "OK"
+    },
+    {
+      "doi": "10.5281/zenodo.21308248",
+      "label": "Spectral Algebraics",
+      "initial_state_observation": {
+        "time": "2026-07-11T10:36:54Z",
+        "state": "findable"
+      },
+      "transition": {
+        "time": "2026-12-01T09:13:25Z",
+        "from": "findable",
+        "to": "registered"
+      },
+      "http_status_reported": 200,
+      "response_checksum_reported": "OK",
+      "header_checksum_reported": "OK"
+    },
+    {
+      "doi": "10.5281/zenodo.23876710",
+      "label": "TOMBSTONE v0.2.0",
+      "initial_state_observation": {
+        "time": "2026-11-02T07:07:30Z",
+        "state": "findable"
+      },
+      "transition": {
+        "time": "2026-12-01T09:13:31Z",
+        "from": "findable",
+        "to": "registered"
+      },
+      "http_status_reported": 200,
+      "response_checksum_reported": "OK",
+      "header_checksum_reported": "OK"
+    },
+    {
+      "doi": "10.5281/zenodo.22831753",
+      "label": "D4-TIA v2.0.0",
+      "initial_state_observation": {
+        "time": "2026-09-18T14:28:06Z",
+        "state": "findable"
+      },
+      "transition": {
+        "time": "2026-12-01T09:13:40Z",
+        "from": "findable",
+        "to": "registered"
+      },
+      "http_status_reported": 200,
+      "response_checksum_reported": "OK",
+      "header_checksum_reported": "OK"
+    },
+    {
+      "doi": "10.5281/zenodo.22108865",
+      "label": "UFT-ID 3.0",
+      "initial_state_observation": {
+        "time": "2026-08-26T15:19:59Z",
+        "state": "findable"
+      },
+      "transition": {
+        "time": "2026-12-01T09:13:44Z",
+        "from": "findable",
+        "to": "registered"
+      },
+      "http_status_reported": 200,
+      "response_checksum_reported": "OK",
+      "header_checksum_reported": "OK"
+    },
+    {
+      "doi": "10.5281/zenodo.24298148",
+      "label": "Reference deposit (title withheld)",
+      "initial_state_observation": {
+        "time": "2026-11-17T05:26:47Z",
+        "state": "findable"
+      },
+      "transition": {
+        "time": "2026-12-01T09:13:44Z",
+        "from": "findable",
+        "to": "registered"
+      },
+      "http_status_reported": 200,
+      "response_checksum_reported": "OK",
+      "header_checksum_reported": "OK"
+    },
+    {
+      "doi": "10.5281/zenodo.21494678",
+      "label": "ETQ-303 v3.0.1",
+      "initial_state_observation": {
+        "time": "2026-07-22T13:25:38Z",
+        "state": "findable"
+      },
+      "transition": {
+        "time": "2026-12-01T09:13:57Z",
+        "from": "findable",
+        "to": "registered"
+      },
+      "http_status_reported": 200,
+      "response_checksum_reported": "OK",
+      "header_checksum_reported": "OK"
+    },
+    {
+      "doi": "10.5281/zenodo.24097287",
+      "label": "SONIFICATION-FORMAL-001",
+      "initial_state_observation": {
+        "time": "2026-11-10T04:54:22Z",
+        "state": "findable"
+      },
+      "transition": {
+        "time": "2026-12-01T09:13:58Z",
+        "from": "findable",
+        "to": "registered"
+      },
+      "http_status_reported": 200,
+      "response_checksum_reported": "OK",
+      "header_checksum_reported": "OK"
+    }
+  ],
+  "separate_single_doi_observation": {
+    "doi": "10.5281/zenodo.24298148",
+    "event_id": "1cc59b91-719a-4d10-b494-cc9bfb0e7bf9",
+    "time": "2026-12-01T09:13:44Z",
+    "repository_attribution": "https://api.datacite.org/repositories/cern.zenodo",
+    "action": "update",
+    "metadata_version": 3,
+    "response_sha256_reported": "79374cc6909c263a2b52746ea7e51b02e7ad9f9c35554158239d3bf874f9bb58",
+    "headers_sha256_reported": "0451d60c5285211371f832dd929b04791feef7ce0547a1c92ce8444e860d5a19",
+    "note": "Hashes refer to the earlier single-DOI request, not the eight-request collection. Original bytes unavailable here."
+  }
+}

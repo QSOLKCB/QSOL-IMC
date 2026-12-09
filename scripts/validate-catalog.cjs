@@ -73,3 +73,5 @@ for (const file of ["README.md", "PRESERVATION.md"]) assert.ok(fs.readFileSync(f
 require("./validate-research.cjs");
 
 require("./validate-standards.cjs");
+
+require("./validate-withdrawal.cjs");
