@@ -20,3 +20,14 @@ const events={},query={value:"",addEventListener:(k,f)=>events[k]=f},programme={
 vm.runInNewContext(fs.readFileSync(root+"search.js","utf8"),{document:{getElementById:id=>({"library-query":query,"library-programme":programme,"library-count":count})[id],querySelectorAll:()=>sections}});
 assert.equal(count.textContent,"2 family groups · 3 DOI identities");query.value="EtQ";events.input();assert.equal(count.textContent,"1 family groups · 2 DOI identities");assert.equal(b.hidden,true);programme.value="qec";events.change();assert.equal(count.textContent,"0 family groups · 0 DOI identities");query.value="";events.input();assert.equal(count.textContent,"1 family groups · 1 DOI identities");programme.value="";events.change();assert.equal(count.textContent,"2 family groups · 3 DOI identities");
 console.log("Living Library: "+m.counts.attributed_dois+" public DOI identities, "+m.counts.families+" family groups, "+m.counts.programmes+" programmes; generated pages and DOM fixture verified.");
+
+// Exercise the actual generated family aliases, including every registered name spelling.
+const page=fs.readFileSync(root+"index.html","utf8");
+const actual=[...page.matchAll(/data-family data-size="(\d+)" data-search="([^"]*)"/g)].map(x=>({textContent:"",dataset:{size:x[1],search:x[2]}}));
+assert.equal(actual.length,m.families.length);
+sections.splice(0,sections.length,{dataset:{programme:"all"},querySelectorAll:()=>actual});
+programme.value="";
+for(const q of ["Trent Slade","Slade, Trent","SLADE, TRENT","0009-0002-4515-9237"]){
+ query.value=q;events.input();assert.equal(count.textContent,m.counts.families+" family groups · "+m.counts.attributed_dois+" DOI identities");
+}
+console.log("SEARCH-001: all registered name variants and ORCID retrieve the complete public selection.");

@@ -28,6 +28,9 @@ jobs:
       - name: Verify curated catalog and priority groups
         run: node scripts/validate-catalog.cjs
 
+      - name: Verify DOI-HARVEST offline fixtures
+        run: python3 -m unittest discover -s tools/doi-harvest -p 'test_*.py'
+
       - name: Verify static assets
         shell: bash
         run: |
