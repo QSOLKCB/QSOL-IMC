@@ -21,3 +21,5 @@ uv run --no-project python -m http.server 8000
 Existing CI invokes the same checks via Node until a separately verified Bun migration. No runtime dependencies or network calls are required for browsing. External links are optional. New record IDs are append-only; do not recycle them. Before admitting manuscripts, inspect rights, attribution and privacy; record immutable source identity, original bytes, checksum and license. Do not rewrite historical documents or treat source documentation as a recovered publisher deposit. No personal-dispute material belongs in the public scientific library.
 
 New admissions and material changes follow [Academic Standards](../ACADEMIC_STANDARDS.md). Complete a scoped [review receipt](../standards/review-template.json) for human editorial review; do not treat automated readiness as publication approval.
+
+[Reconstructed bibliography](publications/) is a separate, attribution-screened subset of recovery candidates. Existing recovery records are not an authorship-certified bibliography. See [reconstruction methods](publications/README.md).

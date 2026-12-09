@@ -1,0 +1,34 @@
+{
+  "schema": "qsol.reconstruction.receipt.v1",
+  "scope": "Offline audit of the supplied inventory's recorded source observations; no independent live registry fetch or ownership determination.",
+  "inventory_sha256": "711ff96b6ac20ac178c9e2cf770d5b34db376eaaeac78b27df8874fe410aa2b6",
+  "private_audit_sha256": "59c98bb0526fff3e4cb4cec32f8e399cb7c1f749654aae3bef2317f5526b4bfa",
+  "zip": {
+    "bytes": 1192178377,
+    "sha256": "be47ac012e2c63190060f6b67ba016759a33bae478e474f9067c6a32f8e22787",
+    "producer_crc": "PASS",
+    "producer_payload_sha256_checks": 516,
+    "independently_rehashed_here": false
+  },
+  "counts": {
+    "records": 1178,
+    "dois": 1142,
+    "baseline_ids": 123,
+    "no-doi": 36,
+    "registry-orcid-match": 562,
+    "registry-name-only": 8,
+    "relationship-only": 497,
+    "unverified": 26,
+    "conflict": 2,
+    "orcid-self-listed": 47,
+    "held": 4,
+    "eligible_for_editorial_review": 562
+  },
+  "reported_artifacts": 165,
+  "reported_artifacts_requiring_redistribution_review": 165,
+  "declared_version_relationship_observations_in_audit": 528,
+  "public_seed_records": 40,
+  "public_seed_baseline": 31,
+  "public_seed_new": 9,
+  "public_manuscripts_added": 0
+}
