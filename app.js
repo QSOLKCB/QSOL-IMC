@@ -297,9 +297,9 @@ function showToast(message) {
 async function copyCurrentLink() {
   try {
     await navigator.clipboard.writeText(window.location.href);
-    showToast("CONSTELLATION LINK COPIED");
+    showToast("ARCHIVE LINK COPIED");
   } catch {
-    window.prompt("Copy this constellation link:", window.location.href);
+    window.prompt("Copy this archive link:", window.location.href);
   }
 }
 

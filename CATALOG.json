@@ -1,0 +1,125 @@
+{
+  "schema": "qsol-archive.source-index.v1",
+  "observed_on": "2026-12-09",
+  "scope": "Initial source references, not locally preserved publication bytes. Labels are from repository README DOI badges; DOI availability and canonical metadata not checked.",
+  "collections": [
+    {
+      "id": "sonification",
+      "repository": "SONIFICATION",
+      "commit": "2ca65c6540d7051a77ed571b83f5a9df453094ec",
+      "tree": "96257d5a3beedfc34615226e6f2127d2fb77d2ac",
+      "summary": "Exact finite mathematics, symbolic event protocols, measured-material mappings and bounded formal verification.",
+      "records": [
+        {
+          "label": "ETQ-101 v2.0.0",
+          "doi": "10.5281/zenodo.21432511",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        },
+        {
+          "label": "ETQ-303 v3.0.0",
+          "doi": "10.5281/zenodo.21455181",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        },
+        {
+          "label": "ETQ-303 v3.0.1",
+          "doi": "10.5281/zenodo.21494678",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        },
+        {
+          "label": "D4-TIA v2.0.0",
+          "doi": "10.5281/zenodo.22831753",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        },
+        {
+          "label": "MAT-SPEC-001 v1.0.0",
+          "doi": "10.5281/zenodo.24062652",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        },
+        {
+          "label": "MAT-SPEC-010 v0.1.0",
+          "doi": "10.5281/zenodo.24089846",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        },
+        {
+          "label": "SPARK-001 v1.0.0",
+          "doi": "10.5281/zenodo.24090762",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        },
+        {
+          "label": "FORMAL-001 research.1",
+          "doi": "10.5281/zenodo.24097287",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ETQ-303 formal model (PDF)",
+          "path": "docs/etq-303/v3.0.1/ETQ-303_formal_model_v3.0.1.pdf",
+          "status": "source-reference"
+        },
+        {
+          "label": "Research protocol",
+          "path": "docs/ETQ_V3_EVENT_PROTOCOL.md",
+          "status": "source-reference"
+        },
+        {
+          "label": "Formal verification",
+          "path": "formal/sonification/README.md",
+          "status": "source-reference"
+        }
+      ]
+    },
+    {
+      "id": "spectral",
+      "repository": "SPECTRAL",
+      "commit": "9287041aebf93b7d33a5bea0a138c7f79024c596",
+      "tree": "b75768962d8e32b987bb2f99de8e5177fbb61fdb",
+      "summary": "Deterministic sonification, creative audible geometry, spectral analysis and reproducible signal synthesis.",
+      "records": [
+        {
+          "label": "Spectral Algebraics",
+          "doi": "10.5281/zenodo.21308248",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        },
+        {
+          "label": "Collective Modes v1.2",
+          "doi": "10.5281/zenodo.21293821",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        },
+        {
+          "label": "Collective Modes v1.0",
+          "doi": "10.5281/zenodo.21292906",
+          "status": "unverified",
+          "metadata_source": "README.md"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Spectral algebraics (PDF)",
+          "path": "spectral_algebraics.pdf",
+          "status": "source-reference"
+        },
+        {
+          "label": "Workbench",
+          "path": "APP/README.md",
+          "status": "source-reference"
+        },
+        {
+          "label": "E8 Geometry Studio",
+          "path": "E8/APP/README.md",
+          "status": "source-reference"
+        }
+      ]
+    }
+  ]
+}
