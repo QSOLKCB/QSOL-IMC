@@ -43,7 +43,8 @@ def canon_tag(url):
 
 def author_object(person):
     name = person['name']
-    model = name in {'Grok 3 (xAI)', 'ChatGPT 5.1', 'Grok', 'Claude'}
+    model = name in {'Grok 3 (xAI)', 'ChatGPT 5.1', 'ChatGPT-5.1',
+                    'Unholy ChatGPT (co-conspirator)', 'Grok', 'Claude'}
     entry = {'@type':'SoftwareApplication' if model else 'Person', 'name':name}
     ids = person.get('orcids', [])
     if len(ids) == 1:

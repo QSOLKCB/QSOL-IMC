@@ -62,6 +62,7 @@
     const formats = {
       txt: {extension: ".txt", type: "text/plain"},
       bib: {extension: ".bib", type: "application/x-bibtex"},
+      ris: {extension: ".ris", type: "application/x-research-info-systems"},
       json: {extension: ".csl.json", type: "application/json"}
     };
     function selectedEntry() {

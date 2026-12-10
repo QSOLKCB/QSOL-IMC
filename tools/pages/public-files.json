@@ -131,5 +131,6 @@
   "academia_manifest_sha256": "3714802277451ea781a2d7362f397b16cfeb3de6543afa54cc9779cd4eb9c1cd",
   "canonical_site": "https://qsolkcb.github.io/QSOL-IMC/",
   "unified_search": true,
-  "institutional_style": true
+  "institutional_style": true,
+  "scholar_tools": true
 }
