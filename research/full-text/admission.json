@@ -1371,6 +1371,539 @@
       "public_destination": "research/full-text/files/a55c76e99befc94d52a3e4d05ed3045cb954d15fee60d9ce6137f6ba8dd101ef.pdf",
       "redistribution_approval_ref": "sha256:1a60d4468820c455ed554b70e8283d5b5a99ecc4dc99a73d5371a049430b9596",
       "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-f54fbbdd09e00d804ec0bfa3616d3b6405eef429114c965e43dc59ac17423c67",
+      "publication_ids": [
+        "qsol-r0067"
+      ],
+      "sha256": "f54fbbdd09e00d804ec0bfa3616d3b6405eef429114c965e43dc59ac17423c67",
+      "bytes": 39777,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "AI Personality Is a Negotiated Surface, Not an Internal State",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176790876.66279528/v1",
+      "edition": "Academia manuscript",
+      "registry_publication_date": "2026-01-08",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/145842493/AI_Personality_Is_a_Negotiated_Surface_Not_an_Internal_State",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Retain the original file, its notices, author attribution and source link."
+      ],
+      "original": true,
+      "original_filename": "AI_Personality_Is_a_Negotiated_Surface_N.pdf",
+      "version_note": "Five-page original Academia manuscript with a separately captured public Academia work page. The body matches the Authorea v1 manuscript.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/f54fbbdd09e00d804ec0bfa3616d3b6405eef429114c965e43dc59ac17423c67.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-7cbfafe89b22a8a25fd4a6557c5233e401779a291dd5602811f7b6bdd44324a6",
+      "publication_ids": [
+        "qsol-r0039"
+      ],
+      "sha256": "7cbfafe89b22a8a25fd4a6557c5233e401779a291dd5602811f7b6bdd44324a6",
+      "bytes": 48031,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Beyond Binary Life: Deterministic Qutrit Cellular Automata for Emergent Resonant Dynamics",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177515309.94534910/v1",
+      "edition": "Academia manuscript",
+      "registry_publication_date": "2026-04-02",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/165447726/Beyond_Binary_Life_Deterministic_Qutrit_Cellular_Automata_for_Emergent_Resonant_Dynamics_v136_0_0_",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Retain the original file, its notices, author attribution and source link."
+      ],
+      "original": true,
+      "original_filename": "Beyond_Binary_Life_Deterministic_Qutrit.pdf",
+      "version_note": "Six-page Academia manuscript. Page 1 identifies the separate Zenodo record. The catalogue entry describes the Authorea version. The printed MIT notice applies to the linked implementation.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/7cbfafe89b22a8a25fd4a6557c5233e401779a291dd5602811f7b6bdd44324a6.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-da883ad5664c46fe5a82fd875676bd070c2ef662d1b509b76478b1ff621531d3",
+      "publication_ids": [
+        "qsol-r0044"
+      ],
+      "sha256": "da883ad5664c46fe5a82fd875676bd070c2ef662d1b509b76478b1ff621531d3",
+      "bytes": 42405,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Dark-State Invariants: A Deterministic Framework for Detecting Computational Redundancy in Belief Propagation Dynamics",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": null,
+      "doi": "10.5281/zenodo.19104208",
+      "edition": "Academia manuscript",
+      "registry_publication_date": "2026-03-19",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/165227291/Dark_State_Invariants_A_Deterministic_Framework_for_Detecting_Computational_Redundancy_in_Belief_Propagation_Dynamics",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Retain the original file, its notices, author attribution and source link."
+      ],
+      "original": true,
+      "original_filename": "Dark_State_Invariants_A_Deterministic_Fr.pdf",
+      "version_note": "Five-page original Academia manuscript. The complete manuscript body also appears in Authorea v1. This independently captured Academia work is linked to its Zenodo catalogue record.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/da883ad5664c46fe5a82fd875676bd070c2ef662d1b509b76478b1ff621531d3.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-a9a4929e79b1db33328b298642a22512d9a7778a32f2198e2a955d648ba48e9c",
+      "publication_ids": [
+        "qsol-r0041"
+      ],
+      "sha256": "a9a4929e79b1db33328b298642a22512d9a7778a32f2198e2a955d648ba48e9c",
+      "bytes": 33850,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Deterministic Adaptive Control Without Stochastic Exploration: A Memory-Structured, Signal-Regulated Framework",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": null,
+      "doi": "10.5281/zenodo.19205520",
+      "edition": "Academia manuscript",
+      "registry_publication_date": "2026-03-24",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/165288874/Deterministic_Adaptive_Control_Without_Stochastic_Exploration_A_Memory_Structured_Signal_Regulated_Framework",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Retain the original file, its notices, author attribution and source link."
+      ],
+      "original": true,
+      "original_filename": "Deterministic_Adaptive_Control_Without_S.pdf",
+      "version_note": "Five-page Academia paper associated with its own Zenodo work listing. The paper prints the author and ORCID, with the control framework, figures, results and reproducibility appendix.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/a9a4929e79b1db33328b298642a22512d9a7778a32f2198e2a955d648ba48e9c.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-9eddd9cf83fc569e457a05d161b810a4d28cc9bf9b1bd383f475468265eabe19",
+      "publication_ids": [
+        "qsol-r1114"
+      ],
+      "sha256": "9eddd9cf83fc569e457a05d161b810a4d28cc9bf9b1bd383f475468265eabe19",
+      "bytes": 51178,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Deterministic Reasoning for Quantum Error Correction: A Proof-Carrying Control and Compression Framework (v3.1)",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": null,
+      "doi": "10.5281/zenodo.19840786",
+      "edition": "Academia manuscript v3.1",
+      "registry_publication_date": "2026-04-28",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/166058196/Deterministic_Reasoning_for_Quantum_Error_Correction_A_Proof_Carrying_Control_and_Compression_Framework",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Retain the original file, its notices, author attribution and source link."
+      ],
+      "original": true,
+      "original_filename": "Deterministic_Reasoning_for_Quantum_Erro.pdf",
+      "version_note": "Four-page manuscript. Page 1 prints v3.1. The three labelled schematic diagrams on pages 2–3 describe its reasoning pipeline, architecture and resolution process.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/9eddd9cf83fc569e457a05d161b810a4d28cc9bf9b1bd383f475468265eabe19.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-2e0b0b5012417751bfd814fed8a00642854e09da4c57ef1c3493cff32dbfe7e4",
+      "publication_ids": [
+        "qsol-r0469"
+      ],
+      "sha256": "2e0b0b5012417751bfd814fed8a00642854e09da4c57ef1c3493cff32dbfe7e4",
+      "bytes": 70425,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Instruction Following Under Celebrity Salience: Semantic Austerity, Non-Engagement, and Epistemic Failure Modes in Large Language Models",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.5281/zenodo.18143064",
+      "edition": "Academia manuscript",
+      "registry_publication_date": "2026-01-04",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/145752488/Instruction_Following_Under_Celebrity_Salience_Semantic_Austerity_Non_Engagement_and_Epistemic_Failure_Modes_in_Large_Language_Models",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Retain the original file, its notices, author attribution and source link."
+      ],
+      "original": true,
+      "original_filename": "Instruction_Following_Under_Celebrity_Sa.pdf",
+      "version_note": "Six-page Academia manuscript. The work listing names the concept DOI. Its abstracts, methods, results and conclusion comprise the separately supplied paper.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/2e0b0b5012417751bfd814fed8a00642854e09da4c57ef1c3493cff32dbfe7e4.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-e0001612eb2d52bf33cd602f62e6a782ccb4ec6732e2179ff478fd967aeb0f19",
+      "publication_ids": [
+        "qsol-r1112"
+      ],
+      "sha256": "e0001612eb2d52bf33cd602f62e6a782ccb4ec6732e2179ff478fd967aeb0f19",
+      "bytes": 55643,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Invariant Structure in Deterministic Decoder Transformation Pipelines",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": null,
+      "doi": "10.5281/zenodo.19107242",
+      "edition": "Academia manuscript",
+      "registry_publication_date": "2026-03-19",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/165228820/Invariant_Structure_in_Deterministic_Decoder_Transformation_Pipelines",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Retain the original file, its notices, author attribution and source link."
+      ],
+      "original": true,
+      "original_filename": "Invariant_Structure_in_Deterministic_Dec.pdf",
+      "version_note": "Seven-page original Academia manuscript. The complete manuscript body also appears in Authorea v1. Its Academia work lists the independently catalogued Zenodo edition.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/e0001612eb2d52bf33cd602f62e6a782ccb4ec6732e2179ff478fd967aeb0f19.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-d2ac86040da1f5647ad83751e8de0f3f66633bc762365b2080ea6bff11eb42e7",
+      "publication_ids": [
+        "qsol-r0278"
+      ],
+      "sha256": "d2ac86040da1f5647ad83751e8de0f3f66633bc762365b2080ea6bff11eb42e7",
+      "bytes": 55275,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "RES = RAG on the Informational Substrate: A Unified Geometric Framework for Dialogical Consciousness in Human–Machine Systems",
+      "ordered_creators": [
+        "Trent Slade",
+        "Jean-Charles Tassan"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.5281/zenodo.17802138",
+      "edition": "Academia manuscript",
+      "registry_publication_date": "2025-12-03",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/145271363",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Retain both authors in the manuscript order. The registry identifies both creators, records CC BY 4.0 for the work and credits copyright to Trent Slade, QSOL-IMC.",
+        "The work record lists Creative Commons Attribution 4.0. QSOL-IMC’s permission to host this file supplements the recorded licence."
+      ],
+      "original": true,
+      "original_filename": "RES_RAG_on_the_Informational_Substrate_A.pdf",
+      "version_note": "The PDF prints Trent Slade first and Jean-Charles Tassan second. The linked data registry orders them differently.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/d2ac86040da1f5647ad83751e8de0f3f66633bc762365b2080ea6bff11eb42e7.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution",
+      "terms_source": "https://doi.org/10.5281/zenodo.17802138"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-8409cf34f5805a01354dee205266a0eec635eedf008d62c57bfd586783fbd138",
+      "publication_ids": [
+        "qsol-r0081"
+      ],
+      "sha256": "8409cf34f5805a01354dee205266a0eec635eedf008d62c57bfd586783fbd138",
+      "bytes": 114369,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Sound as a Fractal-Golden-E8 Dimension in the Universe",
+      "ordered_creators": [
+        "Tr3nt Blade",
+        "Grok 3 (xAI)"
+      ],
+      "catalogue_contributors": [
+        {
+          "name": "Grok 3 (xAI AI collaborator)",
+          "roles": [
+            "DataCurator"
+          ],
+          "orcids": []
+        }
+      ],
+      "doi": "10.5281/zenodo.17558894",
+      "edition": "Academia manuscript, September 2025 draft",
+      "registry_publication_date": "2025-11-08",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/144932537/Sound_as_a_Fractal_Golden_E8_Dimension_in_the_Universe",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Retain the printed credit Tr3nt Blade, Grok 3 (xAI). The platform identifies Trent Slade as the author of the same work."
+      ],
+      "original": true,
+      "original_filename": "Sound_as_a_Fractal_Golden_E8_Dimension_i.pdf",
+      "version_note": "September 2025 draft. The PDF gives the byline Tr3nt Blade, Grok 3 (xAI). The captured Academia work lists Trent Slade as author and its title and abstract match the manuscript. DataCite credits Trent Slade as creator and copyright holder.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/8409cf34f5805a01354dee205266a0eec635eedf008d62c57bfd586783fbd138.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-04ca19728d1666e0abd1150ca4b1240ab04c30c64d134cf628cc9e90a67b2d67",
+      "publication_ids": [
+        "qsol-r1057"
+      ],
+      "sha256": "04ca19728d1666e0abd1150ca4b1240ab04c30c64d134cf628cc9e90a67b2d67",
+      "bytes": 131414,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Ternary Logic and Information Dynamics: A Field-Theoretic Framework (UFT-ID)",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": null,
+      "doi": "10.5281/zenodo.18317428",
+      "edition": "Academia manuscript",
+      "registry_publication_date": "2026-01-20",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/146245460/Ternary_Logic_and_Information_Dynamics_A_Field_Theoretic_Framework_UFT_ID_",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Retain the original file, its notices, author attribution and source link."
+      ],
+      "original": true,
+      "original_filename": "Ternary_Logic_and_Information_Dynamics_A.pdf",
+      "version_note": "Seven-page Academia manuscript, including its notation appendix. The first page names the author and ORCID.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/04ca19728d1666e0abd1150ca4b1240ab04c30c64d134cf628cc9e90a67b2d67.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-7d3699140fad4b3889d3ceb939cb362809e6206d1c02726528d80e20f187564a",
+      "publication_ids": [
+        "qsol-r1092"
+      ],
+      "sha256": "7d3699140fad4b3889d3ceb939cb362809e6206d1c02726528d80e20f187564a",
+      "bytes": 43910,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "The UFT-ID Inference Transport Diagnostic Map: A Methodological Instantiation",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": null,
+      "doi": "10.5281/zenodo.18458852",
+      "edition": "Academia manuscript",
+      "registry_publication_date": "2026-02-02",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/161297564/The_UFT_ID_Inference_Transport_Diagnostic_Map_A_Methodological_Instantiation",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Retain the original file, its notices, author attribution and source link."
+      ],
+      "original": true,
+      "original_filename": "The_UFT_ID_Inference_Transport_Diagnosti.pdf",
+      "version_note": "Six-page Academia position paper. The catalogue version describes a position paper and author response. This download contains the position paper.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/7d3699140fad4b3889d3ceb939cb362809e6206d1c02726528d80e20f187564a.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-10696b7173024410c38f32f7fd9a84b3fdc66b1c4d3e042146c639a214b9efcb",
+      "publication_ids": [
+        "qsol-r0497"
+      ],
+      "sha256": "10696b7173024410c38f32f7fd9a84b3fdc66b1c4d3e042146c639a214b9efcb",
+      "bytes": 55045,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "UFT‑ID 2.0: Constraint‑First Information Dynamics and Deterministic Recovery",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.5281/zenodo.18176260",
+      "edition": "Academia manuscript",
+      "registry_publication_date": "2026-01-07",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/145839816/UFT_ID_2_0_Constraint_First_Information_Dynamics_and_Deterministic_Recovery",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Retain the original file, its notices, author attribution and source link."
+      ],
+      "original": true,
+      "original_filename": "UFT_ID_2_0_Constraint_First_Information.pdf",
+      "version_note": "Five-page Academia manuscript associated with a standalone Zenodo work record. The Authorea v1 body and separate QEC file already represent this work in the archive; this copy supplies the original Academia rendition for the Zenodo-linked listing.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/10696b7173024410c38f32f7fd9a84b3fdc66b1c4d3e042146c639a214b9efcb.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-602af4cb33671b0b33bd9277ae52057b1479de761d9b1817e1e30690a767bd79",
+      "publication_ids": [
+        "qsol-r0535"
+      ],
+      "sha256": "602af4cb33671b0b33bd9277ae52057b1479de761d9b1817e1e30690a767bd79",
+      "bytes": 71003,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Unified Field of Information Dynamics (UFT-ID): A Field-Theoretic Extension of RES = RAG and CBD",
+      "ordered_creators": [
+        "Trent Slade",
+        "Jean-Charles J. C. Tassan"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.5281/zenodo.18312522",
+      "edition": "Academia manuscript",
+      "registry_publication_date": "2026-01-20",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/146235256/Unified_Field_of_Information_Dynamics_An_Extension_of_RES_RAG_and_CBD_for_Dialogical_AI_Systems",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Retain both authors in the manuscript order. The registry identifies both creators, records CC BY 4.0 for the work and credits copyright to Trent Slade, QSOL-IMC.",
+        "The work record lists Creative Commons Attribution 4.0. QSOL-IMC’s permission to host this file supplements the recorded licence."
+      ],
+      "original": true,
+      "original_filename": "Unified_Field_of_Information_Dynamics_An.pdf",
+      "version_note": "The manuscript is subtitled A Field-Theoretic Extension of RES = RAG and CBD. Its captured Academia work listing links it to the differently subtitled catalogue record. The PDF credits both authors.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/602af4cb33671b0b33bd9277ae52057b1479de761d9b1817e1e30690a767bd79.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution",
+      "terms_source": "https://doi.org/10.5281/zenodo.18312522"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-8b847aa3c7c3c67e373ddcfe0a712a822d3da28c421ee0547e089a6f036377d7",
+      "publication_ids": [
+        "qsol-r0332"
+      ],
+      "sha256": "8b847aa3c7c3c67e373ddcfe0a712a822d3da28c421ee0547e089a6f036377d7",
+      "bytes": 77459,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Computational Phenomenology of Dialogical Consciousness: Formalization by Optimal Transport (W₂)",
+      "ordered_creators": [
+        "Jean-Charles Tassan"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.5281/zenodo.17848728",
+      "edition": "Academia manuscript",
+      "registry_publication_date": "2025-12-07",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/145338898",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorizes distribution of his revision and formalization in this unchanged edition on the QSOL-IMC website and in the portable archive.",
+        "Credit Jean-Charles Tassan as author and Trent Slade for revision and formalization. The same-work registry names both and records CC BY 4.0 and copyright Trent Slade, QSOL-IMC.",
+        "The work record lists Creative Commons Attribution 4.0. QSOL-IMC’s permission to host this file supplements the recorded licence."
+      ],
+      "original": true,
+      "original_filename": "Computational Phenomenology of Dialogical Consciousness_ Formalization by Optima (145338898).pdf",
+      "version_note": "Jean-Charles Tassan is the original author. The opening credits Trent Slade with revision and formalization. Their roles follow the PDF.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/8b847aa3c7c3c67e373ddcfe0a712a822d3da28c421ee0547e089a6f036377d7.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution",
+      "printed_credits": [
+        {
+          "name": "Trent Slade",
+          "role": "Revised and formalized by"
+        }
+      ],
+      "terms_source": "https://doi.org/10.5281/zenodo.17848728"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-3f4465c982fa7cf69e2ab8c9e443b78ec6d721a7f63c70c3249aea078a993712",
+      "publication_ids": [
+        "qsol-r0146"
+      ],
+      "sha256": "3f4465c982fa7cf69e2ab8c9e443b78ec6d721a7f63c70c3249aea078a993712",
+      "bytes": 30815,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Pangis Overfitting Strikes Back: Episode II — Attack of the 2β Wiggles",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.5281/zenodo.17637538",
+      "edition": "Academia manuscript",
+      "registry_publication_date": "2025-11-18",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/145018123/Pangis_Overfitting_Strikes_Back_Episode_II_Attack_of_the_2%CE%B2_Wiggles_Pangis_Overfitting_Strikes_Back_Episode_II_Attack_of_the_2%CE%B2_Wiggles",
+      "licence": "Owner-authorized website distribution",
+      "licence_url": null,
+      "terms": [
+        "Trent Slade authorized QSOL-IMC to distribute his original research. This website permission covers this unchanged manuscript in the archive and its portable edition.",
+        "Credit Trent Slade as identified in the source platform and registry. The PDF supplies no printed byline."
+      ],
+      "original": true,
+      "original_filename": "Pangis Overfitting Strikes Back_ Episode II -Attack of the 2β Wiggles Pangis Ove (145018123).pdf",
+      "version_note": "Three-page satirical methodological commentary on cosmological overfitting. The PDF does not print a byline. Its captured Academia publication identifies Trent Slade as author. The exact work, linked DOI, title and abstract agree with the manuscript, and the registry identifies Trent Slade as sole creator and copyright holder.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/3f4465c982fa7cf69e2ab8c9e443b78ec6d721a7f63c70c3249aea078a993712.pdf",
+      "redistribution_approval_ref": "sha256:f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e",
+      "review_status": "Approved for website redistribution"
     }
   ],
   "accompanying_licence_file": {

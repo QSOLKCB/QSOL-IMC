@@ -70,7 +70,9 @@ class OpenLibraryTests(unittest.TestCase):
                 links = {"https://doi.org/" + r["doi"] for r in self.records if r["id"] in expected}
                 for row in self.artifacts:
                     if expected.intersection(row["publication_ids"]):
-                        links.update((row["licence_url"], row["source_url"]))
+                        links.add(row["source_url"])
+                        if row["licence_url"]:
+                            links.add(row["licence_url"])
                         links.update(mirror["item"] for mirror in row["preservation"])
                         if row.get("related_repository"):
                             links.add(row["related_repository"])
