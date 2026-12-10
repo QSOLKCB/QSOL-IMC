@@ -1,28 +1,43 @@
 # SPDX-License-Identifier: MPL-2.0
 # Copyright (c) 2026 Trent Slade / QSOL-IMC
-name: Deploy QSOL-IMC Constellation
+name: Verify and deploy QSOL-IMC Pages
 
 on:
+  pull_request:
   push:
     branches:
       - main
   workflow_dispatch:
+    inputs:
+      approved_commit:
+        description: Full SHA of the owner-approved main commit
+        required: true
+        type: string
+      approved_stage_sha256:
+        description: SHA-256 of the owner-approved public file ledger
+        required: true
+        type: string
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: true
 
 jobs:
   static-checks:
     runs-on: ubuntu-latest
     steps:
+      - name: Check manual deployment request
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          APPROVED_COMMIT: ${{ inputs.approved_commit }}
+        run: |
+          test "$GITHUB_REPOSITORY" = QSOLKCB/QSOL-IMC
+          test "$GITHUB_REF" = refs/heads/main
+          test "$GITHUB_SHA" = "$APPROVED_COMMIT"
+
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Check JavaScript syntax
         run: node --check app.js
@@ -48,27 +63,50 @@ jobs:
           grep -q 'effects.css' index.html
           grep -q 'app.js' index.html
 
+      - name: Stage reviewed public files
+        run: python3 -B tools/pages/stage.py "$RUNNER_TEMP/qsol-pages"
+
+      - name: Check staged file ledger
+        shell: bash
+        env:
+          APPROVED_STAGE_SHA256: ${{ inputs.approved_stage_sha256 }}
+        run: |
+          cd "$RUNNER_TEMP/qsol-pages"
+          find . -type f -printf '%P\0' | LC_ALL=C sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/pages-files.sha256"
+          actual=$(sha256sum "$RUNNER_TEMP/pages-files.sha256" | cut -d' ' -f1)
+          echo "Staged public file ledger SHA-256: $actual"
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            test "$actual" = "$APPROVED_STAGE_SHA256"
+          fi
+
+      - name: Upload checked public stage
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/qsol-pages
+          include-hidden-files: true
+
   deploy:
+    if: github.event_name == 'workflow_dispatch' && github.repository == 'QSOLKCB/QSOL-IMC' && github.ref == 'refs/heads/main' && github.sha == inputs.approved_commit
     needs: static-checks
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-
-      - name: Stage reviewed public files
-        run: python3 -B tools/pages/stage.py "$RUNNER_TEMP/qsol-pages"
-
-      - name: Upload static site
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: ${{ runner.temp }}/qsol-pages
-          include-hidden-files: true
+      - name: Recheck live main after environment approval
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          live=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
+          test "$live" = "$GITHUB_SHA"
 
       - name: Deploy to GitHub Pages
         id: deployment
