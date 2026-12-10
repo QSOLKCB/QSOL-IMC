@@ -1,0 +1,4529 @@
+{
+  "schema": "qsol.archive007.browser-qualification.v1",
+  "status": "PASS",
+  "measured_utc": "2026-12-10T09:34:16.754Z",
+  "stage_sha256": "a6682e9c91bf4283a07d407897177d1992fa19a89fbadf656ad7176cecad64ac",
+  "catalogue_identities": 1374,
+  "methodology": "Same shared runner and local immutable HTTP map as the ARCHIVE-007 baseline. Query measurements use five full-input events after a blank reset, forced layout and two animation frames. Timing observations have no pass/fail threshold. Legacy views retain the baseline search scope. Unified search covers the combined catalogue.",
+  "modes": {
+    "root": {
+      "desktop": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1321,
+            "body_scroll_height": 14760,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 60.299999999813735,
+            "load_ms": 92.59999999962747,
+            "resource_count": 3,
+            "transferred_bytes": 67939,
+            "screenshot": "desktop-home.png"
+          },
+          "search": {
+            "dom_nodes": 358,
+            "body_scroll_height": 7919,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 82.40000000037253,
+            "load_ms": 98,
+            "resource_count": 4,
+            "transferred_bytes": 921917,
+            "screenshot": "desktop-search.png"
+          },
+          "publication": {
+            "dom_nodes": 342,
+            "body_scroll_height": 8150,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 30.5,
+            "load_ms": 33,
+            "resource_count": 3,
+            "transferred_bytes": 44731,
+            "screenshot": "desktop-publication.png"
+          },
+          "manuscript": {
+            "dom_nodes": 119,
+            "body_scroll_height": 2710,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 21.59999999962747,
+            "load_ms": 22.5,
+            "resource_count": 3,
+            "transferred_bytes": 32397,
+            "screenshot": "desktop-manuscript.png"
+          },
+          "missing": {
+            "dom_nodes": 44,
+            "body_scroll_height": 730,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 17.299999999813735,
+            "load_ms": 17.40000000037253,
+            "resource_count": 2,
+            "transferred_bytes": 18667,
+            "screenshot": "desktop-missing.png"
+          }
+        },
+        "searches": [
+          {
+            "fields": {
+              "q": "quantum"
+            },
+            "count": 72
+          },
+          {
+            "fields": {
+              "q": "ternary"
+            },
+            "count": 39
+          },
+          {
+            "fields": {
+              "q": "invariant"
+            },
+            "count": 55
+          },
+          {
+            "fields": {
+              "q": "consciousness"
+            },
+            "count": 49
+          },
+          {
+            "fields": {
+              "q": "slop"
+            },
+            "count": 33
+          },
+          {
+            "fields": {
+              "q": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "q": "Trent Slade"
+            },
+            "count": 1371
+          },
+          {
+            "fields": {
+              "q": "10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "https://doi.org/10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-m-dfcae0f488994693"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-no-result-007"
+            },
+            "count": 0
+          },
+          {
+            "fields": {
+              "collection": "manuscript",
+              "year": "unknown",
+              "programme": "unknown"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "collection": "preprint",
+              "access": "full"
+            },
+            "count": 135
+          },
+          {
+            "fields": {
+              "collection": "deposit"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "collection": "registry",
+              "access": "metadata"
+            },
+            "count": 579
+          },
+          {
+            "fields": {
+              "type": "Manuscript"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "sort": "title"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "newest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "oldest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "programme": "etq",
+              "year": "2026",
+              "type": "Software",
+              "access": "full",
+              "collection": "registry"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "Exact event protocols"
+            },
+            "count": 4
+          }
+        ],
+        "citations": {
+          "qsol-r0034": {
+            "txt": {
+              "sha256": "a5b10a30af7c0e5867dcc3b03e961d503612661e85399be9b458af2254509186",
+              "bytes": 135,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "0b5a7b16635b6a7bd9ec463243eef9f2171f2e805a98a61b63e1e066442d5a02",
+              "bytes": 220,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "14d758f7d1a1feddb951e736ad1e4d0900a26dcda5870ecb117dc13667c33948",
+              "bytes": 283,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          },
+          "qsol-m-dfcae0f488994693": {
+            "txt": {
+              "sha256": "283e01d1baa9c1525c6d77135e399f69837114aa6a849f4cee2670d1936113aa",
+              "bytes": 244,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "3b7ff454dbd8a5b031e7d869b827db2bff533f3b10f5fe30a2b77cded0b1ad6c",
+              "bytes": 327,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "44a95365b221642423fa72335bfd39636a5a954dfc91b04c50f11e5e3438f13c",
+              "bytes": 254,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          }
+        },
+        "keyboard": [
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Institute",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "DOI bibliography",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Academia collection",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "INPUT",
+            "name": "q",
+            "label": "Search the collection",
+            "focus_visible": true,
+            "outline": true
+          }
+        ],
+        "subject_search": "No recorded subject values in this source catalogue. Programme metadata search is qualified.",
+        "paginated_identities": 1374,
+        "unified_performance": {
+          "quantum": {
+            "count": "72 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.699999999254942,
+            "median_input_to_paint_ms": 26.200000000186265,
+            "samples": [
+              {
+                "handler_layout_ms": 3.7999999998137355,
+                "input_to_paint_ms": 32.200000000186265,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 24.399999999441206,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 25.199999999254942,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 26.200000000186265,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 26.40000000037253,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "ternary": {
+            "count": "39 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.6000000005587935,
+            "median_input_to_paint_ms": 25.899999999441206,
+            "samples": [
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 25.899999999441206,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 24.600000000558794,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 25.100000000558794,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 26.09999999962747,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 40.40000000037253,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "invariant": {
+            "count": "55 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.7000000001862645,
+            "median_input_to_paint_ms": 24,
+            "samples": [
+              {
+                "handler_layout_ms": 3.900000000372529,
+                "input_to_paint_ms": 16.90000000037253,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 22.399999999441206,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 24.799999999813735,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 25,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 24,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "consciousness": {
+            "count": "49 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.6000000005587935,
+            "median_input_to_paint_ms": 23.90000000037253,
+            "samples": [
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 25,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.3999999994412065,
+                "input_to_paint_ms": 25,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 23.90000000037253,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 23.199999999254942,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.099999999627471,
+                "input_to_paint_ms": 17.399999999441206,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "slop": {
+            "count": "33 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.2000000001862645,
+            "median_input_to_paint_ms": 24.5,
+            "samples": [
+              {
+                "handler_layout_ms": 2.1000000005587935,
+                "input_to_paint_ms": 24.40000000037253,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.2000000001862645,
+                "input_to_paint_ms": 26,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.099999999627471,
+                "input_to_paint_ms": 24.5,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 20.200000000186265,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.400000000372529,
+                "input_to_paint_ms": 25.700000000186265,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          }
+        },
+        "restored_search_state": true,
+        "legacy_performance": {
+          "bibliography": {
+            "dom_nodes": 9250,
+            "body_scroll_height": 255555,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 43.89999999944121,
+            "load_ms": 121.79999999981374,
+            "resource_count": 3,
+            "transferred_bytes": 1465386,
+            "queries": {
+              "quantum": {
+                "count": "58 of 1,077 records",
+                "median_handler_layout_ms": 10.399999999441206,
+                "median_input_to_paint_ms": 20.800000000745058,
+                "samples": [
+                  {
+                    "handler_layout_ms": 10.399999999441206,
+                    "input_to_paint_ms": 25,
+                    "count": "58 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 8.799999999813735,
+                    "input_to_paint_ms": 22.09999999962747,
+                    "count": "58 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 9.700000000186265,
+                    "input_to_paint_ms": 18.100000000558794,
+                    "count": "58 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 12.900000000372529,
+                    "input_to_paint_ms": 16.5,
+                    "count": "58 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 14.5,
+                    "input_to_paint_ms": 20.800000000745058,
+                    "count": "58 of 1,077 records"
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "29 of 1,077 records",
+                "median_handler_layout_ms": 14.200000000186265,
+                "median_input_to_paint_ms": 25.199999999254942,
+                "samples": [
+                  {
+                    "handler_layout_ms": 14.200000000186265,
+                    "input_to_paint_ms": 27.100000000558794,
+                    "count": "29 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 14.699999999254942,
+                    "input_to_paint_ms": 25.199999999254942,
+                    "count": "29 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 13.099999999627471,
+                    "input_to_paint_ms": 21.399999999441206,
+                    "count": "29 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 14.100000000558794,
+                    "input_to_paint_ms": 30.200000000186265,
+                    "count": "29 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 14.5,
+                    "input_to_paint_ms": 24.799999999813735,
+                    "count": "29 of 1,077 records"
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "48 of 1,077 records",
+                "median_handler_layout_ms": 13.800000000745058,
+                "median_input_to_paint_ms": 26.5,
+                "samples": [
+                  {
+                    "handler_layout_ms": 13.900000000372529,
+                    "input_to_paint_ms": 21,
+                    "count": "48 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 12.599999999627471,
+                    "input_to_paint_ms": 29.399999999441206,
+                    "count": "48 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 13.299999999813735,
+                    "input_to_paint_ms": 20.799999999813735,
+                    "count": "48 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 13.800000000745058,
+                    "input_to_paint_ms": 26.5,
+                    "count": "48 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 14.599999999627471,
+                    "input_to_paint_ms": 29,
+                    "count": "48 of 1,077 records"
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "32 of 1,077 records",
+                "median_handler_layout_ms": 13.599999999627471,
+                "median_input_to_paint_ms": 25,
+                "samples": [
+                  {
+                    "handler_layout_ms": 13.900000000372529,
+                    "input_to_paint_ms": 25.700000000186265,
+                    "count": "32 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 13.700000000186265,
+                    "input_to_paint_ms": 25,
+                    "count": "32 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 13.599999999627471,
+                    "input_to_paint_ms": 19.299999999813735,
+                    "count": "32 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 13.599999999627471,
+                    "input_to_paint_ms": 20.09999999962747,
+                    "count": "32 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 11.700000000186265,
+                    "input_to_paint_ms": 30.90000000037253,
+                    "count": "32 of 1,077 records"
+                  }
+                ]
+              },
+              "slop": {
+                "count": "27 of 1,077 records",
+                "median_handler_layout_ms": 10.799999999813735,
+                "median_input_to_paint_ms": 23.299999999813735,
+                "samples": [
+                  {
+                    "handler_layout_ms": 10.5,
+                    "input_to_paint_ms": 23.09999999962747,
+                    "count": "27 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 9.399999999441206,
+                    "input_to_paint_ms": 25.899999999441206,
+                    "count": "27 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 10.799999999813735,
+                    "input_to_paint_ms": 19.299999999813735,
+                    "count": "27 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 12.5,
+                    "input_to_paint_ms": 28.90000000037253,
+                    "count": "27 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 10.799999999813735,
+                    "input_to_paint_ms": 23.299999999813735,
+                    "count": "27 of 1,077 records"
+                  }
+                ]
+              }
+            }
+          },
+          "academia": {
+            "dom_nodes": 1236,
+            "body_scroll_height": 42755,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 19.799999999813735,
+            "load_ms": 37.60000000055879,
+            "resource_count": 3,
+            "transferred_bytes": 89598,
+            "queries": {
+              "quantum": {
+                "count": "14 records",
+                "median_handler_layout_ms": 1.300000000745058,
+                "median_input_to_paint_ms": 19.300000000745058,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.900000000372529,
+                    "input_to_paint_ms": 26.100000000558794,
+                    "count": "14 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 19.600000000558794,
+                    "count": "14 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 19.100000000558794,
+                    "count": "14 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 18.40000000037253,
+                    "count": "14 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.300000000745058,
+                    "input_to_paint_ms": 19.300000000745058,
+                    "count": "14 records"
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "10 records",
+                "median_handler_layout_ms": 1.3999999994412065,
+                "median_input_to_paint_ms": 19.799999999813735,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.599999999627471,
+                    "input_to_paint_ms": 19.799999999813735,
+                    "count": "10 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.3999999994412065,
+                    "input_to_paint_ms": 20.09999999962747,
+                    "count": "10 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 19.5,
+                    "count": "10 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 21.5,
+                    "count": "10 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 17.799999999813735,
+                    "count": "10 records"
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "7 records",
+                "median_handler_layout_ms": 1.5,
+                "median_input_to_paint_ms": 21.200000000186265,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.6000000005587935,
+                    "input_to_paint_ms": 21.200000000186265,
+                    "count": "7 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.3999999994412065,
+                    "input_to_paint_ms": 20.199999999254942,
+                    "count": "7 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.8999999994412065,
+                    "input_to_paint_ms": 24.799999999813735,
+                    "count": "7 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 31.100000000558794,
+                    "count": "7 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 19.40000000037253,
+                    "count": "7 records"
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "17 records",
+                "median_handler_layout_ms": 1.6000000005587935,
+                "median_input_to_paint_ms": 19.90000000037253,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.6000000005587935,
+                    "input_to_paint_ms": 16.600000000558794,
+                    "count": "17 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 19.90000000037253,
+                    "count": "17 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.7999999998137355,
+                    "input_to_paint_ms": 30.90000000037253,
+                    "count": "17 records"
+                  },
+                  {
+                    "handler_layout_ms": 2,
+                    "input_to_paint_ms": 30.299999999813735,
+                    "count": "17 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.3999999994412065,
+                    "input_to_paint_ms": 19.700000000186265,
+                    "count": "17 records"
+                  }
+                ]
+              },
+              "slop": {
+                "count": "6 records",
+                "median_handler_layout_ms": 1.400000000372529,
+                "median_input_to_paint_ms": 20.700000000186265,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 21.90000000037253,
+                    "count": "6 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.599999999627471,
+                    "input_to_paint_ms": 19.299999999813735,
+                    "count": "6 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 19.300000000745058,
+                    "count": "6 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.400000000372529,
+                    "input_to_paint_ms": 20.700000000186265,
+                    "count": "6 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.400000000372529,
+                    "input_to_paint_ms": 21.90000000037253,
+                    "count": "6 records"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "status": "PASS"
+      },
+      "tablet": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1321,
+            "body_scroll_height": 19104,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 27.799999999813735,
+            "load_ms": 32,
+            "resource_count": 3,
+            "transferred_bytes": 67939,
+            "screenshot": "tablet-home.png"
+          },
+          "search": {
+            "dom_nodes": 358,
+            "body_scroll_height": 8670,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 50.69999999925494,
+            "load_ms": 57.19999999925494,
+            "resource_count": 4,
+            "transferred_bytes": 921917,
+            "screenshot": "tablet-search.png"
+          },
+          "publication": {
+            "dom_nodes": 342,
+            "body_scroll_height": 8399,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 21.199999999254942,
+            "load_ms": 21.899999999441206,
+            "resource_count": 3,
+            "transferred_bytes": 44731,
+            "screenshot": "tablet-publication.png"
+          },
+          "manuscript": {
+            "dom_nodes": 119,
+            "body_scroll_height": 2782,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 20.800000000745058,
+            "load_ms": 27.5,
+            "resource_count": 3,
+            "transferred_bytes": 32397,
+            "screenshot": "tablet-manuscript.png"
+          },
+          "missing": {
+            "dom_nodes": 44,
+            "body_scroll_height": 760,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 16.5,
+            "load_ms": 16.5,
+            "resource_count": 2,
+            "transferred_bytes": 18667,
+            "screenshot": "tablet-missing.png"
+          }
+        },
+        "searches": [
+          {
+            "fields": {
+              "q": "quantum"
+            },
+            "count": 72
+          },
+          {
+            "fields": {
+              "q": "ternary"
+            },
+            "count": 39
+          },
+          {
+            "fields": {
+              "q": "invariant"
+            },
+            "count": 55
+          },
+          {
+            "fields": {
+              "q": "consciousness"
+            },
+            "count": 49
+          },
+          {
+            "fields": {
+              "q": "slop"
+            },
+            "count": 33
+          },
+          {
+            "fields": {
+              "q": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "q": "Trent Slade"
+            },
+            "count": 1371
+          },
+          {
+            "fields": {
+              "q": "10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "https://doi.org/10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-m-dfcae0f488994693"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-no-result-007"
+            },
+            "count": 0
+          },
+          {
+            "fields": {
+              "collection": "manuscript",
+              "year": "unknown",
+              "programme": "unknown"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "collection": "preprint",
+              "access": "full"
+            },
+            "count": 135
+          },
+          {
+            "fields": {
+              "collection": "deposit"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "collection": "registry",
+              "access": "metadata"
+            },
+            "count": 579
+          },
+          {
+            "fields": {
+              "type": "Manuscript"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "sort": "title"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "newest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "oldest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "programme": "etq",
+              "year": "2026",
+              "type": "Software",
+              "access": "full",
+              "collection": "registry"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "Exact event protocols"
+            },
+            "count": 4
+          }
+        ],
+        "citations": {
+          "qsol-r0034": {
+            "txt": {
+              "sha256": "a5b10a30af7c0e5867dcc3b03e961d503612661e85399be9b458af2254509186",
+              "bytes": 135,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "0b5a7b16635b6a7bd9ec463243eef9f2171f2e805a98a61b63e1e066442d5a02",
+              "bytes": 220,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "14d758f7d1a1feddb951e736ad1e4d0900a26dcda5870ecb117dc13667c33948",
+              "bytes": 283,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          },
+          "qsol-m-dfcae0f488994693": {
+            "txt": {
+              "sha256": "283e01d1baa9c1525c6d77135e399f69837114aa6a849f4cee2670d1936113aa",
+              "bytes": 244,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "3b7ff454dbd8a5b031e7d869b827db2bff533f3b10f5fe30a2b77cded0b1ad6c",
+              "bytes": 327,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "44a95365b221642423fa72335bfd39636a5a954dfc91b04c50f11e5e3438f13c",
+              "bytes": 254,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          }
+        },
+        "keyboard": [
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Institute",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "DOI bibliography",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Academia collection",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "INPUT",
+            "name": "q",
+            "label": "Search the collection",
+            "focus_visible": true,
+            "outline": true
+          }
+        ],
+        "subject_search": "No recorded subject values in this source catalogue. Programme metadata search is qualified.",
+        "unified_performance": {
+          "quantum": {
+            "count": "72 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 3.1000000005587935,
+            "median_input_to_paint_ms": 22,
+            "samples": [
+              {
+                "handler_layout_ms": 3.400000000372529,
+                "input_to_paint_ms": 17.600000000558794,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.800000000745058,
+                "input_to_paint_ms": 23.600000000558794,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.1000000005587935,
+                "input_to_paint_ms": 23.700000000186265,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.400000000372529,
+                "input_to_paint_ms": 21.100000000558794,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 22,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "ternary": {
+            "count": "39 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 3,
+            "median_input_to_paint_ms": 24.299999999813735,
+            "samples": [
+              {
+                "handler_layout_ms": 3.2999999998137355,
+                "input_to_paint_ms": 20.09999999962747,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 23,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 24.5,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 24.299999999813735,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 24.800000000745058,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "invariant": {
+            "count": "55 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.7000000001862645,
+            "median_input_to_paint_ms": 25.399999999441206,
+            "samples": [
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 25.100000000558794,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 25.399999999441206,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.8999999994412065,
+                "input_to_paint_ms": 18.59999999962747,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 25.40000000037253,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.300000000745058,
+                "input_to_paint_ms": 25.90000000037253,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "consciousness": {
+            "count": "49 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.6000000005587935,
+            "median_input_to_paint_ms": 25.40000000037253,
+            "samples": [
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 23.800000000745058,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 25.40000000037253,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 25,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.8999999994412065,
+                "input_to_paint_ms": 25.899999999441206,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 25.699999999254942,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "slop": {
+            "count": "33 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.400000000372529,
+            "median_input_to_paint_ms": 25.100000000558794,
+            "samples": [
+              {
+                "handler_layout_ms": 2.400000000372529,
+                "input_to_paint_ms": 25.5,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.2000000001862645,
+                "input_to_paint_ms": 25.5,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 25.100000000558794,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.400000000372529,
+                "input_to_paint_ms": 24.59999999962747,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 23.799999999813735,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          }
+        },
+        "restored_search_state": true,
+        "status": "PASS"
+      },
+      "mobile": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1321,
+            "body_scroll_height": 31602,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 36.40000000037253,
+            "load_ms": 38.60000000055879,
+            "resource_count": 3,
+            "transferred_bytes": 67939,
+            "screenshot": "mobile-home.png"
+          },
+          "search": {
+            "dom_nodes": 358,
+            "body_scroll_height": 11238,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 40.59999999962747,
+            "load_ms": 48.89999999944121,
+            "resource_count": 4,
+            "transferred_bytes": 921917,
+            "screenshot": "mobile-search.png"
+          },
+          "publication": {
+            "dom_nodes": 342,
+            "body_scroll_height": 10522,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 14,
+            "load_ms": 22.299999999813735,
+            "resource_count": 3,
+            "transferred_bytes": 44731,
+            "screenshot": "mobile-publication.png"
+          },
+          "manuscript": {
+            "dom_nodes": 119,
+            "body_scroll_height": 3518,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 17.59999999962747,
+            "load_ms": 18.59999999962747,
+            "resource_count": 3,
+            "transferred_bytes": 32397,
+            "screenshot": "mobile-manuscript.png"
+          },
+          "missing": {
+            "dom_nodes": 44,
+            "body_scroll_height": 890,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 13.600000000558794,
+            "load_ms": 13.600000000558794,
+            "resource_count": 2,
+            "transferred_bytes": 18667,
+            "screenshot": "mobile-missing.png"
+          }
+        },
+        "searches": [
+          {
+            "fields": {
+              "q": "quantum"
+            },
+            "count": 72
+          },
+          {
+            "fields": {
+              "q": "ternary"
+            },
+            "count": 39
+          },
+          {
+            "fields": {
+              "q": "invariant"
+            },
+            "count": 55
+          },
+          {
+            "fields": {
+              "q": "consciousness"
+            },
+            "count": 49
+          },
+          {
+            "fields": {
+              "q": "slop"
+            },
+            "count": 33
+          },
+          {
+            "fields": {
+              "q": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "q": "Trent Slade"
+            },
+            "count": 1371
+          },
+          {
+            "fields": {
+              "q": "10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "https://doi.org/10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-m-dfcae0f488994693"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-no-result-007"
+            },
+            "count": 0
+          },
+          {
+            "fields": {
+              "collection": "manuscript",
+              "year": "unknown",
+              "programme": "unknown"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "collection": "preprint",
+              "access": "full"
+            },
+            "count": 135
+          },
+          {
+            "fields": {
+              "collection": "deposit"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "collection": "registry",
+              "access": "metadata"
+            },
+            "count": 579
+          },
+          {
+            "fields": {
+              "type": "Manuscript"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "sort": "title"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "newest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "oldest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "programme": "etq",
+              "year": "2026",
+              "type": "Software",
+              "access": "full",
+              "collection": "registry"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "Exact event protocols"
+            },
+            "count": 4
+          }
+        ],
+        "citations": {
+          "qsol-r0034": {
+            "txt": {
+              "sha256": "a5b10a30af7c0e5867dcc3b03e961d503612661e85399be9b458af2254509186",
+              "bytes": 135,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "0b5a7b16635b6a7bd9ec463243eef9f2171f2e805a98a61b63e1e066442d5a02",
+              "bytes": 220,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "14d758f7d1a1feddb951e736ad1e4d0900a26dcda5870ecb117dc13667c33948",
+              "bytes": 283,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          },
+          "qsol-m-dfcae0f488994693": {
+            "txt": {
+              "sha256": "283e01d1baa9c1525c6d77135e399f69837114aa6a849f4cee2670d1936113aa",
+              "bytes": 244,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "3b7ff454dbd8a5b031e7d869b827db2bff533f3b10f5fe30a2b77cded0b1ad6c",
+              "bytes": 327,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "44a95365b221642423fa72335bfd39636a5a954dfc91b04c50f11e5e3438f13c",
+              "bytes": 254,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          }
+        },
+        "keyboard": [
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Institute",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "DOI bibliography",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Academia collection",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "INPUT",
+            "name": "q",
+            "label": "Search the collection",
+            "focus_visible": true,
+            "outline": true
+          }
+        ],
+        "subject_search": "No recorded subject values in this source catalogue. Programme metadata search is qualified.",
+        "unified_performance": {
+          "quantum": {
+            "count": "72 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.8999999994412065,
+            "median_input_to_paint_ms": 22.5,
+            "samples": [
+              {
+                "handler_layout_ms": 3.6000000005587935,
+                "input_to_paint_ms": 20.90000000037253,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 24.700000000186265,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.099999999627471,
+                "input_to_paint_ms": 22.5,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 24.799999999813735,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.8999999994412065,
+                "input_to_paint_ms": 19.59999999962747,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "ternary": {
+            "count": "39 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.7000000001862645,
+            "median_input_to_paint_ms": 24.799999999813735,
+            "samples": [
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 24.799999999813735,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 24.59999999962747,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 24.59999999962747,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 26.299999999813735,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 25.5,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "invariant": {
+            "count": "55 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.7999999998137355,
+            "median_input_to_paint_ms": 24.899999999441206,
+            "samples": [
+              {
+                "handler_layout_ms": 2.8999999994412065,
+                "input_to_paint_ms": 24.899999999441206,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 24.700000000186265,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.3999999994412065,
+                "input_to_paint_ms": 25.799999999813735,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 26,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 24.799999999813735,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "consciousness": {
+            "count": "49 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.7999999998137355,
+            "median_input_to_paint_ms": 25.200000000186265,
+            "samples": [
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 25.09999999962747,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.2000000001862645,
+                "input_to_paint_ms": 25.700000000186265,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 27.399999999441206,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 20.40000000037253,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 25.200000000186265,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "slop": {
+            "count": "33 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.5,
+            "median_input_to_paint_ms": 25.59999999962747,
+            "samples": [
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 25.59999999962747,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 25.700000000186265,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 19,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2,
+                "input_to_paint_ms": 26,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 24.800000000745058,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          }
+        },
+        "restored_search_state": true,
+        "legacy_performance": {
+          "bibliography": {
+            "dom_nodes": 9250,
+            "body_scroll_height": 324856,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 45.69999999925494,
+            "load_ms": 204.19999999925494,
+            "resource_count": 3,
+            "transferred_bytes": 1465386,
+            "queries": {
+              "quantum": {
+                "count": "58 of 1,077 records",
+                "median_handler_layout_ms": 9.100000000558794,
+                "median_input_to_paint_ms": 19.200000000186265,
+                "samples": [
+                  {
+                    "handler_layout_ms": 10.799999999813735,
+                    "input_to_paint_ms": 19.200000000186265,
+                    "count": "58 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 8.399999999441206,
+                    "input_to_paint_ms": 18.59999999962747,
+                    "count": "58 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 8.399999999441206,
+                    "input_to_paint_ms": 19.5,
+                    "count": "58 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 20.90000000037253,
+                    "input_to_paint_ms": 25.09999999962747,
+                    "count": "58 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 9.100000000558794,
+                    "input_to_paint_ms": 17.799999999813735,
+                    "count": "58 of 1,077 records"
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "29 of 1,077 records",
+                "median_handler_layout_ms": 12.199999999254942,
+                "median_input_to_paint_ms": 25.5,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.599999999627471,
+                    "input_to_paint_ms": 27.200000000186265,
+                    "count": "29 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 11.200000000186265,
+                    "input_to_paint_ms": 23.399999999441206,
+                    "count": "29 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 12.700000000186265,
+                    "input_to_paint_ms": 29.5,
+                    "count": "29 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 12.199999999254942,
+                    "input_to_paint_ms": 25.5,
+                    "count": "29 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 12.5,
+                    "input_to_paint_ms": 16.199999999254942,
+                    "count": "29 of 1,077 records"
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "48 of 1,077 records",
+                "median_handler_layout_ms": 7.8999999994412065,
+                "median_input_to_paint_ms": 26.200000000186265,
+                "samples": [
+                  {
+                    "handler_layout_ms": 7.3999999994412065,
+                    "input_to_paint_ms": 26.700000000186265,
+                    "count": "48 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 7.8999999994412065,
+                    "input_to_paint_ms": 26.200000000186265,
+                    "count": "48 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 7.7999999998137355,
+                    "input_to_paint_ms": 23,
+                    "count": "48 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 10.700000000186265,
+                    "input_to_paint_ms": 20.299999999813735,
+                    "count": "48 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 11.700000000186265,
+                    "input_to_paint_ms": 28.899999999441206,
+                    "count": "48 of 1,077 records"
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "32 of 1,077 records",
+                "median_handler_layout_ms": 12.299999999813735,
+                "median_input_to_paint_ms": 29.5,
+                "samples": [
+                  {
+                    "handler_layout_ms": 13.200000000186265,
+                    "input_to_paint_ms": 32.200000000186265,
+                    "count": "32 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 12.700000000186265,
+                    "input_to_paint_ms": 32,
+                    "count": "32 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 11.700000000186265,
+                    "input_to_paint_ms": 29.5,
+                    "count": "32 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 12.299999999813735,
+                    "input_to_paint_ms": 29.5,
+                    "count": "32 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 9.299999999813735,
+                    "input_to_paint_ms": 23.399999999441206,
+                    "count": "32 of 1,077 records"
+                  }
+                ]
+              },
+              "slop": {
+                "count": "27 of 1,077 records",
+                "median_handler_layout_ms": 12.900000000372529,
+                "median_input_to_paint_ms": 24,
+                "samples": [
+                  {
+                    "handler_layout_ms": 13.200000000186265,
+                    "input_to_paint_ms": 16.700000000186265,
+                    "count": "27 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 12.900000000372529,
+                    "input_to_paint_ms": 19.799999999813735,
+                    "count": "27 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 12.800000000745058,
+                    "input_to_paint_ms": 25,
+                    "count": "27 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 13.300000000745058,
+                    "input_to_paint_ms": 29.40000000037253,
+                    "count": "27 of 1,077 records"
+                  },
+                  {
+                    "handler_layout_ms": 11.600000000558794,
+                    "input_to_paint_ms": 24,
+                    "count": "27 of 1,077 records"
+                  }
+                ]
+              }
+            }
+          },
+          "academia": {
+            "dom_nodes": 1236,
+            "body_scroll_height": 59861,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 38.700000000186265,
+            "load_ms": 55.700000000186265,
+            "resource_count": 3,
+            "transferred_bytes": 89598,
+            "queries": {
+              "quantum": {
+                "count": "14 records",
+                "median_handler_layout_ms": 1.5,
+                "median_input_to_paint_ms": 19.90000000037253,
+                "samples": [
+                  {
+                    "handler_layout_ms": 2.2000000001862645,
+                    "input_to_paint_ms": 17.799999999813735,
+                    "count": "14 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.300000000745058,
+                    "input_to_paint_ms": 19.90000000037253,
+                    "count": "14 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 28.5,
+                    "count": "14 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 22.5,
+                    "count": "14 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 18.200000000186265,
+                    "count": "14 records"
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "10 records",
+                "median_handler_layout_ms": 1.2999999998137355,
+                "median_input_to_paint_ms": 20.09999999962747,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 16.899999999441206,
+                    "count": "10 records"
+                  },
+                  {
+                    "handler_layout_ms": 2,
+                    "input_to_paint_ms": 26.299999999813735,
+                    "count": "10 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.300000000745058,
+                    "input_to_paint_ms": 19.90000000037253,
+                    "count": "10 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 20.09999999962747,
+                    "count": "10 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 25.799999999813735,
+                    "count": "10 records"
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "7 records",
+                "median_handler_layout_ms": 1.7000000001862645,
+                "median_input_to_paint_ms": 18.600000000558794,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.300000000745058,
+                    "input_to_paint_ms": 23.700000000186265,
+                    "count": "7 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.7000000001862645,
+                    "input_to_paint_ms": 18.600000000558794,
+                    "count": "7 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 19,
+                    "count": "7 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.7000000001862645,
+                    "input_to_paint_ms": 17.59999999962747,
+                    "count": "7 records"
+                  },
+                  {
+                    "handler_layout_ms": 2.2999999998137355,
+                    "input_to_paint_ms": 17.5,
+                    "count": "7 records"
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "17 records",
+                "median_handler_layout_ms": 1.5,
+                "median_input_to_paint_ms": 20.5,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.599999999627471,
+                    "input_to_paint_ms": 17.59999999962747,
+                    "count": "17 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 19.399999999441206,
+                    "count": "17 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.6000000005587935,
+                    "input_to_paint_ms": 20.5,
+                    "count": "17 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 20.5,
+                    "count": "17 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 20.700000000186265,
+                    "count": "17 records"
+                  }
+                ]
+              },
+              "slop": {
+                "count": "6 records",
+                "median_handler_layout_ms": 1.2999999998137355,
+                "median_input_to_paint_ms": 21.40000000037253,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 21.899999999441206,
+                    "count": "6 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 20.09999999962747,
+                    "count": "6 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 21.40000000037253,
+                    "count": "6 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 21.5,
+                    "count": "6 records"
+                  },
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 20.90000000037253,
+                    "count": "6 records"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "status": "PASS"
+      }
+    },
+    "subpath": {
+      "desktop": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1321,
+            "body_scroll_height": 14760,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 17.899999999441206,
+            "load_ms": 37.89999999944121,
+            "resource_count": 3,
+            "transferred_bytes": 67939
+          },
+          "search": {
+            "dom_nodes": 358,
+            "body_scroll_height": 7919,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 36.90000000037253,
+            "load_ms": 44,
+            "resource_count": 4,
+            "transferred_bytes": 921917
+          },
+          "publication": {
+            "dom_nodes": 342,
+            "body_scroll_height": 8150,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 16.799999999813735,
+            "load_ms": 23.5,
+            "resource_count": 3,
+            "transferred_bytes": 44731
+          },
+          "manuscript": {
+            "dom_nodes": 119,
+            "body_scroll_height": 2710,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 17.700000000186265,
+            "load_ms": 23.59999999962747,
+            "resource_count": 3,
+            "transferred_bytes": 32397
+          },
+          "missing": {
+            "dom_nodes": 44,
+            "body_scroll_height": 730,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 19.09999999962747,
+            "load_ms": 19.09999999962747,
+            "resource_count": 2,
+            "transferred_bytes": 18667
+          }
+        },
+        "searches": [
+          {
+            "fields": {
+              "q": "quantum"
+            },
+            "count": 72
+          },
+          {
+            "fields": {
+              "q": "ternary"
+            },
+            "count": 39
+          },
+          {
+            "fields": {
+              "q": "invariant"
+            },
+            "count": 55
+          },
+          {
+            "fields": {
+              "q": "consciousness"
+            },
+            "count": 49
+          },
+          {
+            "fields": {
+              "q": "slop"
+            },
+            "count": 33
+          },
+          {
+            "fields": {
+              "q": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "q": "Trent Slade"
+            },
+            "count": 1371
+          },
+          {
+            "fields": {
+              "q": "10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "https://doi.org/10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-m-dfcae0f488994693"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-no-result-007"
+            },
+            "count": 0
+          },
+          {
+            "fields": {
+              "collection": "manuscript",
+              "year": "unknown",
+              "programme": "unknown"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "collection": "preprint",
+              "access": "full"
+            },
+            "count": 135
+          },
+          {
+            "fields": {
+              "collection": "deposit"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "collection": "registry",
+              "access": "metadata"
+            },
+            "count": 579
+          },
+          {
+            "fields": {
+              "type": "Manuscript"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "sort": "title"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "newest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "oldest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "programme": "etq",
+              "year": "2026",
+              "type": "Software",
+              "access": "full",
+              "collection": "registry"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "Exact event protocols"
+            },
+            "count": 4
+          }
+        ],
+        "citations": {
+          "qsol-r0034": {
+            "txt": {
+              "sha256": "a5b10a30af7c0e5867dcc3b03e961d503612661e85399be9b458af2254509186",
+              "bytes": 135,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "0b5a7b16635b6a7bd9ec463243eef9f2171f2e805a98a61b63e1e066442d5a02",
+              "bytes": 220,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "14d758f7d1a1feddb951e736ad1e4d0900a26dcda5870ecb117dc13667c33948",
+              "bytes": 283,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          },
+          "qsol-m-dfcae0f488994693": {
+            "txt": {
+              "sha256": "283e01d1baa9c1525c6d77135e399f69837114aa6a849f4cee2670d1936113aa",
+              "bytes": 244,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "3b7ff454dbd8a5b031e7d869b827db2bff533f3b10f5fe30a2b77cded0b1ad6c",
+              "bytes": 327,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "44a95365b221642423fa72335bfd39636a5a954dfc91b04c50f11e5e3438f13c",
+              "bytes": 254,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          }
+        },
+        "keyboard": [
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Institute",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "DOI bibliography",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Academia collection",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "INPUT",
+            "name": "q",
+            "label": "Search the collection",
+            "focus_visible": true,
+            "outline": true
+          }
+        ],
+        "subject_search": "No recorded subject values in this source catalogue. Programme metadata search is qualified.",
+        "unified_performance": {
+          "quantum": {
+            "count": "72 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.5,
+            "median_input_to_paint_ms": 24.40000000037253,
+            "samples": [
+              {
+                "handler_layout_ms": 3.199999999254942,
+                "input_to_paint_ms": 21.299999999813735,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 24.200000000186265,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.2999999998137355,
+                "input_to_paint_ms": 25.299999999813735,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 24.40000000037253,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.400000000372529,
+                "input_to_paint_ms": 26.700000000186265,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "ternary": {
+            "count": "39 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.3999999994412065,
+            "median_input_to_paint_ms": 26.09999999962747,
+            "samples": [
+              {
+                "handler_layout_ms": 2.2999999998137355,
+                "input_to_paint_ms": 26.700000000186265,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.2999999998137355,
+                "input_to_paint_ms": 24.09999999962747,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 26.09999999962747,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.3999999994412065,
+                "input_to_paint_ms": 26.5,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.400000000372529,
+                "input_to_paint_ms": 12.799999999813735,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "invariant": {
+            "count": "55 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.7999999998137355,
+            "median_input_to_paint_ms": 23.799999999813735,
+            "samples": [
+              {
+                "handler_layout_ms": 2.900000000372529,
+                "input_to_paint_ms": 22.5,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 23.799999999813735,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 23.5,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 24.5,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 23.90000000037253,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "consciousness": {
+            "count": "49 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.800000000745058,
+            "median_input_to_paint_ms": 23.59999999962747,
+            "samples": [
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 23.299999999813735,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.800000000745058,
+                "input_to_paint_ms": 23.90000000037253,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 23.59999999962747,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 22.100000000558794,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 24.200000000186265,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "slop": {
+            "count": "33 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.400000000372529,
+            "median_input_to_paint_ms": 24,
+            "samples": [
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 23.299999999813735,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 24,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.2999999998137355,
+                "input_to_paint_ms": 24.299999999813735,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.300000000745058,
+                "input_to_paint_ms": 24.300000000745058,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.400000000372529,
+                "input_to_paint_ms": 23.40000000037253,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          }
+        },
+        "restored_search_state": true,
+        "status": "PASS"
+      },
+      "tablet": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1321,
+            "body_scroll_height": 19104,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 30.600000000558794,
+            "load_ms": 32.60000000055879,
+            "resource_count": 3,
+            "transferred_bytes": 67939
+          },
+          "search": {
+            "dom_nodes": 358,
+            "body_scroll_height": 8670,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 43.700000000186265,
+            "load_ms": 51.700000000186265,
+            "resource_count": 4,
+            "transferred_bytes": 921917
+          },
+          "publication": {
+            "dom_nodes": 342,
+            "body_scroll_height": 8399,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 16.09999999962747,
+            "load_ms": 22.699999999254942,
+            "resource_count": 3,
+            "transferred_bytes": 44731
+          },
+          "manuscript": {
+            "dom_nodes": 119,
+            "body_scroll_height": 2782,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 17.399999999441206,
+            "load_ms": 20.5,
+            "resource_count": 3,
+            "transferred_bytes": 32397
+          },
+          "missing": {
+            "dom_nodes": 44,
+            "body_scroll_height": 760,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 15.399999999441206,
+            "load_ms": 15.399999999441206,
+            "resource_count": 2,
+            "transferred_bytes": 18667
+          }
+        },
+        "searches": [
+          {
+            "fields": {
+              "q": "quantum"
+            },
+            "count": 72
+          },
+          {
+            "fields": {
+              "q": "ternary"
+            },
+            "count": 39
+          },
+          {
+            "fields": {
+              "q": "invariant"
+            },
+            "count": 55
+          },
+          {
+            "fields": {
+              "q": "consciousness"
+            },
+            "count": 49
+          },
+          {
+            "fields": {
+              "q": "slop"
+            },
+            "count": 33
+          },
+          {
+            "fields": {
+              "q": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "q": "Trent Slade"
+            },
+            "count": 1371
+          },
+          {
+            "fields": {
+              "q": "10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "https://doi.org/10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-m-dfcae0f488994693"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-no-result-007"
+            },
+            "count": 0
+          },
+          {
+            "fields": {
+              "collection": "manuscript",
+              "year": "unknown",
+              "programme": "unknown"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "collection": "preprint",
+              "access": "full"
+            },
+            "count": 135
+          },
+          {
+            "fields": {
+              "collection": "deposit"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "collection": "registry",
+              "access": "metadata"
+            },
+            "count": 579
+          },
+          {
+            "fields": {
+              "type": "Manuscript"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "sort": "title"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "newest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "oldest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "programme": "etq",
+              "year": "2026",
+              "type": "Software",
+              "access": "full",
+              "collection": "registry"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "Exact event protocols"
+            },
+            "count": 4
+          }
+        ],
+        "citations": {
+          "qsol-r0034": {
+            "txt": {
+              "sha256": "a5b10a30af7c0e5867dcc3b03e961d503612661e85399be9b458af2254509186",
+              "bytes": 135,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "0b5a7b16635b6a7bd9ec463243eef9f2171f2e805a98a61b63e1e066442d5a02",
+              "bytes": 220,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "14d758f7d1a1feddb951e736ad1e4d0900a26dcda5870ecb117dc13667c33948",
+              "bytes": 283,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          },
+          "qsol-m-dfcae0f488994693": {
+            "txt": {
+              "sha256": "283e01d1baa9c1525c6d77135e399f69837114aa6a849f4cee2670d1936113aa",
+              "bytes": 244,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "3b7ff454dbd8a5b031e7d869b827db2bff533f3b10f5fe30a2b77cded0b1ad6c",
+              "bytes": 327,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "44a95365b221642423fa72335bfd39636a5a954dfc91b04c50f11e5e3438f13c",
+              "bytes": 254,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          }
+        },
+        "keyboard": [
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Institute",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "DOI bibliography",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Academia collection",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "INPUT",
+            "name": "q",
+            "label": "Search the collection",
+            "focus_visible": true,
+            "outline": true
+          }
+        ],
+        "subject_search": "No recorded subject values in this source catalogue. Programme metadata search is qualified.",
+        "unified_performance": {
+          "quantum": {
+            "count": "72 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.800000000745058,
+            "median_input_to_paint_ms": 25.100000000558794,
+            "samples": [
+              {
+                "handler_layout_ms": 3.7000000001862645,
+                "input_to_paint_ms": 22.5,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 26.200000000186265,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 25.299999999813735,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 24.5,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.800000000745058,
+                "input_to_paint_ms": 25.100000000558794,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "ternary": {
+            "count": "39 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.699999999254942,
+            "median_input_to_paint_ms": 26.200000000186265,
+            "samples": [
+              {
+                "handler_layout_ms": 2.900000000372529,
+                "input_to_paint_ms": 26.200000000186265,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 26.299999999813735,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 26.199999999254942,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.900000000372529,
+                "input_to_paint_ms": 25.100000000558794,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 26.899999999441206,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "invariant": {
+            "count": "55 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.7000000001862645,
+            "median_input_to_paint_ms": 26.300000000745058,
+            "samples": [
+              {
+                "handler_layout_ms": 2.900000000372529,
+                "input_to_paint_ms": 25.299999999813735,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 26.300000000745058,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.8999999994412065,
+                "input_to_paint_ms": 26.399999999441206,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 26.399999999441206,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 23.90000000037253,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "consciousness": {
+            "count": "49 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.599999999627471,
+            "median_input_to_paint_ms": 26.299999999813735,
+            "samples": [
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 27,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.3999999994412065,
+                "input_to_paint_ms": 20,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 25.700000000186265,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 26.299999999813735,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 26.5,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "slop": {
+            "count": "33 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.699999999254942,
+            "median_input_to_paint_ms": 25.5,
+            "samples": [
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 26.5,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 25.899999999441206,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.2000000001862645,
+                "input_to_paint_ms": 25.200000000186265,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 24.40000000037253,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 25.5,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          }
+        },
+        "restored_search_state": true,
+        "status": "PASS"
+      },
+      "mobile": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1321,
+            "body_scroll_height": 31602,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 13.199999999254942,
+            "load_ms": 40.5,
+            "resource_count": 3,
+            "transferred_bytes": 67939
+          },
+          "search": {
+            "dom_nodes": 358,
+            "body_scroll_height": 11238,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 38.299999999813735,
+            "load_ms": 46.59999999962747,
+            "resource_count": 4,
+            "transferred_bytes": 921917
+          },
+          "publication": {
+            "dom_nodes": 342,
+            "body_scroll_height": 10522,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 11,
+            "load_ms": 18.700000000186265,
+            "resource_count": 3,
+            "transferred_bytes": 44731
+          },
+          "manuscript": {
+            "dom_nodes": 119,
+            "body_scroll_height": 3518,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 22.40000000037253,
+            "load_ms": 23.700000000186265,
+            "resource_count": 3,
+            "transferred_bytes": 32397
+          },
+          "missing": {
+            "dom_nodes": 44,
+            "body_scroll_height": 890,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 14.400000000372529,
+            "load_ms": 14.400000000372529,
+            "resource_count": 2,
+            "transferred_bytes": 18667
+          }
+        },
+        "searches": [
+          {
+            "fields": {
+              "q": "quantum"
+            },
+            "count": 72
+          },
+          {
+            "fields": {
+              "q": "ternary"
+            },
+            "count": 39
+          },
+          {
+            "fields": {
+              "q": "invariant"
+            },
+            "count": 55
+          },
+          {
+            "fields": {
+              "q": "consciousness"
+            },
+            "count": 49
+          },
+          {
+            "fields": {
+              "q": "slop"
+            },
+            "count": 33
+          },
+          {
+            "fields": {
+              "q": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "q": "Trent Slade"
+            },
+            "count": 1371
+          },
+          {
+            "fields": {
+              "q": "10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "https://doi.org/10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-m-dfcae0f488994693"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-no-result-007"
+            },
+            "count": 0
+          },
+          {
+            "fields": {
+              "collection": "manuscript",
+              "year": "unknown",
+              "programme": "unknown"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "collection": "preprint",
+              "access": "full"
+            },
+            "count": 135
+          },
+          {
+            "fields": {
+              "collection": "deposit"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "collection": "registry",
+              "access": "metadata"
+            },
+            "count": 579
+          },
+          {
+            "fields": {
+              "type": "Manuscript"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "sort": "title"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "newest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "oldest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "programme": "etq",
+              "year": "2026",
+              "type": "Software",
+              "access": "full",
+              "collection": "registry"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "Exact event protocols"
+            },
+            "count": 4
+          }
+        ],
+        "citations": {
+          "qsol-r0034": {
+            "txt": {
+              "sha256": "a5b10a30af7c0e5867dcc3b03e961d503612661e85399be9b458af2254509186",
+              "bytes": 135,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "0b5a7b16635b6a7bd9ec463243eef9f2171f2e805a98a61b63e1e066442d5a02",
+              "bytes": 220,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "14d758f7d1a1feddb951e736ad1e4d0900a26dcda5870ecb117dc13667c33948",
+              "bytes": 283,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          },
+          "qsol-m-dfcae0f488994693": {
+            "txt": {
+              "sha256": "283e01d1baa9c1525c6d77135e399f69837114aa6a849f4cee2670d1936113aa",
+              "bytes": 244,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "3b7ff454dbd8a5b031e7d869b827db2bff533f3b10f5fe30a2b77cded0b1ad6c",
+              "bytes": 327,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "44a95365b221642423fa72335bfd39636a5a954dfc91b04c50f11e5e3438f13c",
+              "bytes": 254,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          }
+        },
+        "keyboard": [
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Institute",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "DOI bibliography",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Academia collection",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "INPUT",
+            "name": "q",
+            "label": "Search the collection",
+            "focus_visible": true,
+            "outline": true
+          }
+        ],
+        "subject_search": "No recorded subject values in this source catalogue. Programme metadata search is qualified.",
+        "unified_performance": {
+          "quantum": {
+            "count": "72 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 3,
+            "median_input_to_paint_ms": 25,
+            "samples": [
+              {
+                "handler_layout_ms": 3.400000000372529,
+                "input_to_paint_ms": 20.09999999962747,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 25.699999999254942,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.900000000372529,
+                "input_to_paint_ms": 24.300000000745058,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 25.200000000186265,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.099999999627471,
+                "input_to_paint_ms": 25,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "ternary": {
+            "count": "39 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.699999999254942,
+            "median_input_to_paint_ms": 25.200000000186265,
+            "samples": [
+              {
+                "handler_layout_ms": 2.8999999994412065,
+                "input_to_paint_ms": 25.200000000186265,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 25.699999999254942,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 18.299999999813735,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 25.399999999441206,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 21.799999999813735,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "invariant": {
+            "count": "55 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.7000000001862645,
+            "median_input_to_paint_ms": 24.200000000186265,
+            "samples": [
+              {
+                "handler_layout_ms": 2.900000000372529,
+                "input_to_paint_ms": 25.700000000186265,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 22.600000000558794,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 23.40000000037253,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 24.40000000037253,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 24.200000000186265,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "consciousness": {
+            "count": "49 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.7000000001862645,
+            "median_input_to_paint_ms": 24.200000000186265,
+            "samples": [
+              {
+                "handler_layout_ms": 3.2000000001862645,
+                "input_to_paint_ms": 18.90000000037253,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 25.90000000037253,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 26.300000000745058,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 23.899999999441206,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 24.200000000186265,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "slop": {
+            "count": "33 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.400000000372529,
+            "median_input_to_paint_ms": 25.799999999813735,
+            "samples": [
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 25.899999999441206,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.400000000372529,
+                "input_to_paint_ms": 24.299999999813735,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.099999999627471,
+                "input_to_paint_ms": 25.799999999813735,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.2000000001862645,
+                "input_to_paint_ms": 25.800000000745058,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 23.899999999441206,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          }
+        },
+        "restored_search_state": true,
+        "status": "PASS"
+      }
+    },
+    "offline-file": {
+      "desktop": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1321,
+            "body_scroll_height": 14760,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 16.40000000037253,
+            "load_ms": 20.100000000558794,
+            "resource_count": 0,
+            "transferred_bytes": 24712
+          },
+          "search": {
+            "dom_nodes": 358,
+            "body_scroll_height": 7919,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 48.5,
+            "load_ms": 55,
+            "resource_count": 0,
+            "transferred_bytes": 897633
+          },
+          "publication": {
+            "dom_nodes": 342,
+            "body_scroll_height": 8150,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 11.700000000186265,
+            "load_ms": 16.200000000186265,
+            "resource_count": 0,
+            "transferred_bytes": 20801
+          },
+          "manuscript": {
+            "dom_nodes": 119,
+            "body_scroll_height": 2710,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 11,
+            "load_ms": 14.099999999627471,
+            "resource_count": 0,
+            "transferred_bytes": 8467
+          },
+          "missing": {
+            "dom_nodes": 43,
+            "body_scroll_height": 730,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 14.200000000186265,
+            "load_ms": 14.299999999813735,
+            "resource_count": 0,
+            "transferred_bytes": 2584
+          }
+        },
+        "searches": [
+          {
+            "fields": {
+              "q": "quantum"
+            },
+            "count": 72
+          },
+          {
+            "fields": {
+              "q": "ternary"
+            },
+            "count": 39
+          },
+          {
+            "fields": {
+              "q": "invariant"
+            },
+            "count": 55
+          },
+          {
+            "fields": {
+              "q": "consciousness"
+            },
+            "count": 49
+          },
+          {
+            "fields": {
+              "q": "slop"
+            },
+            "count": 33
+          },
+          {
+            "fields": {
+              "q": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "q": "Trent Slade"
+            },
+            "count": 1371
+          },
+          {
+            "fields": {
+              "q": "10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "https://doi.org/10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-m-dfcae0f488994693"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-no-result-007"
+            },
+            "count": 0
+          },
+          {
+            "fields": {
+              "collection": "manuscript",
+              "year": "unknown",
+              "programme": "unknown"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "collection": "preprint",
+              "access": "full"
+            },
+            "count": 135
+          },
+          {
+            "fields": {
+              "collection": "deposit"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "collection": "registry",
+              "access": "metadata"
+            },
+            "count": 579
+          },
+          {
+            "fields": {
+              "type": "Manuscript"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "sort": "title"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "newest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "oldest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "programme": "etq",
+              "year": "2026",
+              "type": "Software",
+              "access": "full",
+              "collection": "registry"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "Exact event protocols"
+            },
+            "count": 4
+          }
+        ],
+        "citations": {
+          "qsol-r0034": {
+            "txt": {
+              "sha256": "a5b10a30af7c0e5867dcc3b03e961d503612661e85399be9b458af2254509186",
+              "bytes": 135,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "0b5a7b16635b6a7bd9ec463243eef9f2171f2e805a98a61b63e1e066442d5a02",
+              "bytes": 220,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "14d758f7d1a1feddb951e736ad1e4d0900a26dcda5870ecb117dc13667c33948",
+              "bytes": 283,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          },
+          "qsol-m-dfcae0f488994693": {
+            "txt": {
+              "sha256": "283e01d1baa9c1525c6d77135e399f69837114aa6a849f4cee2670d1936113aa",
+              "bytes": 244,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "3b7ff454dbd8a5b031e7d869b827db2bff533f3b10f5fe30a2b77cded0b1ad6c",
+              "bytes": 327,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "44a95365b221642423fa72335bfd39636a5a954dfc91b04c50f11e5e3438f13c",
+              "bytes": 254,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          }
+        },
+        "keyboard": [
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Institute",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "DOI bibliography",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Academia collection",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "INPUT",
+            "name": "q",
+            "label": "Search the collection",
+            "focus_visible": true,
+            "outline": true
+          }
+        ],
+        "subject_search": "No recorded subject values in this source catalogue. Programme metadata search is qualified.",
+        "unified_performance": {
+          "quantum": {
+            "count": "72 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.699999999254942,
+            "median_input_to_paint_ms": 25.5,
+            "samples": [
+              {
+                "handler_layout_ms": 3.2000000001862645,
+                "input_to_paint_ms": 21.200000000186265,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 25.399999999441206,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 25.699999999254942,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 25.5,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 25.90000000037253,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "ternary": {
+            "count": "39 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.5,
+            "median_input_to_paint_ms": 24.899999999441206,
+            "samples": [
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 26.299999999813735,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 24.899999999441206,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 24.799999999813735,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 19.5,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.400000000372529,
+                "input_to_paint_ms": 25.200000000186265,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "invariant": {
+            "count": "55 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.5,
+            "median_input_to_paint_ms": 25.299999999813735,
+            "samples": [
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 25.600000000558794,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 24.90000000037253,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 24,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 25.399999999441206,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 25.299999999813735,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "consciousness": {
+            "count": "49 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.7999999998137355,
+            "median_input_to_paint_ms": 23.600000000558794,
+            "samples": [
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 25.300000000745058,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 23.600000000558794,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 20.899999999441206,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 23.600000000558794,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 24.899999999441206,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "slop": {
+            "count": "33 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.5,
+            "median_input_to_paint_ms": 24.899999999441206,
+            "samples": [
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 23.5,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 24.299999999813735,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.3999999994412065,
+                "input_to_paint_ms": 25.5,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 25,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 24.899999999441206,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          }
+        },
+        "restored_search_state": true,
+        "status": "PASS"
+      },
+      "tablet": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1321,
+            "body_scroll_height": 19104,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 12.200000000186265,
+            "load_ms": 15.700000000186265,
+            "resource_count": 0,
+            "transferred_bytes": 24712
+          },
+          "search": {
+            "dom_nodes": 358,
+            "body_scroll_height": 8670,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 58.90000000037253,
+            "load_ms": 67.40000000037253,
+            "resource_count": 0,
+            "transferred_bytes": 897633
+          },
+          "publication": {
+            "dom_nodes": 342,
+            "body_scroll_height": 8399,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 12.5,
+            "load_ms": 18.199999999254942,
+            "resource_count": 0,
+            "transferred_bytes": 20801
+          },
+          "manuscript": {
+            "dom_nodes": 119,
+            "body_scroll_height": 2782,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 19,
+            "load_ms": 26,
+            "resource_count": 0,
+            "transferred_bytes": 8467
+          },
+          "missing": {
+            "dom_nodes": 43,
+            "body_scroll_height": 760,
+            "viewport_width": 768,
+            "document_scroll_width": 768,
+            "dom_content_loaded_ms": 21.100000000558794,
+            "load_ms": 21.100000000558794,
+            "resource_count": 0,
+            "transferred_bytes": 2584
+          }
+        },
+        "searches": [
+          {
+            "fields": {
+              "q": "quantum"
+            },
+            "count": 72
+          },
+          {
+            "fields": {
+              "q": "ternary"
+            },
+            "count": 39
+          },
+          {
+            "fields": {
+              "q": "invariant"
+            },
+            "count": 55
+          },
+          {
+            "fields": {
+              "q": "consciousness"
+            },
+            "count": 49
+          },
+          {
+            "fields": {
+              "q": "slop"
+            },
+            "count": 33
+          },
+          {
+            "fields": {
+              "q": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "q": "Trent Slade"
+            },
+            "count": 1371
+          },
+          {
+            "fields": {
+              "q": "10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "https://doi.org/10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-m-dfcae0f488994693"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-no-result-007"
+            },
+            "count": 0
+          },
+          {
+            "fields": {
+              "collection": "manuscript",
+              "year": "unknown",
+              "programme": "unknown"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "collection": "preprint",
+              "access": "full"
+            },
+            "count": 135
+          },
+          {
+            "fields": {
+              "collection": "deposit"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "collection": "registry",
+              "access": "metadata"
+            },
+            "count": 579
+          },
+          {
+            "fields": {
+              "type": "Manuscript"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "sort": "title"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "newest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "oldest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "programme": "etq",
+              "year": "2026",
+              "type": "Software",
+              "access": "full",
+              "collection": "registry"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "Exact event protocols"
+            },
+            "count": 4
+          }
+        ],
+        "citations": {
+          "qsol-r0034": {
+            "txt": {
+              "sha256": "a5b10a30af7c0e5867dcc3b03e961d503612661e85399be9b458af2254509186",
+              "bytes": 135,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "0b5a7b16635b6a7bd9ec463243eef9f2171f2e805a98a61b63e1e066442d5a02",
+              "bytes": 220,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "14d758f7d1a1feddb951e736ad1e4d0900a26dcda5870ecb117dc13667c33948",
+              "bytes": 283,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          },
+          "qsol-m-dfcae0f488994693": {
+            "txt": {
+              "sha256": "283e01d1baa9c1525c6d77135e399f69837114aa6a849f4cee2670d1936113aa",
+              "bytes": 244,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "3b7ff454dbd8a5b031e7d869b827db2bff533f3b10f5fe30a2b77cded0b1ad6c",
+              "bytes": 327,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "44a95365b221642423fa72335bfd39636a5a954dfc91b04c50f11e5e3438f13c",
+              "bytes": 254,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          }
+        },
+        "keyboard": [
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Institute",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "DOI bibliography",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Academia collection",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "INPUT",
+            "name": "q",
+            "label": "Search the collection",
+            "focus_visible": true,
+            "outline": true
+          }
+        ],
+        "subject_search": "No recorded subject values in this source catalogue. Programme metadata search is qualified.",
+        "unified_performance": {
+          "quantum": {
+            "count": "72 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 3.400000000372529,
+            "median_input_to_paint_ms": 22.199999999254942,
+            "samples": [
+              {
+                "handler_layout_ms": 3.400000000372529,
+                "input_to_paint_ms": 18.800000000745058,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 23.399999999441206,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 22.199999999254942,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 5.2000000001862645,
+                "input_to_paint_ms": 16.700000000186265,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.7000000001862645,
+                "input_to_paint_ms": 30.09999999962747,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "ternary": {
+            "count": "39 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 3.2000000001862645,
+            "median_input_to_paint_ms": 23.59999999962747,
+            "samples": [
+              {
+                "handler_layout_ms": 3.5,
+                "input_to_paint_ms": 23.59999999962747,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.400000000372529,
+                "input_to_paint_ms": 28.90000000037253,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.2000000001862645,
+                "input_to_paint_ms": 19.799999999813735,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.199999999254942,
+                "input_to_paint_ms": 31.299999999813735,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 23.09999999962747,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "invariant": {
+            "count": "55 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.699999999254942,
+            "median_input_to_paint_ms": 24.5,
+            "samples": [
+              {
+                "handler_layout_ms": 2.699999999254942,
+                "input_to_paint_ms": 24.299999999813735,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 24.59999999962747,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.5,
+                "input_to_paint_ms": 20.200000000186265,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 26,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 9.099999999627471,
+                "input_to_paint_ms": 24.5,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "consciousness": {
+            "count": "49 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.7999999998137355,
+            "median_input_to_paint_ms": 23.59999999962747,
+            "samples": [
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 23.59999999962747,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 24.59999999962747,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 12.400000000372529,
+                "input_to_paint_ms": 31.100000000558794,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.599999999627471,
+                "input_to_paint_ms": 17.200000000186265,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 23.5,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "slop": {
+            "count": "33 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.6000000005587935,
+            "median_input_to_paint_ms": 23.600000000558794,
+            "samples": [
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 23.600000000558794,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.3999999994412065,
+                "input_to_paint_ms": 24.09999999962747,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.3999999994412065,
+                "input_to_paint_ms": 25.199999999254942,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 22.5,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 16.59999999962747,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          }
+        },
+        "restored_search_state": true,
+        "status": "PASS"
+      },
+      "mobile": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1321,
+            "body_scroll_height": 31602,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 41.799999999813735,
+            "load_ms": 44,
+            "resource_count": 0,
+            "transferred_bytes": 24712
+          },
+          "search": {
+            "dom_nodes": 358,
+            "body_scroll_height": 11238,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 42.09999999962747,
+            "load_ms": 48.59999999962747,
+            "resource_count": 0,
+            "transferred_bytes": 897633
+          },
+          "publication": {
+            "dom_nodes": 342,
+            "body_scroll_height": 10522,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 13.099999999627471,
+            "load_ms": 18.700000000186265,
+            "resource_count": 0,
+            "transferred_bytes": 20801
+          },
+          "manuscript": {
+            "dom_nodes": 119,
+            "body_scroll_height": 3518,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 15.399999999441206,
+            "load_ms": 19.199999999254942,
+            "resource_count": 0,
+            "transferred_bytes": 8467
+          },
+          "missing": {
+            "dom_nodes": 43,
+            "body_scroll_height": 890,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 12.700000000186265,
+            "load_ms": 12.700000000186265,
+            "resource_count": 0,
+            "transferred_bytes": 2584
+          }
+        },
+        "searches": [
+          {
+            "fields": {
+              "q": "quantum"
+            },
+            "count": 72
+          },
+          {
+            "fields": {
+              "q": "ternary"
+            },
+            "count": 39
+          },
+          {
+            "fields": {
+              "q": "invariant"
+            },
+            "count": 55
+          },
+          {
+            "fields": {
+              "q": "consciousness"
+            },
+            "count": 49
+          },
+          {
+            "fields": {
+              "q": "slop"
+            },
+            "count": 33
+          },
+          {
+            "fields": {
+              "q": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "q": "Trent Slade"
+            },
+            "count": 1371
+          },
+          {
+            "fields": {
+              "q": "10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "https://doi.org/10.5281/zenodo.21494678"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-m-dfcae0f488994693"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "qsol-no-result-007"
+            },
+            "count": 0
+          },
+          {
+            "fields": {
+              "collection": "manuscript",
+              "year": "unknown",
+              "programme": "unknown"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "collection": "preprint",
+              "access": "full"
+            },
+            "count": 135
+          },
+          {
+            "fields": {
+              "collection": "deposit"
+            },
+            "count": 2
+          },
+          {
+            "fields": {
+              "collection": "registry",
+              "access": "metadata"
+            },
+            "count": 579
+          },
+          {
+            "fields": {
+              "type": "Manuscript"
+            },
+            "count": 297
+          },
+          {
+            "fields": {
+              "sort": "title"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "newest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "sort": "oldest"
+            },
+            "count": 1374
+          },
+          {
+            "fields": {
+              "programme": "etq",
+              "year": "2026",
+              "type": "Software",
+              "access": "full",
+              "collection": "registry"
+            },
+            "count": 1
+          },
+          {
+            "fields": {
+              "q": "Exact event protocols"
+            },
+            "count": 4
+          }
+        ],
+        "citations": {
+          "qsol-r0034": {
+            "txt": {
+              "sha256": "a5b10a30af7c0e5867dcc3b03e961d503612661e85399be9b458af2254509186",
+              "bytes": 135,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "0b5a7b16635b6a7bd9ec463243eef9f2171f2e805a98a61b63e1e066442d5a02",
+              "bytes": 220,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "14d758f7d1a1feddb951e736ad1e4d0900a26dcda5870ecb117dc13667c33948",
+              "bytes": 283,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          },
+          "qsol-m-dfcae0f488994693": {
+            "txt": {
+              "sha256": "283e01d1baa9c1525c6d77135e399f69837114aa6a849f4cee2670d1936113aa",
+              "bytes": 244,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "bib": {
+              "sha256": "3b7ff454dbd8a5b031e7d869b827db2bff533f3b10f5fe30a2b77cded0b1ad6c",
+              "bytes": 327,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            },
+            "ris": {
+              "sha256": "44a95365b221642423fa72335bfd39636a5a954dfc91b04c50f11e5e3438f13c",
+              "bytes": 254,
+              "copy_status": "Citation selected. Use your device’s Copy command."
+            }
+          }
+        },
+        "keyboard": [
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Institute",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "DOI bibliography",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "A",
+            "name": null,
+            "label": "Academia collection",
+            "focus_visible": true,
+            "outline": true
+          },
+          {
+            "tag": "INPUT",
+            "name": "q",
+            "label": "Search the collection",
+            "focus_visible": true,
+            "outline": true
+          }
+        ],
+        "subject_search": "No recorded subject values in this source catalogue. Programme metadata search is qualified.",
+        "unified_performance": {
+          "quantum": {
+            "count": "72 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.900000000372529,
+            "median_input_to_paint_ms": 23.399999999441206,
+            "samples": [
+              {
+                "handler_layout_ms": 3.3999999994412065,
+                "input_to_paint_ms": 22.299999999813735,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.199999999254942,
+                "input_to_paint_ms": 22.399999999441206,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 23.399999999441206,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.900000000372529,
+                "input_to_paint_ms": 23.59999999962747,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 24.59999999962747,
+                "count": "72 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "ternary": {
+            "count": "39 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.7999999998137355,
+            "median_input_to_paint_ms": 24.5,
+            "samples": [
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 31.700000000186265,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 22.700000000186265,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.5,
+                "input_to_paint_ms": 23.799999999813735,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 24.5,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 25.40000000037253,
+                "count": "39 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "invariant": {
+            "count": "55 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.7999999998137355,
+            "median_input_to_paint_ms": 24.09999999962747,
+            "samples": [
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 24.799999999813735,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 24.700000000186265,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7000000001862645,
+                "input_to_paint_ms": 24.09999999962747,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 23.5,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.1000000005587935,
+                "input_to_paint_ms": 23.100000000558794,
+                "count": "55 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "consciousness": {
+            "count": "49 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 3,
+            "median_input_to_paint_ms": 24.40000000037253,
+            "samples": [
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 24.299999999813735,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.900000000372529,
+                "input_to_paint_ms": 24.5,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 24,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3,
+                "input_to_paint_ms": 24.40000000037253,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.2000000001862645,
+                "input_to_paint_ms": 25.300000000745058,
+                "count": "49 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          },
+          "slop": {
+            "count": "33 of 1,374 catalogue identities · showing 1–30",
+            "median_handler_layout_ms": 2.6000000005587935,
+            "median_input_to_paint_ms": 23.799999999813735,
+            "samples": [
+              {
+                "handler_layout_ms": 2.5,
+                "input_to_paint_ms": 24.5,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.7999999998137355,
+                "input_to_paint_ms": 23.799999999813735,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 22,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 3.2999999998137355,
+                "input_to_paint_ms": 17.600000000558794,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              },
+              {
+                "handler_layout_ms": 2.6000000005587935,
+                "input_to_paint_ms": 24,
+                "count": "33 of 1,374 catalogue identities · showing 1–30"
+              }
+            ]
+          }
+        },
+        "restored_search_state": true,
+        "status": "PASS"
+      }
+    }
+  },
+  "baseline": {
+    "sha256": "7f04fef08ae08ffe778687d00258bbf553d059f275eaaa1cd0632af8ef077ffa",
+    "source_commit": "deca997cd7b2a0d4c2a25e696538812c1117dc8b",
+    "stage_sha256": "cfa7b4f751e9dc88a9ca0bf669e5fb64ea406fe9d8870e6ecd1b824c0dd0afd3",
+    "browser": "142.0.7444.175"
+  },
+  "browser": "142.0.7444.175"
+}
