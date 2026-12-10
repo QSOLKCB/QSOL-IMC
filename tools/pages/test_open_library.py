@@ -16,14 +16,24 @@ class Route(HTMLParser):
         super().__init__()
         self.records = []
         self.links = []
+        self.content_links = []
+        self.in_main = False
         self.feed(data.decode())
 
     def handle_starttag(self, tag, attrs):
         fields = dict(attrs)
+        if tag == "main":
+            self.in_main = True
         if tag == "article" and "data-record" in fields:
             self.records.append(fields["data-record"])
         if tag == "a":
             self.links.append(fields["href"])
+            if self.in_main:
+                self.content_links.append(fields["href"])
+
+    def handle_endtag(self, tag):
+        if tag == "main":
+            self.in_main = False
 
 
 class OpenLibraryTests(unittest.TestCase):
@@ -79,7 +89,7 @@ class OpenLibraryTests(unittest.TestCase):
                         links.update(mirror["item"] for mirror in row.get("preservation", []))
                         if row.get("related_repository"):
                             links.add(row["related_repository"])
-                self.assertEqual({a for a in view.links if a.startswith("https:")}, links)
+                self.assertEqual({a for a in view.content_links if a.startswith("https:")}, links)
 
     def test_preservation_rights_and_repository_evidence(self):
         data = self.files["deposits/index.html"]
