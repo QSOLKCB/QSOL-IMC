@@ -25,21 +25,22 @@ async function qualify(site, receipt, chrome, expectedStage) {
   visit(site);
   const ledger = Array.from(files.keys()).sort().map(p => digest(files.get(p))+'  '+p+'\n').join('');
   assert.equal(digest(ledger), expectedStage, 'restoration differs from independently approved stage');
-  const manifestName = 'research/full-text/admission.json';
+  const manifestName = 'research/full-text/holdings.json';
   const manifest = JSON.parse(files.get(manifestName));
-  const pdfIDs = new Set(manifest.artifacts.filter(a => a.media_type === 'application/pdf').flatMap(a => a.publication_ids));
+  const pdfIDs = new Set(manifest.artifacts.filter(a => a.media_type === 'application/pdf').flatMap(a => a.publication_ids).filter(id => id.startsWith('qsol-r')));
   const recordName = 'research/publications/records.json';
   const records = JSON.parse(files.get(recordName)).records;
   const csl = JSON.parse(files.get('research/library/citations.csl.json'));
   const result = {stage_sha256: expectedStage, admission_sha256: digest(files.get(manifestName)), modes: {}, status: 'INCOMPLETE'};
-  const embedded = files.get('research/full-text/offline-downloads.js').toString();
-  const encoded = JSON.parse(embedded.match(/^  const payloads = (.+);$/m)[1]);
+  const offlineDir = 'research/full-text/offline/';
   const expectedNames = manifest.artifacts.map(a => path.posix.basename(a.public_destination)).sort();
-  assert.deepEqual(Object.keys(encoded).sort(), expectedNames);
+  const shardNames = [...files.keys()].filter(p => p.startsWith(offlineDir)).sort();
+  assert.deepEqual(shardNames, expectedNames.map(name => offlineDir + name + '.js'));
   for (const row of manifest.artifacts) {
-    const text = encoded[path.posix.basename(row.public_destination)];
-    const bytes = Buffer.from(text, 'base64');
-    assert.equal(bytes.toString('base64'), text, 'noncanonical offline payload');
+    const name = path.posix.basename(row.public_destination);
+    const bytes = files.get(row.public_destination);
+    assert.equal(files.get(offlineDir + name + '.js').toString(),
+      'window.qsolOriginal(' + JSON.stringify(name) + ',' + JSON.stringify(bytes.toString('base64')) + ');\n');
     assert.equal(bytes.length, row.bytes);
     assert.equal(digest(bytes), row.sha256);
   }
@@ -112,10 +113,10 @@ async function qualify(site, receipt, chrome, expectedStage) {
           const id = a.publication_ids[0];
           await page.goto(new URL('research/publications/'+id+'/index.html',host.base).href);
           const name = a.public_destination.split('/').pop();
-          const selector = offline ? 'a[download="'+name+'"]' : 'a[download][href$="'+name+'"]';
+          const selector = 'a[download][href$="'+name+'"]';
           const link = page.locator('#research-artifacts '+selector);
           await link.waitFor();
-          if (offline) assert((await link.getAttribute('href')).startsWith('data:application/octet-stream;base64,'));
+
           assert.equal(await link.count(),1);
           const [dl] = await Promise.all([page.waitForEvent('download'),link.click()]);
           const bytes = fs.readFileSync(await dl.path());

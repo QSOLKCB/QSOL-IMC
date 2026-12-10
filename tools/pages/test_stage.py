@@ -31,6 +31,8 @@ class PagesTests(unittest.TestCase):
         shutil.copytree(ROOT/edition, self.root/edition)
         if "full_text_admission_sha256" in self.policy:
             shutil.copytree(ROOT/"research/full-text", self.root/"research/full-text")
+        if "academia_manifest_sha256" in self.policy:
+            shutil.copytree(ROOT/"research/academia", self.root/"research/academia")
         policy_path = Path("tools/distribution/grand-library-allowlist.json")
         (self.root/policy_path).parent.mkdir(parents=True)
         shutil.copyfile(ROOT/policy_path, self.root/policy_path)

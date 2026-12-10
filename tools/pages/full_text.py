@@ -25,6 +25,7 @@ ARCHIVE_PERMISSION = 'Owner-authorized website distribution'
 TYPES = {
     'pdf': 'application/pdf', 'zip': 'application/zip', 'tex': 'application/x-tex',
     'bib': 'application/x-bibtex', 'txt': 'text/plain', 'csv': 'text/csv',
+    'docx': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
     'xlsx': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
 }
 LICENCES = {
@@ -64,11 +65,11 @@ def public_url(value):
     return url.scheme == 'https' and bool(url.hostname) and not (url.username or url.password)
 
 
-def source_bytes(root, name, expected_hash, size=None):
+def source_bytes(root, name, expected_hash, size=None, *, prefix=('research', 'full-text')):
     """Open via directory descriptors so a linked parent cannot change the source."""
     require(is_hash(expected_hash), 'invalid reviewed SHA-256')
     parts = PurePosixPath(name).parts
-    require(name == '/'.join(parts) and parts[:2] == ('research', 'full-text') and '..' not in parts,
+    require(name == '/'.join(parts) and parts[:len(prefix)] == prefix and '..' not in parts,
             'noncanonical full-text source')
     directory = os.open(root, os.O_DIRECTORY)
     try:
@@ -274,7 +275,7 @@ def add_reader_views(files, by_id, artifacts):
             routes.append('preprints/index.html')
         if record['resource_type'] in ('JournalArticle','ConferencePaper'):
             routes.append('papers/index.html')
-        if re.fullmatch(r'10\.5281/zenodo\.\d+',record['doi']):
+        if re.fullmatch(r'10\.5281/zenodo\.\d+',record.get('doi') or ''):
             routes.append('deposits/index.html')
         for path in routes:
             route_cards[path][key] = ''.join(file_card(r,path,m) for r,m in group)
@@ -292,7 +293,7 @@ def add_reader_views(files, by_id, artifacts):
     return updates
 
 
-def apply_full_text(root, files, policy):
+def apply_full_text(root, files, policy, *, render=True):
     """Add only reviewed local originals; a missing policy preserves the baseline edition."""
     tree = root/BASE
     pin = policy.get(POLICY_KEY)
@@ -349,5 +350,7 @@ def apply_full_text(root, files, policy):
         require((stat.S_ISREG(mode) and path in expected) or (stat.S_ISDIR(mode) and path in expected_dirs),
                 'unexpected or linked full-text entry')
     require(not expected.intersection(files), 'public stage path collision')
-    output.update(add_reader_views(files,by_id,artifacts))
+    if render:
+        output.update(add_reader_views(files,by_id,artifacts))
     files.update(output)
+    return artifacts
