@@ -1,68 +1,81 @@
 # SPDX-License-Identifier: MPL-2.0
 # Copyright (c) 2026 Trent Slade / QSOL-IMC
-name: Deploy QSOL-IMC Constellation
+name: Verify and deploy QSOL-IMC Pages
 
 on:
+  pull_request:
   push:
     branches:
       - main
-  workflow_dispatch:
+      - review/grand-004k
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: true
 
 jobs:
-  static-checks:
+  validate:
+    uses: ./.github/workflows/validate.yml
+
+  alexandria:
+    uses: ./.github/workflows/alexandria.yml
+
+  manuscripts:
+    uses: ./.github/workflows/manuscript-vault.yml
+
+  public-stage:
+    needs: [validate, alexandria, manuscripts]
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout tested commit
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
-      - name: Check JavaScript syntax
-        run: node --check app.js
+      - name: Verify public staging policy
+        run: python3 -B -m unittest discover -s tools/pages -p 'test_*.py'
 
-      - name: Verify curated catalog and priority groups
-        run: node scripts/validate-catalog.cjs
+      - name: Stage approved public edition
+        run: python3 -B tools/pages/stage.py "$RUNNER_TEMP/qsol-pages"
 
-      - name: Verify DOI-HARVEST offline fixtures
-        run: python3 -m unittest discover -s tools/doi-harvest -p 'test_*.py'
-
-      - name: Verify static assets
+      - name: Verify approved public file ledger
         shell: bash
+        env:
+          APPROVED_STAGE_SHA256: 'd5a717487702cdab409fb442fb3d2d6f24502495c88e560db96879da78ec768f'
         run: |
-          test -f index.html
-          test -f styles.css
-          test -f effects.css
-          test -f app.js
-          test -f assets/qsol-constellation.svg
-          grep -q 'styles.css' index.html
-          grep -q 'effects.css' index.html
-          grep -q 'app.js' index.html
+          set -euo pipefail
+          cd "$RUNNER_TEMP/qsol-pages"
+          find . -type f -printf '%P\0' | LC_ALL=C sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/pages-files.sha256"
+          printf '%s  %s\n' "$APPROVED_STAGE_SHA256" "$RUNNER_TEMP/pages-files.sha256" | sha256sum --check
+
+      - name: Upload verified public stage
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'QSOLKCB/QSOL-IMC'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/qsol-pages
+          include-hidden-files: true
 
   deploy:
-    needs: static-checks
+    needs: public-stage
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'QSOLKCB/QSOL-IMC'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - name: Confirm verified commit still heads main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          live=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
+          test "$live" = "$GITHUB_SHA"
 
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload static site
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-
-      - name: Deploy to GitHub Pages
+      - name: Deploy verified public stage
         id: deployment
         uses: actions/deploy-pages@v4

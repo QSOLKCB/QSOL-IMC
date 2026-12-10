@@ -1,0 +1,120 @@
+{
+  "schema": "qsol.distribution.allowlist.v1",
+  "edition": "catalogue-1",
+  "scope": "Portable public metadata catalogue of the 40 existing v0.3.0 selections. Includes search, programme navigation, persistent record pages, citations and source/licensing information. No manuscript custody is implied.",
+  "files": [
+    {
+      "path": ".nojekyll",
+      "publish": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rights": "First-party static serving marker."
+    },
+    {
+      "path": "CITATION.cff",
+      "publish": true,
+      "sha256": "ccab1d827e7c3dc30b911444d034389901b58295aed48ca63c580711fe872942",
+      "rights": "Archive citation facts; the named organisation is the archive creator."
+    },
+    {
+      "path": "LICENSE",
+      "publish": true,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+      "rights": "Authoritative MPL 2.0 licence text."
+    },
+    {
+      "path": "LICENSING.md",
+      "publish": true,
+      "sha256": "48536f39797d319a83a032a6f791d1c2855929bf7aeb1c5299f01e74cb2c409f",
+      "rights": "First-party licence scope and attribution notice."
+    },
+    {
+      "path": "research/library/citations.csl.json",
+      "publish": false,
+      "sha256": "1e3908e7e7f8b74d71455b0a61f9a9cef8b4d3936efc4a6009b894395d705001",
+      "rights": "Public citation facts; retain each original creator and work date."
+    },
+    {
+      "path": "research/library/citations.txt",
+      "publish": true,
+      "sha256": "8f79dd420af898c6336549070eb71a9eba0aaf3851a429d4adf64439eb876eff",
+      "rights": "Public citation facts; retain each original creator and work date."
+    },
+    {
+      "path": "research/library/families.json",
+      "publish": false,
+      "sha256": "bd1b07bc47b038f94549399b0897b733bf0150841c6b9310cba387e9b3e7c177",
+      "rights": "Public editorial groups and cited facts; only selected group fields rendered."
+    },
+    {
+      "path": "research/library/search.js",
+      "publish": true,
+      "sha256": "dae3f82cf8bc7b91ff36e87c2fcb188b11f7aa522770248ca7e7b497b01843c0",
+      "rights": "MPL-2.0, original first-party client-side filter."
+    },
+    {
+      "path": "styles.css",
+      "publish": true,
+      "sha256": "e62a639cce25e18e66b94b0423c4e0675d4a97bb16ca780bdf4b8392019a0d05",
+      "rights": "MPL-2.0, original first-party stylesheet."
+    }
+  ],
+  "generated_pages": [
+    "index.html",
+    "research/index.html",
+    "research/library/index.html",
+    "research/publications/index.html",
+    "research/publications/qsol-r0034/index.html",
+    "research/publications/qsol-r0039/index.html",
+    "research/publications/qsol-r0040/index.html",
+    "research/publications/qsol-r0042/index.html",
+    "research/publications/qsol-r0043/index.html",
+    "research/publications/qsol-r0045/index.html",
+    "research/publications/qsol-r0046/index.html",
+    "research/publications/qsol-r0048/index.html",
+    "research/publications/qsol-r0052/index.html",
+    "research/publications/qsol-r0053/index.html",
+    "research/publications/qsol-r0054/index.html",
+    "research/publications/qsol-r0055/index.html",
+    "research/publications/qsol-r0061/index.html",
+    "research/publications/qsol-r0062/index.html",
+    "research/publications/qsol-r0063/index.html",
+    "research/publications/qsol-r0064/index.html",
+    "research/publications/qsol-r0065/index.html",
+    "research/publications/qsol-r0066/index.html",
+    "research/publications/qsol-r0067/index.html",
+    "research/publications/qsol-r0068/index.html",
+    "research/publications/qsol-r0069/index.html",
+    "research/publications/qsol-r0070/index.html",
+    "research/publications/qsol-r0071/index.html",
+    "research/publications/qsol-r0072/index.html",
+    "research/publications/qsol-r0073/index.html",
+    "research/publications/qsol-r0074/index.html",
+    "research/publications/qsol-r0075/index.html",
+    "research/publications/qsol-r0076/index.html",
+    "research/publications/qsol-r0078/index.html",
+    "research/publications/qsol-r0081/index.html",
+    "research/publications/qsol-r0082/index.html",
+    "research/publications/qsol-r0124/index.html",
+    "research/publications/qsol-r0125/index.html",
+    "research/publications/qsol-r0126/index.html",
+    "research/publications/qsol-r0127/index.html",
+    "research/publications/qsol-r0128/index.html",
+    "research/publications/qsol-r0129/index.html",
+    "research/publications/qsol-r0130/index.html",
+    "research/publications/qsol-r0131/index.html",
+    "research/publications/qsol-r0132/index.html"
+  ],
+  "citation_projection": {
+    "approved_package": "qsol-imc-archive-002-public-selection-1.zip",
+    "approved_package_sha256": "0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c",
+    "approved_member": "BIBLIOGRAPHY.csl.json",
+    "approved_member_sha256": "5ea4161f51123d4b46b6ae08c78bea7e8740860929cd523af00dc6a7ae209e5a",
+    "legacy_type_mapping": {
+      "manuscript": "article"
+    },
+    "doi_type_mapping": {
+      "10.5281/zenodo.21494678": "software"
+    },
+    "creator_scope": "The approved CSL author array contains the registered creator byline. Additional contributor roles remain subject to separate owner review."
+  }
+}

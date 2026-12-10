@@ -1,0 +1,70 @@
+{
+  "scope": "Repository and catalogue provenance. Original files retain the rights attached to their sources. Public admission covers this metadata only.",
+  "entries": [
+    {
+      "title": "ETQ-303 submission ZIP, v3.0.1",
+      "classification": "Verified original deposit file",
+      "record": "10.5281/zenodo.21494678",
+      "filename": "ETQ-303_Zenodo_Submission_v3.0.1.zip",
+      "bytes": 590938,
+      "sha256": "4a71cc6051baf4a2bd0afe3e9d4b6e807f4f1ef274f6d0f8781475f6b63a1d2d",
+      "source_md5": "md5:e2e395a282e11d411ea6937bc3fb3bcc",
+      "observed_at": "2026-12-09T12:16:39.612628+00:00",
+      "source_url": "https://zenodo.org/records/21494678",
+      "finding": "The preserved Zenodo file response matched its recorded checksum. Six ZIP members match the six individually deposited companion files."
+    },
+    {
+      "title": "QSOL unified field framework package",
+      "classification": "Preserved Git submission package",
+      "repository": "QSOLKCB/QAI-UFT",
+      "commit": "5311460ada59d54852beef8578e0b991d49cc8bd",
+      "path": "QSOL_UFT_Zenodo_Package.zip",
+      "blob": "92ca7802791c7a244751d64c529379b118613650",
+      "bytes": 1793813,
+      "sha256": "5fec39922a15c14e36fcfd953cde1524369323b5680caa78996370d4414af344",
+      "members": 10,
+      "introduced_commit": "08a4c3d63ebb8da9c3c8f731aa189dcca8cca0ca",
+      "source_url": "https://github.com/QSOLKCB/QAI-UFT/blob/5311460ada59d54852beef8578e0b991d49cc8bd/QSOL_UFT_Zenodo_Package.zip",
+      "finding": "The checked-in ZIP and the member in the pinned source archive are byte-identical. Equivalence to an original Zenodo upload remains unverified."
+    },
+    {
+      "title": "QEC independent FER verification package",
+      "classification": "Repository upload checksum",
+      "repository": "QSOLKCB/QEC",
+      "commit": "27bbc798c4e38138ca5b0fff70b15c3271a1917d",
+      "path": "docs/research/qec-v170.3.0-independent-fer-verification/ZENODO_UPLOAD_SHA256.txt",
+      "blob": "6a58117ff4c8b9dd4377217217521d9a8ce11888",
+      "source_url": "https://github.com/QSOLKCB/QEC/blob/27bbc798c4e38138ca5b0fff70b15c3271a1917d/docs/research/qec-v170.3.0-independent-fer-verification/ZENODO_UPLOAD_SHA256.txt",
+      "checksum_file_sha256": "1a731daf26e0c9d5304d4a284c2ce35296e2c960c9a2a92ac878dc4d38572a1e",
+      "declared_zip_sha256": "8f1acd545ab56364ec9389ffaad2068983216f5fc616fd0f33bf3857602f11a9",
+      "declared_filename": "QEC_v170.3.0_Independent_FER_Verification_v1.0.0.zip",
+      "finding": "The upload guide and checksum identify a proposed ZIP. The inspected source tree contains the checksum. Original upload bytes remain unverified."
+    },
+    {
+      "title": "UFF v5.3.0 publication binding",
+      "classification": "Repository-reported deposit",
+      "repository": "QSOLKCB/UFF",
+      "commit": "596cd732df61587aa1a9801cad1ec13483b1347f",
+      "path": "zenodo/v5.3.0/ZENODO_UPLOAD_README.md",
+      "blob": "676ba94e250bb90a461d55483852b4e43272f3c4",
+      "source_url": "https://github.com/QSOLKCB/UFF/blob/596cd732df61587aa1a9801cad1ec13483b1347f/zenodo/v5.3.0/ZENODO_UPLOAD_README.md",
+      "guide_sha256": "6f05bc94b6960091c0398ed4d68a5bd10ff1f49670d26eba748e60d2670d524a",
+      "declared_release_commit": "1e310b257ec51c92cccf12271900cec5aa972c50",
+      "finding": "The project records a source.zip and release notes against its v5.3.0 tag. The file-level identity of the uploaded ZIP remains unverified."
+    },
+    {
+      "title": "ETQ-303 repository PDF, v3.0.1",
+      "classification": "Distinct repository edition",
+      "repository": "QSOLKCB/SONIFICATION",
+      "commit": "2ca65c6540d7051a77ed571b83f5a9df453094ec",
+      "path": "docs/etq-303/v3.0.1/ETQ-303_formal_model_v3.0.1.pdf",
+      "blob": "771cd0e212afd9cf9073530908471f1e095aec7d",
+      "source_url": "https://github.com/QSOLKCB/SONIFICATION/blob/2ca65c6540d7051a77ed571b83f5a9df453094ec/docs/etq-303/v3.0.1/ETQ-303_formal_model_v3.0.1.pdf",
+      "sha256": "d70f33579c8c5b3ac33168857366f14b9b66f8db13ec73c5a5f3bd2e24dca25e",
+      "bytes": 436417,
+      "zenodo_pdf_sha256": "28d84c8e75970b68331b49494ac631e7eecc485a6824103b4daacc8f36212226",
+      "zenodo_pdf_bytes": 436764,
+      "finding": "The repository PDF and the deposited PDF have different sizes and SHA-256 values. Each has a separate source identity."
+    }
+  ]
+}

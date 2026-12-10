@@ -34,3 +34,25 @@ for(const q of ["Trent Slade","Slade, Trent","SLADE, TRENT","0009-0002-4515-9237
  query.value=q;events.input();assert.equal(count.textContent,m.counts.families+" family groups · "+m.counts.attributed_dois+" DOI identities");
 }
 console.log("SEARCH-001: all registered name variants and ORCID retrieve the complete public selection.");
+
+// Validate the generated aliases against each advertised search field through search.js.
+const decoded=text=>text.replaceAll("&lt;","<").replaceAll("&gt;",">").replaceAll("&quot;",'"').replaceAll("&amp;","&");
+const realSections=m.programmes.map(p=>({
+ dataset:{programme:p.id},
+ querySelectorAll:()=>actual.filter(row=>decoded(row.dataset.search).includes(p.title))
+}));
+for(const row of actual) row.dataset.search=decoded(row.dataset.search);
+query.value="";programme.value="";
+vm.runInNewContext(fs.readFileSync(root+"search.js","utf8"),{document:{
+ getElementById:id=>({"library-query":query,"library-programme":programme,"library-count":count})[id],
+ querySelectorAll:()=>realSections
+}});
+for (const field of ["title","doi","version","publication_date","resource_type"]) {
+ const r=pub.records.find(r=>r[field]);
+ query.value=r[field];events.input();
+ assert.ok(actual.some(x=>x.dataset.search.includes(r.doi)&&!x.hidden),"missing search match: "+field);
+}
+query.value="";programme.value=m.programmes[0].id;events.change();
+assert.equal(actual.filter(x=>!x.hidden).reduce((n,x)=>n+Number(x.dataset.size),0),m.programmes[0].members.length);
+query.value="__no_matching_library_record__";events.input();assert.equal(count.textContent,"0 family groups · 0 DOI identities");
+console.log("Library search regression: title, DOI, version, issued date, resource type, programme and empty results checked.");

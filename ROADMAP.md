@@ -13,3 +13,7 @@ Use the existing QSOL-IMC site and its existing Pages URL. Release versions belo
 | ARCHIVE-004 — Research Sovereignty | v1.0.0 | Deterministic static distribution, local backup restore, bounded 1,000-cycle fixture verification, root/subpath hosting checks and owner acceptance. |
 
 Phase II (deferred): owner purchases a domain and selects an independent host. Deploy the same verified static bytes; preserve the Pages URL as a mirror. No purchases or cloud dependencies in Phase I. Prefer native HTML/CSS/JS, Python standard library via uv, Bun for new JS tests. Retain existing CI until a separately verified migration.
+
+## ARCHIVE-004 release qualification
+
+The owner retrieved and restored both deposited editions. Both ZIPs and the restored files match the reviewed fingerprints. The 40-record selection remains the public edition. Bibliography expansion requires a separate decision for the exact projection, and recovered manuscript occurrences require individual rights and redistribution review. Live registry collection, full browser acceptance, second-host restoration and owner release review are tracked separately. [Preservation evidence](PRESERVATION.md)

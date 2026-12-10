@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite QSOL-IMC for the archive edition and credit each research work to its registered creators."
+title: "QSOL-IMC Sovereign Research Archive"
+type: software
+authors:
+  - name: "QSOL-IMC"
+contact:
+  - family-names: "Slade"
+    given-names: "Trent"
+    orcid: "https://orcid.org/0009-0002-4515-9237"
+repository-code: "https://github.com/QSOLKCB/QSOL-IMC"
+url: "https://qsolkcb.github.io/QSOL-IMC/"
+abstract: "The QSOL-IMC archive, founded by Trent Slade, preserves research attribution, provenance and access information. Individual works retain their original creators and rights."
