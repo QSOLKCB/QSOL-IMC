@@ -21,6 +21,7 @@ CATALOGUE = 'research/publications/records.json'
 POLICY_KEY = 'full_text_admission_sha256'
 STATUS = 'Approved for website redistribution'
 NOTICE = BASE + '/licenses/MPL-2.0.txt'
+ARCHIVE_PERMISSION = 'Owner-authorized website distribution'
 TYPES = {
     'pdf': 'application/pdf', 'zip': 'application/zip', 'tex': 'application/x-tex',
     'bib': 'application/x-bibtex', 'txt': 'text/plain', 'csv': 'text/csv',
@@ -29,11 +30,12 @@ TYPES = {
 LICENCES = {
     'CC-BY-4.0': 'https://creativecommons.org/licenses/by/4.0/',
     'MPL-2.0': 'https://www.mozilla.org/MPL/2.0/',
+    ARCHIVE_PERMISSION: None,
 }
 ARTIFACT_FIELDS = set('section artifact_id publication_ids sha256 bytes media_type artifact_type title '
                       'ordered_creators catalogue_contributors doi edition registry_publication_date source '
                       'source_url licence licence_url terms original preservation public_destination '
-                      'redistribution_approval_ref review_status original_filename version_note member_inventory issue related_repository depositor_checksum_manifest'.split())
+                      'redistribution_approval_ref review_status original_filename version_note member_inventory issue related_repository depositor_checksum_manifest printed_credits terms_source'.split())
 MAX_ZIP_MEMBERS = 4096
 MAX_EXPANDED_BYTES = 128 * 1024 * 1024
 
@@ -108,6 +110,9 @@ def check_fields(row, by_id, decisions):
     for key in ('ordered_creators', 'publication_ids', 'terms'):
         require(isinstance(row.get(key), list) and row[key] and all(text(v) for v in row[key]),
                 'missing public artifact list: '+key)
+    credits = row.get('printed_credits', [])
+    require(isinstance(credits, list) and all(isinstance(c, dict) and set(c) == {'role', 'name'}
+            and text(c['role']) and text(c['name']) for c in credits), 'invalid printed credits')
     require(len(set(row['publication_ids'])) == len(row['publication_ids']) and
             all(key in by_id and by_id[key]['doi'] == row['doi'] for key in row['publication_ids']),
             'artifact publication ID and DOI disagree')
@@ -122,8 +127,10 @@ def check_fields(row, by_id, decisions):
         require(public_url(row['related_repository']) and urlsplit(row['related_repository']).hostname == 'github.com',
                 'invalid related source repository')
 
-    require(row.get('licence') in LICENCES and row.get('licence_url') == LICENCES[row['licence']],
+    require(row.get('licence') in LICENCES and 'licence_url' in row and row['licence_url'] == LICENCES[row['licence']],
             'missing or inconsistent reviewed terms')
+    if 'terms_source' in row:
+        require(row['terms_source'] == 'https://doi.org/' + row['doi'], 'terms source differs from work record')
     for item in row.get('preservation', []):
         require(isinstance(item, dict) and set(item) == {'item','member','package_sha256'} and
                 public_url(item['item']) and text(item['member']) and is_hash(item['package_sha256']),
@@ -212,12 +219,18 @@ def file_card(row, here, members):
     anchors = [f'<a href="{link}" download>{label}</a>']
     if ext == 'pdf':
         anchors.insert(0,f'<a href="{link}">Read PDF</a>')
-    fields = [('Creators', ', '.join(row['ordered_creators'])), ('Publication date', row.get('registry_publication_date')),
+    fields = [('Creators', ', '.join(row['ordered_creators']))]
+    fields.extend((escape(c['role']), c['name']) for c in row.get('printed_credits', []))
+    fields.extend([('Publication date', row.get('registry_publication_date')),
               ('Edition', row.get('edition')), ('Issue', row.get('issue')), ('Version note',row.get('version_note')),
-              ('Size', f"{row['bytes']:,} bytes"), ('SHA-256', row['sha256'])]
+              ('Size', f"{row['bytes']:,} bytes"), ('SHA-256', row['sha256'])])
     info = ''.join(f'<dt>{key}</dt><dd>{escape(value)}</dd>' for key,value in fields if value)
-    notice = (f'<a href="{escape(row["licence_url"], quote=True)}">{escape(row["licence"])}</a> · '
-              + escape(' '.join(row['terms'])))
+    label = escape(row['licence'])
+    if row['licence_url']:
+        label = f'<a href="{escape(row["licence_url"], quote=True)}">{label}</a>'
+    notice = label + ' · ' + escape(' '.join(row['terms']))
+    if 'terms_source' in row:
+        notice += f' · <a href="{escape(row["terms_source"], quote=True)}">Work record and licence</a>'
     if row['licence'] == 'MPL-2.0':
         notice += f' · <a href="{relative(here,NOTICE)}">Accompanying licence text</a>'
     inventory = ''

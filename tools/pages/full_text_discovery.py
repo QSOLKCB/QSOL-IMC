@@ -171,7 +171,7 @@ def filter_controls(records, programmes, licences):
                                                 ("files", "Any local research file"), ("metadata", "Metadata only")], "Any"),
         select("deposit", "Deposit package", [("any", "Any local package"), ("original", "Complete original"),
                                               ("reconstructed", "Reconstructed")], "Any record"),
-        select("licence", "Local file licence", [(s, s) for s in licences], "All licences"),
+        select("licence", "Local file terms", [(s, s) for s in licences], "All terms"),
         '<label><input type="checkbox" name="pdf"> Local PDF</label>',
         '<label><input type="checkbox" name="supplementary"> Local supplementary files</label>',
     ]

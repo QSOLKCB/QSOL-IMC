@@ -11,7 +11,7 @@ import tempfile
 import unittest
 import zipfile
 
-from full_text import ADMISSION, BASE, CATALOGUE, LICENCES, NOTICE, POLICY_KEY, STATUS, TYPES
+from full_text import ADMISSION, ARCHIVE_PERMISSION, BASE, CATALOGUE, LICENCES, NOTICE, POLICY_KEY, STATUS, TYPES
 from full_text import apply_full_text, digest, verify_depositor_checksums, zip_members
 from stage import POLICY, ROOT, stage
 
@@ -114,6 +114,29 @@ class FullTextTests(unittest.TestCase):
         apply_full_text(self.root, self.files, self.policy)
         self.assertEqual(self.files[self.row['public_destination']], self.artifact)
         self.assertEqual(self.files[new_row['public_destination']], new_pdf)
+
+    def test_owner_permission_and_printed_review_credit(self):
+        self.row.update(licence=ARCHIVE_PERMISSION, licence_url=None,
+                        terms=['The author authorizes this archive to distribute the unchanged file.'],
+                        terms_source='https://doi.org/' + self.record['doi'],
+                        ordered_creators=['A. Writer'], printed_credits=[{'name':'A & B', 'role':'Reviewer'}])
+        self.pin()
+        applied = self.files.copy()
+        apply_full_text(self.root, applied, self.policy)
+        card = applied[self.detail].decode()
+        self.assertIn('<dt>Reviewer</dt><dd>A &amp; B</dd>', card)
+        self.assertIn('<dt>Creators</dt><dd>A. Writer</dd>', card)
+        self.assertIn(ARCHIVE_PERMISSION + ' · ' + self.row['terms'][0], card)
+        self.assertIn(f'<a href="{self.row["terms_source"]}">Work record and licence</a>', card)
+        self.assertNotIn('creativecommons.org', card)
+        for fields in ({'licence_url':LICENCES['CC-BY-4.0']}, {'licence':'CC-BY-4.0'},
+                       {'terms_source':'https://doi.org/10.5281/zenodo.9999'},
+                       {'ordered_creators':[]}, {'printed_credits':[{'role':'Reviewer'}]}):
+            with self.subTest(fields=fields):
+                self.manifest['artifacts'] = [dict(self.row, **fields)]
+                self.pin()
+                with self.assertRaises(ValueError):
+                    apply_full_text(self.root, self.files, self.policy)
 
     def test_absence_unlisted_file_duplicate_and_changed_bytes(self):
         absent=self.root.parent/'empty'
