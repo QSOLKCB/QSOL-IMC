@@ -21,6 +21,8 @@ ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / "tools/distribution"))
 from grand_library import ALLOWLIST as GRAND_LIBRARY_POLICY, members as grand_library_members
 
+from open_library import make_views as open_library_views, route_links
+
 POLICY = HERE.with_name("public-files.json")
 NOTICE = """<!-- SPDX-License-Identifier: MPL-2.0
 Copyright (c) 2026 Trent Slade / QSOL-IMC
@@ -300,6 +302,21 @@ def assemble(root, policy):
     observed_dois = {row["doi"] for row in seed}
     views = projected_views(public, legacy, inputs["research/artifacts/manifest.json"],
                             inputs[STUDY+"observations.json"], observed_dois)
+    registry = json.loads(files["preservation/mirrors.json"]) if "preservation/mirrors.json" in files else {}
+    views.update(open_library_views(page, public["records"], registry, inputs["tools/pages/repository-bundles.json"]))
+    # Route navigation is part of the Pages presentation. The portable edition retains its accepted bytes.
+    for name, anchor, prefix in (
+        ("index.html", '<a class="terminal-button" href="research/library/">THE LIVING LIBRARY</a>', ""),
+        ("research/library/index.html", '<nav aria-label="Archive navigation">', "../../"),
+    ):
+        text = files[name].decode()
+        require(text.count(anchor) == 1, "open library navigation anchor differs in " + name)
+        links = route_links(prefix)
+        if name == "index.html":
+            links = '<nav aria-label="Open Library">' + links + '</nav>'
+        else:
+            links += " · "
+        files[name] = text.replace(anchor, anchor + links, 1).encode()
     require(set(views)==set(policy["generated"]) and not set(views).intersection(files), "generated path policy mismatch")
     files.update(views)
     held = {term.casefold() for row in legacy["records"] if row["editorial_status"]=="held-review" or row.get("attribution_warning")

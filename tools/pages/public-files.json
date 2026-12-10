@@ -76,6 +76,9 @@
   "generated": [
     "README.md",
     "ROADMAP.md",
+    "deposits/index.html",
+    "papers/index.html",
+    "preprints/index.html",
     "research/README.md",
     "research/artifacts/SHA256SUMS",
     "research/artifacts/SONIFICATION/2ca65c6540d7051a77ed571b83f5a9df453094ec/docs/ETQ_V3_EVENT_PROTOCOL.md",
@@ -97,7 +100,8 @@
   "input_only": {
     "research/records.json": "b752e67183fdad30075e78511a19f0fd2de95f0a1ee31965f03d5ea3e1e80852",
     "research/artifacts/manifest.json": "47e8613ceeff741f6a2ef9a59b447b7e498db50caec6a462d359fac9a2bc47a8",
-    "research/evidence/ZENODO-001/observations.json": "4bfb9ca57a98cde87588469befbe9604f266aa18f86a475ec55d5d17ee4b768f"
+    "research/evidence/ZENODO-001/observations.json": "4bfb9ca57a98cde87588469befbe9604f266aa18f86a475ec55d5d17ee4b768f",
+    "tools/pages/repository-bundles.json": "e40a4167168e35b39427f41cf53dd2ac7eb8e80a89c9e03d6f0921ef04418ca9"
   },
   "optional_citation": "ccab1d827e7c3dc30b911444d034389901b58295aed48ca63c580711fe872942",
   "optional_mirrors": {
