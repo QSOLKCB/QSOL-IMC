@@ -129,5 +129,6 @@
     "f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e"
   ],
   "academia_manifest_sha256": "3714802277451ea781a2d7362f397b16cfeb3de6543afa54cc9779cd4eb9c1cd",
-  "canonical_site": "https://qsolkcb.github.io/QSOL-IMC/"
+  "canonical_site": "https://qsolkcb.github.io/QSOL-IMC/",
+  "unified_search": true
 }

@@ -49,7 +49,7 @@ jobs:
       - name: Verify approved public file ledger
         shell: bash
         env:
-          APPROVED_STAGE_SHA256: 'cfa7b4f751e9dc88a9ca0bf669e5fb64ea406fe9d8870e6ecd1b824c0dd0afd3'
+          APPROVED_STAGE_SHA256: '63997a4413a937a57164fef3522437973e37b44185c7ac8324f4b6a026056d48'
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/qsol-pages"
@@ -68,9 +68,16 @@ jobs:
           node tools/pages/full_text_browser.cjs "$release_dir" "$RUNNER_TEMP/full-text-browser.json" "$(command -v google-chrome)" "$expected"
           cat "$RUNNER_TEMP/full-text-browser.json"
 
-      - name: Prepare and independently restore the Alexandria candidate
+      - name: Checkout the frozen ARCHIVE-006 preservation source
+        uses: actions/checkout@v4
+        with:
+          ref: deca997cd7b2a0d4c2a25e696538812c1117dc8b
+          path: .alexandria-006
+          persist-credentials: false
+
+      - name: Reproduce and independently restore the frozen Alexandria candidate
         run: |
-          python3 -B tools/alexandria/legacy_edition.py "$RUNNER_TEMP/alexandria-003"
+          python3 -B .alexandria-006/tools/alexandria/legacy_edition.py "$RUNNER_TEMP/alexandria-003"
           python3 - <<'PYTHON'
           import json, os
           from pathlib import Path
