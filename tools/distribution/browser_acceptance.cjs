@@ -13,7 +13,7 @@ const {pathToFileURL, fileURLToPath} = require('node:url');
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const cslPath = 'research/library/citations.csl.json';
 const types = {'.html':'text/html', '.js':'text/javascript', '.css':'text/css',
-  '.json':'application/json', '.svg':'image/svg+xml', '.md':'text/plain', '.txt':'text/plain'};
+  '.pdf':'application/pdf', '.zip':'application/zip', '.json':'application/json', '.svg':'image/svg+xml', '.md':'text/plain', '.txt':'text/plain'};
 const mirrorHashes = {
   'qsol-imc-v0-3-0-infrastructure-source':'702b648897cacb0e9c1c48e5d89c72b2069f698e203277493d515798c5a6ca99',
   'qsol-imc-archive-002-public-selection-1':'0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c'
@@ -267,4 +267,4 @@ async function main() {
   }
 }
 if (require.main === module) main().catch(e => {console.error(e); process.exitCode = 1;});
-module.exports = {allowed, snapshot, driver};
+module.exports = {allowed, snapshot, driver, serverFor};

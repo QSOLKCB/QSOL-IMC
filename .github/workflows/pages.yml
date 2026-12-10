@@ -44,12 +44,24 @@ jobs:
       - name: Verify approved public file ledger
         shell: bash
         env:
-          APPROVED_STAGE_SHA256: 'acb29f0742f9a9f80b1b95bc950d60746bbec54bc6e8a479dc1225bc7e832689'
+          APPROVED_STAGE_SHA256: 'e93b332c40ffdc2120eab079c23dcb59647f4bb8f671b71fce9a9ce0f87dab00'
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/qsol-pages"
           find . -type f -printf '%P\0' | LC_ALL=C sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/pages-files.sha256"
           printf '%s  %s\n' "$APPROVED_STAGE_SHA256" "$RUNNER_TEMP/pages-files.sha256" | sha256sum --check
+
+      - name: Exercise approved downloads in Google Chrome
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/chrome-driver" --ignore-scripts --no-audit --no-fund --no-package-lock --save-exact playwright-core@1.56.1
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/chrome-driver/node_modules/playwright-core"
+          release_dir="$RUNNER_TEMP/full-text-restored"
+          python3 -B tools/pages/portable_full_text.py "$RUNNER_TEMP/full-text.zip" --restore-to "$release_dir"
+          expected=$(sha256sum "$RUNNER_TEMP/pages-files.sha256" | cut -d' ' -f1)
+          node tools/pages/full_text_browser.cjs "$release_dir" "$RUNNER_TEMP/full-text-browser.json" "$(command -v google-chrome)" "$expected"
+          cat "$RUNNER_TEMP/full-text-browser.json"
 
       - name: Upload verified public stage
         if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'QSOLKCB/QSOL-IMC'
