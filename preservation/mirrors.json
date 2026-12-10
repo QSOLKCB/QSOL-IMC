@@ -1,0 +1,575 @@
+{
+  "schema": "qsol.preservation.mirrors.v1",
+  "states": {
+    "published-verified": "Remote original matched an approved fingerprint and restored manifest at a recorded time.",
+    "published-verification-pending": "Publication reported; remote byte verification outstanding.",
+    "unavailable-at-observation": "An endpoint returned an availability failure at the specified time.",
+    "proposed": "Prepared for a future owner decision.",
+    "private": "Retained under private custody."
+  },
+  "items": [
+    {
+      "key": "ALEXANDRIA-001",
+      "identifier": "qsol-imc-v0-3-0-infrastructure-source",
+      "filename": "qsol-imc-v0-3-0-infrastructure-source.zip",
+      "bytes": 68058,
+      "sha256": "702b648897cacb0e9c1c48e5d89c72b2069f698e203277493d515798c5a6ca99",
+      "item_url": "https://archive.org/details/qsol-imc-v0-3-0-infrastructure-source",
+      "status": "published-verified",
+      "basis": "The owner retrieved the named original ZIP from the published item. Local verification checked its size, SHA-256, CRC and every restored file against the approved manifest.",
+      "observation_utc": "2026-12-09T23:22:16.421707+00:00",
+      "metadata": {
+        "identifier": "qsol-imc-v0-3-0-infrastructure-source",
+        "title": "QSOL-IMC v0.3.0 archive infrastructure source",
+        "description": "Byte-preserved first-party infrastructure source selection from the verified QSOL-IMC v0.3.0 Git tag. Includes the original source notices, provenance and offline integrity manifest.",
+        "creator": "QSOL-IMC",
+        "subject": [
+          "research preservation",
+          "source code",
+          "QSOL-IMC"
+        ],
+        "language": "eng",
+        "mediatype": "software",
+        "date": "2026-12-10",
+        "rights": "See source/LICENSE and source/LICENSING.md for original source terms.",
+        "source": "https://github.com/QSOLKCB/QSOL-IMC/tree/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32"
+      },
+      "members": [
+        {
+          "path": "CITATION.cff",
+          "bytes": 359,
+          "sha256": "4226a0756f699f8af9499687e07e85408c720ebf3b612c40e4ebd82fd33d68ea",
+          "provenance": "QSOL-IMC compilation",
+          "applicable_terms": "Preservation edition control",
+          "redistribution_basis": "Owner-reported publication of this exact edition; no additional blanket licence granted.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "IA-METADATA.json",
+          "bytes": 685,
+          "sha256": "296fe96e714d8976ae8391787960fcd50098678e4e8e33ad0202f3193a240d27",
+          "provenance": "QSOL-IMC compilation",
+          "applicable_terms": "Preservation edition control",
+          "redistribution_basis": "Owner-reported publication of this exact edition; no additional blanket licence granted.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "MANIFEST.json",
+          "bytes": 9736,
+          "sha256": "b896c0c8f958e7979467a884d4a1f7916613155c26f63dc7bc5ebba39f181473",
+          "provenance": "QSOL-IMC compilation",
+          "applicable_terms": "Preservation edition control",
+          "redistribution_basis": "Owner-reported publication of this exact edition; no additional blanket licence granted.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "PRESERVATION-RECEIPT.json",
+          "bytes": 640,
+          "sha256": "4db46fb1b4d9f9160f171e2a7b3884efb861c5836299323e39e489c4f2759669",
+          "provenance": "QSOL-IMC compilation",
+          "applicable_terms": "Preservation edition control",
+          "redistribution_basis": "Owner-reported publication of this exact edition; no additional blanket licence granted.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "README.md",
+          "bytes": 1253,
+          "sha256": "765e15e406f0d8829088e0af4d16235bc0081dc069e89251fa150e50e5332d4b",
+          "provenance": "QSOL-IMC compilation",
+          "applicable_terms": "Preservation edition control",
+          "redistribution_basis": "Owner-reported publication of this exact edition; no additional blanket licence granted.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "SHA256SUMS",
+          "bytes": 3394,
+          "sha256": "ea619a38610f96c84e3e31048e6efc104ca805a42e34cbcf121704259bbde102",
+          "provenance": "QSOL-IMC compilation",
+          "applicable_terms": "Preservation edition control",
+          "redistribution_basis": "Owner-reported publication of this exact edition; no additional blanket licence granted.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/.github/workflows/pages.yml",
+          "bytes": 1585,
+          "sha256": "74f749f2b0c4399f0d8f29f82c8cc21cc2dcce7e0815f8e01e4fffeec22dcaf8",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/.github/workflows/pages.yml",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/.github/workflows/validate.yml",
+          "bytes": 996,
+          "sha256": "8c39db392738c57d53e02279332bd6c57c1458c649e05377d3c41572d7e8f9da",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/.github/workflows/validate.yml",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/.nojekyll",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/.nojekyll",
+          "applicable_terms": "Original licence instrument, scope policy or empty control marker",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/LICENSE",
+          "bytes": 16726,
+          "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/LICENSE",
+          "applicable_terms": "Original licence instrument, scope policy or empty control marker",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/LICENSING.md",
+          "bytes": 3558,
+          "sha256": "48536f39797d319a83a032a6f791d1c2855929bf7aeb1c5299f01e74cb2c409f",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/LICENSING.md",
+          "applicable_terms": "Original licence instrument, scope policy or empty control marker",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/app.js",
+          "bytes": 26844,
+          "sha256": "c135450f8683a81eb296936e640003277078b760e5c61d85dcfd10a022da58ef",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/app.js",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/assets/qsol-archive-banner.svg",
+          "bytes": 3150,
+          "sha256": "b9a472682e205ce0b1a33e02e4c02426213a137c93cb111b658653320d4c7b2a",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/assets/qsol-archive-banner.svg",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/assets/qsol-constellation.svg",
+          "bytes": 929,
+          "sha256": "9f91a9b7aa2ddc746252d5c39ea55553404efa7cd86778af8333abe4ceb6dc42",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/assets/qsol-constellation.svg",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/effects.css",
+          "bytes": 260,
+          "sha256": "ef6e1fd314106b9d172e47d4509d1a109519560ef2545900c26bdbc024d4ddc3",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/effects.css",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/research/library/search.js",
+          "bytes": 1054,
+          "sha256": "dae3f82cf8bc7b91ff36e87c2fcb188b11f7aa522770248ca7e7b497b01843c0",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/research/library/search.js",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/research/search.js",
+          "bytes": 486,
+          "sha256": "cdbb9f06aaf94ee982591d08f660e1c6e39b20ebabefbf88802c41883e67a3ae",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/research/search.js",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/academic-standards.cjs",
+          "bytes": 3910,
+          "sha256": "55dbbd2f393ed715baed31d8b1c268911cf166b37f5cbb967690650bbfd84e0b",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/academic-standards.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/audit-reconstruction.cjs",
+          "bytes": 5885,
+          "sha256": "07bd8f1f7979686adf67a9f5aae20faca8477d1472b78e79c0845e710a547103",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/audit-reconstruction.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/index-private-families.cjs",
+          "bytes": 1289,
+          "sha256": "9c100c2cf372aaf301ebaec191a6fa572c7151f102b4009766f54717019504a3",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/index-private-families.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/library-families.cjs",
+          "bytes": 9471,
+          "sha256": "b10c0106c901277d8aa83564cf2d0a1262188fe48f348b11427b5d32812c180b",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/library-families.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/render-library.cjs",
+          "bytes": 434,
+          "sha256": "6a7d15566dee18bf225f239fe9f782c2f629f5b5507ceef44154dc101b9b1792",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/render-library.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/render-publications.cjs",
+          "bytes": 3534,
+          "sha256": "2001ca1a1e022911e547603479ec6eeb1808b55235bb8a41a123337c2d548476",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/render-publications.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/render-research.cjs",
+          "bytes": 3387,
+          "sha256": "79e9cc25efdd5c441a2c3e79af1a3828c203ec320b4961f15aed057cca5ad950",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/render-research.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/render-withdrawal.cjs",
+          "bytes": 4725,
+          "sha256": "71622cae5bab10dad07ebd34b16543406e05d59515c2fe3021cb91c0833372ba",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/render-withdrawal.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/validate-catalog.cjs",
+          "bytes": 4933,
+          "sha256": "bd8fc92ebcd6600f3704827f9efc99837420c78ac88f4ec808b90d377779e922",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/validate-catalog.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/validate-library.cjs",
+          "bytes": 5537,
+          "sha256": "3c2e8efa4a373bd8edaeef0a16ceeb151154b724082424a6fae7419224ce5ce4",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/validate-library.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/validate-licensing.cjs",
+          "bytes": 3228,
+          "sha256": "c48a1b0c0249cc13497ec2fba8988c5b1c16b1618839a9190f00bf281e2dfa4b",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/validate-licensing.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/validate-reconstruction.cjs",
+          "bytes": 6121,
+          "sha256": "8d54902aa932be0cecec28f7d34313d111633ec923f8f4a65d0540f990f68a6d",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/validate-reconstruction.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/validate-research.cjs",
+          "bytes": 3243,
+          "sha256": "637a264a4cce32ccf99f5231d795b502597944c1f7e1a7594afd35d4cf22d4c4",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/validate-research.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/validate-standards.cjs",
+          "bytes": 9464,
+          "sha256": "12b49a30175f89242544cab56b3bf7a7659084068ca3d10766308cbda12932bc",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/validate-standards.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/validate-withdrawal.cjs",
+          "bytes": 2460,
+          "sha256": "6d12a5f68aadcc94200028beaa5a89d893dcd5b9b59e4f87b9fac131affd6032",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/validate-withdrawal.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/scripts/verify-reconstruction-source.cjs",
+          "bytes": 2282,
+          "sha256": "61128d5aaefb3ce76cf20e1b379ff8117d804d7faa69bda506a3e16f1570feab",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/scripts/verify-reconstruction-source.cjs",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/styles.css",
+          "bytes": 12346,
+          "sha256": "e62a639cce25e18e66b94b0423c4e0675d4a97bb16ca780bdf4b8392019a0d05",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/styles.css",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/tools/doi-harvest/harvest.py",
+          "bytes": 19382,
+          "sha256": "85c9338e2395baa53ad1ca33bdb7b71fac4f56e159e581c63637c04bdb2a3a24",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/tools/doi-harvest/harvest.py",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "source/tools/doi-harvest/test_harvest.py",
+          "bytes": 6985,
+          "sha256": "2d821ed85f9c380526359873c9cfac01405c08d5e7ad5211285d7bffae7ead73",
+          "provenance": "https://github.com/QSOLKCB/QSOL-IMC/blob/0dd439ac1b7e725f299f4ca0b97ee4d425f61f32/tools/doi-harvest/test_harvest.py",
+          "applicable_terms": "MPL-2.0 infrastructure scope",
+          "redistribution_basis": "Pinned first-party release source and original licensing policy; retain all notices.",
+          "review": "approved within this exact published edition"
+        }
+      ],
+      "previous_observations": [
+        {
+          "utc": "2026-12-09T22:55:06Z",
+          "status": "published-verification-pending",
+          "basis": "Owner reports manual publication. Workstation DNS failure prevented remote byte retrieval."
+        }
+      ],
+      "classification": "PUBLISHED — REMOTELY RETRIEVED — HASH VERIFIED — RESTORED ON OWNER WORKSTATION",
+      "observation_time_scope": "Local inspection of downloaded bytes",
+      "restored_files": 36,
+      "internal_checksums_verified": 35,
+      "verification_host_scope": "owner workstation",
+      "second_host": "pending",
+      "retrieval_time_utc": null
+    },
+    {
+      "key": "ALEXANDRIA-002",
+      "identifier": "qsol-imc-archive-002-public-selection-1",
+      "filename": "qsol-imc-archive-002-public-selection-1.zip",
+      "bytes": 1359575,
+      "sha256": "0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c",
+      "item_url": "https://archive.org/details/qsol-imc-archive-002-public-selection-1",
+      "status": "published-verified",
+      "basis": "The owner retrieved the named original ZIP from the published item. Local verification checked its size, SHA-256, CRC and every restored file against the approved manifest.",
+      "observation_utc": "2026-12-09T23:22:16.506277+00:00",
+      "metadata": {
+        "identifier": "qsol-imc-archive-002-public-selection-1",
+        "title": "QSOL-IMC ARCHIVE-002 selected research materials and bibliography",
+        "creator": "QSOL-IMC",
+        "mediatype": "texts",
+        "language": "eng",
+        "date": "2026-12-10",
+        "subject": [
+          "research preservation",
+          "bibliography",
+          "preprints",
+          "QSOL-IMC"
+        ],
+        "description": "Nine original files from three works, accompanied by forty checked citations. Includes two Authorea preprints, the complete seven-file ETQ-303 deposit, file-level original rights and checksums.",
+        "rights": "Individual originals retain CC BY 4.0 or MPL 2.0 as identified in MANIFEST.json."
+      },
+      "members": [
+        {
+          "path": "BIBLIOGRAPHY.csl.json",
+          "bytes": 17121,
+          "sha256": "5ea4161f51123d4b46b6ae08c78bea7e8740860929cd523af00dc6a7ae209e5a",
+          "provenance": "Captured Crossref, DataCite and Zenodo bibliographic fields",
+          "applicable_terms": "Registry citation facts",
+          "redistribution_basis": "Source field projection restricted to reusable bibliographic facts.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "CITATION.cff",
+          "bytes": 270,
+          "sha256": "6bc04c8aa6bb0154abb7c2c59d18f675d229a46db7ed918fd658833864d86548",
+          "provenance": "QSOL-IMC compilation",
+          "applicable_terms": "Preservation edition control",
+          "redistribution_basis": "Owner-reported publication of this exact edition; no additional blanket licence granted.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "IA-METADATA.json",
+          "bytes": 647,
+          "sha256": "394153d516cd9f2c2c4e0fc5e76971b421133493ceaf1de728d73b1bf512c5ae",
+          "provenance": "QSOL-IMC compilation",
+          "applicable_terms": "Preservation edition control",
+          "redistribution_basis": "Owner-reported publication of this exact edition; no additional blanket licence granted.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "MANIFEST.json",
+          "bytes": 10330,
+          "sha256": "ca5dd3de0b273d67a696d97081d3528525ad32b4807b2d8fbc7812e723251f37",
+          "provenance": "QSOL-IMC compilation",
+          "applicable_terms": "Preservation edition control",
+          "redistribution_basis": "Owner-reported publication of this exact edition; no additional blanket licence granted.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "PRESERVATION-RECEIPT.json",
+          "bytes": 660,
+          "sha256": "35c91f9ee7cacc19f637245aac8c13bb088ed5c59c1fef18b98e47ec672cb313",
+          "provenance": "QSOL-IMC compilation",
+          "applicable_terms": "Preservation edition control",
+          "redistribution_basis": "Owner-reported publication of this exact edition; no additional blanket licence granted.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "README.md",
+          "bytes": 4565,
+          "sha256": "b2eda055094bde3be5070560f7fdde734e54a4fc9a0d7c0bcf05e8b19c4687db",
+          "provenance": "QSOL-IMC compilation",
+          "applicable_terms": "Preservation edition control",
+          "redistribution_basis": "Owner-reported publication of this exact edition; no additional blanket licence granted.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "SHA256SUMS",
+          "bytes": 1555,
+          "sha256": "d4e3f54df5a47d07a7dc099125f4df0774cb52c407f8a2e8a475e316a55da5cb",
+          "provenance": "QSOL-IMC compilation",
+          "applicable_terms": "Preservation edition control",
+          "redistribution_basis": "Owner-reported publication of this exact edition; no additional blanket licence granted.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "licenses/MPL-2.0.txt",
+          "bytes": 16727,
+          "sha256": "32ee9dbf6196874fc9d406c54a888a6c4cbb9aa4a7f35b46befeaff43a78fe85",
+          "provenance": "https://github.com/QSOLKCB/SONIFICATION/blob/2ca65c6540d7051a77ed571b83f5a9df453094ec/LICENSE",
+          "applicable_terms": "Original MPL-2.0 licence text",
+          "redistribution_basis": "Associated project licence text preserved with the covered source.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "originals/707638a815920fb56c5670d1229aa591.pdf",
+          "bytes": 83713,
+          "sha256": "1eabe1da55e899f03a01defaf2667fca320e234f1a41cd55ecfe889057c6ef90",
+          "provenance": "https://doi.org/10.22541/au.177401911.18183687/v1",
+          "applicable_terms": "CC-BY-4.0",
+          "redistribution_basis": "The original publisher strip gives this article DOI, posting date and CC BY 4.0. The PDF byline and structured JATS author agree.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "originals/7a23d1b44198bc2bdb73191242808c1c.pdf",
+          "bytes": 105019,
+          "sha256": "ef8140f4eadb200988857ed8a9e71174a63e9b40598400d481ca72ef21c7860b",
+          "provenance": "https://doi.org/10.22541/au.177376131.17346095/v1",
+          "applicable_terms": "CC-BY-4.0",
+          "redistribution_basis": "The original publisher strip gives this article DOI, posting date and CC BY 4.0. The PDF byline and structured JATS author agree.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "originals/ETQ-303_Zenodo_Submission_v3.0.1.zip",
+          "bytes": 590938,
+          "sha256": "4a71cc6051baf4a2bd0afe3e9d4b6e807f4f1ef274f6d0f8781475f6b63a1d2d",
+          "provenance": "https://doi.org/10.5281/zenodo.21494678",
+          "applicable_terms": "MPL-2.0",
+          "redistribution_basis": "Zenodo open deposit names this file and MD5, specifies MPL-2.0 and preserves the copyright notice. The deposited file is bound to that grant by its original checksum.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "originals/ETQ-303_data_table_v3.0.0.xlsx",
+          "bytes": 196961,
+          "sha256": "d14b61e9756468dfe24021ba020ce1583f3bfe82e414fd0f0b59c056ecdaeb83",
+          "provenance": "https://doi.org/10.5281/zenodo.21494678",
+          "applicable_terms": "MPL-2.0",
+          "redistribution_basis": "Zenodo open deposit names this file and MD5, specifies MPL-2.0 and preserves the copyright notice. The deposited file is bound to that grant by its original checksum.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "originals/ETQ-303_formal_model_v3.0.1.pdf",
+          "bytes": 436764,
+          "sha256": "28d84c8e75970b68331b49494ac631e7eecc485a6824103b4daacc8f36212226",
+          "provenance": "https://doi.org/10.5281/zenodo.21494678",
+          "applicable_terms": "MPL-2.0",
+          "redistribution_basis": "Zenodo open deposit names this file and MD5, specifies MPL-2.0 and preserves the copyright notice. The deposited file is bound to that grant by its original checksum.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "originals/ETQ-303_formal_model_v3.0.1.tex",
+          "bytes": 41697,
+          "sha256": "3c26b22f7986b751716c5303d6c6c05033738f510c6c3b1795139144ecfb7939",
+          "provenance": "https://doi.org/10.5281/zenodo.21494678",
+          "applicable_terms": "MPL-2.0",
+          "redistribution_basis": "Zenodo open deposit names this file and MD5, specifies MPL-2.0 and preserves the copyright notice. The deposited file is bound to that grant by its original checksum.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "originals/ETQ-303_parameter_table_v3.0.0.csv",
+          "bytes": 10860,
+          "sha256": "798bf95c302a2b3e54dfcd1f4299c75dc4c1a4b3a446b7882d66d9e84c33598d",
+          "provenance": "https://doi.org/10.5281/zenodo.21494678",
+          "applicable_terms": "MPL-2.0",
+          "redistribution_basis": "Zenodo open deposit names this file and MD5, specifies MPL-2.0 and preserves the copyright notice. The deposited file is bound to that grant by its original checksum.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "originals/ETQ-303_references.bib",
+          "bytes": 5251,
+          "sha256": "3974efe0265bd4e2ed2b9d21b1134bb7a42159d90225252dd73a4cf916f5e93e",
+          "provenance": "https://doi.org/10.5281/zenodo.21494678",
+          "applicable_terms": "MPL-2.0",
+          "redistribution_basis": "Zenodo open deposit names this file and MD5, specifies MPL-2.0 and preserves the copyright notice. The deposited file is bound to that grant by its original checksum.",
+          "review": "approved within this exact published edition"
+        },
+        {
+          "path": "originals/UPLOAD_SHA256SUMS.txt",
+          "bytes": 285,
+          "sha256": "5a8de6c279452a4b9454266579f326965cea00d02249fb0e3cc9b95114c80068",
+          "provenance": "https://doi.org/10.5281/zenodo.21494678",
+          "applicable_terms": "MPL-2.0",
+          "redistribution_basis": "Zenodo open deposit names this file and MD5, specifies MPL-2.0 and preserves the copyright notice. The deposited file is bound to that grant by its original checksum.",
+          "review": "approved within this exact published edition"
+        }
+      ],
+      "previous_observations": [
+        {
+          "utc": "2026-12-09T22:55:06Z",
+          "status": "published-verification-pending",
+          "basis": "Owner reports manual publication. Workstation DNS failure prevented remote byte retrieval."
+        }
+      ],
+      "classification": "PUBLISHED — REMOTELY RETRIEVED — HASH VERIFIED — RESTORED ON OWNER WORKSTATION",
+      "observation_time_scope": "Local inspection of downloaded bytes",
+      "restored_files": 17,
+      "internal_checksums_verified": 16,
+      "verification_host_scope": "owner workstation",
+      "second_host": "pending",
+      "retrieval_time_utc": null
+    }
+  ]
+}
