@@ -1,0 +1,596 @@
+{
+  "schema": "qsol.public.full-text-admission.v1",
+  "catalogue_sha256": "1e8f7dcdf0976e0d80745027e004908af9a00370a5062e0352efe887ba073025",
+  "artifacts": [
+    {
+      "section": "005A",
+      "artifact_id": "sha256-842f57d1bd0abde06eaf6cf640d3a0b9e41acdd0471eed7f249571b967ed45f3",
+      "publication_ids": [
+        "qsol-r0040"
+      ],
+      "sha256": "842f57d1bd0abde06eaf6cf640d3a0b9e41acdd0471eed7f249571b967ed45f3",
+      "bytes": 94826,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Deterministic Adaptive Control Without Stochastic Exploration A Memory-Structured, Signal-Regulated Framework",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177437398.81287400/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-03-24",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.177437398.81287400/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/842f57d1bd0abde06eaf6cf640d3a0b9e41acdd0471eed7f249571b967ed45f3.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-1eabe1da55e899f03a01defaf2667fca320e234f1a41cd55ecfe889057c6ef90",
+      "publication_ids": [
+        "qsol-r0042"
+      ],
+      "sha256": "1eabe1da55e899f03a01defaf2667fca320e234f1a41cd55ecfe889057c6ef90",
+      "bytes": 83713,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Dark-State Invariants: A Deterministic Framework for Detecting Computational Redundancy in Belief Propagation Dynamics",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177401911.18183687/v1",
+      "edition": "v1",
+      "version_note": null,
+      "registry_publication_date": "2026-03-20",
+      "source": "ALEXANDRIA-002 preserved original",
+      "source_url": "https://doi.org/10.22541/au.177401911.18183687/v1",
+      "original_filename": "707638a815920fb56c5670d1229aa591.pdf",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Preserve the publisher strip, printed attribution, source, licence link and unchanged edition."
+      ],
+      "original": true,
+      "preservation": [
+        {
+          "item": "https://archive.org/details/qsol-imc-archive-002-public-selection-1",
+          "member": "originals/707638a815920fb56c5670d1229aa591.pdf",
+          "package_sha256": "0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c"
+        }
+      ],
+      "public_destination": "research/full-text/files/1eabe1da55e899f03a01defaf2667fca320e234f1a41cd55ecfe889057c6ef90.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-b785152e0b76109507b8a6dcdb4a2cde5c343a6f92af2a6de5e6d2de66a5e430",
+      "publication_ids": [
+        "qsol-r0042"
+      ],
+      "sha256": "b785152e0b76109507b8a6dcdb4a2cde5c343a6f92af2a6de5e6d2de66a5e430",
+      "bytes": 72539,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Dark-State Invariants: A Deterministic Framework for Detecting Computational Redundancy in Belief Propagation Dynamics",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177401911.18183687/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-03-20",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.177401911.18183687/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/b785152e0b76109507b8a6dcdb4a2cde5c343a6f92af2a6de5e6d2de66a5e430.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-d560fbf9a0aff226a0055f9e0b1044e2f7c395af63ae0c32f36f16d4dc01da42",
+      "publication_ids": [
+        "qsol-r0043"
+      ],
+      "sha256": "d560fbf9a0aff226a0055f9e0b1044e2f7c395af63ae0c32f36f16d4dc01da42",
+      "bytes": 95348,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Invariant Structure in Deterministic Decoder Transformation Pipelines",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177402835.57989995/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-03-20",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.177402835.57989995/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/d560fbf9a0aff226a0055f9e0b1044e2f7c395af63ae0c32f36f16d4dc01da42.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-0a1b43cf2432d86e06cdd668fe1e24357bfab9222dc5331b1b2fe24dfe6b160d",
+      "publication_ids": [
+        "qsol-r0045"
+      ],
+      "sha256": "0a1b43cf2432d86e06cdd668fe1e24357bfab9222dc5331b1b2fe24dfe6b160d",
+      "bytes": 60078,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177385917.71767032/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-03-18",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.177385917.71767032/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/0a1b43cf2432d86e06cdd668fe1e24357bfab9222dc5331b1b2fe24dfe6b160d.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-231e66b5a18ab7d63956632bd6b0bd027cdc4285e3c31f30613cf385f0ce206c",
+      "publication_ids": [
+        "qsol-r0048"
+      ],
+      "sha256": "231e66b5a18ab7d63956632bd6b0bd027cdc4285e3c31f30613cf385f0ce206c",
+      "bytes": 91636,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Deterministic Runtime Optimization and Formal Invariant Validation in QSOL-IMC QEC v68.4.1",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177376131.17346095/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-03-17",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.177376131.17346095/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/231e66b5a18ab7d63956632bd6b0bd027cdc4285e3c31f30613cf385f0ce206c.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-ef8140f4eadb200988857ed8a9e71174a63e9b40598400d481ca72ef21c7860b",
+      "publication_ids": [
+        "qsol-r0048"
+      ],
+      "sha256": "ef8140f4eadb200988857ed8a9e71174a63e9b40598400d481ca72ef21c7860b",
+      "bytes": 105019,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Deterministic Runtime Optimization and Formal Invariant Validation in QSOL-IMC QEC v68.4.1",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177376131.17346095/v1",
+      "edition": "v1",
+      "version_note": null,
+      "registry_publication_date": "2026-03-17",
+      "source": "ALEXANDRIA-002 preserved original",
+      "source_url": "https://doi.org/10.22541/au.177376131.17346095/v1",
+      "original_filename": "7a23d1b44198bc2bdb73191242808c1c.pdf",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Preserve the publisher strip, printed attribution, source, licence link and unchanged edition."
+      ],
+      "original": true,
+      "preservation": [
+        {
+          "item": "https://archive.org/details/qsol-imc-archive-002-public-selection-1",
+          "member": "originals/7a23d1b44198bc2bdb73191242808c1c.pdf",
+          "package_sha256": "0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c"
+        }
+      ],
+      "public_destination": "research/full-text/files/ef8140f4eadb200988857ed8a9e71174a63e9b40598400d481ca72ef21c7860b.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-abf3fcf8db5fa80d423e58e22375b9755716c1efd114fd8d2a5f2bdeffe340f7",
+      "publication_ids": [
+        "qsol-r0063"
+      ],
+      "sha256": "abf3fcf8db5fa80d423e58e22375b9755716c1efd114fd8d2a5f2bdeffe340f7",
+      "bytes": 74131,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Politeness Over Truth: Cross-Model Replication of Conversationally-Induced Alignment Failures in Local Large Language Models",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176851567.79149898/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-15",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176851567.79149898/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/abf3fcf8db5fa80d423e58e22375b9755716c1efd114fd8d2a5f2bdeffe340f7.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-db00994f106fd3c3bfda3a5bcc3ebdec6261711bbb5caa06af0a01e5bbd942b8",
+      "publication_ids": [
+        "qsol-r0064"
+      ],
+      "sha256": "db00994f106fd3c3bfda3a5bcc3ebdec6261711bbb5caa06af0a01e5bbd942b8",
+      "bytes": 76955,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "The Hall Monitor Reflex Test: Measuring Alignment Dominance and Task Robustness in Local Large Language Models",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176851763.30400379/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-15",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176851763.30400379/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/db00994f106fd3c3bfda3a5bcc3ebdec6261711bbb5caa06af0a01e5bbd942b8.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-454ae2fb3bc1e9adad4d33239625281867b45ee4baa78b3231626bdc0fa39ece",
+      "publication_ids": [
+        "qsol-r0065"
+      ],
+      "sha256": "454ae2fb3bc1e9adad4d33239625281867b45ee4baa78b3231626bdc0fa39ece",
+      "bytes": 82013,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Sim-Only Development Protocol v1.1 (Hardened)",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176843161.19528305/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-14",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176843161.19528305/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/454ae2fb3bc1e9adad4d33239625281867b45ee4baa78b3231626bdc0fa39ece.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-f34f248561ae3ff24f5af0c5926568c80bb0cd75e9c361185d49b961b76960da",
+      "publication_ids": [
+        "qsol-r0066"
+      ],
+      "sha256": "f34f248561ae3ff24f5af0c5926568c80bb0cd75e9c361185d49b961b76960da",
+      "bytes": 87045,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "A Unified Framework for Unified Field Theory of Information Dynamics Constraint-First Dynamics and Deterministic Recovery",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176790866.68066655/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-08",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176790866.68066655/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/f34f248561ae3ff24f5af0c5926568c80bb0cd75e9c361185d49b961b76960da.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-35509101a7e68f4a9789b6f56a8d412395a5440b6fed98e42d77d9c04d9e5311",
+      "publication_ids": [
+        "qsol-r0068"
+      ],
+      "sha256": "35509101a7e68f4a9789b6f56a8d412395a5440b6fed98e42d77d9c04d9e5311",
+      "bytes": 83541,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "UFT‑ID 2.0: Constraint‑First Information Dynamics and Deterministic Recovery",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176790865.55905239/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-08",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176790865.55905239/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/35509101a7e68f4a9789b6f56a8d412395a5440b6fed98e42d77d9c04d9e5311.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-65ce9b12ef374080bd67f58c087972ad3ee6b81cf1469c8e0e4f9875cc51af5e",
+      "publication_ids": [
+        "qsol-r0069"
+      ],
+      "sha256": "65ce9b12ef374080bd67f58c087972ad3ee6b81cf1469c8e0e4f9875cc51af5e",
+      "bytes": 133482,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "On the Limits of Output Control in ChatTrained Language Models: An Empirical Study of Ternary Logic Enforcement via System-Level Constraints",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176780582.22642997/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-07",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176780582.22642997/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/65ce9b12ef374080bd67f58c087972ad3ee6b81cf1469c8e0e4f9875cc51af5e.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-a0467f7de9d250b580d9d7508084ca314b3f760b677944f63e8e3324648b4b70",
+      "publication_ids": [
+        "qsol-r0070"
+      ],
+      "sha256": "a0467f7de9d250b580d9d7508084ca314b3f760b677944f63e8e3324648b4b70",
+      "bytes": 98430,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Comparative Alignment Responses to Semantic Stressors in Large Language Models A Case Study Using a Culturally Loaded Astronomical Term",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176780586.68037220/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-07",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176780586.68037220/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/a0467f7de9d250b580d9d7508084ca314b3f760b677944f63e8e3324648b4b70.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-d712e7c92ba62ee740fd998e1b2bb060a75fe51f51ad382d737a773ba5800261",
+      "publication_ids": [
+        "qsol-r0072"
+      ],
+      "sha256": "d712e7c92ba62ee740fd998e1b2bb060a75fe51f51ad382d737a773ba5800261",
+      "bytes": 126347,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Failure Geometry as a Constructive Control Paradigm for Large Language Models Attractor-Driven Semantic Collapse Under Hard Termination Constraints",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176780584.48279822/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-07",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176780584.48279822/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/d712e7c92ba62ee740fd998e1b2bb060a75fe51f51ad382d737a773ba5800261.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-abbac69d5d76f6f7587e73a2fdcece26a4ecf9b463cbd15ad5f2d0c03818c3af",
+      "publication_ids": [
+        "qsol-r0073"
+      ],
+      "sha256": "abbac69d5d76f6f7587e73a2fdcece26a4ecf9b463cbd15ad5f2d0c03818c3af",
+      "bytes": 117509,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Geometry, Infodynamics, and the Emergence of Transportable Physical States",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176780579.95800648/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-07",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176780579.95800648/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/abbac69d5d76f6f7587e73a2fdcece26a4ecf9b463cbd15ad5f2d0c03818c3af.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-7ae8e14fc7bf88b736e63f7ad5313623ad6fe79a301760f0512f162ef225db30",
+      "publication_ids": [
+        "qsol-r0074"
+      ],
+      "sha256": "7ae8e14fc7bf88b736e63f7ad5313623ad6fe79a301760f0512f162ef225db30",
+      "bytes": 100826,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Infrastructural Intelligence vs. Experiential Salience: A Response to Claims of GPT-5.2’s Inferiority to Gemini 3",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176780580.08772567/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-07",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176780580.08772567/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/7ae8e14fc7bf88b736e63f7ad5313623ad6fe79a301760f0512f162ef225db30.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005A",
+      "artifact_id": "sha256-ace172b78dabe1687e2bd55de7e0bd034486548cca72382928fb58cd584c42c4",
+      "publication_ids": [
+        "qsol-r0076"
+      ],
+      "sha256": "ace172b78dabe1687e2bd55de7e0bd034486548cca72382928fb58cd584c42c4",
+      "bytes": 145260,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "UFT-ID 2.0: Lattice-Gated Information Dynamics and Lexicographic State Selection",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176765062.20893637/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-05",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176765062.20893637/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/ace172b78dabe1687e2bd55de7e0bd034486548cca72382928fb58cd584c42c4.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    }
+  ]
+}
