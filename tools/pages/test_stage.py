@@ -50,6 +50,8 @@ class PagesTests(unittest.TestCase):
         tree=Links()
         tree.feed((self.out/"research/index.html").read_text())
         self.assertTrue(all(r["id"] in tree.targets for r in old))
+        self.assertEqual([link for link in tree.references if link.startswith("publications/qsol-")],
+                         [f'publications/{r["id"]}/index.html' for r in admitted])
         claims=json.loads((self.out/STUDY/"observations.json").read_bytes())["records"]
         self.assertTrue(all(row["doi"] in {r["doi"] for r in pub} for row in claims))
 
@@ -73,6 +75,14 @@ class PagesTests(unittest.TestCase):
         target.write_text(target.read_text() + "/* https://doi.org/10.9999%2Funreviewed */")
         self.policy["copy"]["styles.css"] = hashlib.sha256(target.read_bytes()).hexdigest()
         with self.assertRaisesRegex(ValueError, "DOI outside public scope"):
+            stage(self.root, self.out, self.policy)
+        self.assertFalse(self.out.exists())
+
+    def test_directory_target_with_an_existing_index_is_rejected(self):
+        target = self.root/"standards/index.html"
+        target.write_bytes(target.read_bytes().replace(b'href="../research/"', b'href="../research#qsol-r0034"'))
+        self.policy["copy"]["standards/index.html"] = hashlib.sha256(target.read_bytes()).hexdigest()
+        with self.assertRaisesRegex(ValueError, "local link targets a directory: standards/index.html"):
             stage(self.root, self.out, self.policy)
         self.assertFalse(self.out.exists())
 

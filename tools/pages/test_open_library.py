@@ -6,6 +6,7 @@ import json
 from html.parser import HTMLParser
 from pathlib import PurePosixPath
 import unittest
+from urllib.parse import urlsplit
 
 from stage import ROOT, POLICY, assemble
 
@@ -44,6 +45,15 @@ class OpenLibraryTests(unittest.TestCase):
             self.assertIn(name, Route(self.files["index.html"]).links)
             self.assertIn("../../" + name, Route(self.files["research/library/index.html"]).links)
             self.assertIn("../research/library/index.html", Route(self.files[name]).links)
+
+    def test_homepage_links_open_files_in_the_portable_edition(self):
+        links = Route(self.files["index.html"]).links
+        for route in ("research/library", "research/publications", "research", "standards", "research/evidence/ZENODO-001"):
+            self.assertIn(f"{route}/index.html", links)
+        for href in links:
+            url = urlsplit(href)
+            if url.path and not (url.scheme or url.netloc):
+                self.assertIn(url.path, self.files, href)
 
     def test_citation_type_rosters_and_persistent_ids(self):
         for route, allowed, count in (

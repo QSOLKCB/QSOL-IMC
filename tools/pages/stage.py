@@ -22,6 +22,7 @@ sys.path.insert(0, str(ROOT / "tools/distribution"))
 from grand_library import ALLOWLIST as GRAND_LIBRARY_POLICY, members as grand_library_members
 
 from full_text import ADMISSION, apply_full_text
+from full_text_discovery import apply_discovery
 from open_library import make_views as open_library_views, route_links
 
 POLICY = HERE.with_name("public-files.json")
@@ -105,15 +106,15 @@ def projected_views(public, legacy, sources, study, observed_dois):
     reserve_ids = {r["id"] for r in legacy["records"]} - public_ids
     require(all(re.fullmatch(r"qsol-r\d{4,}", key) for key in reserve_ids), "bad legacy anchor")
     esc = html.escape
-    body = ('<nav><a href="../">Archive</a> · <a href="library/">Living Library</a> · '
-            '<a href="publications/">Bibliography</a> · <a href="artifacts/">Source documents</a> · '
-            '<a href="../standards/">Academic standards</a></nav>'
+    body = ('<nav><a href="../index.html">Archive</a> · <a href="library/index.html">Living Library</a> · '
+            '<a href="publications/index.html">Bibliography</a> · <a href="artifacts/index.html">Source documents</a> · '
+            '<a href="../standards/index.html">Academic standards</a></nav>'
             '<p>Bibliographic entries from the approved metadata selection. Historical identifiers remain reserved.</p>'
             '<a href="records.json">Public records JSON</a><label for="research-search">Search records</label>'
             f'<input id="research-search" type="search"><p id="research-count" aria-live="polite">{len(rows)} records</p>')
     for row in rows:
         key = row["id"]
-        body += (f'<article id="{key}"><h2><a href="publications/{key}/">{esc(row["title"])}</a></h2>'
+        body += (f'<article id="{key}"><h2><a href="publications/{key}/index.html">{esc(row["title"])}</a></h2>'
                  f'<p>{esc("; ".join(row["authors"]))} · {esc(row["publication_date"] or "")}'
                  f' · <code>{esc(row["doi"])}</code></p></article>')
     body += "".join(f'<span id="{key}"></span>' for key in sorted(reserve_ids))
@@ -122,7 +123,7 @@ def projected_views(public, legacy, sources, study, observed_dois):
         "research/records.json":encode({"schema":"qsol.research.public-records.v1","records":rows})
     }
     safe_sources = []
-    source_links = ['<nav><a href="../">Research index</a> · <a href="manifest.json">Source manifest</a>'
+    source_links = ['<nav><a href="../index.html">Research index</a> · <a href="manifest.json">Source manifest</a>'
                     ' · <a href="SHA256SUMS">Checksums for staged files</a></nav>']
     source_links.append("<p>Document URLs contain Markdown location notices. Licence files retain the original bytes. Upstream documents open only when selected.</p>")
     sums = []
@@ -169,7 +170,7 @@ def projected_views(public, legacy, sources, study, observed_dois):
                "whose DOI belongs to the public metadata selection. These are historical observations. "
                "The original transcript and additional cases are retained separately.\n")
     files[STUDY+"index.html"] = page("Historical DOI state observations","../../../styles.css",
-        '<nav><a href="../../../">Archive</a> · <a href="../../">Research index</a></nav><p>'+esc(summary)
+        '<nav><a href="../../../index.html">Archive</a> · <a href="../../index.html">Research index</a></nav><p>'+esc(summary)
         +'</p><a href="observations.json">Public observations</a> · <a href="timeline.csv">Public timeline</a>')
     files[STUDY+"observations.json"] = encode({"schema":"qsol.pages.public-observations.v1","records":observations})
     files[STUDY+"timeline.csv"] = timeline.getvalue().encode()
@@ -251,7 +252,7 @@ def verify_site(site, expected, held, collection_dois):
             if url.scheme or url.netloc: continue
             require(not url.path.startswith("/"), "nonportable link in "+name)
             target = site/name if not url.path else (site/name).parent/unquote(url.path)
-            if target.is_dir(): target = target/"index.html"
+            require(not target.is_dir(), "local link targets a directory: "+name+" -> "+link)
             dest = target.resolve().relative_to(site).as_posix()
             require(dest in actual, "broken local link "+name+" -> "+link)
             if dest in pages and url.fragment:
@@ -309,7 +310,6 @@ def assemble(root, policy):
                             inputs[STUDY+"observations.json"], observed_dois)
     registry = json.loads(files["preservation/mirrors.json"]) if "preservation/mirrors.json" in files else {}
     views.update(open_library_views(page, public["records"], registry, inputs["tools/pages/repository-bundles.json"]))
-    # Route navigation is part of the Pages presentation. The portable edition retains its accepted bytes.
     for name, anchor, prefix in (
         ("index.html", '<a class="terminal-button" href="research/library/">THE LIVING LIBRARY</a>', ""),
         ("research/library/index.html", '<nav aria-label="Archive navigation">', "../../"),
@@ -322,9 +322,14 @@ def assemble(root, policy):
         else:
             links += " · "
         files[name] = text.replace(anchor, anchor + links, 1).encode()
+    # These two pinned source pages use HTTP directory links. Package explicit file targets.
+    for name in ("index.html", "standards/index.html"):
+        files[name] = re.sub(rb' href="((?:[\w.-]+/)+)"', rb' href="\1index.html"', files[name])
     require(set(views)==set(policy["generated"]) and not set(views).intersection(files), "generated path policy mismatch")
     files.update(views)
     apply_full_text(root, files, policy)
+    if ADMISSION in files:
+        apply_discovery(files, public["records"], json.loads(files[ADMISSION])["artifacts"])
     held = {term.casefold() for row in legacy["records"] if row["editorial_status"]=="held-review" or row.get("attribution_warning")
             for term in (row["doi"],row["title"]) if term}
     return files, held
