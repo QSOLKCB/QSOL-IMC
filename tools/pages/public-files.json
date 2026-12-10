@@ -104,5 +104,15 @@
     "index.html": "e645ba48e88634f98a1e4fabdf56b2dc22b695517cb9d87fbebbc24b216c0560",
     "preservation/mirrors.json": "dfe889d45a3c861f5deb11d0ef3ea76dfcce0ccb38e57cb9b5f0b69c57ba6077",
     "PRESERVATION.md": "fb9adf423dca78e21a0f2f93e25945e5424ad0490bd854a3cae2b3a1f07ac7e4"
-  }
+  },
+  "public_collection_dois": [
+    "10.5281/zenodo.21292906",
+    "10.5281/zenodo.21293821",
+    "10.5281/zenodo.21308248",
+    "10.5281/zenodo.21494678",
+    "10.5281/zenodo.22026554",
+    "10.5281/zenodo.22108865",
+    "10.5281/zenodo.22831753",
+    "10.5281/zenodo.24097287"
+  ]
 }

@@ -42,6 +42,29 @@ class PagesTests(unittest.TestCase):
         claims=json.loads((self.out/STUDY/"observations.json").read_bytes())["records"]
         self.assertTrue(all(row["doi"] in {r["doi"] for r in pub} for row in claims))
 
+    def test_catalog_and_home_publish_only_reviewed_collection_references(self):
+        stage(self.root, self.out, self.policy)
+        allowed = set(self.policy["public_collection_dois"])
+        sources = json.loads((self.root/"CATALOG.json").read_bytes())["collections"]
+        catalog = json.loads((self.out/"CATALOG.json").read_bytes())["collections"]
+        self.assertEqual(len(allowed), 8)
+        self.assertEqual(sum(len(c["records"]) for c in sources), 15)
+        self.assertEqual([c["records"] for c in catalog],
+                         [[r for r in c["records"] if r["doi"] in allowed] for c in sources])
+        home = (self.out/"index.html").read_text()
+        self.assertIn("8 HISTORICAL DOI REFERENCES", home)
+        for c in sources:
+            for r in c["records"]:
+                self.assertEqual(r["doi"] in home, r["doi"] in allowed)
+
+    def test_rehashed_ancillary_file_with_unapproved_doi_is_rejected(self):
+        target = self.root/"styles.css"
+        target.write_text(target.read_text() + "/* https://doi.org/10.9999%2Funreviewed */")
+        self.policy["copy"]["styles.css"] = hashlib.sha256(target.read_bytes()).hexdigest()
+        with self.assertRaisesRegex(ValueError, "DOI outside public scope"):
+            stage(self.root, self.out, self.policy)
+        self.assertFalse(self.out.exists())
+
     def test_unlisted_input_never_copied(self):
         (self.root/"raw-audit.json").write_text("sensitive synthetic input")
         stage(self.root,self.out,self.policy)
@@ -76,11 +99,11 @@ class PagesTests(unittest.TestCase):
         stage(self.root,self.out,self.policy)
         (self.out/"unreviewed.md").write_text("overshare")
         with self.assertRaisesRegex(ValueError,"unauthorized staged path"):
-            verify_site(self.out,files,held)
+            verify_site(self.out, files, held, set(self.policy["public_collection_dois"]))
         (self.out/"unreviewed.md").unlink()
         (self.out/"extra").symlink_to(self.root,target_is_directory=True)
         with self.assertRaisesRegex(ValueError,"linked or special"):
-            verify_site(self.out,files,held)
+            verify_site(self.out, files, held, set(self.policy["public_collection_dois"]))
 
     def test_held_identifier_fails_even_if_static_file_rehashed(self):
         held=next(r["doi"] for r in json.loads((self.root/"research/records.json").read_bytes())["records"] if r.get("attribution_warning"))

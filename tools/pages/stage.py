@@ -51,6 +51,42 @@ def page(title, css, body, script=""):
             f'<section class="panel index"><h1>{title}</h1>{body}</section></main></html>\n').encode()
 
 
+def collection_list(rows):
+    if not rows:
+        return "<p>Source references await editorial review.</p>"
+    items = []
+    for row in rows:
+        doi = html.escape(row["doi"])
+        label = html.escape(row["label"])
+        items.append(f'<li>{label} — <a href="https://doi.org/{doi}">{doi}</a></li>')
+    return "<ul>" + "".join(items) + "</ul>"
+
+
+def public_collection_views(files, allowed):
+    """Project both public surfaces from the same pinned collection records."""
+    catalog = json.loads(files["CATALOG.json"])
+    home = files["index.html"].decode()
+    retained = []
+    source_count = 0
+    for collection in catalog["collections"]:
+        source = collection["records"]
+        if not source:
+            continue
+        visible = [row for row in source if row["doi"] in allowed]
+        original = collection_list(source)
+        require(home.count(original) == 1, "homepage and catalogue source references disagree")
+        home = home.replace(original, collection_list(visible), 1)
+        collection["records"] = visible
+        retained.extend(row["doi"] for row in visible)
+        source_count += len(source)
+    require(len(retained) == len(allowed) and set(retained) == allowed, "collection DOI policy disagrees with source")
+    count_label = f"{source_count} HISTORICAL DOI REFERENCES"
+    require(home.count(count_label) == 1, "unexpected homepage collection count")
+    home = home.replace(count_label, f"{len(retained)} HISTORICAL DOI REFERENCES")
+    files["index.html"] = home.encode()
+    files["CATALOG.json"] = encode(catalog)
+
+
 def projected_views(public, legacy, sources, study):
     by_doi = {row["doi"]: row for row in public["records"]}
     require(len(by_doi) == len(public["records"]), "duplicate publication DOI")
@@ -158,7 +194,12 @@ class Links(HTMLParser):
                 self.references.append(fields[key])
 
 
-def verify_site(site, expected, held):
+DOI = re.compile(r"10\.\d{4,9}/[-._;()/:a-z0-9]+", re.IGNORECASE)
+COLLECTION_VIEWS = {"index.html", "CATALOG.json"}
+
+
+def verify_site(site, expected, held, collection_dois):
+    public_dois = {r["doi"].casefold() for r in json.loads(expected["research/publications/records.json"])["records"]}
     entries=list(site.rglob("*"))
     require(all(not p.is_symlink() and (p.is_file() or p.is_dir()) for p in entries),"linked or special staged entry")
     expected_dirs={str(parent) for name in expected for parent in PurePosixPath(name).parents if str(parent)!="."}
@@ -173,6 +214,14 @@ def verify_site(site, expected, held):
         text = html.unescape(unquote(data.decode())).casefold()
         require("metadata/source-snapshots/" not in text, "private capture locator in "+name)
         require(not any(term in text for term in held), "held record evidence in "+name)
+        # Decode JSON string escapes as well as URL and HTML escapes before checking identifiers.
+        searchable = data.decode()
+        if name.endswith(".json"):
+            searchable = json.dumps(json.loads(searchable), ensure_ascii=False)
+        searchable = unquote(html.unescape(searchable)).casefold()
+        permitted = public_dois | collection_dois if name in COLLECTION_VIEWS else public_dois
+        for match in DOI.finditer(searchable):
+            require(match[0].rstrip(".;:)") in permitted, "DOI outside public scope in " + name)
         if name.endswith(".html"):
             pages[name] = Links()
             pages[name].feed(data.decode())
@@ -229,6 +278,7 @@ def assemble(root, policy):
     if (root/"CITATION.cff").exists():
         copy["CITATION.cff"] = policy["optional_citation"]
     files = {name:verified(root,name,digest) for name,digest in copy.items()}
+    public_collection_views(files, set(policy["public_collection_dois"]))
     public_registry_labels(files)
     legacy = inputs["research/records.json"]
     views = projected_views(json.loads(files["research/publications/records.json"]),legacy,
@@ -251,7 +301,7 @@ def stage(root, output, policy):
             target = tmp/name
             target.parent.mkdir(exist_ok=True,parents=True)
             target.write_bytes(data)
-        links = verify_site(tmp, files, held)
+        links = verify_site(tmp, files, held, set(policy["public_collection_dois"]))
         os.rename(tmp,output)
     finally:
         if tmp.exists(): shutil.rmtree(tmp)

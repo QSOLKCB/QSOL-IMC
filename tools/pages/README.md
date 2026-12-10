@@ -9,7 +9,9 @@ python3 -B tools/pages/stage.py /absolute/path/to/new-pages-stage
 python3 -B -m unittest discover -v -s tools/pages -p 'test_*.py'
 ```
 
-The existing home page, styles, search scripts, programme navigation, 40 record pages and citation exports use the reviewed bytes. The release's historical research route projects only those 40 metadata records. Every old record fragment still resolves. Non-selected legacy IDs have opaque, empty anchors. The historical DOI observation page and its JSON and CSV routes expose only the transitions for directly selected public DOI records. The transcript URL explains the narrowed scope in plain text.
+The staged homepage and catalogue retain eight reviewed source-collection references. The checkout preserves the original fifteen. The collection allowlist applies only to these two staged files. All other staged DOI references must belong to the approved public bibliography.
+
+The styles, search scripts, programme navigation, 40 record pages and citation exports use the reviewed bytes. The release's historical research route projects only those 40 metadata records. Every old record fragment still resolves. Non-selected legacy IDs have opaque, empty anchors. The historical DOI observation page and its JSON and CSV routes expose only the transitions for directly selected public DOI records. The transcript URL explains the narrowed scope in plain text.
 
 The source-document manifest records each underlying document's original SHA-256, byte count, repository, commit, blob and path separately from the representation served. All four original document URLs render *Markdown locator text*. The local landing page provides opt-in access to the exact source repository and retains four byte-identical licence instruments. The eight entries in the staged checksum file cover the actual locator or licence bytes. A checksum for a locator cannot verify its upstream document. Compatibility Markdown routes link to the corresponding public catalogue views.
 
