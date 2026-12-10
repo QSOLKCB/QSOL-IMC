@@ -1,0 +1,3 @@
+# Preserve research originals on every checkout, including text-format artifacts.
+research/academia/files/* binary
+research/full-text/files/* binary

@@ -239,6 +239,7 @@ class FullTextTests(unittest.TestCase):
 
     def test_full_stage_with_synthetic_pdf(self):
         policy=json.loads(POLICY.read_bytes())
+        policy.pop("academia_manifest_sha256", None)  # Exercise the preceding edition in isolation.
         required=set(policy['copy'])|set(policy['input_only'])|{'tools/distribution/grand-library-allowlist.json'}
         required.update(n for n in ('preservation/mirrors.json','CITATION.cff') if (ROOT/n).is_file())
         for name in required:

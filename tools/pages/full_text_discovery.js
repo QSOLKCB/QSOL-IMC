@@ -130,6 +130,39 @@
     loader.src = new URL(source.dataset.offlineDownloads, source.src).href;
     document.head.append(loader);
   }
+  if (location.protocol === "file:" && source?.dataset.offlineShards) {
+    const base = new URL(source.dataset.offlineShards, source.src);
+    const pending = new Map();
+    window.qsolOriginal = (name, payload) => {
+      const loader = pending.get(name);
+      if (!loader) return;
+      pending.delete(name);
+      loader.remove();
+      const link = document.createElement("a");
+      link.href = "data:application/octet-stream;base64," + payload;
+      link.download = name;
+      document.body.append(link);
+      link.click();
+      link.remove();
+    };
+    document.addEventListener("click", event => {
+      const link = event.target.closest("a[download]");
+      if (!link || link.protocol !== "file:") return;
+      const name = link.pathname.split("/").pop();
+      if (!/^[a-f0-9]{64}\.[a-z0-9]+$/.test(name) || link.href !== new URL("files/" + name, base).href) return;
+      event.preventDefault();
+      if (pending.has(name)) return;
+      const loader = document.createElement("script");
+      pending.set(name, loader);
+      loader.src = new URL("offline/" + name + ".js", base).href;
+      loader.onerror = () => {
+        pending.delete(name);
+        loader.remove();
+        location.assign(link.href);
+      };
+      document.head.append(loader);
+    });
+  }
   document.querySelectorAll("[data-verify-hashes]").forEach(bindVerification);
   const form = document.getElementById("discovery-filters");
   const citations = document.getElementById("record-citation");

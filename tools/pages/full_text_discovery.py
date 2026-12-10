@@ -36,7 +36,7 @@ def artifact_category(row):
         return "original_pdfs"
     if kind in {"original docx", "original manuscript"} and row["media_type"] != "application/pdf" and row["original"] is True:
         return "other_manuscripts"
-    if kind == "verified original submission package" and row["original"] is True:
+    if kind in {"verified original submission package", "original repository submission package"} and row["original"] is True:
         return "original_packages"
     if kind == "reconstructed deposit package" and row["original"] is False:
         return "reconstructed_packages"
@@ -260,6 +260,12 @@ def homepage_stats(stats):
         "reconstructed_packages": "Reconstructed deposit packages", "supplementary_files": "Supplementary files",
         "research_bytes": "Approved research bytes",
     }
+    if "local_manuscript_records" in stats:
+        labels["bibliographic_records"] = "DOI bibliography records"
+        labels["local_manuscript_records"] = "Academia manuscript accessions"
+        labels["registry_records_with_local_files"] = "DOI records with local research"
+        labels["local_records_without_doi_association"] = "Manuscript accessions without a matched DOI record"
+        labels["records_with_local_files"] = "Catalogue identities with local research"
     counts = "".join(f'<dt>{label}</dt><dd>{stats[key]:,}</dd>' for key, label in labels.items())
     return ('<section class="index panel archive-section" id="archive-holdings"><h2>Catalogue and local holdings</h2>'
             '<dl style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.4rem 1rem;max-width:40rem">' + counts + '</dl>'
@@ -269,7 +275,7 @@ def homepage_stats(stats):
             '<a href="research/publications/statistics.json">Download statistics</a></p></section>')
 
 
-def apply_discovery(files, records, admitted_rows):
+def apply_discovery(files, records, admitted_rows, local=None):
     """Extend a complete Pages or portable member map in place, then return its statistics.
 
     Run after approved files and the record-level research-artifacts sections are installed.
@@ -282,7 +288,16 @@ def apply_discovery(files, records, admitted_rows):
         raise ValueError("Duplicate bibliographic DOI")
     if {SCRIPT, STATISTICS, OFFLINE}.intersection(files):
         raise ValueError("Discovery members already exist")
-    holdings, stats = verified_holdings(files, by_id, admitted_rows)
+    local = local or {}
+    all_records = {**by_id, **{key: {"resource_type": "Manuscript"} for key in local}}
+    holdings, stats = verified_holdings(files, all_records, admitted_rows)
+    if local:
+        stats["bibliographic_records"] = len(by_id)
+        stats["local_manuscript_records"] = len(local)
+        stats["registry_records_with_local_files"] = len(holdings.keys() & by_id.keys())
+        stats["local_records_without_doi_association"] = sum(not r["publication_links"] for r in local.values())
+        stats["registry_records_with_local_full_text"] = sum(access_flags(list(holdings[key].values()))["full"]
+                                                             for key in holdings.keys() & by_id.keys())
     citations = approved_citations(files, by_id)
     programmes = json.loads(files[LIBRARY + "programmes.json"])["programmes"]
     assignments = defaultdict(list)
@@ -320,14 +335,23 @@ def apply_discovery(files, records, admitted_rows):
         BIB + "index.html": catalogue.encode(),
     }
     if holdings:
-        updates[OFFLINE] = offline_download_map(files, admitted_rows)
+        if local:
+            for row in admitted_rows:
+                name = row["public_destination"].rsplit("/", 1)[-1]
+                payload = b64encode(files[row["public_destination"]]).decode("ascii")
+                updates["research/full-text/offline/" + name + ".js"] = (
+                    "window.qsolOriginal(" + json.dumps(name) + "," + json.dumps(payload) + ");\n").encode()
+        else:
+            updates[OFFLINE] = offline_download_map(files, admitted_rows)
+        offline_control = ('data-offline-shards="../full-text/"' if local else
+                           'data-offline-downloads="../full-text/offline-downloads.js"')
         for route in ("preprints/index.html", "papers/index.html", "deposits/index.html"):
             route_html = files.get(route, b"").decode()
             if re.search(r'<a href="[^"]*full-text/files/[^"]+" download', route_html):
                 loader = ('<script src="../research/publications/discovery.js" defer '
-                          'data-offline-downloads="../full-text/offline-downloads.js"></script>')
+                          + offline_control + '> </script>')
                 updates[route] = insert_once(route_html, "<main ", loader + "<main ").encode()
-    for key in by_id:
+    for key in all_records:
         path = BIB + key + "/index.html"
         detail = files[path].decode()
         if key in holdings and 'id="research-artifacts"' not in detail:
@@ -341,8 +365,14 @@ def apply_discovery(files, records, admitted_rows):
             addition = (f'<details class="index panel" data-verify-hashes="{expected}"><summary>Verify SHA-256</summary>'
                         '<label>Choose a downloaded file to check on this device '
                         '<input type="file"></label><p role="status" aria-live="polite"></p></details>')
-        detail = insert_once(detail, '</main>', addition + citation_section(key, citations[key]) + '</main>')
-        offline = ' data-offline-downloads="../full-text/offline-downloads.js"' if key in holdings else ""
+        if key in local:
+            source = local[key]
+            cite = (", ".join(source["ordered_creators"]) + ". " + source["title"] + ". QSOL-IMC, " + key + ".")
+            citation = '<section class="index panel"><h2>Cite this edition</h2><p>' + escape(cite) + '</p></section>'
+        else:
+            citation = citation_section(key, citations[key])
+        detail = insert_once(detail, '</main>', addition + citation + '</main>')
+        offline = " " + offline_control if key in holdings else ""
         script = '<script src="../discovery.js" defer' + offline + '></script>'
         updates[path] = insert_once(detail, '</head>', script + '</head>').encode()
 

@@ -36,6 +36,9 @@ class OpenLibraryTests(unittest.TestCase):
         if "full_text_admission_sha256" in policy:
             admission = cls.files["research/full-text/admission.json"]
             assert hashlib.sha256(admission).hexdigest() == policy["full_text_admission_sha256"]
+            if "academia_manifest_sha256" in policy:
+                assert hashlib.sha256(cls.files["research/academia/manifest.json"]).hexdigest() == policy["academia_manifest_sha256"]
+                admission = cls.files["research/full-text/holdings.json"]
             cls.artifacts = json.loads(admission)["artifacts"]
 
     def test_public_routes_are_named_and_discoverable(self):
@@ -73,7 +76,7 @@ class OpenLibraryTests(unittest.TestCase):
                         links.add(row["source_url"])
                         if row["licence_url"]:
                             links.add(row["licence_url"])
-                        links.update(mirror["item"] for mirror in row["preservation"])
+                        links.update(mirror["item"] for mirror in row.get("preservation", []))
                         if row.get("related_repository"):
                             links.add(row["related_repository"])
                 self.assertEqual({a for a in view.links if a.startswith("https:")}, links)

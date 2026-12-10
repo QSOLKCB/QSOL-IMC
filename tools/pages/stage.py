@@ -21,7 +21,8 @@ ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / "tools/distribution"))
 from grand_library import ALLOWLIST as GRAND_LIBRARY_POLICY, members as grand_library_members
 
-from full_text import ADMISSION, apply_full_text
+from full_text import ADMISSION, add_reader_views, apply_full_text
+from legacy import HOLDINGS, POLICY_KEY as LEGACY_POLICY, apply_legacy
 from full_text_discovery import apply_discovery
 from open_library import make_views as open_library_views, route_links
 
@@ -216,7 +217,8 @@ def verify_site(site, expected, held, collection_dois):
     actual = {p.relative_to(site).as_posix() for p in entries if p.is_file()}
     require(actual == set(expected), "missing or unauthorized staged path")
     pages = {}
-    originals = {row["public_destination"] for row in json.loads(expected[ADMISSION])["artifacts"]} if ADMISSION in expected else set()
+    edition = HOLDINGS if HOLDINGS in expected else ADMISSION
+    originals = {row["public_destination"] for row in json.loads(expected[edition])["artifacts"]} if ADMISSION in expected else set()
     for name in actual:
         data = (site/name).read_bytes()
         require(data == expected[name] and (site/name).resolve() == site/name and (site/name).stat().st_nlink == 1, "staged bytes changed: "+name)
@@ -327,8 +329,16 @@ def assemble(root, policy):
         files[name] = re.sub(rb' href="((?:[\w.-]+/)+)"', rb' href="\1index.html"', files[name])
     require(set(views)==set(policy["generated"]) and not set(views).intersection(files), "generated path policy mismatch")
     files.update(views)
-    apply_full_text(root, files, policy)
-    if ADMISSION in files:
+    legacy_enabled = LEGACY_POLICY in policy
+    artifacts = apply_full_text(root, files, policy, render=not legacy_enabled)
+    if legacy_enabled:
+        require(artifacts, "legacy extension requires the verified prior edition")
+        local, artifacts = apply_legacy(root, files, policy, artifacts, public["records"])
+        by_id = {r["id"]: r for r in public["records"]}
+        by_id.update({key: {"resource_type":"Manuscript", "doi":None} for key in local})
+        files.update(add_reader_views(files, by_id, artifacts))
+        apply_discovery(files, public["records"], [r for r,_ in artifacts], local)
+    elif ADMISSION in files:
         apply_discovery(files, public["records"], json.loads(files[ADMISSION])["artifacts"])
     held = {term.casefold() for row in legacy["records"] if row["editorial_status"]=="held-review" or row.get("attribution_warning")
             for term in (row["doi"],row["title"]) if term}
