@@ -83,3 +83,5 @@ require("./validate-reconstruction.cjs");
 require("./validate-library.cjs");
 
 require("./validate-licensing.cjs");
+
+require("./validate-library-admission.cjs");

@@ -33,6 +33,9 @@ jobs:
       - name: Verify DOI-HARVEST offline fixtures
         run: python3 -m unittest discover -s tools/doi-harvest -p 'test_*.py'
 
+      - name: Verify public staging policy
+        run: python3 -B -m unittest discover -s tools/pages -p 'test_*.py'
+
       - name: Verify static assets
         shell: bash
         run: |
@@ -58,10 +61,14 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Stage reviewed public files
+        run: python3 -B tools/pages/stage.py "$RUNNER_TEMP/qsol-pages"
+
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: ${{ runner.temp }}/qsol-pages
+          include-hidden-files: true
 
       - name: Deploy to GitHub Pages
         id: deployment
