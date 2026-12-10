@@ -6,6 +6,8 @@ QSOL-IMC is the independent research institute founded by Trent Slade in Adelaid
 
 **[Enter the institute](https://qsolkcb.github.io/QSOL-IMC/) · [Read the Academia manuscripts](https://qsolkcb.github.io/QSOL-IMC/research/academia/) · [Search the DOI bibliography](https://qsolkcb.github.io/QSOL-IMC/research/publications/)**
 
+The institutional domain is `qsol-imc.com`. On 10 December 2026 the apex resolved to the four GitHub Pages addresses, the www CNAME resolved to `qsolkcb.github.io`, and the homepage was accessible over HTTP. The HTTPS homepage and a publication deep link still await qualification. The canonical catalogue uses the GitHub Pages address.
+
 ## Public holdings
 
 | ARCHIVE-006 holding | Count |
