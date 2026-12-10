@@ -591,6 +591,38 @@
       "public_destination": "research/full-text/files/ace172b78dabe1687e2bd55de7e0bd034486548cca72382928fb58cd584c42c4.pdf",
       "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
       "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005B",
+      "artifact_id": "sha256-1e183f15e67e44bd18b0a4753f1f86cab779ec74fa716b0c04acf1deb6cca4b2",
+      "publication_ids": [
+        "qsol-r0781"
+      ],
+      "sha256": "1e183f15e67e44bd18b0a4753f1f86cab779ec74fa716b0c04acf1deb6cca4b2",
+      "bytes": 41432,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Ternary Systems for Consciousness Research: A Unified Field-Theoretic Analysis",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": null,
+      "doi": "10.5281/zenodo.17791433",
+      "edition": "6.0",
+      "registry_publication_date": "2025-12-02",
+      "source": "Academia",
+      "source_url": "https://doi.org/10.5281/zenodo.17791433",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "preservation": [],
+      "public_destination": "research/full-text/files/1e183f15e67e44bd18b0a4753f1f86cab779ec74fa716b0c04acf1deb6cca4b2.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
     }
   ]
 }
