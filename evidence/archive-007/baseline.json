@@ -1,0 +1,3468 @@
+{
+  "schema": "qsol.archive007.browser-baseline.v1",
+  "source_commit": "deca997cd7b2a0d4c2a25e696538812c1117dc8b",
+  "stage_sha256": "cfa7b4f751e9dc88a9ca0bf669e5fb64ea406fe9d8870e6ecd1b824c0dd0afd3",
+  "measured_utc": "2026-12-10T09:22:57.889Z",
+  "methodology": "Local immutable in-memory HTTP map and fully offline file URLs. 1440×900 desktop and 390×844 mobile. Five repeated full-query input events per term after a blank reset. Synchronous handler time ends after forced layout. Paint latency ends after two animation frames. Browser times are observations on this shared runner, with no hardware performance claim.",
+  "modes": {
+    "root": {
+      "desktop": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1333,
+            "body_scroll_height": 13382,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 87.59999999962747,
+            "load_ms": 90.5,
+            "resource_count": 3,
+            "transferred_bytes": 66187,
+            "skip_link": true,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "repo-search",
+                "label": "\n          > FIND_NODE\n          \n        ",
+                "width": 1096.578125
+              }
+            ],
+            "overflow_elements": [],
+            "first_tab_stops": [
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Skip to research collections",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "[ ENTER ] RESEARCH ARCHIVE",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "THE LIVING LIBRARY",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Preprints",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Papers",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Deposits",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Academia manuscripts",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Machine-readable catalogue",
+                "outline": "solid",
+                "outline_width": "2px"
+              }
+            ]
+          },
+          "bibliography": {
+            "dom_nodes": 9223,
+            "body_scroll_height": 171377,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 78.40000000037253,
+            "load_ms": 214.20000000018626,
+            "resource_count": 2,
+            "transferred_bytes": 1460453,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "",
+                "label": "Search",
+                "width": 1136.015625
+              }
+            ],
+            "overflow_elements": [],
+            "first_tab_stops": [
+              {
+                "tag": "A",
+                "id": "",
+                "text": "The Living Library",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Archive home",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Academia manuscripts",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Machine-readable catalogue",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Approved records JSON",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Editorial decision",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "INPUT",
+                "id": "",
+                "text": "",
+                "outline": "none",
+                "outline_width": "0px"
+              },
+              {
+                "tag": "SELECT",
+                "id": "",
+                "text": "All programmesQuantum error correction and decoder invariantsInformati",
+                "outline": "solid",
+                "outline_width": "2px"
+              }
+            ],
+            "queries": {
+              "quantum": {
+                "count": "58 of 1,077 records",
+                "visible_rows": 58,
+                "median_handler_layout_ms": 8.400000000372529,
+                "median_input_to_paint_ms": 21.799999999813735,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.299999999813735,
+                    "input_to_paint_ms": 21.799999999813735,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 8.299999999813735,
+                    "input_to_paint_ms": 23.40000000037253,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 8.400000000372529,
+                    "input_to_paint_ms": 18.59999999962747,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 12.399999999441206,
+                    "input_to_paint_ms": 29.09999999962747,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 12.200000000186265,
+                    "input_to_paint_ms": 19.299999999813735,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "29 of 1,077 records",
+                "visible_rows": 29,
+                "median_handler_layout_ms": 9.099999999627471,
+                "median_input_to_paint_ms": 18.899999999441206,
+                "samples": [
+                  {
+                    "handler_layout_ms": 9.399999999441206,
+                    "input_to_paint_ms": 26.700000000186265,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 9.099999999627471,
+                    "input_to_paint_ms": 18.899999999441206,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 10.5,
+                    "input_to_paint_ms": 26.299999999813735,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 8.599999999627471,
+                    "input_to_paint_ms": 16.699999999254942,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 8.900000000372529,
+                    "input_to_paint_ms": 16.299999999813735,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "48 of 1,077 records",
+                "visible_rows": 48,
+                "median_handler_layout_ms": 8.200000000186265,
+                "median_input_to_paint_ms": 27.200000000186265,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.200000000186265,
+                    "input_to_paint_ms": 27.200000000186265,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 8.399999999441206,
+                    "input_to_paint_ms": 13,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 7.8999999994412065,
+                    "input_to_paint_ms": 31.59999999962747,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 10.099999999627471,
+                    "input_to_paint_ms": 29.59999999962747,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 7.599999999627471,
+                    "input_to_paint_ms": 19.59999999962747,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "32 of 1,077 records",
+                "visible_rows": 32,
+                "median_handler_layout_ms": 8.800000000745058,
+                "median_input_to_paint_ms": 19.5,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.200000000186265,
+                    "input_to_paint_ms": 25.09999999962747,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 8.099999999627471,
+                    "input_to_paint_ms": 17.5,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 9.099999999627471,
+                    "input_to_paint_ms": 21.399999999441206,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 8.800000000745058,
+                    "input_to_paint_ms": 18,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 11.399999999441206,
+                    "input_to_paint_ms": 19.5,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  }
+                ]
+              },
+              "slop": {
+                "count": "27 of 1,077 records",
+                "visible_rows": 27,
+                "median_handler_layout_ms": 7.599999999627471,
+                "median_input_to_paint_ms": 19.800000000745058,
+                "samples": [
+                  {
+                    "handler_layout_ms": 7.3999999994412065,
+                    "input_to_paint_ms": 17,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 8.600000000558794,
+                    "input_to_paint_ms": 19.800000000745058,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 6.5,
+                    "input_to_paint_ms": 20,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 7.599999999627471,
+                    "input_to_paint_ms": 19.799999999813735,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 7.7999999998137355,
+                    "input_to_paint_ms": 23,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  }
+                ]
+              }
+            }
+          },
+          "academia": {
+            "dom_nodes": 1209,
+            "body_scroll_height": 36216,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 15.799999999813735,
+            "load_ms": 19.90000000037253,
+            "resource_count": 2,
+            "transferred_bytes": 84722,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "research-search",
+                "label": "Search title, byline, format or local ID",
+                "width": 239
+              }
+            ],
+            "overflow_elements": [],
+            "first_tab_stops": [
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Institute",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "DOI bibliography",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Collection manifest",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "INPUT",
+                "id": "research-search",
+                "text": "",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "A Comparative Slop Ecology Analysis: Specimen Classification Report on",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "A Critical Evaluation of The Acoustic Hologram (QSOL-IMC \"Absolutely N",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "A Drive-By Politeness-Insult Hybrid in the Wild: A Classified Digital ",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "A Formal Mapping Engine for Triadic AI Dynamics: Operators, Constraint",
+                "outline": "solid",
+                "outline_width": "2px"
+              }
+            ],
+            "queries": {
+              "quantum": {
+                "count": "14 records",
+                "visible_rows": 14,
+                "median_handler_layout_ms": 1.099999999627471,
+                "median_input_to_paint_ms": 20.5,
+                "samples": [
+                  {
+                    "handler_layout_ms": 2.599999999627471,
+                    "input_to_paint_ms": 18.90000000037253,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1.7000000001862645,
+                    "input_to_paint_ms": 19.5,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 20.5,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.5,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.09999999962747,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "10 records",
+                "visible_rows": 10,
+                "median_handler_layout_ms": 1.2000000001862645,
+                "median_input_to_paint_ms": 20.5,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 23.5,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1.199999999254942,
+                    "input_to_paint_ms": 19.5,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 20.5,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1.7000000001862645,
+                    "input_to_paint_ms": 16.700000000186265,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1.7999999998137355,
+                    "input_to_paint_ms": 28.200000000186265,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "7 records",
+                "visible_rows": 7,
+                "median_handler_layout_ms": 2,
+                "median_input_to_paint_ms": 27,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.7999999998137355,
+                    "input_to_paint_ms": 28.100000000558794,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 2,
+                    "input_to_paint_ms": 27,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 2,
+                    "input_to_paint_ms": 20.700000000186265,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 2,
+                    "input_to_paint_ms": 25.5,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 2.199999999254942,
+                    "input_to_paint_ms": 27,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "17 records",
+                "visible_rows": 17,
+                "median_handler_layout_ms": 2.400000000372529,
+                "median_input_to_paint_ms": 26.5,
+                "samples": [
+                  {
+                    "handler_layout_ms": 2.400000000372529,
+                    "input_to_paint_ms": 26.5,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 2.400000000372529,
+                    "input_to_paint_ms": 27.200000000186265,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 2.2000000001862645,
+                    "input_to_paint_ms": 25,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 3,
+                    "input_to_paint_ms": 26.699999999254942,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 2,
+                    "input_to_paint_ms": 24.799999999813735,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  }
+                ]
+              },
+              "slop": {
+                "count": "6 records",
+                "visible_rows": 6,
+                "median_handler_layout_ms": 1.1000000005587935,
+                "median_input_to_paint_ms": 26.299999999813735,
+                "samples": [
+                  {
+                    "handler_layout_ms": 2.3999999994412065,
+                    "input_to_paint_ms": 27.299999999813735,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 2.7999999998137355,
+                    "input_to_paint_ms": 26.299999999813735,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1.1000000005587935,
+                    "input_to_paint_ms": 28.90000000037253,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 0.7999999998137355,
+                    "input_to_paint_ms": 22.399999999441206,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 0.900000000372529,
+                    "input_to_paint_ms": 17.59999999962747,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  }
+                ]
+              }
+            }
+          },
+          "publication": {
+            "dom_nodes": 294,
+            "body_scroll_height": 5861,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 13.099999999627471,
+            "load_ms": 15.700000000186265,
+            "resource_count": 2,
+            "transferred_bytes": 38524,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [],
+            "overflow_elements": [],
+            "first_tab_stops": [
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Reconstructed bibliography",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Search the library",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "0009-0002-4515-9237",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "10.5281/zenodo.21494678",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Read PDF",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Download PDF",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "ALEXANDRIA-002 preserved original",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "MPL-2.0",
+                "outline": "solid",
+                "outline_width": "2px"
+              }
+            ]
+          }
+        }
+      },
+      "mobile": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1333,
+            "body_scroll_height": 33241,
+            "viewport_width": 390,
+            "document_scroll_width": 692,
+            "dom_content_loaded_ms": 34.09999999962747,
+            "load_ms": 35.59999999962747,
+            "resource_count": 3,
+            "transferred_bytes": 66187,
+            "skip_link": true,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "repo-search",
+                "label": "\n          > FIND_NODE\n          \n        ",
+                "width": 227.03125
+              }
+            ],
+            "overflow_elements": [
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              }
+            ],
+            "first_tab_stops": [
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Skip to research collections",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "[ ENTER ] RESEARCH ARCHIVE",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "THE LIVING LIBRARY",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Preprints",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Papers",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Deposits",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Academia manuscripts",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Machine-readable catalogue",
+                "outline": "solid",
+                "outline_width": "2px"
+              }
+            ]
+          },
+          "bibliography": {
+            "dom_nodes": 9223,
+            "body_scroll_height": 423270,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 44.89999999944121,
+            "load_ms": 140.70000000018626,
+            "resource_count": 2,
+            "transferred_bytes": 1460453,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "",
+                "label": "Search",
+                "width": 263.171875
+              }
+            ],
+            "overflow_elements": [],
+            "first_tab_stops": [
+              {
+                "tag": "A",
+                "id": "",
+                "text": "The Living Library",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Archive home",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Academia manuscripts",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Machine-readable catalogue",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Approved records JSON",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Editorial decision",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "INPUT",
+                "id": "",
+                "text": "",
+                "outline": "none",
+                "outline_width": "0px"
+              },
+              {
+                "tag": "SELECT",
+                "id": "",
+                "text": "All programmesQuantum error correction and decoder invariantsInformati",
+                "outline": "solid",
+                "outline_width": "2px"
+              }
+            ],
+            "queries": {
+              "quantum": {
+                "count": "58 of 1,077 records",
+                "visible_rows": 58,
+                "median_handler_layout_ms": 10.400000000372529,
+                "median_input_to_paint_ms": 21.200000000186265,
+                "samples": [
+                  {
+                    "handler_layout_ms": 10.600000000558794,
+                    "input_to_paint_ms": 21.200000000186265,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 7.900000000372529,
+                    "input_to_paint_ms": 20.600000000558794,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 6.3999999994412065,
+                    "input_to_paint_ms": 30.799999999813735,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 10.400000000372529,
+                    "input_to_paint_ms": 28.299999999813735,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 12.300000000745058,
+                    "input_to_paint_ms": 19.5,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "29 of 1,077 records",
+                "visible_rows": 29,
+                "median_handler_layout_ms": 8.399999999441206,
+                "median_input_to_paint_ms": 26.5,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.399999999441206,
+                    "input_to_paint_ms": 27.700000000186265,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 9,
+                    "input_to_paint_ms": 16.90000000037253,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 8,
+                    "input_to_paint_ms": 30.700000000186265,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 8.900000000372529,
+                    "input_to_paint_ms": 26.5,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 7.5,
+                    "input_to_paint_ms": 18.299999999813735,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "48 of 1,077 records",
+                "visible_rows": 48,
+                "median_handler_layout_ms": 6.7000000001862645,
+                "median_input_to_paint_ms": 26.200000000186265,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.299999999813735,
+                    "input_to_paint_ms": 26.200000000186265,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 6.2000000001862645,
+                    "input_to_paint_ms": 19.40000000037253,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 8.699999999254942,
+                    "input_to_paint_ms": 15.599999999627471,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 6.7000000001862645,
+                    "input_to_paint_ms": 30.300000000745058,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 6.7000000001862645,
+                    "input_to_paint_ms": 27.59999999962747,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "32 of 1,077 records",
+                "visible_rows": 32,
+                "median_handler_layout_ms": 6.599999999627471,
+                "median_input_to_paint_ms": 18.700000000186265,
+                "samples": [
+                  {
+                    "handler_layout_ms": 6.099999999627471,
+                    "input_to_paint_ms": 18.700000000186265,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 8.399999999441206,
+                    "input_to_paint_ms": 23.799999999813735,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 6.599999999627471,
+                    "input_to_paint_ms": 19.299999999813735,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 7.099999999627471,
+                    "input_to_paint_ms": 16.700000000186265,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 6.2999999998137355,
+                    "input_to_paint_ms": 16.299999999813735,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  }
+                ]
+              },
+              "slop": {
+                "count": "27 of 1,077 records",
+                "visible_rows": 27,
+                "median_handler_layout_ms": 6.7999999998137355,
+                "median_input_to_paint_ms": 18.299999999813735,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.599999999627471,
+                    "input_to_paint_ms": 15.5,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 6.599999999627471,
+                    "input_to_paint_ms": 27.5,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 6.7999999998137355,
+                    "input_to_paint_ms": 16.40000000037253,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 6.2999999998137355,
+                    "input_to_paint_ms": 18.299999999813735,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 8.699999999254942,
+                    "input_to_paint_ms": 31.299999999813735,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  }
+                ]
+              }
+            }
+          },
+          "academia": {
+            "dom_nodes": 1209,
+            "body_scroll_height": 77302,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 26.40000000037253,
+            "load_ms": 26.40000000037253,
+            "resource_count": 2,
+            "transferred_bytes": 84722,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "research-search",
+                "label": "Search title, byline, format or local ID",
+                "width": 239
+              }
+            ],
+            "overflow_elements": [],
+            "first_tab_stops": [
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Institute",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "DOI bibliography",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Collection manifest",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "INPUT",
+                "id": "research-search",
+                "text": "",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "A Comparative Slop Ecology Analysis: Specimen Classification Report on",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "A Critical Evaluation of The Acoustic Hologram (QSOL-IMC \"Absolutely N",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "A Drive-By Politeness-Insult Hybrid in the Wild: A Classified Digital ",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "A Formal Mapping Engine for Triadic AI Dynamics: Operators, Constraint",
+                "outline": "solid",
+                "outline_width": "2px"
+              }
+            ],
+            "queries": {
+              "quantum": {
+                "count": "14 records",
+                "visible_rows": 14,
+                "median_handler_layout_ms": 1.099999999627471,
+                "median_input_to_paint_ms": 20.09999999962747,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 23.200000000186265,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 20.09999999962747,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.5,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 19.09999999962747,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 19.59999999962747,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "10 records",
+                "visible_rows": 10,
+                "median_handler_layout_ms": 1.2000000001862645,
+                "median_input_to_paint_ms": 18.199999999254942,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 17.299999999813735,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 17.200000000186265,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1.199999999254942,
+                    "input_to_paint_ms": 18.199999999254942,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.40000000037253,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 21.100000000558794,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "7 records",
+                "visible_rows": 7,
+                "median_handler_layout_ms": 1.099999999627471,
+                "median_input_to_paint_ms": 21.5,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 21.399999999441206,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 16.800000000745058,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 0.900000000372529,
+                    "input_to_paint_ms": 21.5,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.799999999813735,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 21.5,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "17 records",
+                "visible_rows": 17,
+                "median_handler_layout_ms": 1,
+                "median_input_to_paint_ms": 21.600000000558794,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.600000000558794,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.1000000005587935,
+                    "input_to_paint_ms": 21.5,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 20.40000000037253,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.799999999813735,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 21.899999999441206,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  }
+                ]
+              },
+              "slop": {
+                "count": "6 records",
+                "visible_rows": 6,
+                "median_handler_layout_ms": 1.099999999627471,
+                "median_input_to_paint_ms": 21.5,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 21.5,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.700000000186265,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1.400000000372529,
+                    "input_to_paint_ms": 30.100000000558794,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 19.5,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.299999999813735,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  }
+                ]
+              }
+            }
+          },
+          "publication": {
+            "dom_nodes": 294,
+            "body_scroll_height": 7587,
+            "viewport_width": 390,
+            "document_scroll_width": 651,
+            "dom_content_loaded_ms": 16,
+            "load_ms": 16.5,
+            "resource_count": 2,
+            "transferred_bytes": 38524,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [],
+            "overflow_elements": [
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              }
+            ],
+            "first_tab_stops": [
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Reconstructed bibliography",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Search the library",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "0009-0002-4515-9237",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "10.5281/zenodo.21494678",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Read PDF",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "Download PDF",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "ALEXANDRIA-002 preserved original",
+                "outline": "solid",
+                "outline_width": "2px"
+              },
+              {
+                "tag": "A",
+                "id": "",
+                "text": "MPL-2.0",
+                "outline": "solid",
+                "outline_width": "2px"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "subpath": {
+      "desktop": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1333,
+            "body_scroll_height": 13382,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 31.199999999254942,
+            "load_ms": 32.69999999925494,
+            "resource_count": 3,
+            "transferred_bytes": 66187,
+            "skip_link": true,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "repo-search",
+                "label": "\n          > FIND_NODE\n          \n        ",
+                "width": 1096.578125
+              }
+            ],
+            "overflow_elements": []
+          },
+          "bibliography": {
+            "dom_nodes": 9223,
+            "body_scroll_height": 171377,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 44,
+            "load_ms": 117.79999999981374,
+            "resource_count": 2,
+            "transferred_bytes": 1460453,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "",
+                "label": "Search",
+                "width": 1136.015625
+              }
+            ],
+            "overflow_elements": [],
+            "queries": {
+              "quantum": {
+                "count": "58 of 1,077 records",
+                "visible_rows": 58,
+                "median_handler_layout_ms": 8.099999999627471,
+                "median_input_to_paint_ms": 21,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.799999999813735,
+                    "input_to_paint_ms": 22.700000000186265,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 7.900000000372529,
+                    "input_to_paint_ms": 30.200000000186265,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 8,
+                    "input_to_paint_ms": 17.59999999962747,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 8.099999999627471,
+                    "input_to_paint_ms": 18,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 10.400000000372529,
+                    "input_to_paint_ms": 21,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "29 of 1,077 records",
+                "visible_rows": 29,
+                "median_handler_layout_ms": 8.600000000558794,
+                "median_input_to_paint_ms": 19.800000000745058,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.600000000558794,
+                    "input_to_paint_ms": 21,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 8.100000000558794,
+                    "input_to_paint_ms": 19.800000000745058,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 8,
+                    "input_to_paint_ms": 16.899999999441206,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 8.799999999813735,
+                    "input_to_paint_ms": 17.299999999813735,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 9.5,
+                    "input_to_paint_ms": 21.59999999962747,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "48 of 1,077 records",
+                "visible_rows": 48,
+                "median_handler_layout_ms": 8.400000000372529,
+                "median_input_to_paint_ms": 27.59999999962747,
+                "samples": [
+                  {
+                    "handler_layout_ms": 7.599999999627471,
+                    "input_to_paint_ms": 28.09999999962747,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 8.400000000372529,
+                    "input_to_paint_ms": 24,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 8.799999999813735,
+                    "input_to_paint_ms": 27.59999999962747,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 9.900000000372529,
+                    "input_to_paint_ms": 28.799999999813735,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 7.8999999994412065,
+                    "input_to_paint_ms": 17.5,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "32 of 1,077 records",
+                "visible_rows": 32,
+                "median_handler_layout_ms": 8.099999999627471,
+                "median_input_to_paint_ms": 21.899999999441206,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.799999999813735,
+                    "input_to_paint_ms": 28.90000000037253,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 8,
+                    "input_to_paint_ms": 18,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 8,
+                    "input_to_paint_ms": 26.700000000186265,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 8.099999999627471,
+                    "input_to_paint_ms": 21.899999999441206,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 10.100000000558794,
+                    "input_to_paint_ms": 18.5,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  }
+                ]
+              },
+              "slop": {
+                "count": "27 of 1,077 records",
+                "visible_rows": 27,
+                "median_handler_layout_ms": 7.5,
+                "median_input_to_paint_ms": 20.899999999441206,
+                "samples": [
+                  {
+                    "handler_layout_ms": 7.2999999998137355,
+                    "input_to_paint_ms": 20.799999999813735,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 8.5,
+                    "input_to_paint_ms": 20.899999999441206,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 8.299999999813735,
+                    "input_to_paint_ms": 31.899999999441206,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 7.5,
+                    "input_to_paint_ms": 17.5,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 7.3999999994412065,
+                    "input_to_paint_ms": 21.5,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  }
+                ]
+              }
+            }
+          },
+          "academia": {
+            "dom_nodes": 1209,
+            "body_scroll_height": 36216,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 14.099999999627471,
+            "load_ms": 16.09999999962747,
+            "resource_count": 2,
+            "transferred_bytes": 84722,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "research-search",
+                "label": "Search title, byline, format or local ID",
+                "width": 239
+              }
+            ],
+            "overflow_elements": [],
+            "queries": {
+              "quantum": {
+                "count": "14 records",
+                "visible_rows": 14,
+                "median_handler_layout_ms": 0.8999999994412065,
+                "median_input_to_paint_ms": 22.5,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 23.799999999813735,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 0.8999999994412065,
+                    "input_to_paint_ms": 20.899999999441206,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 0.8999999994412065,
+                    "input_to_paint_ms": 21.799999999813735,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 0.8000000007450581,
+                    "input_to_paint_ms": 22.800000000745058,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 0.900000000372529,
+                    "input_to_paint_ms": 22.5,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "10 records",
+                "visible_rows": 10,
+                "median_handler_layout_ms": 0.900000000372529,
+                "median_input_to_paint_ms": 22.799999999813735,
+                "samples": [
+                  {
+                    "handler_layout_ms": 0.8999999994412065,
+                    "input_to_paint_ms": 23.199999999254942,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.40000000037253,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 0.900000000372529,
+                    "input_to_paint_ms": 22.799999999813735,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 0.900000000372529,
+                    "input_to_paint_ms": 22.09999999962747,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 0.8999999994412065,
+                    "input_to_paint_ms": 22.799999999813735,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "7 records",
+                "visible_rows": 7,
+                "median_handler_layout_ms": 2,
+                "median_input_to_paint_ms": 27.90000000037253,
+                "samples": [
+                  {
+                    "handler_layout_ms": 2,
+                    "input_to_paint_ms": 31.09999999962747,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 2.400000000372529,
+                    "input_to_paint_ms": 27.90000000037253,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 2.400000000372529,
+                    "input_to_paint_ms": 27.40000000037253,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 2,
+                    "input_to_paint_ms": 28,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 2,
+                    "input_to_paint_ms": 27.09999999962747,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "17 records",
+                "visible_rows": 17,
+                "median_handler_layout_ms": 1.8999999994412065,
+                "median_input_to_paint_ms": 27.799999999813735,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.8999999994412065,
+                    "input_to_paint_ms": 27.799999999813735,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.8999999994412065,
+                    "input_to_paint_ms": 26.299999999813735,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.900000000372529,
+                    "input_to_paint_ms": 28.09999999962747,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 2,
+                    "input_to_paint_ms": 26.700000000186265,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.800000000745058,
+                    "input_to_paint_ms": 30.5,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  }
+                ]
+              },
+              "slop": {
+                "count": "6 records",
+                "visible_rows": 6,
+                "median_handler_layout_ms": 1,
+                "median_input_to_paint_ms": 22.199999999254942,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 17,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.59999999962747,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 22.40000000037253,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1.1000000005587935,
+                    "input_to_paint_ms": 22.700000000186265,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 0.8999999994412065,
+                    "input_to_paint_ms": 22.199999999254942,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  }
+                ]
+              }
+            }
+          },
+          "publication": {
+            "dom_nodes": 294,
+            "body_scroll_height": 5861,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 16.300000000745058,
+            "load_ms": 16.800000000745058,
+            "resource_count": 2,
+            "transferred_bytes": 38524,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [],
+            "overflow_elements": []
+          }
+        }
+      },
+      "mobile": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1333,
+            "body_scroll_height": 33241,
+            "viewport_width": 390,
+            "document_scroll_width": 692,
+            "dom_content_loaded_ms": 30.299999999813735,
+            "load_ms": 31.899999999441206,
+            "resource_count": 3,
+            "transferred_bytes": 66187,
+            "skip_link": true,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "repo-search",
+                "label": "\n          > FIND_NODE\n          \n        ",
+                "width": 227.03125
+              }
+            ],
+            "overflow_elements": [
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              }
+            ]
+          },
+          "bibliography": {
+            "dom_nodes": 9223,
+            "body_scroll_height": 423270,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 47.60000000055879,
+            "load_ms": 140.90000000037253,
+            "resource_count": 2,
+            "transferred_bytes": 1460453,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "",
+                "label": "Search",
+                "width": 263.171875
+              }
+            ],
+            "overflow_elements": [],
+            "queries": {
+              "quantum": {
+                "count": "58 of 1,077 records",
+                "visible_rows": 58,
+                "median_handler_layout_ms": 8,
+                "median_input_to_paint_ms": 23.799999999813735,
+                "samples": [
+                  {
+                    "handler_layout_ms": 9.400000000372529,
+                    "input_to_paint_ms": 22.299999999813735,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 8,
+                    "input_to_paint_ms": 26.700000000186265,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 7.400000000372529,
+                    "input_to_paint_ms": 41.30000000074506,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 6.8999999994412065,
+                    "input_to_paint_ms": 19,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 11.599999999627471,
+                    "input_to_paint_ms": 23.799999999813735,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "29 of 1,077 records",
+                "visible_rows": 29,
+                "median_handler_layout_ms": 7.5,
+                "median_input_to_paint_ms": 30,
+                "samples": [
+                  {
+                    "handler_layout_ms": 7,
+                    "input_to_paint_ms": 30.699999999254942,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 7.099999999627471,
+                    "input_to_paint_ms": 30,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 7.599999999627471,
+                    "input_to_paint_ms": 17,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 8.899999999441206,
+                    "input_to_paint_ms": 27.5,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 7.5,
+                    "input_to_paint_ms": 32.80000000074506,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "48 of 1,077 records",
+                "visible_rows": 48,
+                "median_handler_layout_ms": 6.7999999998137355,
+                "median_input_to_paint_ms": 30.09999999962747,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8,
+                    "input_to_paint_ms": 30.300000000745058,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 6.5,
+                    "input_to_paint_ms": 19.5,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 9.200000000186265,
+                    "input_to_paint_ms": 30.09999999962747,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 6.6000000005587935,
+                    "input_to_paint_ms": 18.200000000186265,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 6.7999999998137355,
+                    "input_to_paint_ms": 32,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "32 of 1,077 records",
+                "visible_rows": 32,
+                "median_handler_layout_ms": 6.800000000745058,
+                "median_input_to_paint_ms": 20,
+                "samples": [
+                  {
+                    "handler_layout_ms": 6.5,
+                    "input_to_paint_ms": 20,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 8.399999999441206,
+                    "input_to_paint_ms": 31.700000000186265,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 6.7000000001862645,
+                    "input_to_paint_ms": 18.799999999813735,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 6.900000000372529,
+                    "input_to_paint_ms": 30.200000000186265,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 6.800000000745058,
+                    "input_to_paint_ms": 17.90000000037253,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  }
+                ]
+              },
+              "slop": {
+                "count": "27 of 1,077 records",
+                "visible_rows": 27,
+                "median_handler_layout_ms": 6.800000000745058,
+                "median_input_to_paint_ms": 20.399999999441206,
+                "samples": [
+                  {
+                    "handler_layout_ms": 9.200000000186265,
+                    "input_to_paint_ms": 30.399999999441206,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 6.800000000745058,
+                    "input_to_paint_ms": 17.800000000745058,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 6.3999999994412065,
+                    "input_to_paint_ms": 18.299999999813735,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 6.5,
+                    "input_to_paint_ms": 20.399999999441206,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 11.899999999441206,
+                    "input_to_paint_ms": 23.899999999441206,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  }
+                ]
+              }
+            }
+          },
+          "academia": {
+            "dom_nodes": 1209,
+            "body_scroll_height": 77302,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 29.59999999962747,
+            "load_ms": 29.699999999254942,
+            "resource_count": 2,
+            "transferred_bytes": 84722,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "research-search",
+                "label": "Search title, byline, format or local ID",
+                "width": 239
+              }
+            ],
+            "overflow_elements": [],
+            "queries": {
+              "quantum": {
+                "count": "14 records",
+                "visible_rows": 14,
+                "median_handler_layout_ms": 1.199999999254942,
+                "median_input_to_paint_ms": 21,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.599999999627471,
+                    "input_to_paint_ms": 22,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 20.299999999813735,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.700000000186265,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1.199999999254942,
+                    "input_to_paint_ms": 21,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 20.700000000186265,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "10 records",
+                "visible_rows": 10,
+                "median_handler_layout_ms": 1,
+                "median_input_to_paint_ms": 21.59999999962747,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.799999999813735,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 0.8999999994412065,
+                    "input_to_paint_ms": 21.399999999441206,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 0.8999999994412065,
+                    "input_to_paint_ms": 21.699999999254942,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.59999999962747,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1.1000000005587935,
+                    "input_to_paint_ms": 21.100000000558794,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "7 records",
+                "visible_rows": 7,
+                "median_handler_layout_ms": 1.1000000005587935,
+                "median_input_to_paint_ms": 21.700000000186265,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.1000000005587935,
+                    "input_to_paint_ms": 21.299999999813735,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 21.700000000186265,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 21.799999999813735,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 22,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 20.600000000558794,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "17 records",
+                "visible_rows": 17,
+                "median_handler_layout_ms": 1.1000000005587935,
+                "median_input_to_paint_ms": 20.799999999813735,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 19.799999999813735,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.199999999254942,
+                    "input_to_paint_ms": 20.799999999813735,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 20.5,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.700000000186265,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.1000000005587935,
+                    "input_to_paint_ms": 21.299999999813735,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  }
+                ]
+              },
+              "slop": {
+                "count": "6 records",
+                "visible_rows": 6,
+                "median_handler_layout_ms": 1.2000000001862645,
+                "median_input_to_paint_ms": 20.90000000037253,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 22.200000000186265,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 20.90000000037253,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1.300000000745058,
+                    "input_to_paint_ms": 21.5,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 19.299999999813735,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 20,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  }
+                ]
+              }
+            }
+          },
+          "publication": {
+            "dom_nodes": 294,
+            "body_scroll_height": 7587,
+            "viewport_width": 390,
+            "document_scroll_width": 651,
+            "dom_content_loaded_ms": 15.699999999254942,
+            "load_ms": 16.199999999254942,
+            "resource_count": 2,
+            "transferred_bytes": 38524,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [],
+            "overflow_elements": [
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              }
+            ]
+          }
+        }
+      }
+    },
+    "offline-file": {
+      "desktop": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1333,
+            "body_scroll_height": 13382,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 29.700000000186265,
+            "load_ms": 31.399999999441206,
+            "resource_count": 0,
+            "transferred_bytes": 25837,
+            "skip_link": true,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "repo-search",
+                "label": "\n          > FIND_NODE\n          \n        ",
+                "width": 1096.578125
+              }
+            ],
+            "overflow_elements": []
+          },
+          "bibliography": {
+            "dom_nodes": 9223,
+            "body_scroll_height": 171377,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 118.5,
+            "load_ms": 122.59999999962747,
+            "resource_count": 0,
+            "transferred_bytes": 1440037,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "",
+                "label": "Search",
+                "width": 1136.015625
+              }
+            ],
+            "overflow_elements": [],
+            "queries": {
+              "quantum": {
+                "count": "58 of 1,077 records",
+                "visible_rows": 58,
+                "median_handler_layout_ms": 8.299999999813735,
+                "median_input_to_paint_ms": 23.100000000558794,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.299999999813735,
+                    "input_to_paint_ms": 21.899999999441206,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 9.200000000186265,
+                    "input_to_paint_ms": 30.100000000558794,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 7.8999999994412065,
+                    "input_to_paint_ms": 26.899999999441206,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 7.5,
+                    "input_to_paint_ms": 23.100000000558794,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 8.700000000186265,
+                    "input_to_paint_ms": 18.5,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "29 of 1,077 records",
+                "visible_rows": 29,
+                "median_handler_layout_ms": 8.700000000186265,
+                "median_input_to_paint_ms": 23.59999999962747,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.700000000186265,
+                    "input_to_paint_ms": 20.600000000558794,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 9.200000000186265,
+                    "input_to_paint_ms": 27.300000000745058,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 13.100000000558794,
+                    "input_to_paint_ms": 21.299999999813735,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 8.700000000186265,
+                    "input_to_paint_ms": 30.899999999441206,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 7.199999999254942,
+                    "input_to_paint_ms": 23.59999999962747,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "48 of 1,077 records",
+                "visible_rows": 48,
+                "median_handler_layout_ms": 8.200000000186265,
+                "median_input_to_paint_ms": 21,
+                "samples": [
+                  {
+                    "handler_layout_ms": 9,
+                    "input_to_paint_ms": 28,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 7.400000000372529,
+                    "input_to_paint_ms": 20.200000000186265,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 8.200000000186265,
+                    "input_to_paint_ms": 16.899999999441206,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 7.7999999998137355,
+                    "input_to_paint_ms": 21,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 9.399999999441206,
+                    "input_to_paint_ms": 21.899999999441206,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "32 of 1,077 records",
+                "visible_rows": 32,
+                "median_handler_layout_ms": 8.700000000186265,
+                "median_input_to_paint_ms": 29.40000000037253,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.399999999441206,
+                    "input_to_paint_ms": 19.199999999254942,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 9.299999999813735,
+                    "input_to_paint_ms": 32,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 8.700000000186265,
+                    "input_to_paint_ms": 22.299999999813735,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 9.800000000745058,
+                    "input_to_paint_ms": 31.40000000037253,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 8.200000000186265,
+                    "input_to_paint_ms": 29.40000000037253,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  }
+                ]
+              },
+              "slop": {
+                "count": "27 of 1,077 records",
+                "visible_rows": 27,
+                "median_handler_layout_ms": 8.400000000372529,
+                "median_input_to_paint_ms": 27.90000000037253,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.400000000372529,
+                    "input_to_paint_ms": 32.60000000055879,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 9.300000000745058,
+                    "input_to_paint_ms": 27.90000000037253,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 8.899999999441206,
+                    "input_to_paint_ms": 27.5,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 8,
+                    "input_to_paint_ms": 32.700000000186265,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 7.7000000001862645,
+                    "input_to_paint_ms": 20.100000000558794,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  }
+                ]
+              }
+            }
+          },
+          "academia": {
+            "dom_nodes": 1209,
+            "body_scroll_height": 36216,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 11.900000000372529,
+            "load_ms": 13.700000000186265,
+            "resource_count": 0,
+            "transferred_bytes": 71290,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "research-search",
+                "label": "Search title, byline, format or local ID",
+                "width": 239
+              }
+            ],
+            "overflow_elements": [],
+            "queries": {
+              "quantum": {
+                "count": "14 records",
+                "visible_rows": 14,
+                "median_handler_layout_ms": 1.5,
+                "median_input_to_paint_ms": 20.600000000558794,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.7000000001862645,
+                    "input_to_paint_ms": 22.399999999441206,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1.7000000001862645,
+                    "input_to_paint_ms": 24.700000000186265,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 19.899999999441206,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1.5,
+                    "input_to_paint_ms": 20.40000000037253,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1.400000000372529,
+                    "input_to_paint_ms": 20.600000000558794,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "10 records",
+                "visible_rows": 10,
+                "median_handler_layout_ms": 1.1000000005587935,
+                "median_input_to_paint_ms": 20.5,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.1000000005587935,
+                    "input_to_paint_ms": 20.5,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1.1000000005587935,
+                    "input_to_paint_ms": 17.799999999813735,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1.3999999994412065,
+                    "input_to_paint_ms": 19.200000000186265,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1.1000000005587935,
+                    "input_to_paint_ms": 21,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 20.59999999962747,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "7 records",
+                "visible_rows": 7,
+                "median_handler_layout_ms": 1,
+                "median_input_to_paint_ms": 21.700000000186265,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 22.5,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 19.700000000186265,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 0.900000000372529,
+                    "input_to_paint_ms": 21,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 21.899999999441206,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 21.700000000186265,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "17 records",
+                "visible_rows": 17,
+                "median_handler_layout_ms": 1.300000000745058,
+                "median_input_to_paint_ms": 20.90000000037253,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 20.5,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.300000000745058,
+                    "input_to_paint_ms": 20.90000000037253,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.1000000005587935,
+                    "input_to_paint_ms": 23.5,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 2.1000000005587935,
+                    "input_to_paint_ms": 20,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 2.2000000001862645,
+                    "input_to_paint_ms": 24.200000000186265,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  }
+                ]
+              },
+              "slop": {
+                "count": "6 records",
+                "visible_rows": 6,
+                "median_handler_layout_ms": 1.599999999627471,
+                "median_input_to_paint_ms": 25.40000000037253,
+                "samples": [
+                  {
+                    "handler_layout_ms": 2,
+                    "input_to_paint_ms": 25.40000000037253,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 2.1000000005587935,
+                    "input_to_paint_ms": 26.600000000558794,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1.599999999627471,
+                    "input_to_paint_ms": 17.899999999441206,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1.400000000372529,
+                    "input_to_paint_ms": 30.799999999813735,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 18.59999999962747,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  }
+                ]
+              }
+            }
+          },
+          "publication": {
+            "dom_nodes": 294,
+            "body_scroll_height": 5861,
+            "viewport_width": 1440,
+            "document_scroll_width": 1440,
+            "dom_content_loaded_ms": 16.09999999962747,
+            "load_ms": 16.59999999962747,
+            "resource_count": 0,
+            "transferred_bytes": 18108,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [],
+            "overflow_elements": []
+          }
+        }
+      },
+      "mobile": {
+        "errors": [],
+        "pages": {
+          "home": {
+            "dom_nodes": 1333,
+            "body_scroll_height": 33241,
+            "viewport_width": 390,
+            "document_scroll_width": 692,
+            "dom_content_loaded_ms": 28.90000000037253,
+            "load_ms": 30.5,
+            "resource_count": 0,
+            "transferred_bytes": 25837,
+            "skip_link": true,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "repo-search",
+                "label": "\n          > FIND_NODE\n          \n        ",
+                "width": 227.03125
+              }
+            ],
+            "overflow_elements": [
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              }
+            ]
+          },
+          "bibliography": {
+            "dom_nodes": 9223,
+            "body_scroll_height": 423270,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 134.59999999962747,
+            "load_ms": 138.8999999994412,
+            "resource_count": 0,
+            "transferred_bytes": 1440037,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "",
+                "label": "Search",
+                "width": 263.171875
+              }
+            ],
+            "overflow_elements": [],
+            "queries": {
+              "quantum": {
+                "count": "58 of 1,077 records",
+                "visible_rows": 58,
+                "median_handler_layout_ms": 7.1000000005587935,
+                "median_input_to_paint_ms": 19.59999999962747,
+                "samples": [
+                  {
+                    "handler_layout_ms": 9.299999999813735,
+                    "input_to_paint_ms": 24.40000000037253,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 6.7000000001862645,
+                    "input_to_paint_ms": 16.90000000037253,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 7.2000000001862645,
+                    "input_to_paint_ms": 21.59999999962747,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 7.1000000005587935,
+                    "input_to_paint_ms": 16.200000000186265,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  },
+                  {
+                    "handler_layout_ms": 6.3999999994412065,
+                    "input_to_paint_ms": 19.59999999962747,
+                    "count": "58 of 1,077 records",
+                    "visible_rows": 58
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "29 of 1,077 records",
+                "visible_rows": 29,
+                "median_handler_layout_ms": 7,
+                "median_input_to_paint_ms": 18.799999999813735,
+                "samples": [
+                  {
+                    "handler_layout_ms": 7,
+                    "input_to_paint_ms": 18.799999999813735,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 12.100000000558794,
+                    "input_to_paint_ms": 29.600000000558794,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 6.699999999254942,
+                    "input_to_paint_ms": 16.09999999962747,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 7.6000000005587935,
+                    "input_to_paint_ms": 16.700000000186265,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  },
+                  {
+                    "handler_layout_ms": 6.1000000005587935,
+                    "input_to_paint_ms": 20.299999999813735,
+                    "count": "29 of 1,077 records",
+                    "visible_rows": 29
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "48 of 1,077 records",
+                "visible_rows": 48,
+                "median_handler_layout_ms": 6.6000000005587935,
+                "median_input_to_paint_ms": 20.299999999813735,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8.899999999441206,
+                    "input_to_paint_ms": 28.299999999813735,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 6.5,
+                    "input_to_paint_ms": 19.200000000186265,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 6.6000000005587935,
+                    "input_to_paint_ms": 17.5,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 6,
+                    "input_to_paint_ms": 20.299999999813735,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  },
+                  {
+                    "handler_layout_ms": 8.5,
+                    "input_to_paint_ms": 20.5,
+                    "count": "48 of 1,077 records",
+                    "visible_rows": 48
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "32 of 1,077 records",
+                "visible_rows": 32,
+                "median_handler_layout_ms": 7.5,
+                "median_input_to_paint_ms": 26,
+                "samples": [
+                  {
+                    "handler_layout_ms": 7.5,
+                    "input_to_paint_ms": 28.200000000186265,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 6.7000000001862645,
+                    "input_to_paint_ms": 24.399999999441206,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 6.7999999998137355,
+                    "input_to_paint_ms": 21.799999999813735,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 11.799999999813735,
+                    "input_to_paint_ms": 30.399999999441206,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  },
+                  {
+                    "handler_layout_ms": 8.599999999627471,
+                    "input_to_paint_ms": 26,
+                    "count": "32 of 1,077 records",
+                    "visible_rows": 32
+                  }
+                ]
+              },
+              "slop": {
+                "count": "27 of 1,077 records",
+                "visible_rows": 27,
+                "median_handler_layout_ms": 7.3999999994412065,
+                "median_input_to_paint_ms": 18.199999999254942,
+                "samples": [
+                  {
+                    "handler_layout_ms": 8,
+                    "input_to_paint_ms": 21.59999999962747,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 7.3999999994412065,
+                    "input_to_paint_ms": 18.199999999254942,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 9.200000000186265,
+                    "input_to_paint_ms": 27.299999999813735,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 6.599999999627471,
+                    "input_to_paint_ms": 18,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  },
+                  {
+                    "handler_layout_ms": 6.7999999998137355,
+                    "input_to_paint_ms": 16.700000000186265,
+                    "count": "27 of 1,077 records",
+                    "visible_rows": 27
+                  }
+                ]
+              }
+            }
+          },
+          "academia": {
+            "dom_nodes": 1209,
+            "body_scroll_height": 77302,
+            "viewport_width": 390,
+            "document_scroll_width": 390,
+            "dom_content_loaded_ms": 11.100000000558794,
+            "load_ms": 12.900000000372529,
+            "resource_count": 0,
+            "transferred_bytes": 71290,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [
+              {
+                "id": "research-search",
+                "label": "Search title, byline, format or local ID",
+                "width": 239
+              }
+            ],
+            "overflow_elements": [],
+            "queries": {
+              "quantum": {
+                "count": "14 records",
+                "visible_rows": 14,
+                "median_handler_layout_ms": 1,
+                "median_input_to_paint_ms": 21.199999999254942,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.3999999994412065,
+                    "input_to_paint_ms": 18.09999999962747,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 20.600000000558794,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.199999999254942,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 0.8999999994412065,
+                    "input_to_paint_ms": 21.700000000186265,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 22.299999999813735,
+                    "count": "14 records",
+                    "visible_rows": 14
+                  }
+                ]
+              },
+              "ternary": {
+                "count": "10 records",
+                "visible_rows": 10,
+                "median_handler_layout_ms": 1.099999999627471,
+                "median_input_to_paint_ms": 20.90000000037253,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 21.59999999962747,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 20.59999999962747,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 20.200000000186265,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1.2000000001862645,
+                    "input_to_paint_ms": 20.90000000037253,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  },
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 21.90000000037253,
+                    "count": "10 records",
+                    "visible_rows": 10
+                  }
+                ]
+              },
+              "invariant": {
+                "count": "7 records",
+                "visible_rows": 7,
+                "median_handler_layout_ms": 1.099999999627471,
+                "median_input_to_paint_ms": 21,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.099999999627471,
+                    "input_to_paint_ms": 21.899999999441206,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 20.40000000037253,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1.1000000005587935,
+                    "input_to_paint_ms": 21.100000000558794,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  },
+                  {
+                    "handler_layout_ms": 1.400000000372529,
+                    "input_to_paint_ms": 21,
+                    "count": "7 records",
+                    "visible_rows": 7
+                  }
+                ]
+              },
+              "consciousness": {
+                "count": "17 records",
+                "visible_rows": 17,
+                "median_handler_layout_ms": 1.7000000001862645,
+                "median_input_to_paint_ms": 25.799999999813735,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.7000000001862645,
+                    "input_to_paint_ms": 17.600000000558794,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.1000000005587935,
+                    "input_to_paint_ms": 29.200000000186265,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.699999999254942,
+                    "input_to_paint_ms": 18.799999999813735,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.7999999998137355,
+                    "input_to_paint_ms": 27.799999999813735,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  },
+                  {
+                    "handler_layout_ms": 1.7999999998137355,
+                    "input_to_paint_ms": 25.799999999813735,
+                    "count": "17 records",
+                    "visible_rows": 17
+                  }
+                ]
+              },
+              "slop": {
+                "count": "6 records",
+                "visible_rows": 6,
+                "median_handler_layout_ms": 1.2999999998137355,
+                "median_input_to_paint_ms": 25.799999999813735,
+                "samples": [
+                  {
+                    "handler_layout_ms": 1.2999999998137355,
+                    "input_to_paint_ms": 25.799999999813735,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 2.400000000372529,
+                    "input_to_paint_ms": 21.59999999962747,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1.7999999998137355,
+                    "input_to_paint_ms": 30.699999999254942,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 29,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  },
+                  {
+                    "handler_layout_ms": 1,
+                    "input_to_paint_ms": 21.299999999813735,
+                    "count": "6 records",
+                    "visible_rows": 6
+                  }
+                ]
+              }
+            }
+          },
+          "publication": {
+            "dom_nodes": 294,
+            "body_scroll_height": 7587,
+            "viewport_width": 390,
+            "document_scroll_width": 651,
+            "dom_content_loaded_ms": 13.5,
+            "load_ms": 14,
+            "resource_count": 0,
+            "transferred_bytes": 18108,
+            "skip_link": false,
+            "main_count": 1,
+            "h1_count": 1,
+            "searchboxes": [],
+            "overflow_elements": [
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              },
+              {
+                "tag": "CODE",
+                "id": "",
+                "class": "",
+                "width": 617
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "browser": "142.0.7444.175"
+}

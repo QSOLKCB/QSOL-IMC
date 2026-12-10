@@ -49,7 +49,7 @@ jobs:
       - name: Verify approved public file ledger
         shell: bash
         env:
-          APPROVED_STAGE_SHA256: 'a6682e9c91bf4283a07d407897177d1992fa19a89fbadf656ad7176cecad64ac'
+          APPROVED_STAGE_SHA256: 'ecae5991992ac1c6e567079c851519d159565c73e2439bbcb5089bdc16177925'
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/qsol-pages"
@@ -68,6 +68,15 @@ jobs:
           node tools/pages/full_text_browser.cjs "$release_dir" "$RUNNER_TEMP/full-text-browser.json" "$(command -v google-chrome)" "$expected"
           cat "$RUNNER_TEMP/full-text-browser.json"
 
+      - name: Qualify search, citations and accessible reader layouts
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/chrome-driver/node_modules/playwright-core"
+          node tools/pages/institute_browser.cjs "$RUNNER_TEMP/full-text-restored" \
+            "$RUNNER_TEMP/institute-browser.json" "$(command -v google-chrome)" \
+            evidence/archive-007/baseline.json
+
       - name: Checkout the frozen ARCHIVE-006 preservation source
         uses: actions/checkout@v4
         with:
@@ -85,6 +94,43 @@ jobs:
           pin = json.loads(Path("preservation/legacy-candidate.json").read_bytes())
           assert all(pin.get(k) == v for k,v in actual.items()), "Alexandria edition differs from reviewed receipt"
           PYTHON
+
+      - name: Verify original payloads and identities against ARCHIVE-006
+        run: |
+          python3 - <<'PYTHON'
+          import hashlib, json, os
+          from pathlib import Path
+          from zipfile import ZipFile
+          work = Path(os.environ['RUNNER_TEMP'])
+          current = work/'full-text-restored'
+          frozen_zip = work/'alexandria-003/qsol-imc-archive-006-legacy-collection.zip'
+          with ZipFile(frozen_zip) as frozen:
+              for name in ('research/publications/records.json', 'research/academia/manifest.json',
+                           'research/full-text/admission.json', 'research/full-text/holdings.json',
+                           'preservation/mirrors.json'):
+                  assert (current/name).read_bytes() == frozen.read('library/'+name), name
+              holdings = json.loads(frozen.read('library/research/full-text/holdings.json'))['artifacts']
+              for artifact in holdings:
+                  payload = (current/artifact['public_destination']).read_bytes()
+                  assert len(payload) == artifact['bytes']
+                  assert hashlib.sha256(payload).hexdigest() == artifact['sha256']
+          receipt = 'preservation/legacy-candidate.json'
+          assert Path(receipt).read_bytes() == (Path('.alexandria-006')/receipt).read_bytes()
+          print(f'{len(holdings)} original payloads and all catalogue identities preserved')
+          PYTHON
+
+      - name: Retain the qualified portable institute and browser evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: QSOL-IMC-v2.0.0-portable-and-qualification
+          path: |
+            ${{ runner.temp }}/full-text.zip
+            ${{ runner.temp }}/full-text-browser.json
+            ${{ runner.temp }}/institute-browser.json
+            ${{ runner.temp }}/institute-browser-screenshots/
+            ${{ runner.temp }}/pages-files.sha256
+          compression-level: 0
+          retention-days: 14
 
       - name: Retain the verified edition for owner authorization
         uses: actions/upload-artifact@v4
