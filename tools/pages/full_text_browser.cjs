@@ -79,6 +79,17 @@ async function qualify(site, receipt, chrome, expectedStage) {
           assert.equal(page.url(), new URL(destination, host.base).href);
           await page.locator('main').waitFor();
           report.home_destinations.push(destination);
+          if (destination === 'research/index.html') {
+            const recordID = 'qsol-r0034';
+            const record = records.find(row => row.id === recordID);
+            assert(record, 'missing recovery index sample '+recordID);
+            const recordDestination = 'research/publications/'+recordID+'/index.html';
+            await page.locator('article#'+recordID).getByRole('link', {name: record.title, exact: true}).click();
+            assert.equal(page.url(), new URL(recordDestination, host.base).href);
+            await page.getByRole('heading', {level: 1, name: record.title, exact: true}).waitFor();
+            await page.locator('main').getByText(recordID, {exact: true}).waitFor();
+            report.recovery_index_record_destination = recordDestination;
+          }
         }
         const cards = page.locator('[data-discovery]');
         assert.equal(await cards.count(),records.length);
