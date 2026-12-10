@@ -14,15 +14,15 @@ from stage import POLICY, ROOT, assemble, require, verify_site
 
 
 def portable(output, restore_to=None):
-    output = output.absolute()
+    output = output.parent.resolve() / output.name
     if restore_to is not None:
-        restore_to = restore_to.absolute()
-        require(not restore_to.exists() and not restore_to.resolve().is_relative_to(ROOT) and restore_to != output,
+        restore_to = restore_to.parent.resolve() / restore_to.name
+        require(not os.path.lexists(restore_to) and not restore_to.resolve().is_relative_to(ROOT) and restore_to != output,
                 "choose a new restoration directory outside the checkout")
     policy = json.loads(POLICY.read_bytes())
     files, held = assemble(ROOT, policy)
     require("research/full-text/admission.json" in files, "no admitted full-text edition")
-    require(not output.exists() and not output.is_relative_to(ROOT), "use a new file outside the checkout")
+    require(not os.path.lexists(output) and not output.is_relative_to(ROOT), "use a new file outside the checkout")
     with TemporaryDirectory(dir=output.parent) as tmp:
         archive = Path(tmp) / "library.zip"
         restored = Path(tmp) / "restored"

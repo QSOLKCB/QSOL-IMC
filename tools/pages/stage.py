@@ -24,6 +24,7 @@ from grand_library import ALLOWLIST as GRAND_LIBRARY_POLICY, members as grand_li
 from full_text import ADMISSION, add_reader_views, apply_full_text
 from legacy import HOLDINGS, POLICY_KEY as LEGACY_POLICY, apply_legacy
 from full_text_discovery import apply_discovery
+from scholarly import apply_scholarly
 from open_library import make_views as open_library_views, route_links
 
 POLICY = HERE.with_name("public-files.json")
@@ -340,6 +341,8 @@ def assemble(root, policy):
         apply_discovery(files, public["records"], [r for r,_ in artifacts], local)
     elif ADMISSION in files:
         apply_discovery(files, public["records"], json.loads(files[ADMISSION])["artifacts"])
+    if "canonical_site" in policy:
+        apply_scholarly(files, policy["canonical_site"])
     held = {term.casefold() for row in legacy["records"] if row["editorial_status"]=="held-review" or row.get("attribution_warning")
             for term in (row["doi"],row["title"]) if term}
     return files, held
