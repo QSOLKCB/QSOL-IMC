@@ -39,3 +39,9 @@ jobs:
           grep -q 'styles.css' index.html
           grep -q 'effects.css' index.html
           grep -q 'app.js' index.html
+
+      - name: Check approved citation types and bylines
+        run: python3 -B -m unittest discover -s tools/distribution -p 'test_*.py'
+
+      - name: Check deterministic portable distribution and mutations
+        run: python3 -B tools/distribution/qualify.py --commit "$(git rev-parse HEAD)" --cycles 2
