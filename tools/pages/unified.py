@@ -45,7 +45,8 @@ def search_records(files):
             'programmes': programmes_for_record, 'subjects': subjects,
             'full_text': bool(categories & {'original_pdfs', 'other_manuscripts'}),
             'files': len(assets),
-            'deposit': bool(categories & {'original_packages', 'reconstructed_packages'}),
+            'deposit': original.get('doi', '').startswith('10.5281/zenodo.')
+                       or bool(categories & {'original_packages', 'reconstructed_packages'}),
             'links': original.get('publication_links', []),
             'credits': (original.get('printed_credits') if manuscript else original.get('contributors')) or [],
         }

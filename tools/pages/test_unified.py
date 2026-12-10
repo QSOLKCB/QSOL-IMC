@@ -49,3 +49,9 @@ class UnifiedSearchTests(unittest.TestCase):
         self.assertIn('search.js', text)
         self.assertNotIn('fetch(', self.files[SEARCH+'search.js'].decode())
         self.assertIn((SEARCH+'index.html').removesuffix('index.html'), self.files['sitemap.xml'].decode())
+
+    def test_deposit_collection_includes_the_existing_zenodo_catalogue(self):
+        from test_open_library import Route
+        existing = set(Route(self.files['deposits/index.html']).records)
+        self.assertEqual(len(existing), 1051)
+        self.assertLessEqual(existing, {r['id'] for r in self.rows if r['deposit']})

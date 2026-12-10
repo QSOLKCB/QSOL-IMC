@@ -54,7 +54,8 @@ function expectedRecords(files) {
       date: source.publication_date || '', type: local ? 'Manuscript' : source.resource_type,
       subjects: source.subjects || [], programmes: membership,
       full_text: assets.some(asset => ['original pdf', 'original docx', 'original manuscript'].includes(asset.artifact_type.toLowerCase())),
-      deposit: assets.some(asset => asset.artifact_type.toLowerCase().includes('submission package')
+      deposit: (source.doi || '').startsWith('10.5281/zenodo.')
+        || assets.some(asset => asset.artifact_type.toLowerCase().includes('submission package')
         || asset.artifact_type.toLowerCase() === 'reconstructed deposit package'),
       files: assets.length, links: source.publication_links || [], credits
     };
