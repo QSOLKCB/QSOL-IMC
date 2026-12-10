@@ -68,17 +68,23 @@ class PagesTests(unittest.TestCase):
                          [[r for r in c["records"] if r["doi"] in allowed] for c in sources])
         home = (self.out/"index.html").read_text()
         self.assertIn("8 HISTORICAL DOI REFERENCES", home)
+        doi = "10.6084/m9.figshare.35275345.v1"
+        self.assertEqual(home.count(f'href="https://doi.org/{doi}"'), 1)
+        self.assertIn("Cite QSOL-IMC v2.0.0 (software metadata record)", home)
         for c in sources:
             for r in c["records"]:
                 self.assertEqual(r["doi"] in home, r["doi"] in allowed)
 
     def test_rehashed_ancillary_file_with_unapproved_doi_is_rejected(self):
         target = self.root/"styles.css"
-        target.write_text(target.read_text() + "/* https://doi.org/10.9999%2Funreviewed */")
-        self.policy["copy"]["styles.css"] = hashlib.sha256(target.read_bytes()).hexdigest()
-        with self.assertRaisesRegex(ValueError, "DOI outside public scope"):
-            stage(self.root, self.out, self.policy)
-        self.assertFalse(self.out.exists())
+        original = target.read_bytes()
+        for doi in ("10.9999%2Funreviewed", "10.6084/m9.figshare.35275345.v1"):
+            with self.subTest(doi=doi):
+                target.write_bytes(original + f"/* https://doi.org/{doi} */".encode())
+                self.policy["copy"]["styles.css"] = hashlib.sha256(target.read_bytes()).hexdigest()
+                with self.assertRaisesRegex(ValueError, "DOI outside public scope"):
+                    stage(self.root, self.out, self.policy)
+                self.assertFalse(self.out.exists())
 
     def test_directory_target_with_an_existing_index_is_rejected(self):
         target = self.root/"standards/index.html"
