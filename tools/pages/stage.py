@@ -27,6 +27,7 @@ from full_text_discovery import apply_discovery
 from scholarly import apply_scholarly
 from unified import apply_unified
 from institute import apply_institute
+from reader_scholar import apply_reader_scholar
 from open_library import make_views as open_library_views, route_links
 
 POLICY = HERE.with_name("public-files.json")
@@ -349,6 +350,8 @@ def assemble(root, policy):
         if policy.get("institutional_style"):
             apply_institute(files)
         apply_scholarly(files, policy["canonical_site"])
+        if policy.get("scholar_tools"):
+            apply_reader_scholar(files, policy["canonical_site"])
     held = {term.casefold() for row in legacy["records"] if row["editorial_status"]=="held-review" or row.get("attribution_warning")
             for term in (row["doi"],row["title"]) if term}
     return files, held
