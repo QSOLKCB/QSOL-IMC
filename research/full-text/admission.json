@@ -623,6 +623,327 @@
       "public_destination": "research/full-text/files/1e183f15e67e44bd18b0a4753f1f86cab779ec74fa716b0c04acf1deb6cca4b2.pdf",
       "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
       "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005C",
+      "artifact_id": "sha256-28d84c8e75970b68331b49494ac631e7eecc485a6824103b4daacc8f36212226",
+      "publication_ids": [
+        "qsol-r0034"
+      ],
+      "sha256": "28d84c8e75970b68331b49494ac631e7eecc485a6824103b4daacc8f36212226",
+      "bytes": 436764,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.5281/zenodo.21494678",
+      "edition": "v3.0.1",
+      "version_note": null,
+      "registry_publication_date": "2026-07-22",
+      "source": "ALEXANDRIA-002 preserved original",
+      "source_url": "https://doi.org/10.5281/zenodo.21494678",
+      "original_filename": "ETQ-303_formal_model_v3.0.1.pdf",
+      "licence": "MPL-2.0",
+      "licence_url": "https://www.mozilla.org/MPL/2.0/",
+      "terms": [
+        "Preserve notices, source and corresponding TeX, supplementary files and licence text together."
+      ],
+      "original": true,
+      "preservation": [
+        {
+          "item": "https://archive.org/details/qsol-imc-archive-002-public-selection-1",
+          "member": "originals/ETQ-303_formal_model_v3.0.1.pdf",
+          "package_sha256": "0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c"
+        }
+      ],
+      "public_destination": "research/full-text/files/28d84c8e75970b68331b49494ac631e7eecc485a6824103b4daacc8f36212226.pdf",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005C",
+      "artifact_id": "sha256-3974efe0265bd4e2ed2b9d21b1134bb7a42159d90225252dd73a4cf916f5e93e",
+      "publication_ids": [
+        "qsol-r0034"
+      ],
+      "sha256": "3974efe0265bd4e2ed2b9d21b1134bb7a42159d90225252dd73a4cf916f5e93e",
+      "bytes": 5251,
+      "media_type": "application/x-bibtex",
+      "artifact_type": "supplementary bibliography",
+      "title": "ETQ-303_references.bib",
+      "ordered_creators": [
+        "Slade, Trent"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.5281/zenodo.21494678",
+      "edition": "v3.0.1",
+      "version_note": null,
+      "registry_publication_date": "2026-07-22",
+      "source": "ALEXANDRIA-002 preserved original",
+      "source_url": "https://doi.org/10.5281/zenodo.21494678",
+      "original_filename": "ETQ-303_references.bib",
+      "licence": "MPL-2.0",
+      "licence_url": "https://www.mozilla.org/MPL/2.0/",
+      "terms": [
+        "Preserve notices, source and corresponding TeX, supplementary files and licence text together."
+      ],
+      "original": true,
+      "preservation": [
+        {
+          "item": "https://archive.org/details/qsol-imc-archive-002-public-selection-1",
+          "member": "originals/ETQ-303_references.bib",
+          "package_sha256": "0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c"
+        }
+      ],
+      "public_destination": "research/full-text/files/3974efe0265bd4e2ed2b9d21b1134bb7a42159d90225252dd73a4cf916f5e93e.bib",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005C",
+      "artifact_id": "sha256-3c26b22f7986b751716c5303d6c6c05033738f510c6c3b1795139144ecfb7939",
+      "publication_ids": [
+        "qsol-r0034"
+      ],
+      "sha256": "3c26b22f7986b751716c5303d6c6c05033738f510c6c3b1795139144ecfb7939",
+      "bytes": 41697,
+      "media_type": "application/x-tex",
+      "artifact_type": "supplementary source",
+      "title": "ETQ-303_formal_model_v3.0.1.tex",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.5281/zenodo.21494678",
+      "edition": "v3.0.1",
+      "version_note": null,
+      "registry_publication_date": "2026-07-22",
+      "source": "ALEXANDRIA-002 preserved original",
+      "source_url": "https://doi.org/10.5281/zenodo.21494678",
+      "original_filename": "ETQ-303_formal_model_v3.0.1.tex",
+      "licence": "MPL-2.0",
+      "licence_url": "https://www.mozilla.org/MPL/2.0/",
+      "terms": [
+        "Preserve notices, source and corresponding TeX, supplementary files and licence text together."
+      ],
+      "original": true,
+      "preservation": [
+        {
+          "item": "https://archive.org/details/qsol-imc-archive-002-public-selection-1",
+          "member": "originals/ETQ-303_formal_model_v3.0.1.tex",
+          "package_sha256": "0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c"
+        }
+      ],
+      "public_destination": "research/full-text/files/3c26b22f7986b751716c5303d6c6c05033738f510c6c3b1795139144ecfb7939.tex",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005C",
+      "artifact_id": "sha256-4a71cc6051baf4a2bd0afe3e9d4b6e807f4f1ef274f6d0f8781475f6b63a1d2d",
+      "publication_ids": [
+        "qsol-r0034"
+      ],
+      "sha256": "4a71cc6051baf4a2bd0afe3e9d4b6e807f4f1ef274f6d0f8781475f6b63a1d2d",
+      "bytes": 590938,
+      "media_type": "application/zip",
+      "artifact_type": "verified original submission package",
+      "title": "ETQ-303_Zenodo_Submission_v3.0.1.zip",
+      "ordered_creators": [
+        "Slade, Trent"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.5281/zenodo.21494678",
+      "edition": "v3.0.1",
+      "version_note": null,
+      "registry_publication_date": "2026-07-22",
+      "source": "ALEXANDRIA-002 preserved original",
+      "source_url": "https://doi.org/10.5281/zenodo.21494678",
+      "original_filename": "ETQ-303_Zenodo_Submission_v3.0.1.zip",
+      "licence": "MPL-2.0",
+      "licence_url": "https://www.mozilla.org/MPL/2.0/",
+      "terms": [
+        "Preserve notices, source and corresponding TeX, supplementary files and licence text together."
+      ],
+      "original": true,
+      "preservation": [
+        {
+          "item": "https://archive.org/details/qsol-imc-archive-002-public-selection-1",
+          "member": "originals/ETQ-303_Zenodo_Submission_v3.0.1.zip",
+          "package_sha256": "0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c"
+        }
+      ],
+      "public_destination": "research/full-text/files/4a71cc6051baf4a2bd0afe3e9d4b6e807f4f1ef274f6d0f8781475f6b63a1d2d.zip",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution",
+      "depositor_checksum_manifest": "UPLOAD_SHA256SUMS.txt",
+      "related_repository": "https://github.com/QSOLKCB/SONIFICATION/tree/2ca65c6540d7051a77ed571b83f5a9df453094ec",
+      "member_inventory": [
+        {
+          "path": "ETQ-303_data_table_v3.0.0.xlsx",
+          "sha256": "d14b61e9756468dfe24021ba020ce1583f3bfe82e414fd0f0b59c056ecdaeb83",
+          "bytes": 196961,
+          "licence": "MPL-2.0"
+        },
+        {
+          "path": "ETQ-303_formal_model_v3.0.1.pdf",
+          "sha256": "28d84c8e75970b68331b49494ac631e7eecc485a6824103b4daacc8f36212226",
+          "bytes": 436764,
+          "licence": "MPL-2.0"
+        },
+        {
+          "path": "ETQ-303_formal_model_v3.0.1.tex",
+          "sha256": "3c26b22f7986b751716c5303d6c6c05033738f510c6c3b1795139144ecfb7939",
+          "bytes": 41697,
+          "licence": "MPL-2.0"
+        },
+        {
+          "path": "ETQ-303_parameter_table_v3.0.0.csv",
+          "sha256": "798bf95c302a2b3e54dfcd1f4299c75dc4c1a4b3a446b7882d66d9e84c33598d",
+          "bytes": 10860,
+          "licence": "MPL-2.0"
+        },
+        {
+          "path": "ETQ-303_references.bib",
+          "sha256": "3974efe0265bd4e2ed2b9d21b1134bb7a42159d90225252dd73a4cf916f5e93e",
+          "bytes": 5251,
+          "licence": "MPL-2.0"
+        },
+        {
+          "path": "UPLOAD_SHA256SUMS.txt",
+          "sha256": "5a8de6c279452a4b9454266579f326965cea00d02249fb0e3cc9b95114c80068",
+          "bytes": 285,
+          "licence": "MPL-2.0"
+        }
+      ]
+    },
+    {
+      "section": "005C",
+      "artifact_id": "sha256-5a8de6c279452a4b9454266579f326965cea00d02249fb0e3cc9b95114c80068",
+      "publication_ids": [
+        "qsol-r0034"
+      ],
+      "sha256": "5a8de6c279452a4b9454266579f326965cea00d02249fb0e3cc9b95114c80068",
+      "bytes": 285,
+      "media_type": "text/plain",
+      "artifact_type": "supplementary checksum manifest",
+      "title": "UPLOAD_SHA256SUMS.txt",
+      "ordered_creators": [
+        "Slade, Trent"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.5281/zenodo.21494678",
+      "edition": "v3.0.1",
+      "version_note": null,
+      "registry_publication_date": "2026-07-22",
+      "source": "ALEXANDRIA-002 preserved original",
+      "source_url": "https://doi.org/10.5281/zenodo.21494678",
+      "original_filename": "UPLOAD_SHA256SUMS.txt",
+      "licence": "MPL-2.0",
+      "licence_url": "https://www.mozilla.org/MPL/2.0/",
+      "terms": [
+        "Preserve notices, source and corresponding TeX, supplementary files and licence text together."
+      ],
+      "original": true,
+      "preservation": [
+        {
+          "item": "https://archive.org/details/qsol-imc-archive-002-public-selection-1",
+          "member": "originals/UPLOAD_SHA256SUMS.txt",
+          "package_sha256": "0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c"
+        }
+      ],
+      "public_destination": "research/full-text/files/5a8de6c279452a4b9454266579f326965cea00d02249fb0e3cc9b95114c80068.txt",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005C",
+      "artifact_id": "sha256-798bf95c302a2b3e54dfcd1f4299c75dc4c1a4b3a446b7882d66d9e84c33598d",
+      "publication_ids": [
+        "qsol-r0034"
+      ],
+      "sha256": "798bf95c302a2b3e54dfcd1f4299c75dc4c1a4b3a446b7882d66d9e84c33598d",
+      "bytes": 10860,
+      "media_type": "text/csv",
+      "artifact_type": "supplementary dataset",
+      "title": "ETQ-303_parameter_table_v3.0.0.csv",
+      "ordered_creators": [
+        "Slade, Trent"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.5281/zenodo.21494678",
+      "edition": "3.0.0",
+      "version_note": "This unchanged v3.0.0 table is a file in the v3.0.1 deposit dated 2026-07-22.",
+      "registry_publication_date": "2026-07-22",
+      "source": "ALEXANDRIA-002 preserved original",
+      "source_url": "https://doi.org/10.5281/zenodo.21494678",
+      "original_filename": "ETQ-303_parameter_table_v3.0.0.csv",
+      "licence": "MPL-2.0",
+      "licence_url": "https://www.mozilla.org/MPL/2.0/",
+      "terms": [
+        "Preserve notices, source and corresponding TeX, supplementary files and licence text together."
+      ],
+      "original": true,
+      "preservation": [
+        {
+          "item": "https://archive.org/details/qsol-imc-archive-002-public-selection-1",
+          "member": "originals/ETQ-303_parameter_table_v3.0.0.csv",
+          "package_sha256": "0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c"
+        }
+      ],
+      "public_destination": "research/full-text/files/798bf95c302a2b3e54dfcd1f4299c75dc4c1a4b3a446b7882d66d9e84c33598d.csv",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005C",
+      "artifact_id": "sha256-d14b61e9756468dfe24021ba020ce1583f3bfe82e414fd0f0b59c056ecdaeb83",
+      "publication_ids": [
+        "qsol-r0034"
+      ],
+      "sha256": "d14b61e9756468dfe24021ba020ce1583f3bfe82e414fd0f0b59c056ecdaeb83",
+      "bytes": 196961,
+      "media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "artifact_type": "supplementary dataset",
+      "title": "ETQ-303_data_table_v3.0.0.xlsx",
+      "ordered_creators": [
+        "Slade, Trent"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.5281/zenodo.21494678",
+      "edition": "3.0.0",
+      "version_note": "This unchanged v3.0.0 table is a file in the v3.0.1 deposit dated 2026-07-22.",
+      "registry_publication_date": "2026-07-22",
+      "source": "ALEXANDRIA-002 preserved original",
+      "source_url": "https://doi.org/10.5281/zenodo.21494678",
+      "original_filename": "ETQ-303_data_table_v3.0.0.xlsx",
+      "licence": "MPL-2.0",
+      "licence_url": "https://www.mozilla.org/MPL/2.0/",
+      "terms": [
+        "Preserve notices, source and corresponding TeX, supplementary files and licence text together."
+      ],
+      "original": true,
+      "preservation": [
+        {
+          "item": "https://archive.org/details/qsol-imc-archive-002-public-selection-1",
+          "member": "originals/ETQ-303_data_table_v3.0.0.xlsx",
+          "package_sha256": "0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c"
+        }
+      ],
+      "public_destination": "research/full-text/files/d14b61e9756468dfe24021ba020ce1583f3bfe82e414fd0f0b59c056ecdaeb83.xlsx",
+      "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
+      "review_status": "Approved for website redistribution"
     }
-  ]
+  ],
+  "accompanying_licence_file": {
+    "sha256": "32ee9dbf6196874fc9d406c54a888a6c4cbb9aa4a7f35b46befeaff43a78fe85",
+    "bytes": 16727,
+    "source": "https://github.com/QSOLKCB/SONIFICATION/blob/2ca65c6540d7051a77ed571b83f5a9df453094ec/LICENSE",
+    "git_blob": "52d135112eeb402d23eeabbcd23513d389553ddd",
+    "public_destination": "research/full-text/licenses/MPL-2.0.txt",
+    "applies_to": "005C ETQ-303 originals"
+  }
 }

@@ -33,7 +33,7 @@ LICENCES = {
 ARTIFACT_FIELDS = set('section artifact_id publication_ids sha256 bytes media_type artifact_type title '
                       'ordered_creators catalogue_contributors doi edition registry_publication_date source '
                       'source_url licence licence_url terms original preservation public_destination '
-                      'redistribution_approval_ref review_status original_filename version_note member_inventory issue'.split())
+                      'redistribution_approval_ref review_status original_filename version_note member_inventory issue related_repository depositor_checksum_manifest'.split())
 MAX_ZIP_MEMBERS = 4096
 MAX_EXPANDED_BYTES = 128 * 1024 * 1024
 
@@ -118,6 +118,10 @@ def check_fields(row, by_id, decisions):
                 'artifact catalogue contributor roles differ from source')
     require('section' not in row or row['section'] in ('005A','005B','005C'), 'invalid edition section')
     require(public_url(row.get('source_url')), 'unsafe artifact source URL')
+    if 'related_repository' in row:
+        require(public_url(row['related_repository']) and urlsplit(row['related_repository']).hostname == 'github.com',
+                'invalid related source repository')
+
     require(row.get('licence') in LICENCES and row.get('licence_url') == LICENCES[row['licence']],
             'missing or inconsistent reviewed terms')
     for item in row.get('preservation', []):
@@ -175,6 +179,22 @@ def zip_members(data, supplied):
     return sorted(actual, key=lambda r:r['path'])
 
 
+def verify_depositor_checksums(data, members, manifest_path):
+    actual = {m['path']:m['sha256'] for m in members}
+    require(manifest_path in actual, 'missing depositor checksum manifest')
+    with zipfile.ZipFile(BytesIO(data)) as package:
+        raw_checks = package.read(manifest_path).decode('utf-8')
+    matched = set()
+    for line in raw_checks.splitlines():
+        if not line or line.startswith('#'):
+            continue
+        entry = re.fullmatch(r'([0-9a-f]{64}) [ *](.+)', line)
+        require(entry and entry[2] not in matched and actual.get(entry[2]) == entry[1],
+                'depositor checksum differs from ZIP member')
+        matched.add(entry[2])
+    require(matched, 'empty depositor checksum manifest')
+
+
 def relative(page_path, target):
     return posixpath.relpath(target, posixpath.dirname(page_path))
 
@@ -184,7 +204,12 @@ def file_card(row, here, members):
     title = escape(row['title'])
     kind = escape(row['artifact_type'])
     ext = row['public_destination'].rsplit('.',1)[-1]
-    anchors = [f'<a href="{link}" download>Download {ext.upper()}</a>']
+    label = 'Download ' + ext.upper()
+    if ext == 'zip':
+        label = 'Download original deposit' if row['artifact_type'] == 'verified original submission package' else 'Download deposit package'
+    elif row['artifact_type'].startswith('supplementary'):
+        label = f'Download supplementary material ({ext.upper()})'
+    anchors = [f'<a href="{link}" download>{label}</a>']
     if ext == 'pdf':
         anchors.insert(0,f'<a href="{link}">Read PDF</a>')
     fields = [('Creators', ', '.join(row['ordered_creators'])), ('Publication date', row.get('registry_publication_date')),
@@ -201,6 +226,10 @@ def file_card(row, here, members):
                         f'SHA-256 <code>{m["sha256"]}</code> · '
                         f'{escape(m.get("licence","Individual terms unspecified"))}</li>' for m in members)
         inventory = f'<details><summary>ZIP member inventory ({len(members)})</summary><ul>{items}</ul></details>'
+    if 'depositor_checksum_manifest' in row:
+        inventory += f'<p>Verified the depositor SHA-256 entries in <code>{escape(row["depositor_checksum_manifest"])}</code> against their ZIP members.</p>'
+    if 'related_repository' in row:
+        inventory += f'<p><a href="{escape(row["related_repository"], quote=True)}">View related source repository</a></p>'
     preservation = ''.join(f'<p><a href="{escape(p["item"],quote=True)}">Preserved edition</a> · '
                            f'<code>{escape(p["member"])}</code> · package SHA-256 <code>{p["package_sha256"]}</code></p>'
                            for p in row.get('preservation',[]))
@@ -281,6 +310,10 @@ def apply_full_text(root, files, policy):
         if name.endswith('.pdf'):
             require(data.startswith(b'%PDF-'), 'invalid original PDF signature')
         members = zip_members(data,row.get('member_inventory')) if name.endswith('.zip') else []
+        if 'depositor_checksum_manifest' in row:
+            require(name.endswith('.zip'), 'depositor checksums require a ZIP package')
+            verify_depositor_checksums(data, members, row['depositor_checksum_manifest'])
+
         artifacts.append((row,members))
         output[name] = data
     notice = manifest.get('accompanying_licence_file')

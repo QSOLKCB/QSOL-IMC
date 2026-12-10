@@ -12,7 +12,7 @@ import unittest
 import zipfile
 
 from full_text import ADMISSION, BASE, CATALOGUE, LICENCES, NOTICE, POLICY_KEY, STATUS, TYPES
-from full_text import apply_full_text, digest
+from full_text import apply_full_text, digest, verify_depositor_checksums, zip_members
 from stage import POLICY, ROOT, stage
 
 
@@ -174,6 +174,21 @@ class FullTextTests(unittest.TestCase):
         self.pin()
         with self.assertRaisesRegex(ValueError,'ZIP contents differ'):
             apply_full_text(self.root,self.files,self.policy)
+
+    def test_depositor_checksum_must_match_member(self):
+        data = b'synthetic source'
+        for expected in (digest(data), '0' * 64):
+            stream = BytesIO()
+            with zipfile.ZipFile(stream, 'w') as out:
+                out.writestr('source.txt', data)
+                out.writestr('SHA256SUMS', expected + '  source.txt\n')
+            archive = stream.getvalue()
+            members = zip_members(archive, None)
+            if expected == digest(data):
+                verify_depositor_checksums(archive, members, 'SHA256SUMS')
+            else:
+                with self.assertRaisesRegex(ValueError, 'depositor checksum differs'):
+                    verify_depositor_checksums(archive, members, 'SHA256SUMS')
 
     def test_failed_reader_join_does_not_change_existing_pages(self):
         self.files['papers/index.html']=b'<article>Missing record marker</article>'
