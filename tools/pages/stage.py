@@ -26,7 +26,7 @@ from legacy import HOLDINGS, POLICY_KEY as LEGACY_POLICY, apply_legacy
 from full_text_discovery import apply_discovery
 from scholarly import apply_scholarly
 from unified import apply_unified
-from institute import apply_institute
+from institute import RELEASE_DOI, apply_institute
 from reader_scholar import apply_reader_scholar
 from open_library import make_views as open_library_views, route_links
 
@@ -238,6 +238,10 @@ def verify_site(site, expected, held, collection_dois):
             searchable = json.dumps(json.loads(searchable), ensure_ascii=False)
         searchable = unquote(html.unescape(searchable)).casefold()
         permitted = public_dois | collection_dois if name in COLLECTION_VIEWS else public_dois
+        # The versioned software citation is separate from the historical research bibliography.
+        # Admit only the exact release DOI, and only on the institute homepage.
+        if name == "index.html":
+            permitted = permitted | {RELEASE_DOI}
         direct = "https://api.datacite.org/dois/"
         for match in DOI.finditer(searchable):
             identifier = match[0].rstrip(".;:)")

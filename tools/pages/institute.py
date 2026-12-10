@@ -9,6 +9,7 @@ import re
 HERE = Path(__file__).resolve().parent
 CSS = "assets/institute.css"
 ICON = "assets/favicon.svg"
+RELEASE_DOI = "10.6084/m9.figshare.35275345.v1"
 
 
 def relative_root(path):
@@ -89,6 +90,8 @@ def home_hero(stats):
         '<dl class="institute-statistics">' + numbers + '</dl>'
         '<p class="institute-count-note">Bibliography records and manuscript editions can describe the same work. '
         'Original files are counted once by SHA-256.</p>'
+        '<p class="institute-count-note">Cite QSOL-IMC v2.0.0 (software metadata record): '
+        f'<a href="https://doi.org/{RELEASE_DOI}">{RELEASE_DOI}</a>.</p>'
         '</section><nav class="hero-actions institute-resources" aria-label="Research services">' + browse + '</nav>'
     )
 

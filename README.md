@@ -2,7 +2,9 @@
 
 QSOL-IMC is the independent research institute founded by Trent Slade in Adelaide, Australia. Its public library preserves original manuscripts, computational research, creative works and their bibliographic histories. Readers can open, download and verify research without an account.
 
-[![Pages verification and deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apush+branch%3Amain) [![Pull request verification](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?event=pull_request)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apull_request) · [Founder’s ORCID](https://orcid.org/0009-0002-4515-9237)
+[![Pages verification and deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apush+branch%3Amain) [![Pull request verification](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?event=pull_request)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apull_request) · [![DOI](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35275345.v1-blue)](https://doi.org/10.6084/m9.figshare.35275345.v1) · [Founder’s ORCID](https://orcid.org/0009-0002-4515-9237)
+
+**Cite the institute software (v2.0.0):** [10.6084/m9.figshare.35275345.v1](https://doi.org/10.6084/m9.figshare.35275345.v1) (Figshare software metadata record; individual research works retain their own citations and licences).
 
 **[Enter the institute](https://qsolkcb.github.io/QSOL-IMC/) · [Search all research](https://qsolkcb.github.io/QSOL-IMC/research/find/) · [Read the Academia manuscripts](https://qsolkcb.github.io/QSOL-IMC/research/academia/)**
 
