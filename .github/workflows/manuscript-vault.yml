@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MPL-2.0
 # Copyright (c) 2026 Trent Slade / QSOL-IMC
 name: Manuscript review
-on: [pull_request, workflow_dispatch]
+on: [workflow_call, workflow_dispatch]
 permissions:
   contents: read
 jobs:

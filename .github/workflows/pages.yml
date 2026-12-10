@@ -7,107 +7,75 @@ on:
   push:
     branches:
       - main
-  workflow_dispatch:
-    inputs:
-      approved_commit:
-        description: Full SHA of the owner-approved main commit
-        required: true
-        type: string
-      approved_stage_sha256:
-        description: SHA-256 of the owner-approved public file ledger
-        required: true
-        type: string
+      - review/grand-004k
 
 permissions:
   contents: read
 
 jobs:
-  static-checks:
+  validate:
+    uses: ./.github/workflows/validate.yml
+
+  alexandria:
+    uses: ./.github/workflows/alexandria.yml
+
+  manuscripts:
+    uses: ./.github/workflows/manuscript-vault.yml
+
+  public-stage:
+    needs: [validate, alexandria, manuscripts]
     runs-on: ubuntu-latest
     steps:
-      - name: Check manual deployment request
-        if: github.event_name == 'workflow_dispatch'
-        env:
-          APPROVED_COMMIT: ${{ inputs.approved_commit }}
-        run: |
-          test "$GITHUB_REPOSITORY" = QSOLKCB/QSOL-IMC
-          test "$GITHUB_REF" = refs/heads/main
-          test "$GITHUB_SHA" = "$APPROVED_COMMIT"
-
-      - name: Checkout
+      - name: Checkout tested commit
         uses: actions/checkout@v4
         with:
           persist-credentials: false
 
-      - name: Check JavaScript syntax
-        run: node --check app.js
-
-      - name: Verify curated catalog and priority groups
-        run: node scripts/validate-catalog.cjs
-
-      - name: Verify DOI-HARVEST offline fixtures
-        run: python3 -m unittest discover -s tools/doi-harvest -p 'test_*.py'
-
       - name: Verify public staging policy
         run: python3 -B -m unittest discover -s tools/pages -p 'test_*.py'
 
-      - name: Verify static assets
-        shell: bash
-        run: |
-          test -f index.html
-          test -f styles.css
-          test -f effects.css
-          test -f app.js
-          test -f assets/qsol-constellation.svg
-          grep -q 'styles.css' index.html
-          grep -q 'effects.css' index.html
-          grep -q 'app.js' index.html
-
-      - name: Stage reviewed public files
+      - name: Stage approved public edition
         run: python3 -B tools/pages/stage.py "$RUNNER_TEMP/qsol-pages"
 
-      - name: Check staged file ledger
+      - name: Verify approved public file ledger
         shell: bash
         env:
-          APPROVED_STAGE_SHA256: ${{ inputs.approved_stage_sha256 }}
+          APPROVED_STAGE_SHA256: 'd5a717487702cdab409fb442fb3d2d6f24502495c88e560db96879da78ec768f'
         run: |
+          set -euo pipefail
           cd "$RUNNER_TEMP/qsol-pages"
           find . -type f -printf '%P\0' | LC_ALL=C sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/pages-files.sha256"
-          actual=$(sha256sum "$RUNNER_TEMP/pages-files.sha256" | cut -d' ' -f1)
-          echo "Staged public file ledger SHA-256: $actual"
-          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
-            test "$actual" = "$APPROVED_STAGE_SHA256"
-          fi
+          printf '%s  %s\n' "$APPROVED_STAGE_SHA256" "$RUNNER_TEMP/pages-files.sha256" | sha256sum --check
 
-      - name: Upload checked public stage
-        if: github.event_name == 'workflow_dispatch'
+      - name: Upload verified public stage
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'QSOLKCB/QSOL-IMC'
         uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ runner.temp }}/qsol-pages
           include-hidden-files: true
 
   deploy:
-    if: github.event_name == 'workflow_dispatch' && github.repository == 'QSOLKCB/QSOL-IMC' && github.ref == 'refs/heads/main' && github.sha == inputs.approved_commit
-    needs: static-checks
+    needs: public-stage
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'QSOLKCB/QSOL-IMC'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     permissions:
       contents: read
       pages: write
       id-token: write
-    concurrency:
-      group: pages
-      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
     steps:
-      - name: Recheck live main after environment approval
+      - name: Confirm verified commit still heads main
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           live=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
           test "$live" = "$GITHUB_SHA"
 
-      - name: Deploy to GitHub Pages
+      - name: Deploy verified public stage
         id: deployment
         uses: actions/deploy-pages@v4

@@ -1,6 +1,8 @@
 # Pages staging
 
-The existing Pages workflow builds a fresh public staging directory after validation. Its upload step takes that directory as its only input. The retained policy names every copied or generated public file and pins the copied source bytes.
+The Pages workflow runs catalogue and distribution checks, Alexandria verification, manuscript checks and public staging tests. Pull requests exercise the proposed merge. A push to the final review branch tests its exact head. Both paths validate the public files with read-only permissions.
+
+After the owner merges the qualified promotion, a push to `main` runs the same checks on the actual main commit. The workflow hashes the sorted public file ledger and compares it to the approved stage SHA-256. Only a successful main push can upload that checked directory. The deploy job reads live main again and deploys that run’s artifact when the commit still matches. GitHub Pages must use the GitHub Actions publishing source and allow automatic deployment to the public site.
 
 From the checkout, use Python 3 to prepare an unused directory outside Git:
 
