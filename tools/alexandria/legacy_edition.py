@@ -43,6 +43,13 @@ def build(output):
         site = source/'library'
         stage(ROOT, site, policy)
         members, held = assemble(ROOT, policy)
+        pin = json.loads((ROOT/'preservation/legacy-candidate.json').read_bytes())
+        current_ledger = hashlib.sha256(''.join(
+            f'{hashlib.sha256(data).hexdigest()}  {name}\n'
+            for name,data in sorted(members.items())).encode()).hexdigest()
+        mirrors.require(current_ledger == pin['stage_ledger_sha256'],
+                        'ALEXANDRIA-003 is frozen. Reproduce it from commit '
+                        'deca997cd7b2a0d4c2a25e696538812c1117dc8b in a separate checkout.')
         originals = {a['public_destination']: a for a in json.loads(members[HOLDINGS])['artifacts']}
         (source/'README.md').write_text(README,encoding='utf-8')
         for name in ('CITATION.cff','LICENSE','LICENSING.md'):
