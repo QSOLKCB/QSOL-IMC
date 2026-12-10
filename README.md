@@ -110,7 +110,7 @@ For individual research works, cite their credited creators and edition-specific
 
 ## Licence
 
-The original archive infrastructure is distributed under the [Mozilla Public License 2.0](LICENSE). Research artifacts retain their own licences and attribution; inclusion does not imply peer review or independent scientific validation. See [Licensing and attribution](LICENSING.md) and [Academic standards](ACADEMIC_STANDARDS.md).
+The original archive infrastructure is distributed under the [Mozilla Public License 2.0](LICENSE). Research artifacts retain their own licences and attribution; inclusion does not imply peer review or independent scientific validation. See [Licensing and attribution policy](LICENSING.md) and [Academic standards](ACADEMIC_STANDARDS.md).
 
 ---
 
