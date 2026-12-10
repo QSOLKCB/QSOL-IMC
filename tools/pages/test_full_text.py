@@ -99,6 +99,22 @@ class FullTextTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'catalogue binding'):
             apply_full_text(self.root,self.files,self.policy)
 
+    def test_new_section_retains_the_earlier_decision(self):
+        new_pdf = b'%PDF-1.4\n%part of a later edition\n%%EOF\n'
+        new_row = self.make_row(new_pdf, 'pdf')
+        new_decision = digest(b'Separate decision for a later edition')
+        new_row.update(section='005E', redistribution_approval_ref='sha256:' + new_decision)
+        self.manifest['artifacts'].append(new_row)
+        self.pin()
+        for single_decision in (self.decision, new_decision):
+            self.policy['full_text_approval_sha256'] = [single_decision]
+            with self.assertRaisesRegex(ValueError, 'exact-edition approval'):
+                apply_full_text(self.root, self.files, self.policy)
+        self.policy['full_text_approval_sha256'] = [self.decision, new_decision]
+        apply_full_text(self.root, self.files, self.policy)
+        self.assertEqual(self.files[self.row['public_destination']], self.artifact)
+        self.assertEqual(self.files[new_row['public_destination']], new_pdf)
+
     def test_absence_unlisted_file_duplicate_and_changed_bytes(self):
         absent=self.root.parent/'empty'
         absent.mkdir()
