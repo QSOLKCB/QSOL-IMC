@@ -1,0 +1,77 @@
+{
+  "schema": "qsol.public.combined-source-index.v1",
+  "collections": [
+    {
+      "id": "uft-id-3-0",
+      "repository": "UFT-ID-3.0",
+      "commit": "bb745ce65abbfafd569e182a455504292f70be27",
+      "records": [
+        {
+          "doi": "10.5281/zenodo.22108865",
+          "label": "UFT-ID 3.0 — Lean 4 Observation Formalization and Reproducible Scholarly Archive"
+        }
+      ]
+    },
+    {
+      "id": "uff",
+      "repository": "UFF",
+      "commit": "596cd732df61587aa1a9801cad1ec13483b1347f",
+      "records": [
+        {
+          "doi": "10.5281/zenodo.22026554",
+          "label": "QSOL UFF v5.3.0 — Nonclaim Calibration"
+        }
+      ]
+    },
+    {
+      "id": "qec",
+      "repository": "QEC",
+      "commit": "27bbc798c4e38138ca5b0fff70b15c3271a1917d",
+      "records": []
+    },
+    {
+      "id": "qsolqec",
+      "repository": "QSOLQEC",
+      "commit": "723b35d1321df53fb646ffe4d458fa4737558efb",
+      "records": []
+    },
+    {
+      "id": "sonification",
+      "repository": "SONIFICATION",
+      "commit": "2ca65c6540d7051a77ed571b83f5a9df453094ec",
+      "records": [
+        {
+          "doi": "10.5281/zenodo.21494678",
+          "label": "ETQ-303 v3.0.1"
+        },
+        {
+          "doi": "10.5281/zenodo.22831753",
+          "label": "D4-TIA v2.0.0"
+        },
+        {
+          "doi": "10.5281/zenodo.24097287",
+          "label": "FORMAL-001 research.1"
+        }
+      ]
+    },
+    {
+      "id": "spectral",
+      "repository": "SPECTRAL",
+      "commit": "9287041aebf93b7d33a5bea0a138c7f79024c596",
+      "records": [
+        {
+          "doi": "10.5281/zenodo.21308248",
+          "label": "Spectral Algebraics"
+        },
+        {
+          "doi": "10.5281/zenodo.21293821",
+          "label": "Collective Modes v1.2"
+        },
+        {
+          "doi": "10.5281/zenodo.21292906",
+          "label": "Collective Modes v1.0"
+        }
+      ]
+    }
+  ]
+}

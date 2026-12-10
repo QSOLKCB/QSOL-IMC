@@ -1,5 +1,11 @@
 # Portable catalogue distribution
 
+## Grand Library
+
+From the reviewed checkout, build the approved 1,077-record metadata edition into a fresh output path with `python3 -B tools/distribution/grand_library.py /absolute/path/to/grand-library.zip`. The command verifies each allowlisted source and reads back every ZIP member. Open the restored `index.html` for the standalone library. The public Pages build uses these same library and bibliography files in the institute site. The ZIP's root page supplies standalone navigation. The raw records JSON retains the exact approved proposal bytes. The accompanying editorial receipt records the subsequent approval. [Public distribution allowlist](grand-library-allowlist.json)
+
+## Original 40-record catalogue
+
 This edition publishes the 40 existing v0.3.0 citations with programme search, record pages, citation downloads and archive attribution. It has its own static root. The full upstream website, private corpus, held cases and manuscript bytes have separate admission requirements.
 
 The reviewed input paths and SHA-256 values are in [allowlist.json](allowlist.json). Each generated page is explicitly named. Builds read immutable regular blobs from the specified Git commit. The working directory, untracked files, repository internals and adjacent recovery workspace never become inputs. Change the reviewed digests and page list through review when admitting new content. The executing generator must also match the committed bytes. The catalogue retains stable local record IDs and URLs while rebuilding the original approved Alexandria CSL view, including citation types, dates, titles, author sequence and versions. Its bytes must reproduce the approved bibliography member SHA-256. The generated HTML and its search use those validated types. The catalogue covers the previously admitted creator bylines. Additional contributor information requires separate review. Source terms and the archive rights policy accompany the files.

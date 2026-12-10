@@ -1,0 +1,26 @@
+{
+  "schema": "qsol.public.editorial-admission.v1",
+  "decision": "Approved for bibliographic metadata admission",
+  "owner": "Trent Slade",
+  "date": "2026-12-10",
+  "records": 1077,
+  "registry_records": 563,
+  "historical_records": 514,
+  "existing_ids_retained": 40,
+  "new_manuscript_admissions": 0,
+  "bindings": {
+    "historical": {
+      "manifest": "489690ba8bf59614fdb063b631cf591dddd3cfc17309b147e036b2b291b4934d",
+      "projection": "55e00a059fe213c465dd8d64b4a8754c362389de5d70129bc96229cc5299fa63"
+    },
+    "registry": {
+      "manifest": "40d6c6256fde7940ddb0c1f4d9e955fa4ce2a4ebf4a2033593c4dc3b83e78adb",
+      "projection": "da31d5ea13103bd4d0d4c0e621133d17cd700a24adc6a2efac2520513e00d592"
+    },
+    "combined": {
+      "manifest": "154b3cb221f70b084f896bd69837009d63dd9ae6882d28680cd133d7c9f1d284",
+      "projection": "1e8f7dcdf0976e0d80745027e004908af9a00370a5062e0352efe887ba073025"
+    }
+  },
+  "scope": "The approved records JSON preserves proposal-era labels as part of the exact bytes named by the owner. This receipt records their subsequent editorial approval. Held identities remain excluded. Manuscript rights and distribution require separate approval."
+}

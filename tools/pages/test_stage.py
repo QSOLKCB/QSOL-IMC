@@ -27,15 +27,24 @@ class PagesTests(unittest.TestCase):
             dest=self.root/name
             dest.parent.mkdir(parents=True,exist_ok=True)
             shutil.copyfile(ROOT/name,dest)
+        edition = "research/editions/grand-library"
+        shutil.copytree(ROOT/edition, self.root/edition)
+        policy_path = Path("tools/distribution/grand-library-allowlist.json")
+        (self.root/policy_path).parent.mkdir(parents=True)
+        shutil.copyfile(ROOT/policy_path, self.root/policy_path)
         self.out=self.base/"staged"
 
     def test_public_roster_and_all_legacy_fragments(self):
         stage(self.root,self.out,self.policy)
         old=json.loads((ROOT/"research/records.json").read_bytes())["records"]
         pub=json.loads((ROOT/"research/publications/records.json").read_bytes())["records"]
+        admitted=json.loads((self.out/"research/publications/records.json").read_bytes())["records"]
+        self.assertEqual(len(admitted), 1077)
+        self.assertEqual(len(pub), 40)
+        self.assertLessEqual({(r["doi"],r["id"]) for r in pub}, {(r["doi"],r["id"]) for r in admitted})
         visible=json.loads((self.out/"research/records.json").read_bytes())["records"]
-        self.assertEqual([r["id"] for r in pub],[r["id"] for r in visible])
-        self.assertEqual([r["doi"] for r in pub],[r["doi"] for r in visible])
+        self.assertEqual([r["id"] for r in admitted],[r["id"] for r in visible])
+        self.assertEqual([r["doi"] for r in admitted],[r["doi"] for r in visible])
         tree=Links()
         tree.feed((self.out/"research/index.html").read_text())
         self.assertTrue(all(r["id"] in tree.targets for r in old))
@@ -75,12 +84,35 @@ class PagesTests(unittest.TestCase):
         stage(self.root,self.out,self.policy)
         source = json.loads((self.root/"research/publications/records.json").read_bytes())
         public = json.loads((self.out/"research/publications/records.json").read_bytes())
-        self.assertEqual([r["doi"] for r in source["records"]],[r["doi"] for r in public["records"]])
+        self.assertLessEqual({r["doi"] for r in source["records"]}, {r["doi"] for r in public["records"]})
+        self.assertEqual(hashlib.sha256((self.out/"research/publications/records.json").read_bytes()).hexdigest(),
+                         "1e8f7dcdf0976e0d80745027e004908af9a00370a5062e0352efe887ba073025")
         for row in public["records"]:
-            self.assertIn(row["attribution"]["source"], {"Zenodo","Crossref","DataCite"})
+            if "historical_registration" in row:
+                self.assertEqual(row["attribution"]["source"], "DataCite Activities")
+                self.assertEqual(row["attribution"]["status"], "historical-registry-orcid-match")
+            else:
+                self.assertIn(row["attribution"]["source"], {"Zenodo","Crossref","DataCite"})
             self.assertNotIn("pointer",row["attribution"])
         self.assertTrue(all(b"metadata/source-snapshots/" not in p.read_bytes()
                             for p in self.out.rglob("*") if p.is_file()))
+
+    def test_unreviewed_grand_library_detail_fails_closed(self):
+        detail = self.root/"research/editions/grand-library/research/publications/qsol-r0034/index.html"
+        detail.write_bytes(detail.read_bytes() + b"unreviewed edit")
+        with self.assertRaisesRegex(ValueError, "unreviewed edition member"):
+            stage(self.root, self.out, self.policy)
+        self.assertFalse(self.out.exists())
+
+    def test_added_manuscript_fails_even_after_allowlist_repin(self):
+        policy_path = self.root/"tools/distribution/grand-library-allowlist.json"
+        distribution = json.loads(policy_path.read_bytes())
+        distribution["files"]["paper.pdf"] = "0"*64
+        policy_path.write_text(json.dumps(distribution))
+        self.policy["grand_library_allowlist_sha256"] = hashlib.sha256(policy_path.read_bytes()).hexdigest()
+        with self.assertRaisesRegex(ValueError, "unauthorized or missing Grand Library path"):
+            stage(self.root, self.out, self.policy)
+        self.assertFalse(self.out.exists())
 
     def test_changed_input_fails_closed(self):
         with (self.root/"app.js").open("a") as f:f.write("\nmodified")

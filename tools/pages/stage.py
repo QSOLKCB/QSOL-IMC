@@ -12,11 +12,15 @@ import os
 from pathlib import Path, PurePosixPath
 import re
 import shutil
+import sys
 import tempfile
 from urllib.parse import unquote, urlsplit
 
 HERE = Path(__file__).resolve()
 ROOT = HERE.parents[2]
+sys.path.insert(0, str(ROOT / "tools/distribution"))
+from grand_library import ALLOWLIST as GRAND_LIBRARY_POLICY, members as grand_library_members
+
 POLICY = HERE.with_name("public-files.json")
 NOTICE = """<!-- SPDX-License-Identifier: MPL-2.0
 Copyright (c) 2026 Trent Slade / QSOL-IMC
@@ -87,7 +91,7 @@ def public_collection_views(files, allowed):
     files["CATALOG.json"] = encode(catalog)
 
 
-def projected_views(public, legacy, sources, study):
+def projected_views(public, legacy, sources, study, observed_dois):
     by_doi = {row["doi"]: row for row in public["records"]}
     require(len(by_doi) == len(public["records"]), "duplicate publication DOI")
     rows = [{k: row[k] for k in ("id","doi","title","authors","publication_date")}
@@ -153,7 +157,7 @@ def projected_views(public, legacy, sources, study):
     writer = csv.writer(timeline,lineterminator="\n")
     writer.writerow(["doi", "initial_utc", "transition_utc"])
     for row in study["records"]:
-        if row["doi"] in by_doi:
+        if row["doi"] in observed_dois:
             initial, transition = row["initial_state_observation"], row["transition"]
             observations.append({"doi":row["doi"],"initial_utc":initial["time"],"transition_utc":transition["time"],
                                  "from":transition["from"],"to":transition["to"]})
@@ -220,8 +224,12 @@ def verify_site(site, expected, held, collection_dois):
             searchable = json.dumps(json.loads(searchable), ensure_ascii=False)
         searchable = unquote(html.unescape(searchable)).casefold()
         permitted = public_dois | collection_dois if name in COLLECTION_VIEWS else public_dois
+        direct = "https://api.datacite.org/dois/"
         for match in DOI.finditer(searchable):
-            require(match[0].rstrip(".;:)") in permitted, "DOI outside public scope in " + name)
+            identifier = match[0].rstrip(".;:)")
+            if searchable[max(0, match.start() - len(direct)):match.start()] == direct:
+                identifier = identifier.removesuffix("/activities")
+            require(identifier in permitted, "DOI outside public scope in " + name)
         if name.endswith(".html"):
             pages[name] = Links()
             pages[name].feed(data.decode())
@@ -281,8 +289,17 @@ def assemble(root, policy):
     public_collection_views(files, set(policy["public_collection_dois"]))
     public_registry_labels(files)
     legacy = inputs["research/records.json"]
-    views = projected_views(json.loads(files["research/publications/records.json"]),legacy,
-                            inputs["research/artifacts/manifest.json"],inputs[STUDY+"observations.json"])
+    seed = json.loads(files["research/publications/records.json"])["records"]
+    verified(root, GRAND_LIBRARY_POLICY.as_posix(), policy["grand_library_allowlist_sha256"])
+    edition = grand_library_members(root)
+    files.update({name: data for name, data in edition.items() if name.startswith("research/")})
+    public = json.loads(files["research/publications/records.json"])
+    by_doi = {row["doi"]: row["id"] for row in public["records"]}
+    require(all(by_doi.get(row["doi"]) == row["id"] for row in seed), "existing public ID reassigned")
+    # Additional raw study observations have a separate approval boundary.
+    observed_dois = {row["doi"] for row in seed}
+    views = projected_views(public, legacy, inputs["research/artifacts/manifest.json"],
+                            inputs[STUDY+"observations.json"], observed_dois)
     require(set(views)==set(policy["generated"]) and not set(views).intersection(files), "generated path policy mismatch")
     files.update(views)
     held = {term.casefold() for row in legacy["records"] if row["editorial_status"]=="held-review" or row.get("attribution_warning")
