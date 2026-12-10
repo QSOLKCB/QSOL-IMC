@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: MPL-2.0
 # Copyright (c) 2026 Trent Slade / QSOL-IMC
 """Check the three reader routes against the approved metadata and rights evidence."""
+import hashlib
 import json
 from html.parser import HTMLParser
 from pathlib import PurePosixPath
@@ -29,6 +30,12 @@ class OpenLibraryTests(unittest.TestCase):
     def setUpClass(cls):
         cls.files, _ = assemble(ROOT, json.loads(POLICY.read_bytes()))
         cls.records = json.loads(cls.files["research/publications/records.json"])["records"]
+        policy = json.loads(POLICY.read_bytes())
+        cls.artifacts = []
+        if "full_text_admission_sha256" in policy:
+            admission = cls.files["research/full-text/admission.json"]
+            assert hashlib.sha256(admission).hexdigest() == policy["full_text_admission_sha256"]
+            cls.artifacts = json.loads(admission)["artifacts"]
 
     def test_public_routes_are_named_and_discoverable(self):
         for slug in ("preprints", "papers", "deposits"):
@@ -50,8 +57,14 @@ class OpenLibraryTests(unittest.TestCase):
                 self.assertEqual(set(view.records), expected)
                 self.assertEqual(set(view.records), {PurePosixPath(link).parent.name for link in view.links
                                  if link.startswith("../research/publications/")})
-                self.assertEqual({a for a in view.links if a.startswith("https:")}, {
-                    "https://doi.org/" + r["doi"] for r in self.records if r["id"] in expected})
+                links = {"https://doi.org/" + r["doi"] for r in self.records if r["id"] in expected}
+                for row in self.artifacts:
+                    if expected.intersection(row["publication_ids"]):
+                        links.update((row["licence_url"], row["source_url"]))
+                        links.update(mirror["item"] for mirror in row["preservation"])
+                        if row.get("related_repository"):
+                            links.add(row["related_repository"])
+                self.assertEqual({a for a in view.links if a.startswith("https:")}, links)
 
     def test_preservation_rights_and_repository_evidence(self):
         data = self.files["deposits/index.html"]
@@ -72,9 +85,16 @@ class OpenLibraryTests(unittest.TestCase):
                     self.assertIn(member["applicable_terms"].encode(), data)
         self.assertIn(b"Equivalence to an original Zenodo upload remains unverified", data)
         self.assertIn(b"5fec39922a15c14e36fcfd953cde1524369323b5680caa78996370d4414af344", data)
-        self.assertTrue(all(not a.lower().endswith((".pdf", ".zip", ".docx")) for a in view.links))
-        for name in self.files:
-            self.assertFalse(name.lower().endswith((".pdf", ".zip", ".docx")))
+        formats = (".pdf", ".zip", ".docx")
+        binary_rows = [r for r in self.artifacts if r["public_destination"].endswith(formats)]
+        self.assertEqual({name for name in self.files if name.lower().endswith(formats)},
+                         {r["public_destination"] for r in binary_rows})
+        self.assertEqual({a for a in view.links if a.lower().endswith(formats)},
+                         {"../" + r["public_destination"] for r in binary_rows if zenodo.intersection(r["publication_ids"])})
+        for row in binary_rows:
+            data = self.files[row["public_destination"]]
+            self.assertEqual(len(data), row["bytes"])
+            self.assertEqual(hashlib.sha256(data).hexdigest(), row["sha256"])
 
 
 if __name__ == "__main__":

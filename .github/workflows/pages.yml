@@ -8,6 +8,10 @@ on:
     branches:
       - main
       - review/grand-004k
+      - review/archive-005a
+      - review/archive-005b
+      - review/archive-005c
+      - review/archive-005d
 
 permissions:
   contents: read
@@ -40,7 +44,7 @@ jobs:
       - name: Verify approved public file ledger
         shell: bash
         env:
-          APPROVED_STAGE_SHA256: 'd5a717487702cdab409fb442fb3d2d6f24502495c88e560db96879da78ec768f'
+          APPROVED_STAGE_SHA256: '738d875a6553585dc3bbf0839858918ef298da49c243f10e2df2880dadc4064f'
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/qsol-pages"

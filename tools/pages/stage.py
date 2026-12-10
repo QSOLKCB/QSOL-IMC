@@ -21,6 +21,7 @@ ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / "tools/distribution"))
 from grand_library import ALLOWLIST as GRAND_LIBRARY_POLICY, members as grand_library_members
 
+from full_text import ADMISSION, apply_full_text
 from open_library import make_views as open_library_views, route_links
 
 POLICY = HERE.with_name("public-files.json")
@@ -214,9 +215,13 @@ def verify_site(site, expected, held, collection_dois):
     actual = {p.relative_to(site).as_posix() for p in entries if p.is_file()}
     require(actual == set(expected), "missing or unauthorized staged path")
     pages = {}
+    originals = {row["public_destination"] for row in json.loads(expected[ADMISSION])["artifacts"]} if ADMISSION in expected else set()
     for name in actual:
         data = (site/name).read_bytes()
-        require(data == expected[name] and (site/name).resolve() == site/name, "staged bytes changed: "+name)
+        require(data == expected[name] and (site/name).resolve() == site/name and (site/name).stat().st_nlink == 1, "staged bytes changed: "+name)
+        if name in originals:
+            # Unchanged, independently hash-checked research files can contain binary bytes and cited external DOIs.
+            continue
         text = html.unescape(unquote(data.decode())).casefold()
         require("metadata/source-snapshots/" not in text, "private capture locator in "+name)
         require(not any(term in text for term in held), "held record evidence in "+name)
@@ -319,6 +324,7 @@ def assemble(root, policy):
         files[name] = text.replace(anchor, anchor + links, 1).encode()
     require(set(views)==set(policy["generated"]) and not set(views).intersection(files), "generated path policy mismatch")
     files.update(views)
+    apply_full_text(root, files, policy)
     held = {term.casefold() for row in legacy["records"] if row["editorial_status"]=="held-review" or row.get("attribution_warning")
             for term in (row["doi"],row["title"]) if term}
     return files, held
