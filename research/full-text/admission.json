@@ -936,6 +936,441 @@
       "public_destination": "research/full-text/files/d14b61e9756468dfe24021ba020ce1583f3bfe82e414fd0f0b59c056ecdaeb83.xlsx",
       "redistribution_approval_ref": "sha256:29becdd06873d9df577ff1ec2bbf8d3456f85a2c7ec6650e1f327b72f900e581",
       "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-74b4d55ddc722ad870b3c7ca9d39e163f0c12d1e94511c61e823957edb2ec2f4",
+      "publication_ids": [
+        "qsol-r0039"
+      ],
+      "sha256": "74b4d55ddc722ad870b3c7ca9d39e163f0c12d1e94511c61e823957edb2ec2f4",
+      "bytes": 75895,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Beyond Binary Life: Deterministic Qutrit Cellular Automata for Emergent Resonant Dynamics",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177515309.94534910/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-04-02",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.177515309.94534910/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download.",
+        "Keep the separate v136.0.0 Zenodo metadata block marked MIT within the unchanged PDF."
+      ],
+      "original": true,
+      "original_filename": "au.177515309.94534910_v1.pdf",
+      "preservation": [],
+      "public_destination": "research/full-text/files/74b4d55ddc722ad870b3c7ca9d39e163f0c12d1e94511c61e823957edb2ec2f4.pdf",
+      "redistribution_approval_ref": "sha256:38287b83efdbb1ba8983599b92355928fc3ebd13e9a34a1c9151a596a712fca0",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-2c4adb9b75513c5696b15a3b7409fa733e20deb892bc919902319c62de5ca0d6",
+      "publication_ids": [
+        "qsol-r0052"
+      ],
+      "sha256": "2c4adb9b75513c5696b15a3b7409fa733e20deb892bc919902319c62de5ca0d6",
+      "bytes": 73226,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Persona Persistence and Creative Framing in Grok: An Empirical Thread-Based Behavioral Analysis",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177031369.97931937/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-02-05",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.177031369.97931937/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "original_filename": "au.177031369.97931937_v1.pdf",
+      "preservation": [],
+      "public_destination": "research/full-text/files/2c4adb9b75513c5696b15a3b7409fa733e20deb892bc919902319c62de5ca0d6.pdf",
+      "redistribution_approval_ref": "sha256:38287b83efdbb1ba8983599b92355928fc3ebd13e9a34a1c9151a596a712fca0",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-acfa8b589391ac491f73eee564b4c87448390136ce0386d0754a8e05cec927b4",
+      "publication_ids": [
+        "qsol-r0053"
+      ],
+      "sha256": "acfa8b589391ac491f73eee564b4c87448390136ce0386d0754a8e05cec927b4",
+      "bytes": 82232,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Role-Conditioned Instruction Sets for Evaluating Epistemic Behavior in Large Language Models",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177023469.90459572/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-02-04",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.177023469.90459572/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "original_filename": "au.177023469.90459572_v1.pdf",
+      "preservation": [],
+      "public_destination": "research/full-text/files/acfa8b589391ac491f73eee564b4c87448390136ce0386d0754a8e05cec927b4.pdf",
+      "redistribution_approval_ref": "sha256:38287b83efdbb1ba8983599b92355928fc3ebd13e9a34a1c9151a596a712fca0",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-eaf7c18e1c6b30cd134648de21d106264ddf154fd5f3fe1a15b9ac44e6e2f22c",
+      "publication_ids": [
+        "qsol-r0054"
+      ],
+      "sha256": "eaf7c18e1c6b30cd134648de21d106264ddf154fd5f3fe1a15b9ac44e6e2f22c",
+      "bytes": 106392,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Role-Conditioned Persona Persistence as a Function of Model Scale",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177023518.88426004/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-02-04",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.177023518.88426004/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "original_filename": "au.177023518.88426004_v1.pdf",
+      "preservation": [],
+      "public_destination": "research/full-text/files/eaf7c18e1c6b30cd134648de21d106264ddf154fd5f3fe1a15b9ac44e6e2f22c.pdf",
+      "redistribution_approval_ref": "sha256:38287b83efdbb1ba8983599b92355928fc3ebd13e9a34a1c9151a596a712fca0",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-96c84c1389d4788fc7d35033c0726320e5a45c80ac76171c4137a752be46bdad",
+      "publication_ids": [
+        "qsol-r0055"
+      ],
+      "sha256": "96c84c1389d4788fc7d35033c0726320e5a45c80ac76171c4137a752be46bdad",
+      "bytes": 83655,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Topological Sonification of CeRu₄Sn₆: Mapping Kondo Lattice Topology into Structured Audio Domains",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177023544.40878763/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-02-04",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.177023544.40878763/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download.",
+        "Preserve producer.ai and Google Gemini analysis credits, including the attribution in Appendix A."
+      ],
+      "original": true,
+      "original_filename": "au.177023544.40878763_v1.pdf",
+      "preservation": [],
+      "public_destination": "research/full-text/files/96c84c1389d4788fc7d35033c0726320e5a45c80ac76171c4137a752be46bdad.pdf",
+      "redistribution_approval_ref": "sha256:38287b83efdbb1ba8983599b92355928fc3ebd13e9a34a1c9151a596a712fca0",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-53445ec8542c859a881c8cdd3e6d3a1cff67cf077234119f2c247deaa2a13e83",
+      "publication_ids": [
+        "qsol-r0061"
+      ],
+      "sha256": "53445ec8542c859a881c8cdd3e6d3a1cff67cf077234119f2c247deaa2a13e83",
+      "bytes": 79910,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Decision-Boundary Ethnography of Large Language Models",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176901825.50985871/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-21",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176901825.50985871/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "original_filename": "au.176901825.50985871_v1.pdf",
+      "preservation": [],
+      "public_destination": "research/full-text/files/53445ec8542c859a881c8cdd3e6d3a1cff67cf077234119f2c247deaa2a13e83.pdf",
+      "redistribution_approval_ref": "sha256:38287b83efdbb1ba8983599b92355928fc3ebd13e9a34a1c9151a596a712fca0",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-3aedfa10f0054e3aa28fd5385f37d96ebecae828d10487b40833d8d3c9e84f6a",
+      "publication_ids": [
+        "qsol-r0062"
+      ],
+      "sha256": "3aedfa10f0054e3aa28fd5385f37d96ebecae828d10487b40833d8d3c9e84f6a",
+      "bytes": 71108,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Guardrail Bloom and Hallucination Under Adversarial Play: A Case Study of a Quantized Local Large Language Model",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176851561.14545544/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-15",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176851561.14545544/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "original_filename": "au.176851561.14545544_v1.pdf",
+      "preservation": [],
+      "public_destination": "research/full-text/files/3aedfa10f0054e3aa28fd5385f37d96ebecae828d10487b40833d8d3c9e84f6a.pdf",
+      "redistribution_approval_ref": "sha256:38287b83efdbb1ba8983599b92355928fc3ebd13e9a34a1c9151a596a712fca0",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-2da4e117f484e75b494fc4681866ba88cd84b175a98b729252d783f689fea4fd",
+      "publication_ids": [
+        "qsol-r0067"
+      ],
+      "sha256": "2da4e117f484e75b494fc4681866ba88cd84b175a98b729252d783f689fea4fd",
+      "bytes": 78057,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "AI Personality Is a Negotiated Surface, Not an Internal State",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176790876.66279528/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-08",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176790876.66279528/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "original_filename": "au.176790876.66279528_v1.pdf",
+      "preservation": [],
+      "public_destination": "research/full-text/files/2da4e117f484e75b494fc4681866ba88cd84b175a98b729252d783f689fea4fd.pdf",
+      "redistribution_approval_ref": "sha256:38287b83efdbb1ba8983599b92355928fc3ebd13e9a34a1c9151a596a712fca0",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-5eb78c4dee2c9f88e6ea7a4a49f7addfd6c10c7d6c98088ed54749e8671e5ec4",
+      "publication_ids": [
+        "qsol-r0071"
+      ],
+      "sha256": "5eb78c4dee2c9f88e6ea7a4a49f7addfd6c10c7d6c98088ed54749e8671e5ec4",
+      "bytes": 146187,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Failure Geometry and Spectral Collapse Under Epistemic Stress A Semantic-Topological Analysis of Restricted Computational Dynamics",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176780583.34651713/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-07",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176780583.34651713/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download.",
+        "Preserve the printed framework and reference credits, including Jean-Charles Tassan and the cited coauthors."
+      ],
+      "original": true,
+      "original_filename": "au.176780583.34651713_v1.pdf",
+      "preservation": [],
+      "public_destination": "research/full-text/files/5eb78c4dee2c9f88e6ea7a4a49f7addfd6c10c7d6c98088ed54749e8671e5ec4.pdf",
+      "redistribution_approval_ref": "sha256:38287b83efdbb1ba8983599b92355928fc3ebd13e9a34a1c9151a596a712fca0",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-fdd9e6f86155d545aa43cada25665d4e6cec0123d74052d2c30e95f34fe09a1d",
+      "publication_ids": [
+        "qsol-r0075"
+      ],
+      "sha256": "fdd9e6f86155d545aa43cada25665d4e6cec0123d74052d2c30e95f34fe09a1d",
+      "bytes": 217136,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "The Antipodean Jester: Australian Humor as Informal Governance in a Comparative Sociological Framework",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176780580.02987307/v1",
+      "edition": "v1",
+      "registry_publication_date": "2026-01-07",
+      "source": "Authorea",
+      "source_url": "https://doi.org/10.22541/au.176780580.02987307/v1",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "Retain the original, credits and printed notices.",
+        "Display the source, credit, CC BY 4.0 terms link and unchanged-file status beside the download."
+      ],
+      "original": true,
+      "original_filename": "au.176780580.02987307_v1.pdf",
+      "preservation": [],
+      "public_destination": "research/full-text/files/fdd9e6f86155d545aa43cada25665d4e6cec0123d74052d2c30e95f34fe09a1d.pdf",
+      "redistribution_approval_ref": "sha256:38287b83efdbb1ba8983599b92355928fc3ebd13e9a34a1c9151a596a712fca0",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-0ad54d6eaccde0744074cc33144e945863ca25bafff7fa1fa9832e2c7b35caf0",
+      "publication_ids": [
+        "qsol-r0052"
+      ],
+      "sha256": "0ad54d6eaccde0744074cc33144e945863ca25bafff7fa1fa9832e2c7b35caf0",
+      "bytes": 43757,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Persona Persistence and Creative Framing in Grok: An Empirical Thread-Based Behavioral Analysis",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.177031369.97931937/v1",
+      "edition": "Document v1.1, revised for submission",
+      "registry_publication_date": "2026-02-05",
+      "source": "Academia",
+      "source_url": "https://www.academia.edu/161252695/Persona_Persistence_and_Creative_Framing_in_Grok_Public_Thread_Based_Behavioral_Evidence",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "The author prints CC BY 4.0 on the final manuscript page.",
+        "Retain the original, credit Trent Slade and link the source and CC BY 4.0 terms alongside the unchanged download."
+      ],
+      "original": true,
+      "original_filename": "Persona_Persistence_and_Creative_Framing.pdf",
+      "version_note": "Five-page Academia manuscript dated 31 January 2026. Its body corresponds to pages 2–6 of Authorea v1.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/0ad54d6eaccde0744074cc33144e945863ca25bafff7fa1fa9832e2c7b35caf0.pdf",
+      "redistribution_approval_ref": "sha256:1a60d4468820c455ed554b70e8283d5b5a99ecc4dc99a73d5371a049430b9596",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-eb6f938390f705b065095dee4efc30d59ecaa0b9ec3c4d5f43abf6934da7a613",
+      "publication_ids": [
+        "qsol-r0764"
+      ],
+      "sha256": "eb6f938390f705b065095dee4efc30d59ecaa0b9ec3c4d5f43abf6934da7a613",
+      "bytes": 133093,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "Quotienting E₈ Along the (1,−2,1) Sigil: A Complete 7D Reconstruction (A–D Layers Unified)",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": null,
+      "doi": "10.5281/zenodo.17766602",
+      "edition": "Version DOI 10.5281/zenodo.17766602",
+      "registry_publication_date": "2025-11-30",
+      "source": "Academia",
+      "source_url": "https://doi.org/10.5281/zenodo.17766602",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "© 2024 Trent Slade. Zenodo’s registration of this preprint version specifies CC BY 4.0 and credits Trent Slade, QSOL-IMC.",
+        "Retain the original, credit Trent Slade and link the source and CC BY 4.0 terms alongside the unchanged download."
+      ],
+      "original": true,
+      "original_filename": "Quotienting_E_Along_the_1_2_1_Sigil_A_Co.pdf",
+      "version_note": "Original Academia PDF. The title page and copyright footer identify the version DOI. The registry issued this edition on 30 November 2025.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/eb6f938390f705b065095dee4efc30d59ecaa0b9ec3c4d5f43abf6934da7a613.pdf",
+      "redistribution_approval_ref": "sha256:1a60d4468820c455ed554b70e8283d5b5a99ecc4dc99a73d5371a049430b9596",
+      "review_status": "Approved for website redistribution"
+    },
+    {
+      "section": "005E",
+      "artifact_id": "sha256-a55c76e99befc94d52a3e4d05ed3045cb954d15fee60d9ce6137f6ba8dd101ef",
+      "publication_ids": [
+        "qsol-r0068"
+      ],
+      "sha256": "a55c76e99befc94d52a3e4d05ed3045cb954d15fee60d9ce6137f6ba8dd101ef",
+      "bytes": 47312,
+      "media_type": "application/pdf",
+      "artifact_type": "original PDF",
+      "title": "UFT‑ID 2.0: Constraint‑First Information Dynamics and Deterministic Recovery",
+      "ordered_creators": [
+        "Trent Slade"
+      ],
+      "catalogue_contributors": [],
+      "doi": "10.22541/au.176790865.55905239/v1",
+      "edition": "Five-page repository manuscript corresponding to Authorea v1",
+      "registry_publication_date": "2026-01-08",
+      "source": "QEC repository",
+      "source_url": "https://github.com/QSOLKCB/QEC/blob/27bbc798c4e38138ca5b0fff70b15c3271a1917d/papers/Uft-id%202.pdf",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": [
+        "The Authorea cover supplies the CC BY 4.0 notice for the matching work. Trent Slade authorized distribution of his original research through QSOL-IMC.",
+        "Retain the original, credit Trent Slade and link the source and CC BY 4.0 terms alongside the unchanged download."
+      ],
+      "original": true,
+      "original_filename": "Uft-id 2.pdf",
+      "version_note": "All five repository pages match the complete manuscript body on pages 2–6 of the Authorea preprint.",
+      "preservation": [],
+      "public_destination": "research/full-text/files/a55c76e99befc94d52a3e4d05ed3045cb954d15fee60d9ce6137f6ba8dd101ef.pdf",
+      "redistribution_approval_ref": "sha256:1a60d4468820c455ed554b70e8283d5b5a99ecc4dc99a73d5371a049430b9596",
+      "review_status": "Approved for website redistribution"
     }
   ],
   "accompanying_licence_file": {

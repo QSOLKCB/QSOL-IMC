@@ -116,7 +116,7 @@ def check_fields(row, by_id, decisions):
                 'artifact registry date differs from the cited catalogue')
         require(row.get('catalogue_contributors', []) == by_id[key].get('contributors', []),
                 'artifact catalogue contributor roles differ from source')
-    require('section' not in row or row['section'] in ('005A','005B','005C'), 'invalid edition section')
+    require('section' not in row or row['section'] in ('005A','005B','005C','005E'), 'invalid edition section')
     require(public_url(row.get('source_url')), 'unsafe artifact source URL')
     if 'related_repository' in row:
         require(public_url(row['related_repository']) and urlsplit(row['related_repository']).hostname == 'github.com',

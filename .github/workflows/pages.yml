@@ -12,6 +12,7 @@ on:
       - review/archive-005b
       - review/archive-005c
       - review/archive-005d
+      - review/archive-005e-preprints
 
 permissions:
   contents: read
@@ -44,7 +45,7 @@ jobs:
       - name: Verify approved public file ledger
         shell: bash
         env:
-          APPROVED_STAGE_SHA256: '2cde63f76affb4c3411111bce74237b709a9319ef6e4f307227934d1fa36455a'
+          APPROVED_STAGE_SHA256: 'd9e19ab6517866d38010b6e4de65d039e282b12ba7fd43bb5e1d452dc85bc903'
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/qsol-pages"
