@@ -310,7 +310,6 @@ def assemble(root, policy):
                             inputs[STUDY+"observations.json"], observed_dois)
     registry = json.loads(files["preservation/mirrors.json"]) if "preservation/mirrors.json" in files else {}
     views.update(open_library_views(page, public["records"], registry, inputs["tools/pages/repository-bundles.json"]))
-    # Route navigation is part of the Pages presentation. The portable edition retains its accepted bytes.
     for name, anchor, prefix in (
         ("index.html", '<a class="terminal-button" href="research/library/">THE LIVING LIBRARY</a>', ""),
         ("research/library/index.html", '<nav aria-label="Archive navigation">', "../../"),
@@ -323,6 +322,8 @@ def assemble(root, policy):
         else:
             links += " · "
         files[name] = text.replace(anchor, anchor + links, 1).encode()
+    # file:// opens a directory listing for the homepage's legacy relative routes.
+    files["index.html"] = re.sub(rb' href="((?:[\w.-]+/)+)"', rb' href="\1index.html"', files["index.html"])
     require(set(views)==set(policy["generated"]) and not set(views).intersection(files), "generated path policy mismatch")
     files.update(views)
     apply_full_text(root, files, policy)

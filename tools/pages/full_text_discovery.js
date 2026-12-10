@@ -48,7 +48,8 @@
     }
     form.addEventListener("input", update);
     form.addEventListener("change", update);
-    form.addEventListener("reset", () => queueMicrotask(update));
+    // The browser restores the controls after it dispatches the reset event.
+    form.addEventListener("reset", () => setTimeout(update, 0));
     form.addEventListener("submit", event => event.preventDefault());
     form.hidden = false;
     update();

@@ -65,11 +65,37 @@ async function qualify(site, receipt, chrome, expectedStage) {
         if (offline) await context.setOffline(true);
         const page = await context.newPage();
         page.on('pageerror', e => failures.push(e.message));
-        await page.goto(new URL('research/publications/index.html',host.base).href);
+        const homeLinks = [
+          ['THE LIVING LIBRARY', 'research/library/index.html'],
+          ['PUBLICATION RECOVERY INDEX', 'research/index.html'],
+          ['ACADEMIC STANDARDS', 'standards/index.html'],
+          ['PRESERVATION OBSERVATORY', 'research/evidence/ZENODO-001/index.html'],
+          ['RECONSTRUCTED BIBLIOGRAPHY', 'research/publications/index.html'],
+        ];
+        report.home_destinations = [];
+        for (const [label, destination] of homeLinks) {
+          await page.goto(new URL('index.html', host.base).href);
+          await page.locator('.hero-actions').getByRole('link', {name: label, exact: true}).click();
+          assert.equal(page.url(), new URL(destination, host.base).href);
+          await page.locator('main').waitFor();
+          report.home_destinations.push(destination);
+        }
         const cards = page.locator('[data-discovery]');
         assert.equal(await cards.count(),records.length);
         await page.locator('input[name="pdf"]').check();
         assert.equal(await page.locator('[data-discovery]:visible').count(),pdfIDs.size);
+        const query = page.getByRole('searchbox');
+        await query.fill('qsol-no-matching-record-for-reset');
+        await page.locator('#discovery-empty').waitFor();
+        await page.getByRole('button', {name: 'Clear filters', exact: true}).click();
+        const total = records.length.toLocaleString('en');
+        await page.waitForFunction(expected => document.getElementById('discovery-count').textContent === expected,
+          total + ' of ' + total + ' records');
+        assert.equal(await query.inputValue(), '');
+        assert.equal(await page.locator('input[name="pdf"]').isChecked(), false);
+        assert.equal(await page.locator('#discovery-empty').isHidden(), true);
+        report.records_after_clear = await page.locator('[data-discovery]:visible').count();
+        assert.equal(report.records_after_clear, records.length);
         for (const a of manifest.artifacts) {
           assert.equal(a.review_status,'Approved for website redistribution');
           const id = a.publication_ids[0];
