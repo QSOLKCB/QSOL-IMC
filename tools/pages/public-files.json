@@ -6,7 +6,7 @@
     "CATALOG.json": "33d9de1b3cc6e4ea816f6ea790d64f7bde5185e07795694206e7b3035ff6b2ea",
     "LICENSE": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
     "LICENSING.md": "48536f39797d319a83a032a6f791d1c2855929bf7aeb1c5299f01e74cb2c409f",
-    "PRESERVATION.md": "da9cdd6afd1a48ba42162ffa1bf45e2ba53410839a2cf206900df6eb6b997850",
+    "PRESERVATION.md": "548e49eb951e946c710e82c76d1b37ad2677cfc744f3245c986fd9bacec597f5",
     "app.js": "c135450f8683a81eb296936e640003277078b760e5c61d85dcfd10a022da58ef",
     "assets/qsol-archive-banner.svg": "b9a472682e205ce0b1a33e02e4c02426213a137c93cb111b658653320d4c7b2a",
     "assets/qsol-constellation.svg": "9f91a9b7aa2ddc746252d5c39ea55553404efa7cd86778af8333abe4ceb6dc42",
@@ -71,7 +71,8 @@
     "standards/index.html": "9633c54a6cce092feb964b9ff4e7e27f72846c210dc5da49774a835c43f58aff",
     "standards/policy.json": "cdc12a3b9558d7c42a818c2bef15f9816590475741bd3dfaf4270ad38509633d",
     "standards/review-template.json": "06e0188e9131cb8e67248f3b5b875af5cdda21f363a0fc5a0c34f85d925337e8",
-    "styles.css": "e62a639cce25e18e66b94b0423c4e0675d4a97bb16ca780bdf4b8392019a0d05"
+    "styles.css": "e62a639cce25e18e66b94b0423c4e0675d4a97bb16ca780bdf4b8392019a0d05",
+    "GETTING_STARTED.md": "15e4a0f1cdab60fb29616234e64a5a4457653d21a873373a1ba2e75e05912df7"
   },
   "generated": [
     "README.md",
@@ -107,7 +108,7 @@
   "optional_mirrors": {
     "index.html": "e645ba48e88634f98a1e4fabdf56b2dc22b695517cb9d87fbebbc24b216c0560",
     "preservation/mirrors.json": "dfe889d45a3c861f5deb11d0ef3ea76dfcce0ccb38e57cb9b5f0b69c57ba6077",
-    "PRESERVATION.md": "fb9adf423dca78e21a0f2f93e25945e5424ad0490bd854a3cae2b3a1f07ac7e4"
+    "PRESERVATION.md": "548e49eb951e946c710e82c76d1b37ad2677cfc744f3245c986fd9bacec597f5"
   },
   "public_collection_dois": [
     "10.5281/zenodo.21292906",
@@ -127,5 +128,6 @@
     "1a60d4468820c455ed554b70e8283d5b5a99ecc4dc99a73d5371a049430b9596",
     "f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e"
   ],
-  "academia_manifest_sha256": "3714802277451ea781a2d7362f397b16cfeb3de6543afa54cc9779cd4eb9c1cd"
+  "academia_manifest_sha256": "3714802277451ea781a2d7362f397b16cfeb3de6543afa54cc9779cd4eb9c1cd",
+  "canonical_site": "https://qsolkcb.github.io/QSOL-IMC/"
 }

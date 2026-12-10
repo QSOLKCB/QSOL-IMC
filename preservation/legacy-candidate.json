@@ -1,0 +1,15 @@
+{
+  "key": "ALEXANDRIA-003",
+  "proposed_identifier": "qsol-imc-archive-006-legacy-collection",
+  "filename": "qsol-imc-archive-006-legacy-collection.zip",
+  "bytes": 101511323,
+  "sha256": "f7fadebddde930e1165fd5c5812d12ddab095619d5b4b7305dd59708c1a725f3",
+  "status": "proposed",
+  "stage_ledger_sha256": "cfa7b4f751e9dc88a9ca0bf669e5fb64ea406fe9d8870e6ecd1b824c0dd0afd3",
+  "public_stage_members": 2116,
+  "restored_files": 2124,
+  "internal_checksums": 2123,
+  "internal_links_checked": 14953,
+  "crc_passed": true,
+  "upload_performed": false
+}

@@ -37,6 +37,9 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Observe institutional HTTPS
+        run: python3 -B tools/pages/check_domain.py --observe | tee -a "$GITHUB_STEP_SUMMARY"
+
       - name: Verify public staging policy
         run: python3 -B -m unittest discover -s tools/pages -p 'test_*.py'
 
@@ -46,7 +49,7 @@ jobs:
       - name: Verify approved public file ledger
         shell: bash
         env:
-          APPROVED_STAGE_SHA256: '421ed0ac999c3659d286fb9a6956d2bb23229faeec33053b37b463d22e2d1b7b'
+          APPROVED_STAGE_SHA256: 'cfa7b4f751e9dc88a9ca0bf669e5fb64ea406fe9d8870e6ecd1b824c0dd0afd3'
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/qsol-pages"
@@ -64,6 +67,25 @@ jobs:
           expected=$(sha256sum "$RUNNER_TEMP/pages-files.sha256" | cut -d' ' -f1)
           node tools/pages/full_text_browser.cjs "$release_dir" "$RUNNER_TEMP/full-text-browser.json" "$(command -v google-chrome)" "$expected"
           cat "$RUNNER_TEMP/full-text-browser.json"
+
+      - name: Prepare and independently restore the Alexandria candidate
+        run: |
+          python3 -B tools/alexandria/legacy_edition.py "$RUNNER_TEMP/alexandria-003"
+          python3 - <<'PYTHON'
+          import json, os
+          from pathlib import Path
+          actual = json.loads((Path(os.environ["RUNNER_TEMP"])/"alexandria-003/verification.json").read_bytes())
+          pin = json.loads(Path("preservation/legacy-candidate.json").read_bytes())
+          assert all(pin.get(k) == v for k,v in actual.items()), "Alexandria edition differs from reviewed receipt"
+          PYTHON
+
+      - name: Retain the verified edition for owner authorization
+        uses: actions/upload-artifact@v4
+        with:
+          name: ALEXANDRIA-003-owner-candidate
+          path: ${{ runner.temp }}/alexandria-003/
+          compression-level: 0
+          retention-days: 14
 
       - name: Upload verified public stage
         if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'QSOLKCB/QSOL-IMC'

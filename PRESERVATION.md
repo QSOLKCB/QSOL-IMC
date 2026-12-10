@@ -1,28 +1,40 @@
-# Research preservation policy
+# Research preservation and independent restoration
 
 **QSOL-IMC — Research Sovereignty by Design**
 
-Research sovereignty is a design requirement: the archive aims to keep research recoverable, attributable and independently verifiable even when a distribution service becomes unavailable. This is a preservation objective, not a claim that all artifacts are already independently archived.
+The institute preserves original bytes, credited contributions and work-specific terms. Research downloads use SHA-256 addresses. A new edition gets its own fingerprint. The public source catalogue records original filenames, byte counts, edition links and per-file terms. Earlier DOI and local edition identifiers keep their original meanings.
 
-- Apply [Academic Standards](ACADEMIC_STANDARDS.md) to new admissions and material changes. Review receipts are evidence of recorded checks, not proof of scientific validity or permission to publish.
-- The local authoritative archive and independent backups must not depend on any one host.
-- Never silently overwrite admitted publication versions. Record original publication date separately from recovery date.
-- Preserve historical DOI strings as evidence, not as a promise of availability or authority. Record observations with dates; never infer withdrawal across all records from one record.
-- Source references are not local archival copies. Admit bytes only after attribution, redistribution rights and privacy checks; record SHA-256, size, source commit/path, license and review status. A repository-level software license does not automatically clear every embedded artifact.
-- Keep claims, evidence, symbolic mappings and physical validation separate; do not imply peer review or physical results without evidence.
-- Preserve source provenance, collaborators' attribution and limitations. Do not publish personal disputes or private evidence as part of the scientific catalogue.
-- Use portable static output and test restoration without network access. External repository links are optional navigation, not offline evidence.
-- Keep the current Pages URL and existing project anchors stable. Later independent hosting should mirror verified static output; canonical-domain policy is deferred until a domain is chosen.
+## Published Internet Archive editions
 
-The initial catalogue is a source index, not a completed preservation audit. It contains no locally recovered publication bytes and no independently checked DOI availability.
+| Edition | Restored scope | ZIP bytes | SHA-256 |
+| --- | --- | ---: | --- |
+| [ALEXANDRIA-001 · infrastructure](https://archive.org/details/qsol-imc-v0-3-0-infrastructure-source) | 30 original infrastructure and licensing files plus preservation controls | 68,058 | `702b648897cacb0e9c1c48e5d89c72b2069f698e203277493d515798c5a6ca99` |
+| [ALEXANDRIA-002 · public research selection](https://archive.org/details/qsol-imc-archive-002-public-selection-1) | Nine original research files from three works, the 40-record bibliography and supporting documentation | 1,359,575 | `0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c` |
 
-## Verified Internet Archive editions
+The owner retrieved each original ZIP and verified its identity, CRCs, restored files and complete checksum coverage. The [mirror registry](preservation/mirrors.json) preserves the edition-specific observations.
 
-PUBLISHED — REMOTELY RETRIEVED — HASH VERIFIED — RESTORED ON OWNER WORKSTATION. The owner downloaded the original ZIPs. Local checks verified both ZIP lengths and SHA-256 digests, CRCs and the identity of every file in the owner’s restorations and in two fresh directories.
+## ALEXANDRIA-003 · The Legacy Collection
 
-| Internet Archive original | Bytes | Internal checksums | SHA-256 |
-| --- | ---: | ---: | --- |
-| [30-file infrastructure and licensing subset](https://archive.org/details/qsol-imc-v0-3-0-infrastructure-source) | 68,058 | 35/35 | `702b648897cacb0e9c1c48e5d89c72b2069f698e203277493d515798c5a6ca99` |
-| [Research selection 1](https://archive.org/details/qsol-imc-archive-002-public-selection-1) | 1,359,575 | 16/16 | `0ae5a84b569346ecfd3c88b0b92fd0235d8eae7e8e5e66c194df00dec7818a5c` |
+The proposed item identifier is `qsol-imc-archive-006-legacy-collection`. The builder selects the verified public site, its 337 distinct original research files, per-file licences and provenance, scholarly catalogue, citation file and restoration instructions. All 297 Academia originals are accounted for. Source bytes already in the earlier holdings are reused. The published site, approved portable library and preservation edition contain only their specified public members. Keep the private recovery master in its existing custody.
 
-The infrastructure ZIP contains 30 of the 110 files in the v0.3.0 release tree and six preservation files. The research ZIP contains nine original files from three works, the corrected 40-record bibliography and its supporting documentation. Rights and creator order follow each original work. Verification on a second host remains pending. The [mirror registry](preservation/mirrors.json) records the scope and time of the local inspection.
+Build and restore the candidate with the [getting-started commands](GETTING_STARTED.md). Check `verification.json` for the exact package size and hash and the public stage ledger. The package has a complete internal SHA-256 list. Open `library/index.html` after restoration. External links are optional during local use.
+
+The owner can authorize that exact ZIP and proposed Internet Archive item in a copy of `request.json`. The build and approval inspection are offline. Retain the private signed or recorded decision separately. Upload the authorized ZIP with its item metadata, then use a fresh output directory for a destination-specific read-back.
+
+```bash
+edition="$archive_run/alexandria-003"
+uv run --no-project python -B tools/alexandria/mirrors.py \
+  --registry "$edition/proposed-registry.json" inspect-approval ALEXANDRIA-003 \
+  "$edition/qsol-imc-archive-006-legacy-collection.zip" /path/to/owner-decision.json
+uv run --no-project python -B tools/alexandria/mirrors.py \
+  --registry "$edition/proposed-registry.json" readback ALEXANDRIA-003 \
+  "$archive_run/ia-readback" --location "owner workstation"
+```
+
+Record the returned identifier, observation time, received byte length and SHA-256, restored file count, and checksum coverage before marking this edition remotely verified. The two published items retain their existing receipt history. [Alexandria verification procedures](https://github.com/QSOLKCB/QSOL-IMC/blob/main/tools/alexandria/README.md)
+
+## Source custody
+
+The Academia source ZIP contains 47,665,960 expanded bytes and has SHA-256 `cc0c4d0a2aa875569a12280072bc49f284381b095352ec506683322ddc237c25`. Its public manifest records every original individually. The QAI-UFT source package preserves its ten original members and its printed CC BY 4.0 terms. The catalogue distinguishes its repository origin from the independently verified ETQ-303 Zenodo deposit.
+
+The historical Grand Library remains reproducible under its pinned allowlist. Build the current public edition with `tools/pages/stage.py` and its portable ZIP with `tools/pages/portable_full_text.py`. [Licensing and attribution policy](LICENSING.md)

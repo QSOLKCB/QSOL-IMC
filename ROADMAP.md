@@ -1,19 +1,18 @@
-# Sovereign Research Archive — First Generation
+# QSOL-IMC research archive roadmap
 
-Use the existing QSOL-IMC site and its existing Pages URL. Release versions below are proposed archive milestones, not existing Git tags.
+The institute publishes verified original files as they become available. Registry recovery, manuscript access and independent preservation have separate evidence.
 
-| Mission | Target | Gate |
-| --- | --- | --- |
-| ARCHIVE-001 — Foundation | v0.1.0 | Research-first homepage, source index, preserved 99-project directory, existing Pages pipeline, portable relative local paths. |
-| ARCHIVE-002 — The Great Recovery | v0.2.0 | Inspect the six initial collections and the remaining original flagship and research projects, then review other directory groups and newer repositories; recover publication metadata and rights-cleared bytes, SHA-256 per artifact, stable local IDs, distinguish source pointers from local copies; verify each DOI individually. |
-| ARCHIVE-002A — Academic Standards | v0.2.x | Internal editorial charter, eight-check admission receipt, corrections route and visual refresh; no retrospective certification. |
-| ARCHIVE-002B — The Reconstruction | v0.2.x | Full captured-inventory DOI attribution audit; preserve historical IDs, publish selected metadata candidates with individual pages, quarantine conflicts and defer manuscript admission pending rights and human review. |
-| ARCHIVE-003 — Living Library | v0.3.0 | Accessible publication pages, offline search, evidence-backed version families, editorial programmes, citation exports and explicit claim boundaries; initial public selection implemented, real-browser and owner acceptance remain separate gates. |
-| ARCHIVE-003A — The Scholarly Archaeologist | v0.3.x | Author/ORCID search, programme navigation, bounded DataCite collection and offline replay, private lineage investigation; human metadata and manuscript admission deferred until evidence review. |
-| ARCHIVE-004 — Research Sovereignty | v1.0.0 | Deterministic static distribution, local backup restore, bounded 1,000-cycle fixture verification, root/subpath hosting checks and owner acceptance. |
+| Mission | Delivery and evidence |
+| --- | --- |
+| Foundation and bibliographic recovery | The public catalogue carries 1,077 persistent DOI identities. Historical work recovered attribution evidence for 1,089 DOI identities, or 95.36% of the reconstruction inventory. The earlier 40-record edition and research chronology remain reproducible. |
+| Living Library | Readers can search by author, title, DOI and programme, explore recorded version relationships and export citations. |
+| Alexandria editions 1 and 2 | The infrastructure selection and the first research selection have independent Internet Archive item pages, pinned ZIPs and recorded restorations. |
+| Manuscript vault and Open Library | All 26 original Authorea preprints were restored. The preceding edition held 48 PDFs, one complete original deposit and five supplements across 42 publication identities. |
+| ARCHIVE-006A · Legacy Collection | All 297 Academia source files have stable local accessions. The checked-in QAI-UFT package and its internal PDF are also available. Work-level associations and byte matches are identified separately. |
+| ARCHIVE-006B/C · Institute and discovery | Public entry points, scholarly citation tags, canonical publication pages, Schema.org metadata, a sitemap and a machine catalogue draw from the staged edition. |
+| ARCHIVE-006D · Alexandria network | Generate ALEXANDRIA-003 from public stage members, obtain the owner’s decision for the exact package and destination, then record retrieval, fixity and a fresh restoration from Internet Archive. |
+| ARCHIVE-006E · Institutional domain | Qualify HTTPS on the apex and a stable publication route. Switch the canonical base and institutional documentation on qualification. Keep existing Pages and offline routes functional. |
 
-Phase II (deferred): owner purchases a domain and selects an independent host. Deploy the same verified static bytes; preserve the Pages URL as a mirror. No purchases or cloud dependencies in Phase I. Prefer native HTML/CSS/JS, Python standard library via uv, Bun for new JS tests. Retain existing CI until a separately verified migration.
+Further recovery can use a source commit, release asset, author copy or small submission package. Link an original to a DOI edition only where the evidence supports that claim. A distinct manuscript can receive a local accession while its DOI association remains open.
 
-## ARCHIVE-004 release qualification
-
-The owner retrieved and restored both deposited editions. Both ZIPs and the restored files match the reviewed fingerprints. The 40-record selection remains the public edition. Bibliography expansion requires a separate decision for the exact projection, and recovered manuscript occurrences require individual rights and redistribution review. Live registry collection, full browser acceptance, second-host restoration and owner release review are tracked separately. [Preservation evidence](PRESERVATION.md)
+[Public holdings](README.md) · [Build commands](GETTING_STARTED.md) · [Preservation editions](PRESERVATION.md)
