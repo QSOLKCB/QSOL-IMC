@@ -1,0 +1,29 @@
+{
+  "schema": "qsol.domain-migration.qualification.v1",
+  "source_base": "281b19251e5fec3b9d0e22d212f65071964b7c8f",
+  "canonical_origin": "https://qsol-imc.com/",
+  "stage_ledger_sha256": "5c7ff7f89cee88eac57168420a14516969f6558e05fde04ebea4006ee7eb7092",
+  "portable": {
+    "members": 2122,
+    "internal_links_checked": 39927,
+    "bytes": 102565856,
+    "sha256": "afa0b51a24f623e83915380a39144ee2a8cc9c8d33681aea2d0522c844c1d471",
+    "fresh_restoration": "PASS"
+  },
+  "original_payloads_verified": 337,
+  "catalogue_and_attribution_bytes_unchanged": true,
+  "frozen_alexandria_candidate": {
+    "filename": "qsol-imc-archive-006-legacy-collection.zip",
+    "bytes": 101511323,
+    "sha256": "f7fadebddde930e1165fd5c5812d12ddab095619d5b4b7305dd59708c1a725f3",
+    "status": "proposed",
+    "stage_ledger_sha256": "cfa7b4f751e9dc88a9ca0bf669e5fb64ea406fe9d8870e6ecd1b824c0dd0afd3",
+    "public_stage_members": 2116,
+    "restored_files": 2124,
+    "internal_checksums": 2123,
+    "internal_links_checked": 14953,
+    "crc_passed": true,
+    "upload_performed": false
+  },
+  "frozen_receipt_byte_comparison": "PASS"
+}
