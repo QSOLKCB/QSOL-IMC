@@ -73,7 +73,8 @@ class PagesTests(unittest.TestCase):
         self.assertIn("Cite QSOL-IMC v2.0.0 (software metadata record)", home)
         self.assertEqual(home.count('href="https://doi.org/10.17605/OSF.IO/Q3XH8"'), 1)
         self.assertIn('id="research-protocol"', home)
-        self.assertIn("independent registry verification pending", home)
+        self.assertNotIn("independent registry verification pending", home)
+        self.assertIn('href="research/accessions/osf-q3xh8/index.html">Registration evidence</a> · registry checked', home)
         self.assertNotIn("10.17605/osf.io/q3xh8", {r["doi"].casefold() for c in catalog for r in c["records"]})
         for c in sources:
             for r in c["records"]:

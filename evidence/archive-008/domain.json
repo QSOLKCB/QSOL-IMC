@@ -1,0 +1,18 @@
+{
+  "observed_utc": "2026-12-13T10:06:36.164195+00:00",
+  "qualified": true,
+  "checks": [
+    {
+      "url": "https://qsol-imc.com/",
+      "status": 200,
+      "final_url": "https://qsol-imc.com/",
+      "qualified": true
+    },
+    {
+      "url": "https://qsol-imc.com/research/publications/qsol-r0034/",
+      "status": 200,
+      "final_url": "https://qsol-imc.com/research/publications/qsol-r0034/",
+      "qualified": true
+    }
+  ]
+}

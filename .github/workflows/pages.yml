@@ -50,11 +50,12 @@ jobs:
         id: stage-ledger
         shell: bash
         env:
-          APPROVED_STAGE_SHA256: '0cf817c1ee22d057f0a8556c448b3047bb37f53acd73ea0ccf16fc16d93e8010'
+          # ARCHIVE-008 qualification and the historical v2.2.0 pin are in evidence/archive-008/comparison.json.
+          # The replay supplement and the prior candidate pin are in evidence/archive-008/replay/delta.json.
+          APPROVED_STAGE_SHA256: '4b99f1e66d9d1a4b4ff3095a888fc3161ebbd6b2153e06ca90ab5598a5fa3d00'
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP/qsol-pages"
-          find . -type f -printf '%P\0' | LC_ALL=C sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/pages-files.sha256"
+          python3 -B tools/pages/ledger.py "$RUNNER_TEMP/qsol-pages" "$RUNNER_TEMP/pages-files.sha256"
           printf 'Tested commit: %s\n' "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD)"
           printf 'Tested tree: %s\n' "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD^{tree})"
           python3 --version
@@ -137,7 +138,7 @@ jobs:
       - name: Retain the qualified portable institute and browser evidence
         uses: actions/upload-artifact@v4
         with:
-          name: QSOL-IMC-v2.0.0-portable-and-qualification
+          name: QSOL-IMC-ARCHIVE-008-portable-and-qualification
           path: |
             ${{ runner.temp }}/full-text.zip
             ${{ runner.temp }}/full-text-browser.json

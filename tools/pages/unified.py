@@ -1,11 +1,12 @@
 # SPDX-License-Identifier: MPL-2.0
 # Copyright (c) 2026 Trent Slade / QSOL-IMC
-"""One offline search over existing registry records and original manuscript editions."""
+"""One offline search across the bibliography, manuscripts and reviewed research accessions."""
 from collections import defaultdict
 from html import escape
 import json
 from pathlib import Path
 
+import accessions
 from full_text_discovery import artifact_category
 
 SEARCH = 'research/find/'
@@ -36,6 +37,7 @@ def search_records(files):
         programmes_for_record = memberships[key]
         subjects = original.get('subjects') or []
         row = {
+            'collection': 'manuscript' if manuscript else 'registry',
             'id': key, 'title': original['title'], 'authors': authors,
             'doi': original.get('doi') or '',
             'date': original.get('publication_date') or '',
@@ -51,6 +53,32 @@ def search_records(files):
             'credits': (original.get('printed_credits') if manuscript else original.get('contributors')) or [],
         }
         rows.append(row)
+    if accessions.INDEX in files:
+        local_targets = accessions.targets(files)
+        programme_ids = {p['id'] for p in programmes}
+        for record in accessions.records(files):
+            programme = record['programme']
+            if programme['id'] not in programme_ids:
+                programmes.append(programme)
+                programme_ids.add(programme['id'])
+            related = []
+            for edge in record['relationships']:
+                target = edge['target']
+                related.extend([target, edge['label'], local_targets.get(target, (None, None))[1] or ''])
+            registration = record['registration_date']
+            rows.append({
+                'id': record['id'], 'collection': 'accession', 'kind': 'Research accession',
+                'title': accessions.title(record), 'type': record['classification'],
+                'authors': [p['name'] for p in record['authors'] or []], 'credits': record['contributors'],
+                'doi': record['doi'] or '', 'date': record['publication_date'] or registration or '',
+                'date_label': 'Registered' if registration else 'Published',
+                'path': '../' + accessions.path_for(record['id']).removeprefix('research/'),
+                'programmes': [programme], 'subjects': record['subjects'],
+                'terms': [record['discipline'], programme['id'], *record['keywords'], *record['identifiers'],
+                          *related, *(s['repository'] for s in record['sources'])],
+                'status': record['verification'], 'full_text': False, 'files': 0,
+                'deposit': record['classification'] == 'Repository research deposit', 'links': [],
+            })
     return rows, programmes
 
 
@@ -63,18 +91,21 @@ def apply_unified(files):
     rows, programmes = search_records(files)
     academia = (' · <a href="../academia/index.html">Academia collection</a>'
                 if 'research/academia/index.html' in files else '')
+    count = sum(r['collection'] == 'accession' for r in rows)
+    accession_link = (f' · <a href="../accessions/index.html">Research accessions ({count})</a>' if count else '')
     fields = [
         ('programme', 'Research discipline / programme', [('','All established programmes'),
             *((p['id'], p['title']) for p in programmes), ('unknown','Programme unrecorded')]),
         ('type', 'Publication type', [('','All types'),
             *((s,s) for s in sorted({r['type'] for r in rows}))]),
-        ('year', 'Publication year', [('','All years'),
+        ('year', 'Publication or registration year', [('','All years'),
             *((s,s) for s in sorted({r['date'][:4] for r in rows if r['date']}, reverse=True)),
             ('unknown','Date unrecorded')]),
         ('access', 'Full text', [('','Any availability'),('full','Downloadable full text'),
             ('metadata','Full text unavailable locally')]),
         ('collection', 'Collection', [('','All collections'),('registry','DOI bibliography'),
-            ('manuscript','Academia manuscripts'),('preprint','Preprints'),('deposit','Research deposits')]),
+            ('manuscript','Academia manuscripts'),('accession','Research accessions'),
+            ('preprint','Preprints'),('deposit','Research deposits')]),
         ('sort', 'Sort results', [('relevance','Relevance'),('title','Title A–Z'),
             ('newest','Publication date, newest'),('oldest','Publication date, oldest')]),
     ]
@@ -88,13 +119,13 @@ def apply_unified(files):
 <link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="search.css">
 <script defer src="search.js"></script></head><body><main id="main-content" class="terminal-shell recovery">
 <section class="panel index"><nav><a href="../../index.html">Institute</a> ·
-<a href="../publications/index.html">DOI bibliography</a>''' + academia + '''</nav>
-<h1>Search research</h1><p>Explore original manuscripts, preprints, research deposits and the historical bibliography.</p>
+<a href="../publications/index.html">DOI bibliography</a>''' + academia + accession_link + '''</nav>
+<h1>Search research</h1><p>Explore research accessions, original manuscripts, preprints, deposits and the historical bibliography.</p>
 <form id="unified-search" role="search" hidden><label class="unified-query">Search the collection
-<input type="search" name="q" placeholder="Title, author, DOI, local ID or subject" autocomplete="off"></label>
+<input type="search" name="q" placeholder="Title, author, DOI, ID, programme or subject" autocomplete="off"></label>
 <div class="unified-fields">''' + controls + '''</div><button type="reset">Reset search</button></form>
 <p id="unified-count" role="status" aria-live="polite"></p>
-<p class="search-scope">Results count catalogue identities. Manuscript editions and DOI records retain their own identifiers.
+<p class="search-scope">Results count catalogue identities. Research accessions, manuscript editions and DOI records retain their own identifiers.
 Programmes and dates use recorded metadata.</p>
 <div id="unified-results"></div><p id="unified-empty" hidden>No research matches these filters. Try fewer terms or reset the search.</p>
 <nav id="unified-pages" aria-label="Search result pages" hidden><button type="button" data-previous>Previous</button>

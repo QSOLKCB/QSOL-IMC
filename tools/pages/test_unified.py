@@ -17,8 +17,12 @@ class UnifiedSearchTests(unittest.TestCase):
     def test_registry_and_local_identities_are_complete_and_distinct(self):
         registry = json.loads(self.files['research/publications/records.json'])['records']
         local = json.loads(self.files['research/academia/manifest.json'])['manuscripts']
-        self.assertEqual(len(self.rows), len(registry)+len(local))
-        self.assertEqual({r['id'] for r in self.rows}, {r['id'] for r in registry+local})
+        accessions = json.loads(self.files['research/accessions/manifest.json'])['records']
+        self.assertEqual((len(registry), len(local)), (1077, 297))
+        self.assertEqual(len(self.rows), 1374 + len(accessions))
+        for key, original in [('registry', registry), ('manuscript', local), ('accession', accessions)]:
+            self.assertEqual([r['id'] for r in self.rows if r['collection'] == key],
+                             [r['id'] for r in original])
         self.assertEqual(hashlib.sha256(self.files['research/publications/records.json']).hexdigest(),
                          '1e8f7dcdf0976e0d80745027e004908af9a00370a5062e0352efe887ba073025')
         for row in self.rows:

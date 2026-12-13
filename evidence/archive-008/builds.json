@@ -1,0 +1,36 @@
+{
+  "commit": "f21d907bcb3e231a1820a693430d9fad66dd3f43",
+  "tree": "9cfee1bfd53971da7ccaa69b84b6cb74759bbdac",
+  "runs": {
+    "stage1": {
+      "seed": 1,
+      "files": 2127,
+      "internal_links_checked": 40013,
+      "held_markers_checked": 6,
+      "result": "pass"
+    },
+    "stage2": {
+      "seed": 8675309,
+      "files": 2127,
+      "internal_links_checked": 40013,
+      "held_markers_checked": 6,
+      "result": "pass"
+    },
+    "candidate.zip": {
+      "seed": 1,
+      "members": 2127,
+      "internal_links_checked": 40013,
+      "bytes": 102586124,
+      "sha256": "8e8cb3b75deeaaac900abe5074054ee38877c64a3ca1a52abfc5fbabb683ed49",
+      "fresh_restoration": "PASS"
+    },
+    "repeat.zip": {
+      "seed": 8675309,
+      "members": 2127,
+      "internal_links_checked": 40013,
+      "bytes": 102586124,
+      "sha256": "8e8cb3b75deeaaac900abe5074054ee38877c64a3ca1a52abfc5fbabb683ed49",
+      "fresh_restoration": "PASS"
+    }
+  }
+}

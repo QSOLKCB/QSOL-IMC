@@ -25,6 +25,8 @@ from full_text import ADMISSION, add_reader_views, apply_full_text
 from legacy import HOLDINGS, POLICY_KEY as LEGACY_POLICY, apply_legacy
 from full_text_discovery import apply_discovery
 from scholarly import apply_scholarly
+import accessions
+from accession_reader import apply_accessions
 from unified import apply_unified
 from institute import RELEASE_DOI, apply_institute
 from reader_scholar import apply_reader_scholar
@@ -213,6 +215,7 @@ COLLECTION_VIEWS = {"index.html", "CATALOG.json"}
 
 def verify_site(site, expected, held, collection_dois):
     public_dois = {r["doi"].casefold() for r in json.loads(expected["research/publications/records.json"])["records"]}
+    accession_dois = accessions.doi_scope(expected)
     entries=list(site.rglob("*"))
     require(all(not p.is_symlink() and (p.is_file() or p.is_dir()) for p in entries),"linked or special staged entry")
     expected_dirs={str(parent) for name in expected for parent in PurePosixPath(name).parents if str(parent)!="."}
@@ -242,6 +245,7 @@ def verify_site(site, expected, held, collection_dois):
         # Admit only the exact release DOI, and only on the institute homepage.
         if name == "index.html":
             permitted = permitted | {RELEASE_DOI, "10.17605/osf.io/q3xh8"}
+        permitted = permitted | accession_dois.get(name, set())
         direct = "https://api.datacite.org/dois/"
         for match in DOI.finditer(searchable):
             identifier = match[0].rstrip(".;:)")
@@ -297,7 +301,7 @@ def public_registry_labels(files):
 
 
 def assemble(root, policy):
-    inputs = {k:json.loads(verified(root,k,v)) for k,v in policy["input_only"].items()}
+    inputs = {k:json.loads(verified(root,k,v), object_pairs_hook=accessions.unique_object) for k,v in policy["input_only"].items()}
     copy = dict(policy["copy"])
     if (root/"preservation/mirrors.json").exists():
         copy.update(policy["optional_mirrors"])
@@ -349,6 +353,10 @@ def assemble(root, policy):
     elif ADMISSION in files:
         apply_discovery(files, public["records"], json.loads(files[ADMISSION])["artifacts"])
     if "canonical_site" in policy:
+        if "accession_ids" in policy:
+            require(accessions.INDEX not in files, "accession manifest collision")
+            files[accessions.INDEX] = accessions.admit(inputs, policy["accession_ids"], files)
+            apply_accessions(files, policy["canonical_site"])
         if policy.get("unified_search"):
             apply_unified(files)
         if policy.get("institutional_style"):

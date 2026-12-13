@@ -1,0 +1,115 @@
+{
+  "schema": "qsol.alexandria.computational-replay.v1",
+  "record_id": "ALEXANDRIA-004",
+  "executed_utc": "2026-12-13T10:24:32.413859+00:00",
+  "disposition": "PASS",
+  "runner": {
+    "commit": "ca12dd96ea5236f8ec40b7f57a8d966094edf87f",
+    "tree": "189bd2bbc7c6f8aa932a0aa580a57857ad0b9e29",
+    "path": "tools/alexandria/replay_etq303.py",
+    "sha256": "9a9c32190f6ad0a6c5483bb33624dd18897c682a85ff44b312a164dc193c2219"
+  },
+  "source": {
+    "repository": "QSOLKCB/AIPAP",
+    "release": "v0.3.0",
+    "commit": "916d72eb3058af3d5e29f114d99a2e3f31737432",
+    "tree": "58b4e4b10fb44baac761504666b805ae9ddabbde",
+    "files": [
+      {
+        "path": "research/musical_invariants/check_archive.py",
+        "git_blob": "2e3aa12095e702eb82750834ce822d25e1261c1d",
+        "sha256": "83b2cc5ef31b5bd8658fbc87bed4509b8713d5419dc57b0b262774fe4daa256f"
+      },
+      {
+        "path": "research/musical_invariants/ETQ303.sha256",
+        "git_blob": "36b7feac4ffe9116e94e3c1478faa1a604a4398b",
+        "sha256": "c78ffabf3857b3b022d236306b5af4efaa723b741e56e312e7ce886af96f75a9"
+      }
+    ]
+  },
+  "python": "3.13.14",
+  "command": [
+    "python",
+    "-I",
+    "-S",
+    "-B",
+    "check_archive.py",
+    "inputs"
+  ],
+  "exit_code": 0,
+  "stdout_sha256": "2bd5207f4aa082056c6fcf07044010885fa383f88948a84b92cc218598a00f6c",
+  "stderr_bytes": 0,
+  "inputs": [
+    {
+      "filename": "21494678.json",
+      "bytes": 19713,
+      "sha256": "53fdf6b800cbd5628ef2eb30ec525451a47f65bc86b1cdb1509bcf83dcb46a04"
+    },
+    {
+      "filename": "ETQ-303_Zenodo_Submission_v3.0.1.zip",
+      "bytes": 590938,
+      "sha256": "4a71cc6051baf4a2bd0afe3e9d4b6e807f4f1ef274f6d0f8781475f6b63a1d2d"
+    },
+    {
+      "filename": "ETQ-303_data_table_v3.0.0.xlsx",
+      "bytes": 196961,
+      "sha256": "d14b61e9756468dfe24021ba020ce1583f3bfe82e414fd0f0b59c056ecdaeb83"
+    },
+    {
+      "filename": "ETQ-303_formal_model_v3.0.1.pdf",
+      "bytes": 436764,
+      "sha256": "28d84c8e75970b68331b49494ac631e7eecc485a6824103b4daacc8f36212226"
+    },
+    {
+      "filename": "ETQ-303_formal_model_v3.0.1.tex",
+      "bytes": 41697,
+      "sha256": "3c26b22f7986b751716c5303d6c6c05033738f510c6c3b1795139144ecfb7939"
+    },
+    {
+      "filename": "ETQ-303_parameter_table_v3.0.0.csv",
+      "bytes": 10860,
+      "sha256": "798bf95c302a2b3e54dfcd1f4299c75dc4c1a4b3a446b7882d66d9e84c33598d"
+    },
+    {
+      "filename": "ETQ-303_references.bib",
+      "bytes": 5251,
+      "sha256": "3974efe0265bd4e2ed2b9d21b1134bb7a42159d90225252dd73a4cf916f5e93e"
+    },
+    {
+      "filename": "UPLOAD_SHA256SUMS.txt",
+      "bytes": 285,
+      "sha256": "5a8de6c279452a4b9454266579f326965cea00d02249fb0e3cc9b95114c80068"
+    }
+  ],
+  "checks": {
+    "pinned_input_sha256_matches": 8,
+    "zenodo_record_files": 7,
+    "zenodo_size_and_md5_matches": 7,
+    "zip_members_byte_identical": 6,
+    "original_manifest_sha256_matches": 3,
+    "site_rows": 101,
+    "base_edges": 1687,
+    "event_rows": 303,
+    "lifted_edges": 5364,
+    "final_successor_tensor_index": 0,
+    "phase_exponent_sum": 808,
+    "phase_exponent_modulo_4": 0,
+    "negative_controls": [
+      {
+        "case": "duplicate_site",
+        "result": "rejected",
+        "reason": "duplicate root"
+      },
+      {
+        "case": "duplicate_event",
+        "result": "rejected",
+        "reason": "event 302"
+      },
+      {
+        "case": "duplicate_edge",
+        "result": "rejected",
+        "reason": "lifted edges"
+      }
+    ]
+  }
+}

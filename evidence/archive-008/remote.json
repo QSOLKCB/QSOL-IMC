@@ -1,0 +1,288 @@
+{
+  "schema": "qsol.archive008.remote.v1",
+  "method": "Public HTTPS GET. SHA-256 covers response bytes. Only selected fields retained. Initial sandbox DNS and web tool requests failed. Direct public API requests succeeded. The DOI redirect returned an empty HTTP 202 response.",
+  "observations": {
+    "figshare": {
+      "url": "https://api.figshare.com/v2/articles/35307301/versions/1",
+      "utc": "2026-12-13T09:58:48.920827+00:00",
+      "status": 200,
+      "bytes": 7674,
+      "sha256": "2f024704a233030524a7b724be921ae4d96ea45e433133563fdf859530c927ac",
+      "fields": {
+        "title": "ALEXANDRIA-004 — Archival Recovery, Byte-Level Integrity and Computational Reconstruction of the ETQ-303 Finite-State Event Protocol",
+        "doi": "10.6084/m9.figshare.35307301.v1",
+        "defined_type_name": "preprint",
+        "version": 1,
+        "published_date": "2026-12-13T09:04:04Z",
+        "license": {
+          "value": null,
+          "name": null,
+          "url": null
+        },
+        "is_public": true
+      },
+      "files": [
+        "ETQ-303_data_table_v3.0.0.xlsx",
+        "ETQ-303_formal_model_v3.0.1.pdf",
+        "ETQ-303_formal_model_v3.0.1.tex",
+        "ETQ-303_parameter_table_v3.0.0.csv",
+        "ETQ-303_references.bib",
+        "ETQ-303_Zenodo_Submission_v3.0.1.zip",
+        "PRESERVATION-NOTE.txt",
+        "PRESERVATION-SHA256SUMS.txt",
+        "UPLOAD_SHA256SUMS.txt",
+        "ZENODO-21494678-PUBLIC-PROVENANCE.json"
+      ]
+    },
+    "datacite": {
+      "url": "https://api.datacite.org/dois/10.6084/m9.figshare.35307301.v1",
+      "utc": "2026-12-13T09:58:48.921243+00:00",
+      "status": 200,
+      "bytes": 16929,
+      "sha256": "489065d64d809732400ed7955a7ee3f9c0b2c11169be21307c224396d65661a1",
+      "fields": {
+        "titles": [
+          {
+            "title": "ALEXANDRIA-004 — Archival Recovery, Byte-Level Integrity and Computational Reconstruction of the ETQ-303 Finite-State Event Protocol"
+          }
+        ],
+        "doi": "10.6084/m9.figshare.35307301.v1",
+        "dates": [
+          {
+            "date": "2026-12-13",
+            "dateType": "Created"
+          },
+          {
+            "date": "2026-12-13",
+            "dateType": "Updated"
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "Preprint",
+          "resourceTypeGeneral": "Preprint"
+        },
+        "version": "1",
+        "state": "findable",
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "creators": [
+          {
+            "name": "TRENT SLADE",
+            "orcids": [
+              "https://orcid.org/0009-0002-4515-9237"
+            ]
+          }
+        ]
+      }
+    },
+    "ia": {
+      "url": "https://archive.org/metadata/qsol-imc-etq-303-v3.0.1",
+      "utc": "2026-12-13T09:58:48.921597+00:00",
+      "status": 200,
+      "bytes": 11543,
+      "sha256": "152eaec2278987c13378d2f64ad4d33cabd9e1d07822e6ca2ddd5d07d581dedb",
+      "identifier": "qsol-imc-etq-303-v3.0.1",
+      "original_readback": [
+        {
+          "name": "ETQ-303_Zenodo_Submission_v3.0.1.zip",
+          "utc": "2026-12-13T09:59:12.710333+00:00",
+          "url": "https://archive.org/download/qsol-imc-etq-303-v3.0.1/ETQ-303_Zenodo_Submission_v3.0.1.zip",
+          "status": 200,
+          "bytes": 590938,
+          "sha256": "4a71cc6051baf4a2bd0afe3e9d4b6e807f4f1ef274f6d0f8781475f6b63a1d2d",
+          "exact": true
+        },
+        {
+          "name": "ETQ-303_data_table_v3.0.0.xlsx",
+          "utc": "2026-12-13T09:59:12.710770+00:00",
+          "url": "https://archive.org/download/qsol-imc-etq-303-v3.0.1/ETQ-303_data_table_v3.0.0.xlsx",
+          "status": 200,
+          "bytes": 196961,
+          "sha256": "d14b61e9756468dfe24021ba020ce1583f3bfe82e414fd0f0b59c056ecdaeb83",
+          "exact": true
+        },
+        {
+          "name": "ETQ-303_formal_model_v3.0.1.pdf",
+          "utc": "2026-12-13T09:59:12.711107+00:00",
+          "url": "https://archive.org/download/qsol-imc-etq-303-v3.0.1/ETQ-303_formal_model_v3.0.1.pdf",
+          "status": 200,
+          "bytes": 436764,
+          "sha256": "28d84c8e75970b68331b49494ac631e7eecc485a6824103b4daacc8f36212226",
+          "exact": true
+        },
+        {
+          "name": "ETQ-303_formal_model_v3.0.1.tex",
+          "utc": "2026-12-13T09:59:15.224033+00:00",
+          "url": "https://archive.org/download/qsol-imc-etq-303-v3.0.1/ETQ-303_formal_model_v3.0.1.tex",
+          "status": 200,
+          "bytes": 41697,
+          "sha256": "3c26b22f7986b751716c5303d6c6c05033738f510c6c3b1795139144ecfb7939",
+          "exact": true
+        },
+        {
+          "name": "ETQ-303_parameter_table_v3.0.0.csv",
+          "utc": "2026-12-13T09:59:15.727010+00:00",
+          "url": "https://archive.org/download/qsol-imc-etq-303-v3.0.1/ETQ-303_parameter_table_v3.0.0.csv",
+          "status": 200,
+          "bytes": 10860,
+          "sha256": "798bf95c302a2b3e54dfcd1f4299c75dc4c1a4b3a446b7882d66d9e84c33598d",
+          "exact": true
+        },
+        {
+          "name": "ETQ-303_references.bib",
+          "utc": "2026-12-13T09:59:15.935987+00:00",
+          "url": "https://archive.org/download/qsol-imc-etq-303-v3.0.1/ETQ-303_references.bib",
+          "status": 200,
+          "bytes": 5251,
+          "sha256": "3974efe0265bd4e2ed2b9d21b1134bb7a42159d90225252dd73a4cf916f5e93e",
+          "exact": true
+        },
+        {
+          "name": "UPLOAD_SHA256SUMS.txt",
+          "utc": "2026-12-13T09:59:16.865839+00:00",
+          "url": "https://archive.org/download/qsol-imc-etq-303-v3.0.1/UPLOAD_SHA256SUMS.txt",
+          "status": 200,
+          "bytes": 285,
+          "sha256": "5a8de6c279452a4b9454266579f326965cea00d02249fb0e3cc9b95114c80068",
+          "exact": true
+        }
+      ]
+    },
+    "figshare_doi": {
+      "url": "https://doi.org/10.6084/m9.figshare.35307301.v1",
+      "utc": "2026-12-13T09:58:48.921927+00:00",
+      "status": 202,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ia_page": {
+      "url": "https://archive.org/details/qsol-imc-etq-303-v3.0.1",
+      "utc": "2026-12-13T09:58:48.922265+00:00",
+      "status": 200,
+      "bytes": 234707,
+      "sha256": "9ec501cfeb35db6c4a11aed5c3cf7cfe08006454393fa80924da6d1bccf3ab47"
+    },
+    "osf": {
+      "url": "https://api.datacite.org/dois/10.17605/OSF.IO/Q3XH8",
+      "utc": "2026-12-13T09:58:48.922709+00:00",
+      "status": 200,
+      "bytes": 16713,
+      "sha256": "b718bb39248eb87b754a79a17edb544d8cbdc8c8226f4ec4ee8155aea05eefac",
+      "fields": {
+        "titles": [
+          {
+            "title": "QSOL-IMC — Research Sovereignty by Design: A Protocol for Evaluating Independent Scholarly Preservation, Reproducibility and Infrastructure Resilience"
+          }
+        ],
+        "doi": "10.17605/osf.io/q3xh8",
+        "dates": [
+          {
+            "date": "2026-12-10",
+            "dateType": "Created"
+          },
+          {
+            "date": "2026-12-10",
+            "dateType": "Updated"
+          }
+        ],
+        "types": {
+          "ris": "GEN",
+          "bibtex": "misc",
+          "citeproc": "article",
+          "schemaOrg": "CreativeWork",
+          "resourceType": "Pre-registration",
+          "resourceTypeGeneral": "StudyRegistration"
+        },
+        "version": null,
+        "state": "findable",
+        "rightsList": [
+          {
+            "rights": "Mozilla Public License 2.0",
+            "rightsUri": "http://www.mozilla.org/MPL/2.0/",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "mpl-2.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "creators": [
+          {
+            "name": "Trent Slade",
+            "orcids": [
+              "https://orcid.org/0009-0002-4515-9237"
+            ]
+          }
+        ]
+      }
+    },
+    "software": {
+      "url": "https://api.figshare.com/v2/articles/35275345/versions/1",
+      "utc": "2026-12-13T09:58:49.887294+00:00",
+      "status": 200,
+      "bytes": 6073,
+      "sha256": "0b78fa9cbbb4094f1e35c3c2e4c501bfb0f49e30fcda5f3a7ba3340bf261319a",
+      "fields": {
+        "title": "QSOL-IMC v2.0.0 — The Sovereign Institute: An Offline-First Research Preservation and Discovery Platform",
+        "doi": "10.6084/m9.figshare.35275345.v1",
+        "defined_type_name": "software",
+        "version": 1,
+        "published_date": "2026-12-10T10:44:27Z",
+        "license": {
+          "value": null,
+          "name": null,
+          "url": null
+        },
+        "is_public": true
+      },
+      "files": []
+    },
+    "live": {
+      "url": "https://qsol-imc.com/research/find/index.html?q=Alexandria",
+      "utc": "2026-12-13T09:58:50.044860+00:00",
+      "status": 200,
+      "bytes": 896269,
+      "sha256": "6ddf54fdf7f77bb877a6ff671ac3106528060a2f1945e3e23af9ad6ebcfb7e46"
+    },
+    "aipap": {
+      "url": "https://api.github.com/repos/QSOLKCB/AIPAP/releases/tags/v0.3.0",
+      "utc": "2026-12-13T09:58:50.121681+00:00",
+      "status": 200,
+      "bytes": 10064,
+      "sha256": "f8c23ce504773cfe968177432c4d8e19b3abb1ef30b25055cabceee7064be378",
+      "release": {
+        "tag_name": "v0.3.0",
+        "target_commitish": "916d72eb3058af3d5e29f114d99a2e3f31737432",
+        "published_at": "2026-12-13T09:25:32Z"
+      }
+    },
+    "baseline": {
+      "url": "https://api.github.com/repos/QSOLKCB/QSOL-IMC/releases/tags/v2.2.0",
+      "utc": "2026-12-13T09:58:50.302823+00:00",
+      "status": 200,
+      "bytes": 10415,
+      "sha256": "1526644a75c1f4eb4e98acc57440202b359848f2e6d7b58498ee70cd2ca3bbe7",
+      "release": {
+        "tag_name": "v2.2.0",
+        "target_commitish": "5928a6de552cdd1372113f97781eca6b3a6cd032",
+        "published_at": "2026-12-13T09:23:03Z"
+      }
+    }
+  },
+  "aipap_source_sha256": {
+    "research/musical_invariants/check_archive.py": "83b2cc5ef31b5bd8658fbc87bed4509b8713d5419dc57b0b262774fe4daa256f",
+    "research/musical_invariants/ETQ303.sha256": "c78ffabf3857b3b022d236306b5af4efaa723b741e56e312e7ce886af96f75a9",
+    "research/musical_invariants/README.md": "e3c72af29965d1640b663c1647ce36cb3dcfcad49f4f689f130b6235ca5918c6"
+  },
+  "aipap_fingerprints_matched": 8,
+  "checker_replay": "NOT RUN — owner-retained 21494678.json unavailable"
+}

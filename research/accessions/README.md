@@ -1,0 +1,39 @@
+# Research accessions
+
+[Manifest](manifest.json) · [JSON Schema](schema.json) · [Scoped reviews](reviews.json) · [Record template](../../tools/pages/fixtures/accession.json)
+
+ARCHIVE-008 proposes three public metadata entries for owner review. The [Academic Standards](../../ACADEMIC_STANDARDS.md) apply. A structural pass means the evidence is ready for editorial review. Only the owner can authorize publication. The candidate branch, synthetic cases and a computed digest provide no human sign-off. AI assisted metadata preparation, implementation and qualification.
+
+| Local identity | Scope | Evidence |
+| --- | --- | --- |
+| ALEXANDRIA-004 | December 2026 recovery preprint, version 1 | [Earlier record](../evidence/ALEXANDRIA-004/record.json), [registry and Internet Archive readbacks](../../evidence/archive-008/remote.json), [computational replay supplement](../evidence/ALEXANDRIA-004/replay/README.md) |
+| IDENTITY-001 | Repository research deposit 1.0.0 covering INV-007 to INV-009 | [Note](../evidence/IDENTITY-001/README.md), [source manifest](../evidence/IDENTITY-001/manifest.json) |
+| OSF-Q3XH8 | Institutional research protocol registered 10 December 2026 | [Registration](../evidence/OSF-Q3XH8/registration.json), [DataCite observation](../../evidence/archive-008/remote.json) |
+
+The July ETQ-303 publication and its concept remain qsol-r0034 and qsol-r0126. The Internet Archive copy preserves July’s original files. The December recovery record retains the title after the local ID prefix, with the full registry string recorded in the observation. The Figshare software citation for QSOL-IMC v2.0.0 already appears on the homepage and stays there. These references add no search identities.
+
+## Admission procedure
+
+1. Copy the synthetic template into a working file **outside** the production manifest. Choose an unused uppercase ID with hyphen-separated components. Preserve it across corrections. Assign a separate ID for a different work or independently citable version. Keep a dated correction trail in Git and link prior versions. Do not expand an earlier investigation’s scope in place.
+2. Supply every schema field. Replace all synthetic values, including the source commit. Check evidence, version, creator order, contributor roles and ORCID against the work. Use a stable lowercase programme key and consistent title. New programmes such as AIPAP, SONIFICATION or QEC-ADA need no renderer change. Reuse an existing key only for the same programme.
+3. Use null for unknown optional values. An empty list means no entries recorded. For authors, null means byline unknown and an empty list means no named authors. Preserve research direction and assistance separately. A null DOI needs an explicit unknown or unassigned state. Store a bare DOI, never a resolver URL. Additional persistent identifiers use canonical HTTPS URLs. Keep publication, registration and accession dates distinct. Only verified publication dates or recorded protocol registration dates enter citations. An accession date records entry into this catalogue, including a proposed entry awaiting owner approval.
+4. Record evidence and limitations. Source references require owner/repository, full commit and relative paths. Use a source role for a pinned implementation or verification supplement. Relationship targets are exact catalogue IDs, external HTTPS locations or bare external DOIs. Use the existing local ID for a catalogued DOI. Preservation copies require HTTPS. Protocol edges must resolve to a protocol accession. The graph is directional. No edge transfers authors, status, rights or files. Label owner-reported remote availability explicitly. Record an executed readback separately from any computational replay.
+5. Review only public metadata. Keep private sources, account identifiers, correspondence and uncleared bytes out. A repository snapshot describes custody. No accession adds a local download. External full text takes an HTTPS reference, false for known absence or null for unknown. Keep licence uncertainty explicit. File admission requires the separate full-text process.
+6. Add the completed entry to the manifest and a separate receipt to reviews.json using [the review template](../../standards/review-template.json). Set scope to `ARCHIVE-008 Pages metadata only`. Assess all eight checks with evidence for this scope. The only permitted exemption is documented inapplicability of reproduction. Unknown or failed checks block structural readiness. Never reuse a repository-only receipt. Bind `record_sha256` to the exact record using the command below. An edit invalidates the receipt.
+7. After structural review, list the ID in `accession_ids` and pin the exact manifest and reviews file hashes under `input_only` in [the staging policy](../../tools/pages/public-files.json). The schema has its own pin. A schema change needs corresponding validator review. A draft, newly discovered repository or arbitrary evidence file has no automatic route into the stage.
+8. Reproduce the [qualification campaign](../../evidence/archive-008/README.md). Inspect the diff and all outputs, obtain a fresh owner review of the exact commit and tree, and retain the approved-stage gate. A review on another commit is historical evidence only.
+
+From the checkout, inspect record fingerprints and input file digests with
+
+```bash
+PYTHONPATH=tools/pages uv run --no-project python -B - <<'PY'
+import json
+from pathlib import Path
+from accessions import INDEX, fingerprint, unique_object
+for row in json.loads(Path(INDEX).read_bytes(), object_pairs_hook=unique_object)['records']:
+    print(row['id'], fingerprint(row))
+PY
+sha256sum research/accessions/{manifest,reviews,schema}.json
+```
+
+The record fingerprint uses sorted JSON object keys, unescaped UTF-8, compact separators and no trailing newline. Ordered arrays remain significant. The outer manifest projects in ascending ID order. The stage contains a public manifest, index and a relative `<lowercase-id>/index.html` per record. The institutional catalogue retains its historical records and artifacts arrays and adds accessions with typed relationships, canonical addresses and counts. Unified search embeds the three collections offline. The synthetic test admits a fourth record in memory and exercises the same adapter, reader and exporters.

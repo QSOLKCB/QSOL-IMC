@@ -1,0 +1,41 @@
+{
+  "schema": "qsol.archive008.replay-delta.v1",
+  "previous_commit": "cf2a1e9fc02a41fd7f65648a92924456f72a0762",
+  "previous_tree": "f79e6d7dab02783e62571396a95049f50a61c155",
+  "previous_stage_sha256": "029c6031fe44168665d05c78fa43f73614b41bcc6c5c0ea83309287933545367",
+  "candidate_commit": "9bf3482d66fd2dab841566af81c3b3bb715838d1",
+  "candidate_tree": "76ba26ad5276603e0481dece8e4a3ba9f8667174",
+  "candidate_stage_sha256": "4b99f1e66d9d1a4b4ff3095a888fc3161ebbd6b2153e06ca90ab5598a5fa3d00",
+  "unchanged": 2124,
+  "added": [],
+  "removed": [],
+  "changed": {
+    "research/accessions/alexandria-004/index.html": {
+      "before": "7e2cbebbc9feeda656f6dbb983fc353a6e47e0f9002e14b8b8db5915cc6a54c6",
+      "after": "cbdbc9c8e8198c34859328a2d35fc8f4af9fd680fbefe1da3c74cd8dcf1a8de4"
+    },
+    "research/accessions/manifest.json": {
+      "before": "2bea3b926d55f3c9a5b171fac92e38672e1fbc842acc25a62f1edd0a2739dd84",
+      "after": "1cacc2e91ad2807b92df1c6a5c32b4fa0244c7730a4c474689034bdf4edd39ab"
+    },
+    "research/catalogue.json": {
+      "before": "40af488a38223c0dabd9162043d58c7ff9dafc5c9d7f9c10858ce9bd1cb5bea3",
+      "after": "fe34e5b3f91f3023d0db7c3b284c9557019a7486ce32eae84f963c38f2312688"
+    }
+  },
+  "accession_fields": [
+    "sources",
+    "evidence",
+    "limitations"
+  ],
+  "identical_citation_exports": 4,
+  "preexisting_qsol_r0034_companions": 7,
+  "new_input_copies": 0,
+  "private_snapshot_in_stage": false,
+  "system_build": {
+    "python": "3.14.4",
+    "seed": 73,
+    "ledger_identical": true
+  },
+  "result": "PASS"
+}

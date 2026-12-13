@@ -1,0 +1,91 @@
+{
+  "schema": "qsol.archive008.comparison.v1",
+  "base_commit": "5928a6de552cdd1372113f97781eca6b3a6cd032",
+  "base_ledger_sha256": "0cf817c1ee22d057f0a8556c448b3047bb37f53acd73ea0ccf16fc16d93e8010",
+  "base_files": 2122,
+  "candidate_files": 2127,
+  "candidate_ledger_sha256": "029c6031fe44168665d05c78fa43f73614b41bcc6c5c0ea83309287933545367",
+  "equal_ledgers": [
+    "stage1",
+    "stage2",
+    "restored"
+  ],
+  "gnu_parity": true,
+  "reference_tools": [
+    "sort (GNU coreutils) 9.7",
+    "sha256sum (GNU coreutils) 9.7"
+  ],
+  "unchanged": 2117,
+  "removed": [],
+  "paths": {
+    "index.html": {
+      "reason": "Separate accession count, reader navigation and updated OSF evidence link",
+      "before": "d6c61272514e85afe4babf45995f864b6a9a0fe15fed8018cea766a788633f43",
+      "after": "2e1644775ed6aa4a4caee84179ad4fcb2623876a10230d040b42274fa8fcfff4"
+    },
+    "research/catalogue.json": {
+      "reason": "Separate accession graph and counts",
+      "before": "89dc1fe98dc496a55f6ee3904b9962de5f622f4de97cbe5344c913d83bde4cbd",
+      "after": "40af488a38223c0dabd9162043d58c7ff9dafc5c9d7f9c10858ce9bd1cb5bea3"
+    },
+    "research/find/index.html": {
+      "reason": "Embedded rows, collection labels, programme options and fallback links",
+      "before": "6ddf54fdf7f77bb877a6ff671ac3106528060a2f1945e3e23af9ad6ebcfb7e46",
+      "after": "915e10e37c5b4c6ec458dbe58b16ec1a21052fa82ee811e0bf270551e426fa18"
+    },
+    "research/find/search.js": {
+      "reason": "Explicit collection, additional search terms and status display",
+      "before": "532cc3a0b2620ed5c08dbd95eb8c77554f73f7dbbf31e8ab412c769303908ffd",
+      "after": "6795b3d0a73d07df1d2871d96b68edab32265a9375b4cc2a386055eecd150f2a"
+    },
+    "sitemap.xml": {
+      "reason": "Four accession routes",
+      "before": "d431da2150442b34265c1b9878e78f5698703de5994a6b941ead264370f8d358",
+      "after": "9385d32119f10051f4d03f634c2403dcc53793ae6dde4157ac549173475e79aa"
+    },
+    "research/accessions/manifest.json": {
+      "reason": "Reviewed metadata in ID order",
+      "before": null,
+      "after": "2bea3b926d55f3c9a5b171fac92e38672e1fbc842acc25a62f1edd0a2739dd84"
+    },
+    "research/accessions/index.html": {
+      "reason": "Accession directory",
+      "before": null,
+      "after": "9ca5142e35ddfb33592f7b6d8bcfcb7762b5e11bcd2a96240a5a9f63c81f9549"
+    },
+    "research/accessions/alexandria-004/index.html": {
+      "reason": "Recovery preprint reader",
+      "before": null,
+      "after": "7e2cbebbc9feeda656f6dbb983fc353a6e47e0f9002e14b8b8db5915cc6a54c6"
+    },
+    "research/accessions/identity-001/index.html": {
+      "reason": "Research deposit reader",
+      "before": null,
+      "after": "cd0fd18252af4b615ef1fe0ef13a2f90f2cf20b447a4e9434e2d006251c40236"
+    },
+    "research/accessions/osf-q3xh8/index.html": {
+      "reason": "Protocol registration reader",
+      "before": null,
+      "after": "21f9e8fa781fa52fd0d808f5a3821e015c9a93ad43734ed5d538212a6d0d508d"
+    }
+  },
+  "legacy": {
+    "filename": "qsol-imc-archive-006-legacy-collection.zip",
+    "bytes": 101511323,
+    "sha256": "f7fadebddde930e1165fd5c5812d12ddab095619d5b4b7305dd59708c1a725f3",
+    "status": "proposed",
+    "stage_ledger_sha256": "cfa7b4f751e9dc88a9ca0bf669e5fb64ea406fe9d8870e6ecd1b824c0dd0afd3",
+    "public_stage_members": 2116,
+    "restored_files": 2124,
+    "internal_checksums": 2123,
+    "internal_links_checked": 14953,
+    "crc_passed": true,
+    "upload_performed": false
+  },
+  "original_files": 337,
+  "original_bytes": 54612433,
+  "portable_sha256": "8e8cb3b75deeaaac900abe5074054ee38877c64a3ca1a52abfc5fbabb683ed49",
+  "portable_bytes": 102586124,
+  "portable_rebuild_equal": true,
+  "result": "PASS"
+}

@@ -6,6 +6,7 @@ from html import escape
 import json
 from xml.etree import ElementTree as ET
 
+import accessions
 from full_text import ADMISSION, CATALOGUE, require
 from legacy import BIB, HOLDINGS, MANIFEST
 
@@ -116,6 +117,12 @@ def apply_scholarly(files, base):
     catalogue = {'schema':'qsol.public.research-catalogue.v1','canonical_base':base,
                  'registry_records':len(registry),'academia_accessions':len(local),
                  'records':rows,'artifacts':list(asset_index.values())}
+    if accessions.INDEX in files:
+        admitted = accessions.records(files)
+        catalogue['research_accessions'] = len(admitted)
+        catalogue['searchable_identities'] = len(rows) + len(admitted)
+        catalogue['accessions'] = [dict(r, path=accessions.path_for(r['id']),
+                                        url=canonical(base, accessions.path_for(r['id']))) for r in admitted]
     files[MACHINE] = (json.dumps(catalogue,ensure_ascii=False,indent=2)+'\n').encode()
     record_paths = {r['path'] for r in rows}
     urls = []

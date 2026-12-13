@@ -1,0 +1,57 @@
+{
+  "id": "EXAMPLE-001",
+  "title": "Synthetic study",
+  "subtitle": null,
+  "authors": [
+    {
+      "name": "Example Research Group",
+      "orcid": null,
+      "affiliation": null
+    }
+  ],
+  "contributors": [],
+  "programme": {
+    "id": "example",
+    "title": "EXAMPLE — Synthetic research"
+  },
+  "discipline": "Example discipline",
+  "classification": "Computational investigation",
+  "version": null,
+  "doi": null,
+  "doi_status": "unknown",
+  "identifiers": [],
+  "publication_date": null,
+  "registration_date": null,
+  "accession_date": "2026-12-13",
+  "summary": "Synthetic metadata for an offline test.",
+  "keywords": [
+    "synthetic"
+  ],
+  "subjects": [
+    "Testing"
+  ],
+  "sources": [
+    {
+      "role": "evidence",
+      "repository": "QSOLKCB/example",
+      "commit": "1111111111111111111111111111111111111111",
+      "paths": [
+        "evidence/example.md"
+      ]
+    }
+  ],
+  "relationships": [],
+  "local_artifacts": "metadata only",
+  "external_full_text": null,
+  "verification": "owner-reported",
+  "evidence": [
+    "Synthetic evidence for testing only."
+  ],
+  "licence": null,
+  "rights": "Unknown. Metadata only.",
+  "limitations": [
+    "No scientific claims."
+  ],
+  "editorial_status": "reviewed metadata",
+  "visibility": "metadata only"
+}

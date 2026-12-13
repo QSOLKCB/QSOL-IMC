@@ -14,9 +14,11 @@ QSOL-IMC is an independent multidisciplinary research institute founded by [Tren
 
 ## Research library
 
+[Research accession catalogue and admission procedure](research/accessions/README.md) · Metadata candidates for owner review.
+
 **New repository research deposit:** [IDENTITY-001 — The Identity Boundaries](research/evidence/IDENTITY-001/README.md) · 13 December 2026. Three source-pinned identity contracts (INV-007–009), executable references and evidence; separate editorial review and public-stage admission pending.
 
-**ALEXANDRIA-004 — ETQ-303 archival recovery:** [Figshare preprint](https://doi.org/10.6084/m9.figshare.35307301.v1) · [Original deposit on Internet Archive](https://archive.org/details/qsol-imc-etq-303-v3.0.1) · [Research record and verification fingerprints](research/evidence/ALEXANDRIA-004/README.md). Publication and mirror reported by the owner; remote verification pending.
+**ALEXANDRIA-004 — ETQ-303 archival recovery:** [Figshare preprint](https://doi.org/10.6084/m9.figshare.35307301.v1) · [Original deposit on Internet Archive](https://archive.org/details/qsol-imc-etq-303-v3.0.1) · [Research record and verification fingerprints](research/evidence/ALEXANDRIA-004/README.md). The [13 December readback](evidence/archive-008/remote.json) checked the Figshare and DataCite metadata and matched seven Internet Archive originals. [Two offline computational replays](research/evidence/ALEXANDRIA-004/replay/README.md) passed. Recovery manuscript redistribution rights remain unresolved.
 
 The v2.0.0 edition — **The Sovereign Institute** — brings together the following collections:
 
@@ -113,7 +115,7 @@ Slade, T. (2026). *QSOL-IMC v2.0.0 — The Sovereign Institute: An Offline-First
 
 Slade, T. (2026, December 10). *QSOL-IMC — Research Sovereignty by Design: A Protocol for Evaluating Independent Scholarly Preservation, Reproducibility and Infrastructure Resilience*. [https://doi.org/10.17605/OSF.IO/Q3XH8](https://doi.org/10.17605/OSF.IO/Q3XH8)
 
-**Registration DOI:** [10.17605/OSF.IO/Q3XH8](https://doi.org/10.17605/OSF.IO/Q3XH8). Registration citation supplied by the owner; independent registry verification pending. This identifies the preservation protocol, not the v2.0.0 software release or the IDENTITY-001 research note.
+**Registration DOI:** [10.17605/OSF.IO/Q3XH8](https://doi.org/10.17605/OSF.IO/Q3XH8). The [DataCite observation](evidence/archive-008/remote.json) corroborates the owner’s registration citation. This identifies the preservation protocol, not the v2.0.0 software release or the IDENTITY-001 research note.
 
 **ORCID:** [0009-0002-4515-9237](https://orcid.org/0009-0002-4515-9237)
 
