@@ -23,3 +23,7 @@ Existing CI invokes the same checks via Node until a separately verified Bun mig
 New admissions and material changes follow [Academic Standards](../ACADEMIC_STANDARDS.md). Complete a scoped [review receipt](../standards/review-template.json) for human editorial review; do not treat automated readiness as publication approval.
 
 [Reconstructed bibliography](publications/) is a separate, attribution-screened subset of recovery candidates. Existing recovery records are not an authorship-certified bibliography. See [reconstruction methods](publications/README.md).
+
+## Dated computational research deposits
+
+- [IDENTITY-001 — The Identity Boundaries](evidence/IDENTITY-001/README.md) (2026-12-13): INV-007, INV-008 and INV-009 with exact source snapshot, evidence and editorial receipt. Repository custody pending separate public-stage admission.

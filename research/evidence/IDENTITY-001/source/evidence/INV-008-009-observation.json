@@ -1,0 +1,85 @@
+{
+  "schema": "invariant.identity-observation.v1",
+  "date": "2026-12-13",
+  "issue": 13,
+  "donor": {
+    "repository": "QSOLKCB/yt-dlp-enhanced",
+    "commit": "3ca56d30825ad2e30ac2a3dbf8969d0d819adea2",
+    "tree": "6f1d8444043e838ca0a8a98224be32fdf552cfc2",
+    "pull_request": 20,
+    "upstream_pull_request": "jbruchon/yt-dlp-enhanced#18",
+    "workflow_run": 49077955632,
+    "baseline": "056379d047ce74923b80ca1d673eb6d28ddb2e1a",
+    "blobs": {
+      "test/test_cookies.py": "62bf3151c382a50145894e220fd2a36c4fb0f98d",
+      "yt_dlp/cookies.py": "e4c569ba4355a59a6c70df2f957dcf32e5cd4a2a",
+      "devscripts/parallel_tests.py": "33f5f4282c7cfebb1ea592c2ffd8d380c7768e2a"
+    },
+    "upstream_state_at_inspection": "open"
+  },
+  "historical": {
+    "head": "3f2b41f1fbc6d2f40437ff5162a22a3d40a4b964",
+    "synthetic_merge": "5829a44e706fbb017629d544eb5cf71edefe3bb3",
+    "tree": "cbac4706a9cfc6b51cdb50523ca35b650e9fe6cc",
+    "job": 150964438499,
+    "status": "hosted_parity_failure_inspected_raw_differing_ledgers_not_recovered",
+    "negative_controls": "owner_reported_four_failed_methods_three_failed_subtests"
+  },
+  "local_opt": {
+    "status": "owner_reported",
+    "head": "3ca56d30825ad2e30ac2a3dbf8969d0d819adea2",
+    "tests": 7,
+    "workers": 1,
+    "outcome_parity_verified": true,
+    "outcome_sha256": "41fba24aa7ac9ac3cdfb427ad5f646d26daa3f878e3fb06616517b02861469d5",
+    "collection_sha256": "e565f266fd711493a02b390bf557b6cce2528d1d4b9442c722b364ec6f84db3a",
+    "source_sha256": "7154af0d529bc8f7cebe70b86ec32465334532bd45a3855d73cbaf023ba9d50c"
+  },
+  "hosted_opt": {
+    "status": "previously_inspected_hosted_log",
+    "job": 150966212954,
+    "synthetic_merge": "11ba4571d2921d53259af2e70f59007bca3d9ec1",
+    "tree": "6f1d8444043e838ca0a8a98224be32fdf552cfc2",
+    "tests": 2435,
+    "workers": 7,
+    "passed": 2299,
+    "skipped": 136,
+    "deselected": 5980,
+    "outcome_parity_verified": true,
+    "outcome_sha256": "6978091e7ea2891c602903f2405f552702fcdf4f6f333b60a6b6eb7b3d040fef",
+    "source_sha256": "7154af0d529bc8f7cebe70b86ec32465334532bd45a3855d73cbaf023ba9d50c"
+  },
+  "native": {
+    "status": "owner_reported_live_execution_receipt_bytes_independently_verified",
+    "browser": "LibreWolf 162.0-1",
+    "os": "Ubuntu 26.04.1 LTS",
+    "python": "3.13.14",
+    "schema_version": 17,
+    "profiles": 2,
+    "alternating_extractions": 200,
+    "cross_profile_contamination": 0,
+    "receipt": "evidence/INV-009-LW-006.json",
+    "receipt_sha256": "dd061822f7fe41269b6d4c253559789ad4e569dba17634d53ee1e318b65ae725",
+    "source_binding": "owner_terminal_transcript_not_embedded_in_original_receipt"
+  },
+  "reference": {
+    "status": "executed_isolated_directory",
+    "python": "3.13.5",
+    "command": "uv run --no-project python -m unittest discover -s tests -v",
+    "exit_status": 0,
+    "tests": 9,
+    "elapsed_seconds": 0.01,
+    "identity_comparisons": 144,
+    "selection_checks": 1479,
+    "source_git_blobs": {
+      "invariants/inv008.py": "45fd78ec17e644ff61ed0279c3aa59a0f4146413",
+      "invariants/inv009.py": "e0cf98fe88974e7610ba66fd588961e90e8841c9",
+      "tests/test_inv008.py": "b7a1b1ec13180078833d447989e2c9ce90dcdade",
+      "tests/test_inv009.py": "31c706b08b625943b2df02d068010eace2654dd6"
+    },
+    "full_repository": "not_run",
+    "bun": "not_run",
+    "lean": "not_run",
+    "codex_integrity": "not_run"
+  }
+}

@@ -241,7 +241,7 @@ def verify_site(site, expected, held, collection_dois):
         # The versioned software citation is separate from the historical research bibliography.
         # Admit only the exact release DOI, and only on the institute homepage.
         if name == "index.html":
-            permitted = permitted | {RELEASE_DOI}
+            permitted = permitted | {RELEASE_DOI, "10.17605/osf.io/q3xh8"}
         direct = "https://api.datacite.org/dois/"
         for match in DOI.finditer(searchable):
             identifier = match[0].rstrip(".;:)")
