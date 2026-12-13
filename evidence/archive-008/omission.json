@@ -1,0 +1,12 @@
+{
+  "chrome": "158.0.8127.107",
+  "query": "Alexandria",
+  "mode": "offline-file",
+  "count": "0 of 1,374 catalogue identities",
+  "total": 1374,
+  "found": false,
+  "commit": "5928a6de552cdd1372113f97781eca6b3a6cd032",
+  "tree": "2c149847865fcb350b24f6fda14851f908b280be",
+  "stage_sha256": "0cf817c1ee22d057f0a8556c448b3047bb37f53acd73ea0ccf16fc16d93e8010",
+  "live_search_html_equals_baseline": true
+}
