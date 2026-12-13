@@ -27,3 +27,5 @@ New admissions and material changes follow [Academic Standards](../ACADEMIC_STAN
 ## Dated computational research deposits
 
 - [IDENTITY-001 — The Identity Boundaries](evidence/IDENTITY-001/README.md) (2026-12-13): INV-007, INV-008 and INV-009 with exact source snapshot, evidence and editorial receipt. Repository custody pending separate public-stage admission.
+
+- [ALEXANDRIA-004 — ETQ-303 archival recovery](evidence/ALEXANDRIA-004/README.md) (2026-12-13): [new Figshare DOI](https://doi.org/10.6084/m9.figshare.35307301.v1) and [original deposit preservation mirror](https://archive.org/details/qsol-imc-etq-303-v3.0.1); seven verified local original-file fingerprints, separate public-stage admission pending.

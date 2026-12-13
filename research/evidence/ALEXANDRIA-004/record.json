@@ -1,0 +1,126 @@
+{
+  "schema": "qsol.research.external-publication.v1",
+  "record_id": "ALEXANDRIA-004",
+  "title": "ALEXANDRIA-004 — Archival Recovery, Byte-Level Integrity and Computational Reconstruction of the ETQ-303 Finite-State Event Protocol",
+  "recorded_on": "2026-12-13",
+  "publication": {
+    "doi": "10.6084/m9.figshare.35307301.v1",
+    "url": "https://doi.org/10.6084/m9.figshare.35307301.v1",
+    "version": "v1",
+    "publisher": "Figshare",
+    "type": "preprint (owner-selected classification, registry unverified)",
+    "author": "Trent Slade",
+    "orcid": "0009-0002-4515-9237",
+    "affiliation": "QSOL-IMC",
+    "status": "published-owner-reported",
+    "registry_verification": "pending; DOI, Figshare API and DataCite API not accessible during authoring",
+    "publication_date": null,
+    "license": null,
+    "publication_files_verified": false
+  },
+  "original_publication": {
+    "title": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol",
+    "version": "v3.0.1",
+    "doi": "10.5281/zenodo.21494678",
+    "concept_doi": "10.5281/zenodo.21404223",
+    "previous_version_doi": "10.5281/zenodo.21455181",
+    "publication_date": "2026-07-22",
+    "license": "MPL-2.0 (as declared in saved original Zenodo record)",
+    "metadata_sha256": "53fdf6b800cbd5628ef2eb30ec525451a47f65bc86b1cdb1509bcf83dcb46a04",
+    "metadata_custody": "owner-retained original JSON; not redistributed"
+  },
+  "mirror": {
+    "identifier": "qsol-imc-etq-303-v3.0.1",
+    "url": "https://archive.org/details/qsol-imc-etq-303-v3.0.1",
+    "status": "published-verification-pending",
+    "basis": "owner supplied published item URL; remote API inaccessible during authoring; no remote download or byte match claimed",
+    "scope": "original ETQ-303 deposit, not the new Figshare preprint"
+  },
+  "related_materials": [
+    {
+      "identifier": "10.17605/OSF.IO/Q3XH8",
+      "relation": "research protocol case study"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.35275345.v1",
+      "relation": "institutional software citation"
+    },
+    {
+      "identifier": "https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.1.0",
+      "relation": "institutional infrastructure release"
+    },
+    {
+      "identifier": "https://github.com/QSOLKCB/SONIFICATION",
+      "relation": "original protocol source repository"
+    }
+  ],
+  "verification": {
+    "scope": "owner-provided local originals only, rehashed in authoring environment using Python standard library on 2026-12-13",
+    "status": "pass",
+    "files_verified": 7,
+    "total_bytes": 1282756,
+    "recorded_md5_matches": 7,
+    "recorded_size_matches": 7,
+    "zip_crc": "pass",
+    "zip_members_verified": 6,
+    "zip_members_byte_identical": 6,
+    "original_sha256_manifest_entries_verified": 3,
+    "files": [
+      {
+        "filename": "ETQ-303_Zenodo_Submission_v3.0.1.zip",
+        "bytes": 590938,
+        "zenodo_md5": "e2e395a282e11d411ea6937bc3fb3bcc",
+        "sha256": "4a71cc6051baf4a2bd0afe3e9d4b6e807f4f1ef274f6d0f8781475f6b63a1d2d"
+      },
+      {
+        "filename": "ETQ-303_data_table_v3.0.0.xlsx",
+        "bytes": 196961,
+        "zenodo_md5": "7b5a386574e4d841914b8a4d461f00aa",
+        "sha256": "d14b61e9756468dfe24021ba020ce1583f3bfe82e414fd0f0b59c056ecdaeb83"
+      },
+      {
+        "filename": "ETQ-303_formal_model_v3.0.1.pdf",
+        "bytes": 436764,
+        "zenodo_md5": "5133b681f3205086ac91add898059e3f",
+        "sha256": "28d84c8e75970b68331b49494ac631e7eecc485a6824103b4daacc8f36212226"
+      },
+      {
+        "filename": "ETQ-303_formal_model_v3.0.1.tex",
+        "bytes": 41697,
+        "zenodo_md5": "43eaef3cc756e537aaf09ad5d538f9cd",
+        "sha256": "3c26b22f7986b751716c5303d6c6c05033738f510c6c3b1795139144ecfb7939"
+      },
+      {
+        "filename": "ETQ-303_parameter_table_v3.0.0.csv",
+        "bytes": 10860,
+        "zenodo_md5": "3a51d23f52bbf9c0fbde98a42e3d0cf3",
+        "sha256": "798bf95c302a2b3e54dfcd1f4299c75dc4c1a4b3a446b7882d66d9e84c33598d"
+      },
+      {
+        "filename": "ETQ-303_references.bib",
+        "bytes": 5251,
+        "zenodo_md5": "2ec2f968bc32d1ae56687e4672a96dbc",
+        "sha256": "3974efe0265bd4e2ed2b9d21b1134bb7a42159d90225252dd73a4cf916f5e93e"
+      },
+      {
+        "filename": "UPLOAD_SHA256SUMS.txt",
+        "bytes": 285,
+        "zenodo_md5": "7fef6145554c14ba0afb36a1722f790e",
+        "sha256": "5a8de6c279452a4b9454266579f326965cea00d02249fb0e3cc9b95114c80068"
+      }
+    ],
+    "mathematical_reconstruction": {
+      "status": "owner/assistant investigation reported; underlying execution receipt not supplied or replayed in this admission",
+      "events": 303,
+      "edges": 5364,
+      "final_state_closure": "reported pass",
+      "tex_difference": "three publication-metadata lines reported; exact repository comparison not reproduced here"
+    }
+  },
+  "custody": {
+    "repository": "metadata and verification fingerprints only; no original binaries or Figshare manuscript added",
+    "public_stage": "not_admitted",
+    "editorial_status": "owner review pending",
+    "limitations": "no new DOI registration, remote availability, new manuscript rights or independent peer review verified; no claim of mathematical novelty or physical validation"
+  }
+}
