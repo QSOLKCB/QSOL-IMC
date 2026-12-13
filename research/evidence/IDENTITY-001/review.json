@@ -1,0 +1,48 @@
+{
+  "schema": "qsol.academic-review.v1",
+  "policy_version": "1.0.0",
+  "record_id": "IDENTITY-001",
+  "scope": "Repository research deposit candidate only; no public-stage or scholarly peer-review admission.",
+  "checks": [
+    {
+      "id": "identity",
+      "state": "pass",
+      "evidence": "Local ID, version, full pinned source commit and tree; no DOI claim."
+    },
+    {
+      "id": "attribution",
+      "state": "pass",
+      "evidence": "Source contributors, research direction, donor credit and material AI assistance disclosed; novelty not claimed."
+    },
+    {
+      "id": "provenance",
+      "state": "pass",
+      "evidence": "Manifest binds copied source files to original blobs, sizes and SHA-256."
+    },
+    {
+      "id": "rights",
+      "state": "unknown",
+      "evidence": "Source Apache-2.0 licence retained; owner to confirm file-level redistribution and note rights."
+    },
+    {
+      "id": "privacy",
+      "state": "pass",
+      "evidence": "Only public source documentation, references, tests and aggregate observation metadata; no private browser data."
+    },
+    {
+      "id": "claims",
+      "state": "pass",
+      "evidence": "Conditional domains, negative controls, owner-reported versus observed evidence and limitations."
+    },
+    {
+      "id": "reproducibility",
+      "state": "pass",
+      "evidence": "Exact reference snapshot, test commands and pinned full-project source; archive replay pending."
+    },
+    {
+      "id": "corrections",
+      "state": "pass",
+      "evidence": "Versioned record, original bytes and issue-based correction route."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "experiment": "LW-006",
+  "browser": "LibreWolf 162.0-1",
+  "automatic_selection": "PASS",
+  "explicit_profile_a": "PASS",
+  "explicit_profile_b": "PASS",
+  "literal_bracket_path": "PASS",
+  "alternating_extractions": 200,
+  "cross_profile_contamination": 0,
+  "status": "PASS"
+}

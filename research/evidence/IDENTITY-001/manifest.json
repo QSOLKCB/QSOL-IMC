@@ -1,0 +1,137 @@
+{
+  "schema": "qsol.identity-research-deposit.v1",
+  "record_id": "IDENTITY-001",
+  "title": "The Identity Boundaries: Review Freshness, Semantic Test Identity and Explicit Selection",
+  "version": "1.0.0",
+  "archive_date": "2026-12-13",
+  "classification": "source-pinned research note and executable reference snapshot",
+  "publication_status": "repository deposit candidate; no DOI assigned; not peer-reviewed",
+  "editorial_status": "owner_review_pending",
+  "public_stage": "not_admitted",
+  "source": {
+    "repository": "QSOLKCB/INVARIANT",
+    "commit": "ccbe80553955ee124d8e02a21eee53e8126ba11b",
+    "tree": "1807e22ad3ff0dd18ad73c581ba7c471d9303760",
+    "qualified_pr_head": "ef1974aea55b8d4b34ea36008817d87a03c19175",
+    "merged_prs": [
+      12,
+      14
+    ],
+    "research_issue": 13,
+    "license": "Apache-2.0"
+  },
+  "records": [
+    "INV-007",
+    "INV-008",
+    "INV-009"
+  ],
+  "owner_reported_qualification": {
+    "head": "ef1974aea55b8d4b34ea36008817d87a03c19175",
+    "tree": "1807e22ad3ff0dd18ad73c581ba7c471d9303760",
+    "python_tests_passed": 61,
+    "python_seconds": 5.786,
+    "bun_tests_passed": 6,
+    "bun_assertions": 28,
+    "founding_lean_theorems_audited": 28,
+    "frozen_files_verified": 45,
+    "evidence_sources_verified": 17,
+    "hunter_receipt_replays": 2,
+    "new_lean_proofs": "not supplied",
+    "status": "owner terminal transcript reported; not independently replayed for this deposit"
+  },
+  "donor": {
+    "archive_pr": 28,
+    "firefox_research_pr": "QSOLKCB/yt-dlp-enhanced#20",
+    "candidate": "3ca56d30825ad2e30ac2a3dbf8969d0d819adea2",
+    "upstream_pr": "jbruchon/yt-dlp-enhanced#18",
+    "upstream_status_observed": "open, not merged",
+    "hosted_opt_run": 49077955632,
+    "live_receipt_sha256": "dd061822f7fe41269b6d4c253559789ad4e569dba17634d53ee1e318b65ae725"
+  },
+  "files": [
+    {
+      "path": "source/LICENSE",
+      "source_path": "LICENSE",
+      "source_git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357
+    },
+    {
+      "path": "source/invariants/INV-007.md",
+      "source_path": "invariants/INV-007.md",
+      "source_git_blob": "603633b1a12f64096383dab97f5f79a715622493",
+      "sha256": "da78d633ea5ca89774f8859f9c20acdaf659cd88813b1d7a1287bc31b61928ad",
+      "bytes": 6755
+    },
+    {
+      "path": "source/invariants/INV-008.md",
+      "source_path": "invariants/INV-008.md",
+      "source_git_blob": "ac1c6d9938c4d4bdf52bbedf820488a3c214a476",
+      "sha256": "6522ae2ef9e92a30fb0d6208deba2e6a1a11604821a05c820d2e57963f237adb",
+      "bytes": 5525
+    },
+    {
+      "path": "source/invariants/INV-009.md",
+      "source_path": "invariants/INV-009.md",
+      "source_git_blob": "e7d17f40a413c2a69ee16020ff3f0a19313e88ef",
+      "sha256": "ad55fb1b84d318deefbc1ee3f6b6ba3d3fe757448964fcd206b5ebd7153391ee",
+      "bytes": 5258
+    },
+    {
+      "path": "source/invariants/inv007.py",
+      "source_path": "invariants/inv007.py",
+      "source_git_blob": "e8161e0d092737f69321fe3bcbe523626b9dc486",
+      "sha256": "1fee375ce8c43ad05e19df66bc625f0538e5e637fcebbfa3fcb976ed26b36c2c",
+      "bytes": 442
+    },
+    {
+      "path": "source/invariants/inv008.py",
+      "source_path": "invariants/inv008.py",
+      "source_git_blob": "45fd78ec17e644ff61ed0279c3aa59a0f4146413",
+      "sha256": "e711bfff21268f5d0e0bd99b0ea16bb94a5ca9569132afaa0d94431c283c0264",
+      "bytes": 1829
+    },
+    {
+      "path": "source/invariants/inv009.py",
+      "source_path": "invariants/inv009.py",
+      "source_git_blob": "e0cf98fe88974e7610ba66fd588961e90e8841c9",
+      "sha256": "2895896519cd2aa10b1f7be768ec5e5c4651de8095f31fca56883d0c3e4ac135",
+      "bytes": 1718
+    },
+    {
+      "path": "source/tests/test_inv007.py",
+      "source_path": "tests/test_inv007.py",
+      "source_git_blob": "6a9796c79a01570dc8c257c07e33a90e2b9aaa0a",
+      "sha256": "6fdb71fc5564f3919862b762a613a2bd34298e2eea11c0f943043b2665aa005f",
+      "bytes": 1217
+    },
+    {
+      "path": "source/tests/test_inv008.py",
+      "source_path": "tests/test_inv008.py",
+      "source_git_blob": "b7a1b1ec13180078833d447989e2c9ce90dcdade",
+      "sha256": "bd778a261f331327d844d0195c9b2bbc314031a4249c2c321d4f862b1e0db47a",
+      "bytes": 3091
+    },
+    {
+      "path": "source/tests/test_inv009.py",
+      "source_path": "tests/test_inv009.py",
+      "source_git_blob": "31c706b08b625943b2df02d068010eace2654dd6",
+      "sha256": "55f0377e55d45c3430b503868788a9818266a77440b54e1ca13917f3fb97e282",
+      "bytes": 2793
+    },
+    {
+      "path": "source/evidence/INV-008-009-observation.json",
+      "source_path": "evidence/INV-008-009-observation.json",
+      "source_git_blob": "cd10dd20d5daaa3cbd178c319d1127ee86fa1f4b",
+      "sha256": "f8eb80f7bf4d34717a65506d51956bf0861e9c641a9b0e7c3d5d887429f56e37",
+      "bytes": 3394
+    },
+    {
+      "path": "source/evidence/INV-009-LW-006.json",
+      "source_path": "evidence/INV-009-LW-006.json",
+      "source_git_blob": "fee54deaed26d413b95fa0c7a5aa5d51a2f10081",
+      "sha256": "dd061822f7fe41269b6d4c253559789ad4e569dba17634d53ee1e318b65ae725",
+      "bytes": 284
+    }
+  ]
+}
