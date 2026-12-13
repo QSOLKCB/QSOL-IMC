@@ -1,0 +1,48 @@
+{
+  "schema": "qsol.academic-review.v1",
+  "policy_version": "1.0.0",
+  "record_id": "SOFTWARE-001",
+  "scope": "Repository-only reconciliation and NEXUS metadata candidate; no website or full-text admission.",
+  "checks": [
+    {
+      "id": "identity",
+      "state": "unknown",
+      "evidence": "Three existing DOI identities confirmed against admitted archive; NEXUS version-specific registry metadata pending."
+    },
+    {
+      "id": "attribution",
+      "state": "unknown",
+      "evidence": "Historical bylines preserved for three admitted records; exact NEXUS version creator binding not verified."
+    },
+    {
+      "id": "provenance",
+      "state": "pass",
+      "evidence": "Pinned README blobs, source commits, tags and exact archive catalogue inputs recorded."
+    },
+    {
+      "id": "rights",
+      "state": "pass",
+      "evidence": "Factual metadata and references only; no redistribution of research bytes or new licence grant."
+    },
+    {
+      "id": "privacy",
+      "state": "pass",
+      "evidence": "Public project citations and recorded research credits only."
+    },
+    {
+      "id": "claims",
+      "state": "pass",
+      "evidence": "Distinguishes existing historical admissions from new candidate and does not infer current availability or scientific validation."
+    },
+    {
+      "id": "reproducibility",
+      "state": "pass",
+      "evidence": "Compare pinned README DOI references and catalogue rows at the named commits; no new execution claim."
+    },
+    {
+      "id": "corrections",
+      "state": "pass",
+      "evidence": "Preserve existing IDs and use dated issue or PR correction trail."
+    }
+  ]
+}
