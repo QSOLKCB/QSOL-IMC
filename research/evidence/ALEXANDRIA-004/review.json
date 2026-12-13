@@ -1,0 +1,48 @@
+{
+  "schema": "qsol.academic-review.v1",
+  "policy_version": "1.0.0",
+  "record_id": "ALEXANDRIA-004",
+  "scope": "Repository-only bibliographic pointer and local original-file fingerprints; no new full-text or public Pages admission.",
+  "checks": [
+    {
+      "id": "identity",
+      "state": "unknown",
+      "evidence": "Owner reports Figshare DOI; independent registry lookup unavailable. Original Zenodo identity confirmed from saved metadata."
+    },
+    {
+      "id": "attribution",
+      "state": "unknown",
+      "evidence": "Owner-supplied author and title; saved original creator metadata corroborates the earlier publication only."
+    },
+    {
+      "id": "provenance",
+      "state": "pass",
+      "evidence": "Seven local files rehashed against saved metadata, ZIP members and three original SHA-256 entries; record distinguishes remote verification as pending."
+    },
+    {
+      "id": "rights",
+      "state": "unknown",
+      "evidence": "Original saved record declares MPL-2.0; new publication licence and full-text redistribution not verified or admitted."
+    },
+    {
+      "id": "privacy",
+      "state": "pass",
+      "evidence": "Only public bibliographic fields and fingerprints retained; raw metadata and account identifiers excluded."
+    },
+    {
+      "id": "claims",
+      "state": "pass",
+      "evidence": "Local byte verification separated from reported mathematical results and unverified publication/mirror status."
+    },
+    {
+      "id": "reproducibility",
+      "state": "pass",
+      "evidence": "Seven-file SHA-256 manifest and offline replay command supplied; computational reconstruction replay remains separate."
+    },
+    {
+      "id": "corrections",
+      "state": "pass",
+      "evidence": "Distinct persistent identifiers, repository history and issue-based correction route retained."
+    }
+  ]
+}
