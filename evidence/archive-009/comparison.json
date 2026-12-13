@@ -1,0 +1,73 @@
+{
+  "result": "PASS",
+  "baseline_commit": "a781e024d7e0bbbb29d288b5e9f27d40b363aea4",
+  "baseline_ledger": "4b99f1e66d9d1a4b4ff3095a888fc3161ebbd6b2153e06ca90ab5598a5fa3d00",
+  "base_members": 2127,
+  "candidate_ledger": "e0f72191f1cbb7810abb307ab0045b2a134e05fdc7b8873edc64d25a9aa5dc26",
+  "members": 2136,
+  "gnu_parity": true,
+  "equal_ledgers": [
+    "stage1",
+    "stage8675309",
+    "restored"
+  ],
+  "original_files": 337,
+  "original_bytes": 54612433,
+  "unchanged": 2112,
+  "changed": [
+    "index.html",
+    "research/accessions/index.html",
+    "research/accessions/manifest.json",
+    "research/catalogue.json",
+    "research/find/index.html",
+    "research/find/search.js",
+    "research/publications/index.html",
+    "research/publications/qsol-r0016/index.html",
+    "research/publications/qsol-r0022/index.html",
+    "research/publications/qsol-r0097/index.html",
+    "research/publications/qsol-r0130/index.html",
+    "research/publications/qsol-r0633/index.html",
+    "research/publications/qsol-r0636/index.html",
+    "research/publications/qsol-r0646/index.html",
+    "sitemap.xml"
+  ],
+  "added": [
+    "research/accessions/galaxy-050/index.html",
+    "research/accessions/galaxy-060/index.html",
+    "research/accessions/galaxy-070-080/index.html",
+    "research/accessions/nexus-100/index.html",
+    "research/accessions/opt-110/index.html",
+    "research/software/index.html",
+    "research/software/projects.json",
+    "research/software/software.css",
+    "research/software/software.js"
+  ],
+  "removed": [],
+  "legacy": {
+    "filename": "qsol-imc-archive-006-legacy-collection.zip",
+    "bytes": 101511323,
+    "sha256": "f7fadebddde930e1165fd5c5812d12ddab095619d5b4b7305dd59708c1a725f3",
+    "status": "proposed",
+    "stage_ledger_sha256": "cfa7b4f751e9dc88a9ca0bf669e5fb64ea406fe9d8870e6ecd1b824c0dd0afd3",
+    "public_stage_members": 2116,
+    "restored_files": 2124,
+    "internal_checksums": 2123,
+    "internal_links_checked": 14953,
+    "crc_passed": true,
+    "upload_performed": false
+  },
+  "stage": {
+    "files": 2136,
+    "internal_links_checked": 40191,
+    "held_markers_checked": 6,
+    "result": "pass"
+  },
+  "portable": {
+    "members": 2136,
+    "internal_links_checked": 40191,
+    "bytes": 102622485,
+    "sha256": "bb9a2a51bdb80116000bc9853c0bad6d36903cb5bcb160adc8a97e07c26e4a5b",
+    "fresh_restoration": "PASS"
+  },
+  "repeat_identical": true
+}

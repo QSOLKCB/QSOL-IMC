@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+from playwright.sync_api import sync_playwright
+import sys,os
+assert sys.argv[-2]=='--dump-dom' and sys.argv[-1].startswith('file:///')
+with sync_playwright() as w:
+    b=w.chromium.launch(executable_path=os.environ['CHROME'],chromium_sandbox=True)
+    p=b.new_page(offline=True)
+    p.goto(sys.argv[-1])
+    print(p.content())
+    b.close()
