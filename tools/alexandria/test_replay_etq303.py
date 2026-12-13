@@ -36,3 +36,37 @@ class ReplayBoundaryTests(unittest.TestCase):
                 with self.subTest(case=case), self.assertRaises(ValueError):
                     replay.stage_inputs(folder, folder)
                 self.assertFalse((folder / 'inputs/21494678.json').exists())
+
+
+class RetainedReplayTests(unittest.TestCase):
+    def test_receipts_match_pins_and_original_evidence(self):
+        import json
+        from hashlib import sha256
+
+        evidence = replay.ROOT / 'research/evidence/ALEXANDRIA-004'
+        prior = replay.ROOT / 'evidence/archive-008/remote.json'
+        self.assertEqual(sha256(prior.read_bytes()).hexdigest(),
+                         '6133f73697c168e7088f500f736d15376179e62719594c9e22d12e886930c850')
+        self.assertIn('NOT RUN', json.loads(prior.read_bytes())['checker_replay'])
+        record = json.loads((evidence / 'record.json').read_bytes())
+        files = {r['filename']: (r['bytes'], r['sha256']) for r in record['verification']['files']}
+        files['21494678.json'] = (19713, record['original_publication']['metadata_sha256'])
+        observed = []
+        for name, version, digest in [
+                ('replay-313.json', '3.13.14', 'd2f938d3fb1c9b50fdeb6c95c7d35181bdee4e3caaf653b4cfd191d3c41b1309'),
+                ('replay-314.json', '3.14.4', '05ce6ae801d7e9e7f3896a9450318ab56de92721d310d93c0065151807ad21e3')]:
+            raw = (evidence / 'replay' / name).read_bytes()
+            self.assertEqual(sha256(raw).hexdigest(), digest)
+            result = json.loads(raw)
+            self.assertEqual(result['python'], version)
+            self.assertEqual((result['record_id'], result['disposition']), ('ALEXANDRIA-004', 'PASS'))
+            self.assertEqual((result['exit_code'], result['stderr_bytes']), (0, 0))
+            self.assertEqual(result['stdout_sha256'], sha256(replay.EXPECTED).hexdigest())
+            self.assertEqual(result['source']['commit'], replay.SOURCE)
+            self.assertEqual(result['source']['tree'], replay.TREE)
+            self.assertEqual({r['filename']: (r['bytes'], r['sha256']) for r in result['inputs']}, files)
+            self.assertEqual(len(result['inputs']), 8)
+            self.assertEqual([c['reason'] for c in result['checks']['negative_controls']],
+                             ['duplicate root', 'event 302', 'lifted edges'])
+            observed.append({k: v for k, v in result.items() if k not in ('python', 'executed_utc')})
+        self.assertEqual(*observed)

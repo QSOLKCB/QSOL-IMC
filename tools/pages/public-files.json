@@ -103,9 +103,9 @@
     "research/artifacts/manifest.json": "47e8613ceeff741f6a2ef9a59b447b7e498db50caec6a462d359fac9a2bc47a8",
     "research/evidence/ZENODO-001/observations.json": "4bfb9ca57a98cde87588469befbe9604f266aa18f86a475ec55d5d17ee4b768f",
     "tools/pages/repository-bundles.json": "e40a4167168e35b39427f41cf53dd2ac7eb8e80a89c9e03d6f0921ef04418ca9",
-    "research/accessions/manifest.json": "2bea3b926d55f3c9a5b171fac92e38672e1fbc842acc25a62f1edd0a2739dd84",
+    "research/accessions/manifest.json": "1cacc2e91ad2807b92df1c6a5c32b4fa0244c7730a4c474689034bdf4edd39ab",
     "research/accessions/schema.json": "2aaaff41368b5807be5d7890334086e67da30a4d5a01ba33ae7955c9ae8ae006",
-    "research/accessions/reviews.json": "ab0ca07e141ff8a8c1fbc7dcc3238ef298b5499eee91efb1c1b8ae92b5eb758b"
+    "research/accessions/reviews.json": "50bdf1cfed6de3c9349e237440055d9c95a3d175df48631f7137d343030c118e"
   },
   "optional_citation": "e632bd26e3bcb34caad213272d961cafa60ed927339c6548fd4b569e311853b8",
   "optional_mirrors": {

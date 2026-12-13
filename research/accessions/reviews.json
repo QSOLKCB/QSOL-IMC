@@ -6,7 +6,7 @@
       "policy_version": "1.0.0",
       "record_id": "ALEXANDRIA-004",
       "scope": "ARCHIVE-008 Pages metadata only",
-      "record_sha256": "5a9c4726ca91400e872ca1ca8fddaf700b083774e6328941ccccfac10ae90cb4",
+      "record_sha256": "c54554162699f1dbd4f50361bd42ff769bba29f57451fa20e4d71fc588717649",
       "checks": [
         {
           "id": "identity",
@@ -21,7 +21,7 @@
         {
           "id": "provenance",
           "state": "pass",
-          "evidence": "Pinned record and original fingerprints match the seven Internet Archive readbacks. See evidence/archive-008/remote.json."
+          "evidence": "Two dated replay receipts bind the runner and AIPAP v0.3.0 to exact Git identities and eight SHA-256 inputs. The earlier Internet Archive observations remain separate."
         },
         {
           "id": "rights",
@@ -31,17 +31,17 @@
         {
           "id": "privacy",
           "state": "pass",
-          "evidence": "Public research credits and references only. No correspondence, account metadata or private paths."
+          "evidence": "Public fingerprints, aggregate outcomes and pinned source links only. Raw metadata, owner receipt, private paths and original payloads remain outside the accession."
         },
         {
           "id": "claims",
           "state": "pass",
-          "evidence": "Registry metadata and byte identity are separate from the reported reconstruction. Both licence observations retained."
+          "evidence": "Computational replay PASS covers the supplied workbook and deposit only. Root selection, proof replay, TeX comparison, scientific validity and redistribution remain outside scope."
         },
         {
           "id": "reproducibility",
           "state": "pass",
-          "evidence": "Use the original checksums. AIPAP also needs the private metadata snapshot."
+          "evidence": "See research/evidence/ALEXANDRIA-004/replay/README.md. Two offline executions matched the earlier supplied receipt, including three distinct rejection reasons. Reproduction requires the original private snapshot."
         },
         {
           "id": "corrections",

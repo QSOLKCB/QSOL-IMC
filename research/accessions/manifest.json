@@ -53,9 +53,12 @@
         {
           "role": "evidence",
           "repository": "QSOLKCB/QSOL-IMC",
-          "commit": "49bb6d91c9b5c5cbc6b9b8916abd8aad9cf3d41e",
+          "commit": "ba59e9821d65a5684a4722a75b33922c87bf8e81",
           "paths": [
-            "evidence/archive-008/remote.json"
+            "evidence/archive-008/remote.json",
+            "research/evidence/ALEXANDRIA-004/replay/README.md",
+            "research/evidence/ALEXANDRIA-004/replay/replay-313.json",
+            "research/evidence/ALEXANDRIA-004/replay/replay-314.json"
           ]
         },
         {
@@ -109,12 +112,13 @@
       "evidence": [
         "On 13 December 2026, Figshare recorded version 1 as a preprint. DataCite confirmed the DOI, creator and ORCID. Figshare lists ten files. Separate recovery manuscript full text remains unconfirmed.",
         "All seven original files retrieved from Internet Archive matched the preserved SHA-256 values and sizes (1,282,756 bytes). Earlier local checks covered ZIP integrity, six member comparisons and the upload manifest.",
-        "AIPAP v0.3.0 supplies an executable checker and eight matching fingerprints. The reported reconstruction covers 303 events, 5,364 edges and phase closure."
+        "Computational replay PASS · 13 December 2026. Two offline runs of AIPAP v0.3.0 matched all eight pinned inputs, seven original file sizes and MD5 checksums, six ZIP members and three upload SHA-256 values.",
+        "From 101 supplied sites, the checker reconstructed 1,687 base edges and 5,364 lifted edges. After 303 events the successor returned to state zero. The Gaussian phase exponent totaled 808, a multiple of four. Duplicate root, event and edge controls were rejected."
       ],
       "licence": null,
       "rights": "DataCite reports CC BY 4.0. Figshare returned no licence value. Redistribution remains unresolved. The saved July record declared MPL-2.0 for the original deposit.",
       "limitations": [
-        "No new computational replay was run. The checker also requires the owner-retained 21494678.json. The three reported TeX changes were not rechecked.",
+        "The replay used the owner-held Zenodo snapshot and supplied site labels. It did not rederive the E8 root selector, rerun historical Lean proofs or recheck the three reported TeX changes. Recovery manuscript redistribution rights remain unresolved.",
         "No claim of independent peer review, physical validation or mathematical priority. AI assisted the repository metadata preparation."
       ],
       "editorial_status": "reviewed metadata",

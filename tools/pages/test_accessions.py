@@ -173,7 +173,14 @@ class AccessionTests(unittest.TestCase):
             self.assertIn('href="' + url + '"', page)
         for file in ['check_archive.py', 'ETQ303.sha256', 'README.md']:
             self.assertIn('AIPAP/blob/916d72eb3058af3d5e29f114d99a2e3f31737432/research/musical_invariants/' + file, page)
-        self.assertIn('No new computational replay', page)
+        self.assertIn('Computational replay PASS', page)
+        self.assertIn('Recovery manuscript redistribution rights remain unresolved', page)
+        self.assertNotIn('No new computational replay', page)
+        for name in ('README.md', 'replay-313.json', 'replay-314.json'):
+            self.assertIn('QSOL-IMC/blob/ba59e9821d65a5684a4722a75b33922c87bf8e81/'
+                          'research/evidence/ALEXANDRIA-004/replay/' + name, page)
+        self.assertFalse(any(path.startswith('research/evidence/ALEXANDRIA-004/') for path in self.stage))
+        self.assertIsNone(self.rows[ALEX]['licence'])
         note = self.stage[acc.path_for('IDENTITY-001')].decode()
         for number in ('007', '008', '009'):
             self.assertIn('INV-' + number, note)

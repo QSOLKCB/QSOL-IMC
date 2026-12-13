@@ -6,7 +6,7 @@ ARCHIVE-008 proposes three public metadata entries for owner review. The [Academ
 
 | Local identity | Scope | Evidence |
 | --- | --- | --- |
-| ALEXANDRIA-004 | December 2026 recovery preprint, version 1 | [Earlier record](../evidence/ALEXANDRIA-004/record.json), [registry and Internet Archive readbacks](../../evidence/archive-008/remote.json) |
+| ALEXANDRIA-004 | December 2026 recovery preprint, version 1 | [Earlier record](../evidence/ALEXANDRIA-004/record.json), [registry and Internet Archive readbacks](../../evidence/archive-008/remote.json), [computational replay supplement](../evidence/ALEXANDRIA-004/replay/README.md) |
 | IDENTITY-001 | Repository research deposit 1.0.0 covering INV-007 to INV-009 | [Note](../evidence/IDENTITY-001/README.md), [source manifest](../evidence/IDENTITY-001/manifest.json) |
 | OSF-Q3XH8 | Institutional research protocol registered 10 December 2026 | [Registration](../evidence/OSF-Q3XH8/registration.json), [DataCite observation](../../evidence/archive-008/remote.json) |
 
