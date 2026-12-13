@@ -1,6 +1,6 @@
 # Read, build and verify the public library
 
-Start with [unified research search](https://qsolkcb.github.io/QSOL-IMC/research/find/). Search by title, author, DOI, local identifier or recorded subject metadata. Filters cover established discipline or programme, publication type, year, collection and downloadable full text. Each result identifies its catalogue record or manuscript edition. Publication pages provide original downloads, citations and local SHA-256 verification. All these functions work offline in the restored edition.
+Start with [unified research search](https://qsol-imc.com/research/find/). Search by title, author, DOI, local identifier or recorded subject metadata. Filters cover established discipline or programme, publication type, year, collection and downloadable full text. Each result identifies its catalogue record or manuscript edition. Publication pages provide original downloads, citations and local SHA-256 verification. All these functions work offline in the restored edition.
 
 ## Stage and preview
 
@@ -76,4 +76,4 @@ Open `independent-restore/library/index.html`. The candidate directory includes 
 uv run --no-project python -B tools/pages/check_domain.py
 ```
 
-The existing domain monitor handles trusted HTTPS qualification and the subsequent canonical-origin PR. Local reader qualification uses the staged HTTP server and fully offline files. A successful domain check supports a reviewed change of `canonical_site` in `tools/pages/public-files.json` and corresponding institutional links.
+The institutional origin is `https://qsol-imc.com/`. Trusted HTTPS qualification covers the institute home and the ETQ-303 record with hostname verification enabled. The [GitHub Pages address](https://qsolkcb.github.io/QSOL-IMC/) remains an alternative entry point. Local reader qualification uses the staged HTTP server and fully offline files; navigation remains relative. The current canonical origin is declared in `tools/pages/public-files.json`. Earlier Alexandria editions retain their original URLs, bytes and verification receipts.

@@ -11,7 +11,7 @@
     "assets/qsol-archive-banner.svg": "b9a472682e205ce0b1a33e02e4c02426213a137c93cb111b658653320d4c7b2a",
     "assets/qsol-constellation.svg": "9f91a9b7aa2ddc746252d5c39ea55553404efa7cd86778af8333abe4ceb6dc42",
     "effects.css": "ef6e1fd314106b9d172e47d4509d1a109519560ef2545900c26bdbc024d4ddc3",
-    "index.html": "9647263e34258492f710fa5a0a399ffa8d059f4b9e7f71f941c1092d6f827de9",
+    "index.html": "c2a58cd4a0ac32f2451be4a218db47dc6e1601dddf529c06070f99abf584dfa5",
     "research/artifacts/SONIFICATION/2ca65c6540d7051a77ed571b83f5a9df453094ec/LICENSE": "32ee9dbf6196874fc9d406c54a888a6c4cbb9aa4a7f35b46befeaff43a78fe85",
     "research/artifacts/SPECTRAL/9287041aebf93b7d33a5bea0a138c7f79024c596/LICENSE": "a6b756449377a6d3b14d4038d18a0c6d2be954095ae10c137983c97ec034cd6d",
     "research/artifacts/UFF/596cd732df61587aa1a9801cad1ec13483b1347f/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
@@ -72,7 +72,7 @@
     "standards/policy.json": "cdc12a3b9558d7c42a818c2bef15f9816590475741bd3dfaf4270ad38509633d",
     "standards/review-template.json": "06e0188e9131cb8e67248f3b5b875af5cdda21f363a0fc5a0c34f85d925337e8",
     "styles.css": "e62a639cce25e18e66b94b0423c4e0675d4a97bb16ca780bdf4b8392019a0d05",
-    "GETTING_STARTED.md": "ad0ae01779449ad15dd62147d345bc5f55b70197cf439a060a2c8d231bcabb83"
+    "GETTING_STARTED.md": "fba96abeb2ede4846022a4ebb30aac3c3046ea0a3cd80734c9183e7c42c5a912"
   },
   "generated": [
     "README.md",
@@ -104,9 +104,9 @@
     "research/evidence/ZENODO-001/observations.json": "4bfb9ca57a98cde87588469befbe9604f266aa18f86a475ec55d5d17ee4b768f",
     "tools/pages/repository-bundles.json": "e40a4167168e35b39427f41cf53dd2ac7eb8e80a89c9e03d6f0921ef04418ca9"
   },
-  "optional_citation": "ccab1d827e7c3dc30b911444d034389901b58295aed48ca63c580711fe872942",
+  "optional_citation": "e632bd26e3bcb34caad213272d961cafa60ed927339c6548fd4b569e311853b8",
   "optional_mirrors": {
-    "index.html": "e645ba48e88634f98a1e4fabdf56b2dc22b695517cb9d87fbebbc24b216c0560",
+    "index.html": "c2a58cd4a0ac32f2451be4a218db47dc6e1601dddf529c06070f99abf584dfa5",
     "preservation/mirrors.json": "dfe889d45a3c861f5deb11d0ef3ea76dfcce0ccb38e57cb9b5f0b69c57ba6077",
     "PRESERVATION.md": "9c9d7ce9a1c81946286bbfe138b3650707128899fe6590494f55d2f8d4097816"
   },
@@ -129,7 +129,7 @@
     "f5663faab2f5a2150fd3ad4e17525ce3c317e59bdaff185eb469cd2a33cfac9e"
   ],
   "academia_manifest_sha256": "3714802277451ea781a2d7362f397b16cfeb3de6543afa54cc9779cd4eb9c1cd",
-  "canonical_site": "https://qsolkcb.github.io/QSOL-IMC/",
+  "canonical_site": "https://qsol-imc.com/",
   "unified_search": true,
   "institutional_style": true,
   "scholar_tools": true

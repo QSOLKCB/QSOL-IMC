@@ -49,7 +49,7 @@ jobs:
       - name: Verify approved public file ledger
         shell: bash
         env:
-          APPROVED_STAGE_SHA256: '578e90923a2006dd518c7e7306e0aed95eef1b84005a06d6870a7ec6763bd184'
+          APPROVED_STAGE_SHA256: '5c7ff7f89cee88eac57168420a14516969f6558e05fde04ebea4006ee7eb7092'
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/qsol-pages"

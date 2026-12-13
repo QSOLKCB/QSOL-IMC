@@ -49,6 +49,10 @@ class ScholarlyTests(unittest.TestCase):
         nodes = ET.fromstring(self.files['sitemap.xml']).findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')
         self.assertEqual(sorted(n.text for n in nodes),sorted(expected))
         self.assertIn(('Sitemap: '+self.base+'sitemap.xml').encode(),self.files['robots.txt'])
+        for path, data in self.files.items():
+            if path.endswith('index.html'):
+                with self.subTest(path=path):
+                    self.assertEqual(Metadata(data).canonicals, [canonical(self.base,path)])
 
     def test_every_citation_and_pdf_is_bound_to_its_own_edition(self):
         assets = {a['sha256']:a for a in self.catalogue['artifacts']}
