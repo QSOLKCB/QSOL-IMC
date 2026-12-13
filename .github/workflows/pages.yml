@@ -47,6 +47,7 @@ jobs:
         run: python3 -B tools/pages/stage.py "$RUNNER_TEMP/qsol-pages"
 
       - name: Verify approved public file ledger
+        id: stage-ledger
         shell: bash
         env:
           APPROVED_STAGE_SHA256: 'dacf00e1fec86a89b5f90768585a2f915fb99508c5aa01a0252d1076bb6971cd'
@@ -54,7 +55,21 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/qsol-pages"
           find . -type f -printf '%P\0' | LC_ALL=C sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/pages-files.sha256"
+          printf 'Tested commit: %s\n' "$(git rev-parse HEAD)"
+          printf 'Tested tree: %s\n' "$(git rev-parse HEAD^{tree})"
+          python3 --version
+          printf 'Expected ledger SHA-256: %s\n' "$APPROVED_STAGE_SHA256"
+          sha256sum "$RUNNER_TEMP/pages-files.sha256"
           printf '%s  %s\n' "$APPROVED_STAGE_SHA256" "$RUNNER_TEMP/pages-files.sha256" | sha256sum --check
+
+      - name: Retain mismatched public ledger for diagnosis
+        if: failure() && steps.stage-ledger.outcome == 'failure'
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-stage-ledger-mismatch
+          path: ${{ runner.temp }}/pages-files.sha256
+          if-no-files-found: error
+          retention-days: 14
 
       - name: Exercise approved downloads in Google Chrome
         shell: bash
