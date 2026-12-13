@@ -1,0 +1,1605 @@
+{
+  "schema": "qsol.software.registry.v1",
+  "observed_on": "2026-12-13",
+  "scope": "Selected public historical metadata. The state and fields shown are the last observed event projection. The historical version union retains earlier links. No deposit files copied.",
+  "direct_datacite": {
+    "10.5281/zenodo.23511710": "404 error representation"
+  },
+  "orcid": {
+    "profile": "https://orcid.org/0009-0002-4515-9237",
+    "visible_work_dois": [
+      "10.5281/zenodo.22756969",
+      "10.5281/zenodo.23237223"
+    ],
+    "scope": "Two matches in the displayed works. No negative inference from partial coverage."
+  },
+  "observations": [
+    {
+      "project": "GALAXY",
+      "id": "qsol-r0633",
+      "doi": "10.5281/zenodo.22756968",
+      "role": "concept",
+      "recovery_id": null,
+      "datacite": {
+        "doi": "10.5281/zenodo.22756968",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.22756968/activities",
+        "events_sha256": "a9116347c56b3d249552a388f8dd6485f15fd5220f7d302ea6d934d51fe7b8b6",
+        "history": [
+          {
+            "id": "0a29c29a-efe9-40a7-b14f-8f8bbfb1a314",
+            "time": "2026-09-14T20:01:43Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "v0.4.0",
+            "has_version": [
+              "10.5281/zenodo.22756969"
+            ]
+          },
+          {
+            "id": "905993a4-7e63-4182-968c-36f8cf7dce46",
+            "time": "2026-09-15T17:52:37Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "dates",
+              "descriptions",
+              "related_identifiers",
+              "subjects",
+              "titles",
+              "version_info"
+            ],
+            "state": "findable",
+            "version": "v0.5.0",
+            "has_version": [
+              "10.5281/zenodo.22756969",
+              "10.5281/zenodo.22774400"
+            ]
+          },
+          {
+            "id": "27ef0ef0-7dd4-418d-9fff-f994f5af27f9",
+            "time": "2026-09-15T20:38:02Z",
+            "revision": 3,
+            "action": "update",
+            "fields": [
+              "descriptions",
+              "related_identifiers",
+              "subjects",
+              "titles",
+              "version_info"
+            ],
+            "state": "findable",
+            "version": "v0.6.0",
+            "has_version": [
+              "10.5281/zenodo.22756969",
+              "10.5281/zenodo.22774400",
+              "10.5281/zenodo.22776702"
+            ]
+          },
+          {
+            "id": "e7329edf-e5e9-4df5-a2e7-a4f10619f5ae",
+            "time": "2026-09-27T18:23:24Z",
+            "revision": 4,
+            "action": "update",
+            "fields": [
+              "dates",
+              "descriptions",
+              "related_identifiers",
+              "subjects",
+              "titles",
+              "version_info"
+            ],
+            "state": "findable",
+            "version": "v0.7.0–v0.8.0",
+            "has_version": [
+              "10.5281/zenodo.22756969",
+              "10.5281/zenodo.22774400",
+              "10.5281/zenodo.22776702",
+              "10.5281/zenodo.23000018"
+            ]
+          },
+          {
+            "id": "520e3179-8598-40a9-9424-b94a916d65f8",
+            "time": "2026-12-01T09:13:40Z",
+            "revision": 5,
+            "action": "update",
+            "fields": [
+              "related_identifiers"
+            ],
+            "state": "findable",
+            "version": "v0.7.0–v0.8.0",
+            "has_version": [
+              "10.5281/zenodo.22756969",
+              "10.5281/zenodo.22776702",
+              "10.5281/zenodo.23000018"
+            ]
+          },
+          {
+            "id": "d0d36c5c-64bb-46e6-834e-03e15352fc5d",
+            "time": "2026-12-01T09:13:50Z",
+            "revision": 6,
+            "action": "update",
+            "fields": [
+              "dates",
+              "descriptions",
+              "related_identifiers",
+              "subjects",
+              "titles",
+              "version_info"
+            ],
+            "state": "findable",
+            "version": "v0.6.0",
+            "has_version": [
+              "10.5281/zenodo.22756969",
+              "10.5281/zenodo.22776702"
+            ]
+          },
+          {
+            "id": "e5d7854b-73f0-472b-b8b0-56f4e61c9540",
+            "time": "2026-12-01T09:13:58Z",
+            "revision": 7,
+            "action": "update",
+            "fields": [
+              "dates",
+              "descriptions",
+              "related_identifiers",
+              "subjects",
+              "titles",
+              "version_info"
+            ],
+            "state": "findable",
+            "version": "v0.4.0",
+            "has_version": [
+              "10.5281/zenodo.22756969"
+            ]
+          },
+          {
+            "id": "a903f081-a7fb-49fc-8aeb-253471dd0479",
+            "time": "2026-12-01T09:26:28Z",
+            "revision": 8,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "v0.4.0",
+            "has_version": [
+              "10.5281/zenodo.22756969"
+            ]
+          },
+          {
+            "id": "5eddb930-fc11-48f9-a8a4-134a84f2b3ba",
+            "time": "2026-12-01T09:26:30Z",
+            "revision": 9,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "findable",
+            "version": "v0.4.0",
+            "has_version": [
+              "10.5281/zenodo.22756969"
+            ]
+          }
+        ],
+        "title": "GALAXY v0.4.0: Deterministic Native CPU Runtime and Scaling Evidence",
+        "type": "Software",
+        "issued": "2026-09-14",
+        "version": "v0.4.0",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "affiliation": [
+              {
+                "name": "QSOL-IMC"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 5.6 Sol",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 5.6 Sol",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.22756969",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": [
+          "10.5281/zenodo.22756969",
+          "10.5281/zenodo.22774400",
+          "10.5281/zenodo.22776702",
+          "10.5281/zenodo.23000018"
+        ]
+      },
+      "source_releases": []
+    },
+    {
+      "project": "GALAXY",
+      "id": "qsol-r0022",
+      "doi": "10.5281/zenodo.22756969",
+      "role": "version",
+      "recovery_id": null,
+      "datacite": {
+        "doi": "10.5281/zenodo.22756969",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.22756969/activities",
+        "events_sha256": "75c87a6b1bfd1803dd59dddb187b6239e8656635bd7c586e5bc351c72641b738",
+        "history": [
+          {
+            "id": "a55bef3c-d4f4-4685-91e2-88fd68596442",
+            "time": "2026-09-14T20:01:43Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "v0.4.0",
+            "has_version": []
+          },
+          {
+            "id": "2464d917-dec8-4ba9-a078-6c2c6ce8a1b6",
+            "time": "2026-12-01T09:13:48Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "v0.4.0",
+            "has_version": []
+          }
+        ],
+        "title": "GALAXY v0.4.0: Deterministic Native CPU Runtime and Scaling Evidence",
+        "type": "Software",
+        "issued": "2026-09-14",
+        "version": "v0.4.0",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "affiliation": [
+              {
+                "name": "QSOL-IMC"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 5.6 Sol",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 5.6 Sol",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.22756968",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": []
+      },
+      "source_releases": [
+        {
+          "tag": "v0.4.0",
+          "commit": "6f17a734b9241359d36a9bf3d208b8527a456327",
+          "tree": "3e91db54af909ff47b132d87b693c387dcce9367",
+          "github_release_id": 388650201,
+          "published_at": "2026-09-14T19:18:25Z",
+          "binding": "commit in DataCite description"
+        }
+      ],
+      "zenodo": {
+        "url": "https://zenodo.org/records/22756969",
+        "status": "removed",
+        "removed": "2026-12-01",
+        "citation_title_and_version_match": true
+      }
+    },
+    {
+      "project": "GALAXY",
+      "id": "GALAXY-050",
+      "doi": "10.5281/zenodo.22774400",
+      "role": "version",
+      "recovery_id": "qsol-r0106",
+      "datacite": {
+        "doi": "10.5281/zenodo.22774400",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.22774400/activities",
+        "events_sha256": "bced9d6ede9fc5a3ba3a7a3db171441116f7a4e84679d6fc35587d873f1a3c67",
+        "history": [
+          {
+            "id": "08348e55-4b46-41e3-98ad-37178faee889",
+            "time": "2026-09-15T17:52:33Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "v0.5.0",
+            "has_version": []
+          },
+          {
+            "id": "a42e52e8-feca-4b69-ad0a-a9c6e871a180",
+            "time": "2026-12-01T09:13:38Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "v0.5.0",
+            "has_version": []
+          }
+        ],
+        "title": "GALAXY v0.5.0: Deterministic Host-Aware CPU Execution and Memory-Bounded Runtime Architecture",
+        "type": "Software",
+        "issued": "2026-09-16",
+        "version": "v0.5.0",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "affiliation": [
+              {
+                "name": "QSOL-IMC"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 5.6 Sol",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 5.6 Sol",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.22756968",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": []
+      },
+      "source_releases": [
+        {
+          "tag": "v0.5.0",
+          "commit": "b2e860309a04d7591c86f71d2b4ab1e5eec4c4d7",
+          "tree": "52362597418b09ca582507563f99baa4e1a5a693",
+          "github_release_id": 389340318,
+          "published_at": "2026-09-15T17:25:33Z",
+          "binding": "commit in DataCite description"
+        }
+      ],
+      "zenodo": {
+        "url": "https://zenodo.org/records/22774400",
+        "status": "removed",
+        "removed": "2026-12-01",
+        "citation_title_and_version_match": true
+      }
+    },
+    {
+      "project": "GALAXY",
+      "id": "GALAXY-060",
+      "doi": "10.5281/zenodo.22776702",
+      "role": "version",
+      "recovery_id": null,
+      "datacite": {
+        "doi": "10.5281/zenodo.22776702",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.22776702/activities",
+        "events_sha256": "d64d6194ce38694dbb602064c827b116de048f1a041dc03c19d4c3d41a7af4fd",
+        "history": [
+          {
+            "id": "f9f0a858-7ddc-463e-9e24-3b739c46076b",
+            "time": "2026-09-15T20:38:00Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "v0.6.0",
+            "has_version": []
+          },
+          {
+            "id": "029dd8f0-970e-45ce-998f-f63829ce960c",
+            "time": "2026-12-01T09:13:55Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "v0.6.0",
+            "has_version": []
+          }
+        ],
+        "title": "GALAXY v0.6.0: Bit-Exact Stream-Reduce-Discard CPU Memory Architecture",
+        "type": "Software",
+        "issued": "2026-09-16",
+        "version": "v0.6.0",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "affiliation": [
+              {
+                "name": "QSOL-IMC"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 5.6 Sol",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 5.6 Sol",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.22756968",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": []
+      },
+      "source_releases": [
+        {
+          "tag": "v0.6.0",
+          "commit": "fa1c76fb49664ae4cdd6dc090cccd702399c2b60",
+          "tree": "acdbed9f33d718371119e8587634287c4fef3770",
+          "github_release_id": 389454701,
+          "published_at": "2026-09-15T20:23:47Z",
+          "binding": "commit in DataCite description"
+        }
+      ],
+      "zenodo": {
+        "url": "https://zenodo.org/records/22776702",
+        "status": "removed",
+        "removed": "2026-12-01",
+        "citation_title_and_version_match": true
+      }
+    },
+    {
+      "project": "GALAXY",
+      "id": "GALAXY-070-080",
+      "doi": "10.5281/zenodo.23000018",
+      "role": "version",
+      "recovery_id": "qsol-r0103",
+      "datacite": {
+        "doi": "10.5281/zenodo.23000018",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.23000018/activities",
+        "events_sha256": "0fff528a01f8fdd7a945f1089cd50ee76ee31e36789b82160b48ea1e24e1e0af",
+        "history": [
+          {
+            "id": "84f08c6c-beb2-4092-903c-3c410f8b534e",
+            "time": "2026-09-27T18:23:23Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "v0.7.0–v0.8.0",
+            "has_version": []
+          },
+          {
+            "id": "77457891-b8ac-43bb-a460-3229da04b5fa",
+            "time": "2026-12-01T09:13:48Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "v0.7.0–v0.8.0",
+            "has_version": []
+          }
+        ],
+        "title": "GALAXY v0.7.0–v0.8.0: Barnes–Hut Self-Gravity, Parallel GPU Tree Construction, and Hardware Evidence Harness",
+        "type": "Software",
+        "issued": "2026-09-28",
+        "version": "v0.7.0–v0.8.0",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "affiliation": [
+              {
+                "name": "QSOL-IMC"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 5.6 Sol",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 5.6 Sol",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.22756968",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": []
+      },
+      "source_releases": [
+        {
+          "tag": "v0.7.0",
+          "commit": "7fe4dc63d40bb4afbb93f51c07d05b49f21e9756",
+          "tree": "d9869b98298e0da351b773b007a3d37e634a4ddf",
+          "github_release_id": 397523698,
+          "published_at": "2026-09-27T05:35:54Z",
+          "binding": "release URL in DataCite description, commit from Git tag"
+        },
+        {
+          "tag": "v0.8.0",
+          "commit": "e051324b1263f20ebb88d0e585992c7c1838504a",
+          "tree": "662cfdc92adc12d909a1dbb6ef5faec31037a5c5",
+          "github_release_id": 397729872,
+          "published_at": "2026-09-27T16:50:04Z",
+          "binding": "commit in DataCite description"
+        }
+      ],
+      "zenodo": {
+        "url": "https://zenodo.org/records/23000018",
+        "status": "removed",
+        "removed": "2026-12-01",
+        "citation_title_and_version_match": true
+      }
+    },
+    {
+      "project": "GLUBALL",
+      "id": "qsol-r0636",
+      "doi": "10.5281/zenodo.22921028",
+      "role": "concept",
+      "recovery_id": null,
+      "datacite": {
+        "doi": "10.5281/zenodo.22921028",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.22921028/activities",
+        "events_sha256": "1e20ddec9c267c68e463aa6c16b0588df61ec04ff773d9a27118afe2624d8505",
+        "history": [
+          {
+            "id": "8d614070-9d1c-475d-a7e0-5578b33b68bf",
+            "time": "2026-09-23T16:42:17Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "v1.1.0",
+            "has_version": [
+              "10.5281/zenodo.22921029"
+            ]
+          },
+          {
+            "id": "aabdd137-3f68-4676-b2f7-c162615653f8",
+            "time": "2026-12-01T09:13:47Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "v1.1.0",
+            "has_version": [
+              "10.5281/zenodo.22921029"
+            ]
+          },
+          {
+            "id": "9742a2e7-346f-473a-8a01-73930b7e163c",
+            "time": "2026-12-01T09:13:48Z",
+            "revision": 3,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "findable",
+            "version": "v1.1.0",
+            "has_version": [
+              "10.5281/zenodo.22921029"
+            ]
+          }
+        ],
+        "title": "GLUBALL v1.1.0: Formal Release Record, Deterministic Torus-Knot Laboratory, Native Runtime, Physical CUDA Evidence, and Browser Visualization",
+        "type": "Software",
+        "issued": "2026-09-23",
+        "version": "v1.1.0",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "affiliation": [
+              {
+                "name": "QSOL-IMC"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 5.6 Sol",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 5.6 Sol",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.22921029",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": [
+          "10.5281/zenodo.22921029"
+        ]
+      },
+      "source_releases": []
+    },
+    {
+      "project": "GLUBALL",
+      "id": "qsol-r0097",
+      "doi": "10.5281/zenodo.22921029",
+      "role": "version",
+      "recovery_id": null,
+      "datacite": {
+        "doi": "10.5281/zenodo.22921029",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.22921029/activities",
+        "events_sha256": "f4e174c351017938d0d555dc4211849c5e511a02164a6f9b381720baa3496fbb",
+        "history": [
+          {
+            "id": "1dcfdea2-50e7-4304-8596-64958531e8b6",
+            "time": "2026-09-23T16:42:17Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "v1.1.0",
+            "has_version": []
+          },
+          {
+            "id": "ae473f51-17b2-439c-89e2-587deee3f2ef",
+            "time": "2026-12-01T09:13:47Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "v1.1.0",
+            "has_version": []
+          }
+        ],
+        "title": "GLUBALL v1.1.0: Formal Release Record, Deterministic Torus-Knot Laboratory, Native Runtime, Physical CUDA Evidence, and Browser Visualization",
+        "type": "Software",
+        "issued": "2026-09-23",
+        "version": "v1.1.0",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "affiliation": [
+              {
+                "name": "QSOL-IMC"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 5.6 Sol",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 5.6 Sol",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.22921028",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": []
+      },
+      "source_releases": [
+        {
+          "tag": "v1.1.0",
+          "commit": "4a36736c91f69f299cb4be19beb87b15f0f5f0b3",
+          "tree": "d07ab060ce64fd52430a494465706c98aa656e83",
+          "github_release_id": 394807035,
+          "published_at": "2026-09-23T15:36:02Z",
+          "binding": "commit in DataCite description"
+        }
+      ],
+      "zenodo": {
+        "url": "https://zenodo.org/records/22921029",
+        "status": "removed",
+        "removed": "2026-12-01",
+        "citation_title_and_version_match": true
+      }
+    },
+    {
+      "project": "NEXUS",
+      "id": "qsol-r0646",
+      "doi": "10.5281/zenodo.23511709",
+      "role": "concept",
+      "recovery_id": null,
+      "datacite": {
+        "doi": "10.5281/zenodo.23511709",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.23511709/activities",
+        "events_sha256": "cd585f43e5754a13a727bb69ee6ba1eb78e36dc1bf937626b81eee85175716a5",
+        "history": [
+          {
+            "id": "cd2abbe0-e624-4bb2-af94-ebea36a7145e",
+            "time": "2026-10-20T20:53:01Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "1.0.0",
+            "has_version": [
+              "10.5281/zenodo.23511710"
+            ]
+          },
+          {
+            "id": "f4ee9249-504c-4513-aa59-1faeab0aa006",
+            "time": "2026-10-20T21:07:35Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "related_identifiers"
+            ],
+            "state": "findable",
+            "version": "1.0.0",
+            "has_version": [
+              "10.5281/zenodo.23511710"
+            ]
+          },
+          {
+            "id": "2071f708-fd9c-49ce-9ef0-dbaa5ecfd63e",
+            "time": "2026-12-01T09:13:54Z",
+            "revision": 3,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "1.0.0",
+            "has_version": [
+              "10.5281/zenodo.23511710"
+            ]
+          },
+          {
+            "id": "fe1c77d1-7cf6-4998-bd28-bd5786a5b712",
+            "time": "2026-12-01T09:13:55Z",
+            "revision": 4,
+            "action": "update",
+            "fields": [
+              "aasm_state",
+              "related_identifiers"
+            ],
+            "state": "findable",
+            "version": "1.0.0",
+            "has_version": []
+          }
+        ],
+        "title": "NEXUS: A Deterministic Centre-Transit Engine and Reversible Cuboctahedral Lattice with Lean-Checked Contracts",
+        "type": "Software",
+        "issued": "2026-10-21",
+        "version": "1.0.0",
+        "creators": [
+          {
+            "name": "SLADE, TRENT",
+            "nameType": "Personal",
+            "givenName": "TRENT",
+            "familyName": "SLADE",
+            "affiliation": [
+              {
+                "name": "qsol-imc"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 6 Astra",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 6 Astra",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "IsDerivedFrom",
+            "relatedIdentifier": "https://github.com/QSOLKCB/NEXUS/releases/tag/v1.0.0",
+            "resourceTypeGeneral": "Software",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "References",
+            "relatedIdentifier": "https://github.com/QSOLKCB/NEXUS/pull/2",
+            "resourceTypeGeneral": "Software",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "References",
+            "relatedIdentifier": "https://github.com/QSOLKCB/NEXUS/actions/runs/39490059359",
+            "resourceTypeGeneral": "Software",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsSupplementedBy",
+            "relatedIdentifier": "https://qsolkcb.github.io/NEXUS/",
+            "resourceTypeGeneral": "Software",
+            "relatedIdentifierType": "URL"
+          }
+        ],
+        "historical_versions": [
+          "10.5281/zenodo.23511710"
+        ]
+      },
+      "source_releases": []
+    },
+    {
+      "project": "NEXUS",
+      "id": "NEXUS-100",
+      "doi": "10.5281/zenodo.23511710",
+      "role": "version",
+      "recovery_id": "qsol-r0104",
+      "datacite": {
+        "doi": "10.5281/zenodo.23511710",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.23511710/activities",
+        "events_sha256": "a1ecdc1ac228a51f422aa3756e8db14172722dd89fd5bb427b92a316c814eec0",
+        "history": [
+          {
+            "id": "1874698e-5a76-4f67-8687-157760e818e0",
+            "time": "2026-10-20T20:52:59Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "1.0.0",
+            "has_version": []
+          },
+          {
+            "id": "0bfb414b-c4da-477f-8405-a206b517a7cf",
+            "time": "2026-10-20T21:07:35Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "related_identifiers"
+            ],
+            "state": "findable",
+            "version": "1.0.0",
+            "has_version": []
+          },
+          {
+            "id": "08f9af69-eb61-4921-80a5-e6955de7996c",
+            "time": "2026-12-01T09:13:53Z",
+            "revision": 3,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "1.0.0",
+            "has_version": []
+          }
+        ],
+        "title": "NEXUS: A Deterministic Centre-Transit Engine and Reversible Cuboctahedral Lattice with Lean-Checked Contracts",
+        "type": "Software",
+        "issued": "2026-10-21",
+        "version": "1.0.0",
+        "creators": [
+          {
+            "name": "SLADE, TRENT",
+            "nameType": "Personal",
+            "givenName": "TRENT",
+            "familyName": "SLADE",
+            "affiliation": [
+              {
+                "name": "qsol-imc"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 6 Astra",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 6 Astra",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "IsDerivedFrom",
+            "relatedIdentifier": "https://github.com/QSOLKCB/NEXUS/releases/tag/v1.0.0",
+            "resourceTypeGeneral": "Software",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "References",
+            "relatedIdentifier": "https://github.com/QSOLKCB/NEXUS/pull/2",
+            "resourceTypeGeneral": "Software",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "References",
+            "relatedIdentifier": "https://github.com/QSOLKCB/NEXUS/actions/runs/39490059359",
+            "resourceTypeGeneral": "Software",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsSupplementedBy",
+            "relatedIdentifier": "https://qsolkcb.github.io/NEXUS/",
+            "resourceTypeGeneral": "Software",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.23511709",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": []
+      },
+      "source_releases": [
+        {
+          "tag": "v1.0.0",
+          "commit": "24c7b5bb8b158d84e08b10ccc8fdd16b6889b7e4",
+          "tree": "77b25e6c53b8f946cabcceb16bd81ea1d0fc5831",
+          "github_release_id": 418792883,
+          "published_at": "2026-10-20T19:33:59Z",
+          "binding": "commit in DataCite description"
+        }
+      ],
+      "zenodo": {
+        "url": "https://zenodo.org/records/23511710",
+        "status": "removed",
+        "removed": "2026-12-01",
+        "citation_title_and_version_match": true
+      },
+      "proof_supplement": {
+        "commit": "a9486c34eebd395c8060f8b2b03885eff10115c6",
+        "tree": "4f058b4ad9861f0e8f19e3da047c4bb865bca517",
+        "version": "0.1.0",
+        "path": "docs/FORMALISATION.md"
+      }
+    },
+    {
+      "project": "OPT",
+      "id": "qsol-r0130",
+      "doi": "10.5281/zenodo.22273908",
+      "role": "concept",
+      "recovery_id": null,
+      "datacite": {
+        "doi": "10.5281/zenodo.22273908",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.22273908/activities",
+        "events_sha256": "ac5ca50a068eb51c1a4d0e380eea15bb495cb32eadad850953cc72d39ca9248d",
+        "history": [
+          {
+            "id": "b62a78e2-b082-4733-a210-e098e6a67db4",
+            "time": "2026-09-03T13:42:12Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "1.1.0",
+            "has_version": [
+              "10.5281/zenodo.22273909"
+            ]
+          },
+          {
+            "id": "f97b6bde-fd50-4953-b8e2-fdd545625e8f",
+            "time": "2026-10-08T11:44:09Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "contributors",
+              "dates",
+              "descriptions",
+              "related_identifiers",
+              "subjects",
+              "titles",
+              "version_info"
+            ],
+            "state": "findable",
+            "version": "v1.4.0",
+            "has_version": [
+              "10.5281/zenodo.22273909",
+              "10.5281/zenodo.23237223"
+            ]
+          },
+          {
+            "id": "e43ecf2c-da78-46ac-a476-db762e1c53f2",
+            "time": "2026-12-01T09:13:19Z",
+            "revision": 3,
+            "action": "update",
+            "fields": [
+              "related_identifiers"
+            ],
+            "state": "findable",
+            "version": "v1.4.0",
+            "has_version": [
+              "10.5281/zenodo.23237223"
+            ]
+          },
+          {
+            "id": "2cce1a20-eccc-4d0b-be7b-685986a6583c",
+            "time": "2026-12-01T09:13:30Z",
+            "revision": 4,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "v1.4.0",
+            "has_version": [
+              "10.5281/zenodo.23237223"
+            ]
+          },
+          {
+            "id": "675eb4d5-17cc-479e-aff8-a6f20d6b0d62",
+            "time": "2026-12-01T09:13:32Z",
+            "revision": 5,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "findable",
+            "version": "v1.4.0",
+            "has_version": [
+              "10.5281/zenodo.23237223"
+            ]
+          }
+        ],
+        "title": "OPT v1.4.0: Contract-Driven Optimization and Exact Stream References - Archival Technical Report",
+        "type": "Software",
+        "issued": "2026-10-08",
+        "version": "v1.4.0",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 6.1 Sol",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 6.1 Sol",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.23237223",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": [
+          "10.5281/zenodo.22273909",
+          "10.5281/zenodo.23237223"
+        ]
+      },
+      "source_releases": []
+    },
+    {
+      "project": "OPT",
+      "id": "OPT-110",
+      "doi": "10.5281/zenodo.22273909",
+      "role": "version",
+      "recovery_id": null,
+      "datacite": {
+        "doi": "10.5281/zenodo.22273909",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.22273909/activities",
+        "events_sha256": "9932e1b84a3c35eb57520974ae1c8d20fe530b40561de7c2d743518b1f112d76",
+        "history": [
+          {
+            "id": "c7819753-d6ea-4daf-9882-87687cae1366",
+            "time": "2026-09-03T13:42:12Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "1.1.0",
+            "has_version": []
+          },
+          {
+            "id": "8a589292-7d91-4964-b505-61d3395743ad",
+            "time": "2026-12-01T09:13:18Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "1.1.0",
+            "has_version": []
+          }
+        ],
+        "title": "OPT v1.1.0 Lean 4 Formalization of the Frozen OPT v1.0.0 Optimization Catalog: Machine-Checked Optimization Contracts, Evidence Boundaries, and Trust Invariants",
+        "type": "Software",
+        "issued": "2026-09-03",
+        "version": "1.1.0",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 5.6 Sol Thinking",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 5.6 Sol Thinking",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.22273908",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": []
+      },
+      "source_releases": [
+        {
+          "tag": "v1.1.0",
+          "commit": "10c2e27075b9174ef2f2d586c281dc1da45588b5",
+          "tree": "911530a8297ca8df5ae2baef385d954e1f051279",
+          "github_release_id": 381970391,
+          "published_at": "2026-09-03T11:39:45Z",
+          "binding": "commit in DataCite description"
+        }
+      ],
+      "zenodo": {
+        "url": "https://zenodo.org/records/22273909",
+        "status": "removed",
+        "removed": "2026-12-01",
+        "citation_title_and_version_match": true
+      }
+    },
+    {
+      "project": "OPT",
+      "id": "qsol-r0016",
+      "doi": "10.5281/zenodo.23237223",
+      "role": "version",
+      "recovery_id": null,
+      "datacite": {
+        "doi": "10.5281/zenodo.23237223",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.23237223/activities",
+        "events_sha256": "7d5e5f6d3dcf48e5beeec927d44f2dc3f3f56af8c0f296bcc33006ffb585b4ed",
+        "history": [
+          {
+            "id": "e718b527-5a27-432f-afd2-7c1fed93a39d",
+            "time": "2026-10-08T11:44:09Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "v1.4.0",
+            "has_version": []
+          },
+          {
+            "id": "0dbf6049-3b29-4646-b524-58f76c5daffa",
+            "time": "2026-12-01T09:13:30Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "v1.4.0",
+            "has_version": []
+          }
+        ],
+        "title": "OPT v1.4.0: Contract-Driven Optimization and Exact Stream References - Archival Technical Report",
+        "type": "Software",
+        "issued": "2026-10-08",
+        "version": "v1.4.0",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 6.1 Sol",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 6.1 Sol",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.22273908",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": []
+      },
+      "source_releases": [
+        {
+          "tag": "v1.4.0",
+          "commit": "1ddd93198991c2d296447693c040466ed2ed13cb",
+          "tree": "d59f5758c148a404aad1cbfa4c62e12833c54103",
+          "github_release_id": 406727293,
+          "published_at": "2026-10-08T10:58:31Z",
+          "binding": "commit in DataCite description"
+        }
+      ],
+      "zenodo": {
+        "url": "https://zenodo.org/records/23237223",
+        "status": "removed",
+        "removed": "2026-12-01",
+        "citation_title_and_version_match": true
+      }
+    }
+  ]
+}
