@@ -287,6 +287,470 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "GALAXY-050",
+      "title": "GALAXY v0.5.0: Deterministic Host-Aware CPU Execution and Memory-Bounded Runtime Architecture",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Slade, Trent",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT 5.6 Sol",
+          "role": "Other"
+        }
+      ],
+      "programme": {
+        "id": "software-galaxy",
+        "title": "GALAXY — Galaxy dynamics"
+      },
+      "discipline": "Computational astrophysics",
+      "classification": "Software",
+      "version": "v0.5.0",
+      "doi": "10.5281/zenodo.22774400",
+      "doi_status": "assigned",
+      "identifiers": [],
+      "publication_date": "2026-09-16",
+      "registration_date": null,
+      "accession_date": "2026-12-13",
+      "summary": "This version separates CPU work into memory-bounded batches and records how worker placement affects deterministic execution.",
+      "keywords": [
+        "GALAXY",
+        "Host-aware CPU execution",
+        "qsol-r0106"
+      ],
+      "subjects": [
+        "Galaxy dynamics"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "26ee87e58631af3ea1b8ba588dd07bee4ee30d1d",
+          "paths": [
+            "research/evidence/SOFTWARE-002/registry.json",
+            "research/evidence/SOFTWARE-002/project_activity.py"
+          ]
+        },
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/GALAXY",
+          "commit": "b2e860309a04d7591c86f71d2b4ab1e5eec4c4d7",
+          "paths": [
+            "README.md"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "concept DOI",
+          "target": "qsol-r0633",
+          "label": "GALAXY version family",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.5.0",
+          "label": "GALAXY v0.5.0",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "registry checked",
+      "evidence": [
+        "DataCite activity 08348e55-4b46-41e3-98ad-37178faee889 records the creator, contributor, version and issue date for this DOI. Its last observed state is registered. The retained Zenodo citation agrees on title and version.",
+        "Zenodo marks the record removed on 1 December 2026. Its historical citation survives. No deposit files were recovered here.",
+        "The earlier recovery identifier qsol-r0106 retains its place in the historical index."
+      ],
+      "licence": "CC BY 4.0 (DataCite deposit statement)",
+      "rights": "The registry also carries a copyright notice for Trent Slade / QSOL-IMC. Source terms are separate. File-level redistribution remains unreviewed.",
+      "limitations": [
+        "Comparisons are specific to the tested hosts and execution paths. The later stream-reduction experiment has a separate DOI.",
+        "AI assisted metadata preparation. No independent computational replay or peer review is claimed."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "GALAXY-060",
+      "title": "GALAXY v0.6.0: Bit-Exact Stream-Reduce-Discard CPU Memory Architecture",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Slade, Trent",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT 5.6 Sol",
+          "role": "Other"
+        }
+      ],
+      "programme": {
+        "id": "software-galaxy",
+        "title": "GALAXY — Galaxy dynamics"
+      },
+      "discipline": "Computational astrophysics",
+      "classification": "Software",
+      "version": "v0.6.0",
+      "doi": "10.5281/zenodo.22776702",
+      "doi_status": "assigned",
+      "identifiers": [],
+      "publication_date": "2026-09-16",
+      "registration_date": null,
+      "accession_date": "2026-12-13",
+      "summary": "This version reduces generated CPU data as it streams through memory. The archived study compares the result with the reference computation.",
+      "keywords": [
+        "GALAXY",
+        "Stream reduction"
+      ],
+      "subjects": [
+        "Galaxy dynamics"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "26ee87e58631af3ea1b8ba588dd07bee4ee30d1d",
+          "paths": [
+            "research/evidence/SOFTWARE-002/registry.json",
+            "research/evidence/SOFTWARE-002/project_activity.py"
+          ]
+        },
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/GALAXY",
+          "commit": "fa1c76fb49664ae4cdd6dc090cccd702399c2b60",
+          "paths": [
+            "README.md"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "concept DOI",
+          "target": "qsol-r0633",
+          "label": "GALAXY version family",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.6.0",
+          "label": "GALAXY v0.6.0",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "registry checked",
+      "evidence": [
+        "DataCite activity f9f0a858-7ddc-463e-9e24-3b739c46076b records the creator, contributor, version and issue date for this DOI. Its last observed state is registered. The retained Zenodo citation agrees on title and version.",
+        "Zenodo marks the record removed on 1 December 2026. Its historical citation survives. No deposit files were recovered here."
+      ],
+      "licence": "CC BY 4.0 (DataCite deposit statement)",
+      "rights": "The registry also carries a copyright notice for Trent Slade / QSOL-IMC. Source terms are separate. File-level redistribution remains unreviewed.",
+      "limitations": [
+        "Bit equality concerns the specified CPU workload. The previous DOI cited in the GitHub release belongs to v0.5.0.",
+        "AI assisted metadata preparation. No independent computational replay or peer review is claimed."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "GALAXY-070-080",
+      "title": "GALAXY v0.7.0–v0.8.0: Barnes–Hut Self-Gravity, Parallel GPU Tree Construction, and Hardware Evidence Harness",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Slade, Trent",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT 5.6 Sol",
+          "role": "Other"
+        }
+      ],
+      "programme": {
+        "id": "software-galaxy",
+        "title": "GALAXY — Galaxy dynamics"
+      },
+      "discipline": "Computational astrophysics",
+      "classification": "Software",
+      "version": "v0.7.0–v0.8.0",
+      "doi": "10.5281/zenodo.23000018",
+      "doi_status": "assigned",
+      "identifiers": [],
+      "publication_date": "2026-09-28",
+      "registration_date": null,
+      "accession_date": "2026-12-13",
+      "summary": "One registration covers two releases. The first establishes the tree-based self-gravity model. The second adds parallel GPU tree construction and a hardware evidence harness.",
+      "keywords": [
+        "GALAXY",
+        "Barnes–Hut self-gravity",
+        "qsol-r0103"
+      ],
+      "subjects": [
+        "Galaxy dynamics"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "26ee87e58631af3ea1b8ba588dd07bee4ee30d1d",
+          "paths": [
+            "research/evidence/SOFTWARE-002/registry.json",
+            "research/evidence/SOFTWARE-002/project_activity.py"
+          ]
+        },
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/GALAXY",
+          "commit": "7fe4dc63d40bb4afbb93f51c07d05b49f21e9756",
+          "paths": [
+            "README.md"
+          ]
+        },
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/GALAXY",
+          "commit": "e051324b1263f20ebb88d0e585992c7c1838504a",
+          "paths": [
+            "README.md"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "concept DOI",
+          "target": "qsol-r0633",
+          "label": "GALAXY version family",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.7.0",
+          "label": "GALAXY v0.7.0",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.8.0",
+          "label": "GALAXY v0.8.0",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "registry checked",
+      "evidence": [
+        "DataCite activity 84f08c6c-beb2-4092-903c-3c410f8b534e records the creator, contributor, version and issue date for this DOI. Its last observed state is registered. The retained Zenodo citation agrees on title and version.",
+        "Zenodo marks the record removed on 1 December 2026. Its historical citation survives. No deposit files were recovered here.",
+        "The earlier recovery identifier qsol-r0103 retains its place in the historical index."
+      ],
+      "licence": "CC BY 4.0 (DataCite deposit statement)",
+      "rights": "The registry also carries a copyright notice for Trent Slade / QSOL-IMC. Source terms are separate. File-level redistribution remains unreviewed.",
+      "limitations": [
+        "DataCite names both release URLs and the v0.8.0 commit. The v0.7.0 commit was resolved from Git. The combined record cannot establish independent DOIs for the two tags.",
+        "AI assisted metadata preparation. No independent computational replay or peer review is claimed."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "NEXUS-100",
+      "title": "NEXUS: A Deterministic Centre-Transit Engine and Reversible Cuboctahedral Lattice with Lean-Checked Contracts",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "SLADE, TRENT",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "qsol-imc"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT 6 Astra",
+          "role": "Other"
+        }
+      ],
+      "programme": {
+        "id": "software-nexus",
+        "title": "NEXUS — Reversible lattices"
+      },
+      "discipline": "Discrete mathematics",
+      "classification": "Software",
+      "version": "1.0.0",
+      "doi": "10.5281/zenodo.23511710",
+      "doi_status": "assigned",
+      "identifiers": [],
+      "publication_date": "2026-10-21",
+      "registration_date": null,
+      "accession_date": "2026-12-13",
+      "summary": "The deposit describes the v1.0.0 Rust engine and the later Lean proof supplement 0.1.0. The proof concerns reversible lattice evolution under the stated discrete model.",
+      "keywords": [
+        "NEXUS",
+        "Centre transit and cuboctahedral geometry",
+        "qsol-r0104"
+      ],
+      "subjects": [
+        "Reversible lattices"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "26ee87e58631af3ea1b8ba588dd07bee4ee30d1d",
+          "paths": [
+            "research/evidence/SOFTWARE-002/registry.json",
+            "research/evidence/SOFTWARE-002/project_activity.py"
+          ]
+        },
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/NEXUS",
+          "commit": "24c7b5bb8b158d84e08b10ccc8fdd16b6889b7e4",
+          "paths": [
+            "README.md"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/NEXUS",
+          "commit": "a9486c34eebd395c8060f8b2b03885eff10115c6",
+          "paths": [
+            "docs/FORMALISATION.md",
+            "formal/source-lock.json"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "concept DOI",
+          "target": "qsol-r0646",
+          "label": "NEXUS version family",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/NEXUS/releases/tag/v1.0.0",
+          "label": "NEXUS v1.0.0",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "registry checked",
+      "evidence": [
+        "DataCite activity 1874698e-5a76-4f67-8687-157760e818e0 records the creator, contributor, version and issue date for this DOI. Its last observed state is registered. The retained Zenodo citation agrees on title and version.",
+        "Zenodo marks the record removed on 1 December 2026. Its historical citation survives. No deposit files were recovered here.",
+        "The earlier recovery identifier qsol-r0104 retains its place in the historical index."
+      ],
+      "licence": "CC BY 4.0 (DataCite deposit statement)",
+      "rights": "The registry also carries a copyright notice for Trent Slade / QSOL-IMC. Source terms are separate. File-level redistribution remains unreviewed.",
+      "limitations": [
+        "The proof supplement has its own commit. Browser rendering, floating-point behaviour and compilation are outside that proof. The repository citation template has placeholder fields.",
+        "AI assisted metadata preparation. No independent computational replay or peer review is claimed."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "OPT-110",
+      "title": "OPT v1.1.0 Lean 4 Formalization of the Frozen OPT v1.0.0 Optimization Catalog: Machine-Checked Optimization Contracts, Evidence Boundaries, and Trust Invariants",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Slade, Trent",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": null
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT 5.6 Sol Thinking",
+          "role": "Other"
+        }
+      ],
+      "programme": {
+        "id": "software-opt",
+        "title": "OPT — Computational optimisation"
+      },
+      "discipline": "Software engineering",
+      "classification": "Software",
+      "version": "1.1.0",
+      "doi": "10.5281/zenodo.22273909",
+      "doi_status": "assigned",
+      "identifiers": [],
+      "publication_date": "2026-09-03",
+      "registration_date": null,
+      "accession_date": "2026-12-13",
+      "summary": "This release formalises the original five OPT v1.0.0 contracts in Lean 4. Its archival version is 1.1.0.",
+      "keywords": [
+        "OPT",
+        "Optimisation contracts"
+      ],
+      "subjects": [
+        "Computational optimisation"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "26ee87e58631af3ea1b8ba588dd07bee4ee30d1d",
+          "paths": [
+            "research/evidence/SOFTWARE-002/registry.json",
+            "research/evidence/SOFTWARE-002/project_activity.py"
+          ]
+        },
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/OPT",
+          "commit": "10c2e27075b9174ef2f2d586c281dc1da45588b5",
+          "paths": [
+            "README.md"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "concept DOI",
+          "target": "qsol-r0130",
+          "label": "OPT version family",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/OPT/releases/tag/v1.1.0",
+          "label": "OPT v1.1.0",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "registry checked",
+      "evidence": [
+        "DataCite activity c7819753-d6ea-4daf-9882-87687cae1366 records the creator, contributor, version and issue date for this DOI. Its last observed state is registered. The retained Zenodo citation agrees on title and version.",
+        "Zenodo marks the record removed on 1 December 2026. Its historical citation survives. No deposit files were recovered here."
+      ],
+      "licence": "CC BY 4.0 (DataCite deposit statement)",
+      "rights": "The registry also carries a copyright notice for Trent Slade / QSOL-IMC. Source terms are separate. File-level redistribution remains unreviewed.",
+      "limitations": [
+        "Proof coverage stops at the frozen v1.0.0 model. No claim extends to later entries, benchmark results or the separate v1.4.0 report.",
+        "AI assisted metadata preparation. No independent computational replay or peer review is claimed."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

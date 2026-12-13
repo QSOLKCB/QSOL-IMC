@@ -26,6 +26,7 @@ from legacy import HOLDINGS, POLICY_KEY as LEGACY_POLICY, apply_legacy
 from full_text_discovery import apply_discovery
 from scholarly import apply_scholarly
 import accessions
+import observatory
 from accession_reader import apply_accessions
 from unified import apply_unified
 from institute import RELEASE_DOI, apply_institute
@@ -216,6 +217,13 @@ COLLECTION_VIEWS = {"index.html", "CATALOG.json"}
 def verify_site(site, expected, held, collection_dois):
     public_dois = {r["doi"].casefold() for r in json.loads(expected["research/publications/records.json"])["records"]}
     accession_dois = accessions.doi_scope(expected)
+    if observatory.PROJECTS in expected:
+        selected = {v['id'] for p in json.loads(expected[observatory.PROJECTS])['projects']
+                    for v in p['versions']}
+        scoped = {r['doi'].casefold() for r in accessions.records(expected)
+                  if r['id'] in selected and r['classification'] == 'Software' and r['doi']}
+        for route in (observatory.INDEX, observatory.PROJECTS):
+            accession_dois[route] = scoped
     entries=list(site.rglob("*"))
     require(all(not p.is_symlink() and (p.is_file() or p.is_dir()) for p in entries),"linked or special staged entry")
     expected_dirs={str(parent) for name in expected for parent in PurePosixPath(name).parents if str(parent)!="."}
@@ -357,6 +365,8 @@ def assemble(root, policy):
             require(accessions.INDEX not in files, "accession manifest collision")
             files[accessions.INDEX] = accessions.admit(inputs, policy["accession_ids"], files)
             apply_accessions(files, policy["canonical_site"])
+        if "software_projects" in policy:
+            observatory.apply_software(files, inputs, policy["software_projects"])
         if policy.get("unified_search"):
             apply_unified(files)
         if policy.get("institutional_style"):

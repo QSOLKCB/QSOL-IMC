@@ -147,6 +147,251 @@
           "evidence": "Use the QSOL-IMC issue tracker with the accession ID and affected field. Retain the previous version in Git."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "GALAXY-050",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "4e15c76ddc797c76a6c4948bf6479612e53c125807137f8f8df7dba2c131d19f",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "10.5281/zenodo.22774400 · DataCite issued 2026-09-16, version v0.5.0. Title and version checked against the retained Zenodo citation."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Creator Slade, Trent and ORCID verified on this DOI. ChatGPT 5.6 Sol has the contributor role Other."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "See SOFTWARE-002 registry activity 08348e55-4b46-41e3-98ad-37178faee889 and the tagged Git sources. Dates come from Issued."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "Deposit rights reported separately from source licences. The public projection is metadata and links only."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Public professional identifiers and selected scholarly metadata only. No raw accounts or research payloads added."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "Comparisons are specific to the tested hosts and execution paths. The later stream-reduction experiment has a separate DOI."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Compare the selected activity projection to the same DOI and resolve the tagged commits listed in sources. Computational replay is outside this metadata review."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Use the institute corrections process with GALAXY-050 and its DOI. Preserve the original identity and review any changed binding."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "GALAXY-060",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "016b9110e6e336aa04d701efd322edeffd10ea9fc5fafc67b8dfe5071c137710",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "10.5281/zenodo.22776702 · DataCite issued 2026-09-16, version v0.6.0. Title and version checked against the retained Zenodo citation."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Creator Slade, Trent and ORCID verified on this DOI. ChatGPT 5.6 Sol has the contributor role Other."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "See SOFTWARE-002 registry activity f9f0a858-7ddc-463e-9e24-3b739c46076b and the tagged Git sources. Dates come from Issued."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "Deposit rights reported separately from source licences. The public projection is metadata and links only."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Public professional identifiers and selected scholarly metadata only. No raw accounts or research payloads added."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "Bit equality concerns the specified CPU workload. The previous DOI cited in the GitHub release belongs to v0.5.0."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Compare the selected activity projection to the same DOI and resolve the tagged commits listed in sources. Computational replay is outside this metadata review."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Use the institute corrections process with GALAXY-060 and its DOI. Preserve the original identity and review any changed binding."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "GALAXY-070-080",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "8b41ea2589153050b7beddcaebc8c84a019ace7cdbe34401a93b9bc74ab309b0",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "10.5281/zenodo.23000018 · DataCite issued 2026-09-28, version v0.7.0–v0.8.0. Title and version checked against the retained Zenodo citation."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Creator Slade, Trent and ORCID verified on this DOI. ChatGPT 5.6 Sol has the contributor role Other."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "See SOFTWARE-002 registry activity 84f08c6c-beb2-4092-903c-3c410f8b534e and the tagged Git sources. Dates come from Issued."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "Deposit rights reported separately from source licences. The public projection is metadata and links only."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Public professional identifiers and selected scholarly metadata only. No raw accounts or research payloads added."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "DataCite names both release URLs and the v0.8.0 commit. The v0.7.0 commit was resolved from Git. The combined record cannot establish independent DOIs for the two tags."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Compare the selected activity projection to the same DOI and resolve the tagged commits listed in sources. Computational replay is outside this metadata review."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Use the institute corrections process with GALAXY-070-080 and its DOI. Preserve the original identity and review any changed binding."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "NEXUS-100",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "c7891f81f40ceed76f0ae202d0d2f861934217f611335b0ce530e459c8f16add",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "10.5281/zenodo.23511710 · DataCite issued 2026-10-21, version 1.0.0. Title and version checked against the retained Zenodo citation."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Creator SLADE, TRENT and ORCID verified on this DOI. ChatGPT 6 Astra has the contributor role Other."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "See SOFTWARE-002 registry activity 1874698e-5a76-4f67-8687-157760e818e0 and the tagged Git sources. Dates come from Issued."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "Deposit rights reported separately from source licences. The public projection is metadata and links only."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Public professional identifiers and selected scholarly metadata only. No raw accounts or research payloads added."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The proof supplement has its own commit. Browser rendering, floating-point behaviour and compilation are outside that proof. The repository citation template has placeholder fields."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Compare the selected activity projection to the same DOI and resolve the tagged commits listed in sources. Computational replay is outside this metadata review."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Use the institute corrections process with NEXUS-100 and its DOI. Preserve the original identity and review any changed binding."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "OPT-110",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "89f01d2603bfafb9b9d5fb9058d1ed43284e6eeb5a91f5c5fb26e2f9b98b5a0a",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "10.5281/zenodo.22273909 · DataCite issued 2026-09-03, version 1.1.0. Title and version checked against the retained Zenodo citation."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Creator Slade, Trent and ORCID verified on this DOI. ChatGPT 5.6 Sol Thinking has the contributor role Other."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "See SOFTWARE-002 registry activity c7819753-d6ea-4daf-9882-87687cae1366 and the tagged Git sources. Dates come from Issued."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "Deposit rights reported separately from source licences. The public projection is metadata and links only."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Public professional identifiers and selected scholarly metadata only. No raw accounts or research payloads added."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "Proof coverage stops at the frozen v1.0.0 model. No claim extends to later entries, benchmark results or the separate v1.4.0 report."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Compare the selected activity projection to the same DOI and resolve the tagged commits listed in sources. Computational replay is outside this metadata review."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Use the institute corrections process with OPT-110 and its DOI. Preserve the original identity and review any changed binding."
+        }
+      ]
     }
   ]
 }

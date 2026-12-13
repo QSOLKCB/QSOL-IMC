@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: MPL-2.0
+# Copyright (c) 2026 Trent Slade / QSOL-IMC
 """Extract selected historical fields from saved DataCite Activities JSON. No network."""
 import hashlib
 import json

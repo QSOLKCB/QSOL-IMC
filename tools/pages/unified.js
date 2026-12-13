@@ -11,6 +11,14 @@
       searchKey: normalize([row.id, row.doi, row.title, ...names, ...row.subjects, ...(row.terms || []),
         ...row.programmes.map(p => p.title), ...row.credits.map(p => p.name)].join(' '))};
   });
+  const software = document.getElementById('software-matches');
+  const projects = new Map();
+  for (const link of software?.children || []) {
+    const name = link.hash.slice(1).toUpperCase();
+    for (const [index, id] of link.dataset.records.split(' ').entries()) {
+      projects.set(id, {name, link, role: index ? 'Version' : 'Concept'});
+    }
+  }
   const output = document.getElementById('unified-results');
   const count = document.getElementById('unified-count');
   const empty = document.getElementById('unified-empty');
@@ -54,7 +62,9 @@
     for (const row of visible) {
       const article = element('article','');
       article.dataset.resultId = row.id;
-      article.append(element('p', row.kind + ' · ' + row.type, 'result-kind'));
+      const project = projects.get(row.id);
+      const kind = project ? project.role + ' DOI · ' + row.kind : row.kind;
+      article.append(element('p', kind + ' · ' + row.type, 'result-kind'));
       const heading = element('h2','');
       const link = element('a',row.title);
       link.href = row.path;
@@ -75,6 +85,11 @@
         article.append(edition);
       }
       if (row.programmes.length) article.append(element('p',row.programmes.map(p => p.title).join(' · ')));
+      if (project) {
+        const crosslink = element('a', project.name + ' · software project');
+        crosslink.href = project.link.getAttribute('href');
+        article.append(crosslink);
+      }
       fragment.append(article);
     }
     output.replaceChildren(fragment);
@@ -102,6 +117,17 @@
       return a.row.title.localeCompare(b.row.title,'en') || a.row.id.localeCompare(b.row.id);
     });
     results = ranked.map(r => r.row);
+    if (software) {
+      software.hidden = true;
+      for (const link of software.children) link.hidden = true;
+      for (const row of results) {
+        const project = projects.get(row.id);
+        if (project && query && [project.name, row.id, row.doi, row.doi.split('.').pop()]
+            .some(value => normalize(value) === query)) {
+          software.hidden = project.link.hidden = false;
+        }
+      }
+    }
     page = 0;
     render();
     if (save) {

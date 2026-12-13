@@ -18,7 +18,7 @@ def citations(row, url):
     issued = row['publication_date'] or row['registration_date']
     plain = ([' · '.join(names)] if names else []) + [title, note]
     fields = {'title': '{' + bib_value(title) + '}', 'url': bib_value(url), 'note': bib_value(note)}
-    csl = {'id': row['id'], 'type': 'document', 'title': title, 'genre': kind, 'URL': url}
+    csl = {'id': row['id'], 'type': 'software' if kind == 'Software' else 'document', 'title': title, 'genre': kind, 'URL': url}
     if names:
         fields['author'] = ' and '.join('{' + bib_value(name) + '}' for name in names)
         csl['author'] = [{'literal': name} for name in names]

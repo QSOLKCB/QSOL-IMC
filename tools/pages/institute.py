@@ -16,7 +16,7 @@ def relative_root(path):
     return "../" * (len(PurePosixPath(path).parts) - 1)
 
 
-def navigation(prefix, current, manuscripts):
+def navigation(prefix, current, manuscripts, software=False):
     destinations = [
         ("research/find/index.html", "Research"),
         *([("research/academia/index.html", "Manuscripts")] if manuscripts else []),
@@ -24,6 +24,9 @@ def navigation(prefix, current, manuscripts):
         ("deposits/index.html", "Deposits"),
         ("index.html#constellation-index", "Projects"),
     ]
+    if software and current in {'index.html', 'research/find/index.html', 'research/software/index.html',
+                   'research/publications/index.html', 'research/accessions/index.html'}:
+        destinations.insert(1, ("research/software/index.html", "Software"))
     links = []
     for path, label in destinations:
         active = ' aria-current="page"' if path == current else ""
@@ -190,7 +193,8 @@ def apply_institute(files):
         text = text.replace('</head>', head + '</head>', 1)
         manuscripts = 'research/academia/index.html' in files
         text = re.sub(r'(<body\b[^>]*>)',
-                      lambda match: match[0] + navigation(prefix, path, manuscripts), text, count=1)
+                      lambda match: match[0] + navigation(prefix, path, manuscripts,
+                                                           "research/software/index.html" in files), text, count=1)
         def main_landmark(match):
             attributes = match[1]
             if not re.search(r'\bid=', attributes):
