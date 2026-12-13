@@ -71,6 +71,10 @@ class PagesTests(unittest.TestCase):
         doi = "10.6084/m9.figshare.35275345.v1"
         self.assertEqual(home.count(f'href="https://doi.org/{doi}"'), 1)
         self.assertIn("Cite QSOL-IMC v2.0.0 (software metadata record)", home)
+        self.assertEqual(home.count('href="https://doi.org/10.17605/OSF.IO/Q3XH8"'), 1)
+        self.assertIn('id="research-protocol"', home)
+        self.assertIn("independent registry verification pending", home)
+        self.assertNotIn("10.17605/osf.io/q3xh8", {r["doi"].casefold() for c in catalog for r in c["records"]})
         for c in sources:
             for r in c["records"]:
                 self.assertEqual(r["doi"] in home, r["doi"] in allowed)
@@ -78,7 +82,7 @@ class PagesTests(unittest.TestCase):
     def test_rehashed_ancillary_file_with_unapproved_doi_is_rejected(self):
         target = self.root/"styles.css"
         original = target.read_bytes()
-        for doi in ("10.9999%2Funreviewed", "10.6084/m9.figshare.35275345.v1"):
+        for doi in ("10.9999%2Funreviewed", "10.6084/m9.figshare.35275345.v1", "10.17605/OSF.IO/Q3XH8"):
             with self.subTest(doi=doi):
                 target.write_bytes(original + f"/* https://doi.org/{doi} */".encode())
                 self.policy["copy"]["styles.css"] = hashlib.sha256(target.read_bytes()).hexdigest()

@@ -13,6 +13,8 @@ QSOL-IMC is an independent multidisciplinary research institute founded by [Tren
 
 ## Research library
 
+**New repository research deposit:** [IDENTITY-001 — The Identity Boundaries](research/evidence/IDENTITY-001/README.md) · 13 December 2026. Three source-pinned identity contracts (INV-007–009), executable references and evidence; separate editorial review and public-stage admission pending.
+
 The v2.0.0 edition — **The Sovereign Institute** — brings together the following collections:
 
 | Collection | Holdings |
@@ -103,6 +105,12 @@ The v2.0.0 qualification covered 46 tests, 39,927 internal links, nine browser c
 Slade, T. (2026). *QSOL-IMC v2.0.0 — The Sovereign Institute: An Offline-First Research Preservation and Discovery Platform*. figshare. Software metadata record.
 
 **DOI:** [10.6084/m9.figshare.35275345.v1](https://doi.org/10.6084/m9.figshare.35275345.v1)
+
+### Institutional research protocol (OSF registration)
+
+Slade, T. (2026, December 10). *QSOL-IMC — Research Sovereignty by Design: A Protocol for Evaluating Independent Scholarly Preservation, Reproducibility and Infrastructure Resilience*. [https://doi.org/10.17605/OSF.IO/Q3XH8](https://doi.org/10.17605/OSF.IO/Q3XH8)
+
+**Registration DOI:** [10.17605/OSF.IO/Q3XH8](https://doi.org/10.17605/OSF.IO/Q3XH8). Registration citation supplied by the owner; independent registry verification pending. This identifies the preservation protocol, not the v2.0.0 software release or the IDENTITY-001 research note.
 
 **ORCID:** [0009-0002-4515-9237](https://orcid.org/0009-0002-4515-9237)
 

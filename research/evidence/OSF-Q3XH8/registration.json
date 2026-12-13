@@ -1,0 +1,15 @@
+{
+  "schema": "qsol.research.registration-observation.v1",
+  "doi": "10.17605/OSF.IO/Q3XH8",
+  "author": "Trent Slade",
+  "title": "QSOL-IMC — Research Sovereignty by Design: A Protocol for Evaluating Independent Scholarly Preservation, Reproducibility and Infrastructure Resilience",
+  "date": "2026-12-10",
+  "registry": "OSF",
+  "metadata_provenance": "owner-supplied citation and registration DOI; independent registry resolution not available during authoring",
+  "classification": "institutional research protocol registration; distinct from software release and IDENTITY-001",
+  "citation": {
+    "apa": "Slade, T. (2026, December 10). QSOL-IMC — Research Sovereignty by Design: A Protocol for Evaluating Independent Scholarly Preservation, Reproducibility and Infrastructure Resilience. https://doi.org/10.17605/OSF.IO/Q3XH8",
+    "mla": "Slade, Trent. “QSOL-IMC — Research Sovereignty by Design: A Protocol for Evaluating Independent Scholarly Preservation, Reproducibility and Infrastructure Resilience.” OSF, 10 Dec. 2026. Web.",
+    "chicago": "Slade, Trent. 2026. “QSOL-IMC — Research Sovereignty by Design: A Protocol for Evaluating Independent Scholarly Preservation, Reproducibility and Infrastructure Resilience.” OSF. December 10. doi:10.17605/OSF.IO/Q3XH8."
+  }
+}
