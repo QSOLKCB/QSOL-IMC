@@ -1,0 +1,267 @@
+{
+  "schema": "qsol.research.software-doi-crosswalk.v1",
+  "record_id": "SOFTWARE-001",
+  "observed_on": "2026-12-13",
+  "scope": "Repository-only metadata reconciliation; not an amendment to frozen bibliography, not public-stage admission.",
+  "archive_source": {
+    "repository": "QSOLKCB/QSOL-IMC",
+    "commit": "5928a6de552cdd1372113f97781eca6b3a6cd032",
+    "tree": "2c149847865fcb350b24f6fda14851f908b280be",
+    "records_path": "research/editions/grand-library/research/publications/records.json",
+    "records_blob": "2e9935305934f4afec9afcae8a406a5872f423cf",
+    "recovery_path": "research/records.json",
+    "recovery_blob": "660e4473beaebf435f8763fc73da8a583ad2038a"
+  },
+  "records": [
+    {
+      "project": "GALAXY",
+      "repository": "QSOLKCB/GALAXY",
+      "doi": "10.5281/zenodo.22756969",
+      "id": "qsol-r0022",
+      "related": [
+        "qsol-r0633"
+      ],
+      "source_commit": "f219bb427b3a9b0c93900169d903f48f410ae67a",
+      "source_tree": "83742145ee6f79a5d14a83c07113904b3cc3399f",
+      "readme_blob": "81e3939452e063ed2be76802458f68fbcf6896ec",
+      "tag": "v0.4.0",
+      "tag_commit": "6f17a734b9241359d36a9bf3d208b8527a456327",
+      "tag_tree": "3e91db54af909ff47b132d87b693c387dcce9367",
+      "scope": "README explicitly cites the archived native CPU v0.4.0 baseline. Do not assign the DOI to the current GPU or browser implementation.",
+      "status": "already-admitted-historical-bibliography",
+      "historical_identity": "qsol-r0022",
+      "registry_snapshot": {
+        "title": "GALAXY v0.4.0: Deterministic Native CPU Runtime and Scaling Evidence",
+        "version": "v0.4.0",
+        "publication_date": "2026-09-14",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "roles": [
+              "creator"
+            ],
+            "orcids": [
+              "0009-0002-4515-9237"
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 5.6 Sol",
+            "roles": [
+              "Other"
+            ],
+            "orcids": []
+          }
+        ],
+        "attribution": {
+          "status": "historical-registry-orcid-match",
+          "source": "DataCite Activities",
+          "creator_index": 0,
+          "creator_orcid": "0009-0002-4515-9237"
+        }
+      },
+      "recovery_title": "GALAXY v0.4.0: Deterministic Native CPU Runtime and Scaling Evidence",
+      "related_admitted_records": [
+        {
+          "id": "qsol-r0633",
+          "doi": "10.5281/zenodo.22756968",
+          "title": "GALAXY v0.4.0: Deterministic Native CPU Runtime and Scaling Evidence",
+          "relation": "related recorded identifier; no inferred version relationship or attribution transfer"
+        }
+      ],
+      "local_publication_bytes": false,
+      "publication_availability": "not independently verified in this admission",
+      "editorial_action": "reuse existing ID and reader; no duplicate accession"
+    },
+    {
+      "project": "GLUBALL",
+      "repository": "QSOLKCB/Gluball",
+      "doi": "10.5281/zenodo.22921029",
+      "id": "qsol-r0097",
+      "related": [
+        "qsol-r0636"
+      ],
+      "source_commit": "d25da2a1ade877e2fe048fd4dabf019728cb25e7",
+      "source_tree": "0869f355127578e8bf81f676ae21c3a2db997f9d",
+      "readme_blob": "ad75d4c250bf53c15244542a6f513cdf002e305c",
+      "tag": "v1.1.0",
+      "tag_commit": "4a36736c91f69f299cb4be19beb87b15f0f5f0b3",
+      "tag_tree": "d07ab060ce64fd52430a494465706c98aa656e83",
+      "scope": "README explicitly cites the formal v1.1.0 release. Geometry and accelerator evidence do not establish physical truth or universal speedup.",
+      "status": "already-admitted-historical-bibliography",
+      "historical_identity": "qsol-r0097",
+      "registry_snapshot": {
+        "title": "GLUBALL v1.1.0: Formal Release Record, Deterministic Torus-Knot Laboratory, Native Runtime, Physical CUDA Evidence, and Browser Visualization",
+        "version": "v1.1.0",
+        "publication_date": "2026-09-23",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "roles": [
+              "creator"
+            ],
+            "orcids": [
+              "0009-0002-4515-9237"
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 5.6 Sol",
+            "roles": [
+              "Other"
+            ],
+            "orcids": []
+          }
+        ],
+        "attribution": {
+          "status": "historical-registry-orcid-match",
+          "source": "DataCite Activities",
+          "creator_index": 0,
+          "creator_orcid": "0009-0002-4515-9237"
+        }
+      },
+      "recovery_title": "GLUBALL v1.1.0 archival record",
+      "related_admitted_records": [
+        {
+          "id": "qsol-r0636",
+          "doi": "10.5281/zenodo.22921028",
+          "title": "GLUBALL v1.1.0: Formal Release Record, Deterministic Torus-Knot Laboratory, Native Runtime, Physical CUDA Evidence, and Browser Visualization",
+          "relation": "related recorded identifier; no inferred version relationship or attribution transfer"
+        }
+      ],
+      "local_publication_bytes": false,
+      "publication_availability": "not independently verified in this admission",
+      "editorial_action": "reuse existing ID and reader; no duplicate accession"
+    },
+    {
+      "project": "NEXUS",
+      "repository": "QSOLKCB/NEXUS",
+      "doi": "10.5281/zenodo.23511710",
+      "id": "qsol-r0104",
+      "related": [
+        "qsol-r0646"
+      ],
+      "source_commit": "ac9ef5ac79008b46be3351c57cab946b93dd37e8",
+      "source_tree": "03cdef54ea3a0c0ffc9c85a3f911bc59069b42b1",
+      "readme_blob": "8f3af235ded1b5314fec68ec9076932ad367b14f",
+      "tag": "v1.0.0",
+      "tag_commit": "24c7b5bb8b158d84e08b10ccc8fdd16b6889b7e4",
+      "tag_tree": "77b25e6c53b8f946cabcceb16bd81ea1d0fc5831",
+      "scope": "README DOI badge and legacy candidate agree. The v1.0.0 tag exists; its exact version DOI binding and direct registered byline have not been independently verified. Current CITATION.cff has placeholder author and repository fields and cannot establish attribution. The concept record is admitted, but its authors/date must not be propagated to the version.",
+      "status": "repository-metadata-candidate",
+      "historical_identity": "qsol-r0104",
+      "registry_snapshot": null,
+      "recovery_title": "NEXUS: A Deterministic Centre-Transit Engine and Reversible Cuboctahedral Lattice with Lean-Checked Contracts",
+      "related_admitted_records": [
+        {
+          "id": "qsol-r0646",
+          "doi": "10.5281/zenodo.23511709",
+          "title": "NEXUS: A Deterministic Centre-Transit Engine and Reversible Cuboctahedral Lattice with Lean-Checked Contracts",
+          "relation": "related recorded identifier; no inferred version relationship or attribution transfer"
+        }
+      ],
+      "local_publication_bytes": false,
+      "publication_availability": "not independently verified in this admission",
+      "editorial_action": "retain existing recovery ID; obtain exact DOI registry or preserved direct creator evidence before proposing public-stage admission"
+    },
+    {
+      "project": "OPT",
+      "repository": "QSOLKCB/OPT",
+      "doi": "10.5281/zenodo.23237223",
+      "id": "qsol-r0016",
+      "related": [
+        "qsol-r0130"
+      ],
+      "source_commit": "90ac117a0cf9473b48f8a045bdb02fffce5941c8",
+      "source_tree": "77ea8215cdcd650ec45a0363ca5379f155ee5c79",
+      "tag": "v1.4.0",
+      "tag_commit": "1ddd93198991c2d296447693c040466ed2ed13cb",
+      "tag_tree": "d59f5758c148a404aad1cbfa4c62e12833c54103",
+      "scope": "README explicitly cites the v1.4.0 archival technical report and distinguishes code Apache-2.0 from the report's stated CC BY 4.0. No licence grant or version binding for newer releases inferred.",
+      "readme_blob": "25034a6d8da50b81ab8d4767b2380d5c34665535",
+      "status": "already-admitted-historical-bibliography",
+      "historical_identity": "qsol-r0016",
+      "registry_snapshot": {
+        "title": "OPT v1.4.0: Contract-Driven Optimization and Exact Stream References - Archival Technical Report",
+        "version": "v1.4.0",
+        "publication_date": "2026-10-08",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "roles": [
+              "creator"
+            ],
+            "orcids": [
+              "0009-0002-4515-9237"
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 6.1 Sol",
+            "roles": [
+              "Other"
+            ],
+            "orcids": []
+          }
+        ],
+        "attribution": {
+          "status": "historical-registry-orcid-match",
+          "source": "DataCite Activities",
+          "creator_index": 0,
+          "creator_orcid": "0009-0002-4515-9237"
+        }
+      },
+      "recovery_title": "OPT v1.4.0: Contract-Driven Optimization and Exact Stream References - Archival Technical Report",
+      "related_admitted_records": [
+        {
+          "id": "qsol-r0130",
+          "doi": "10.5281/zenodo.22273908",
+          "title": "OPT v1.4.0: Contract-Driven Optimization and Exact Stream References - Archival Technical Report",
+          "relation": "related recorded identifier; no inferred version relationship or attribution transfer"
+        }
+      ],
+      "local_publication_bytes": false,
+      "publication_availability": "not independently verified in this admission",
+      "editorial_action": "reuse existing ID and reader; no duplicate accession"
+    }
+  ],
+  "additional_galaxy_candidates": [
+    {
+      "id": "qsol-r0103",
+      "doi": "10.5281/zenodo.23000018",
+      "title": "GALAXY v0.7.0–v0.8.0: Barnes–Hut Self-Gravity, Parallel GPU Tree Construction, and Hardware Evidence Harness",
+      "status": "held as separate unresolved recovery candidate",
+      "basis": [
+        {
+          "source": "historical-bibliography-review",
+          "note": "Historical title/identifier candidate; current resolver not checked.",
+          "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.8.0",
+          "label": "GALAXY v0.7.0–v0.8.0: Barnes–Hut Self-Gravity, Parallel GPU Tree Construction, and Hardware Evidence Harness"
+        }
+      ]
+    },
+    {
+      "id": "qsol-r0106",
+      "doi": "10.5281/zenodo.22774400",
+      "title": "GALAXY — earlier DOI reference; version unresolved",
+      "status": "held as separate unresolved recovery candidate",
+      "basis": [
+        {
+          "source": "historical-bibliography-review",
+          "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.6.0",
+          "note": "Release calls it a previous DOI, not the v0.6.0 publication.",
+          "label": "GALAXY — earlier DOI reference; version unresolved"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "DOI claims from pinned repository READMEs and preserved archive records; live DataCite direct lookups for NEXUS and OPT and NEXUS activities unavailable in authoring environment.",
+    "No new software or publication payload retrieved or redistributed.",
+    "No fresh computational qualification or ownership, novelty, peer-review, or availability claim.",
+    "ARCHIVE-008 PR #31 remains unchanged; any missing public accession requires separate editorial review and stage qualification."
+  ]
+}
