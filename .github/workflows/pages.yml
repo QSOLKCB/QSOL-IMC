@@ -51,7 +51,8 @@ jobs:
         shell: bash
         env:
           # ARCHIVE-008 qualification and the historical v2.2.0 pin are in evidence/archive-008/comparison.json.
-          APPROVED_STAGE_SHA256: '029c6031fe44168665d05c78fa43f73614b41bcc6c5c0ea83309287933545367'
+          # The replay supplement and the prior candidate pin are in evidence/archive-008/replay/delta.json.
+          APPROVED_STAGE_SHA256: '4b99f1e66d9d1a4b4ff3095a888fc3161ebbd6b2153e06ca90ab5598a5fa3d00'
         run: |
           set -euo pipefail
           python3 -B tools/pages/ledger.py "$RUNNER_TEMP/qsol-pages" "$RUNNER_TEMP/pages-files.sha256"

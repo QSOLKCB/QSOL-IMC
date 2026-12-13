@@ -1,0 +1,265 @@
+{
+  "commit": "9bf3482d66fd2dab841566af81c3b3bb715838d1",
+  "tree": "76ba26ad5276603e0481dece8e4a3ba9f8667174",
+  "versions": {
+    "uv": "uv 0.13.9 (x86_64-unknown-linux-gnu)",
+    "bun": "1.4.5",
+    "node": "v22.18.0",
+    "python": "Python 3.13.14",
+    "sha256sum": "sha256sum (uutils coreutils) 0.10.0",
+    "biber": "biber version: 2.21"
+  },
+  "checks": {
+    "pages": {
+      "command": "uv run --no-project python -B -m unittest discover -s tools/pages -p 'test_*.py' -v",
+      "exit": 0,
+      "passed": 59,
+      "identities": [
+        "test_accessions.AccessionTests.test_deterministic_roster_and_separate_historical_catalogue",
+        "test_accessions.AccessionTests.test_duplicate_and_reserved_identifiers",
+        "test_accessions.AccessionTests.test_offline_readers_and_citation_bindings",
+        "test_accessions.AccessionTests.test_original_copy_and_supplement_are_distinct",
+        "test_accessions.AccessionTests.test_paths_sources_and_relationships",
+        "test_accessions.AccessionTests.test_review_is_scoped_fresh_and_complete",
+        "test_accessions.AccessionTests.test_synthetic_admission_escapes_data_and_preserves_unknowns",
+        "test_accessions.AccessionTests.test_unauthorized_visibility_fields_and_states",
+        "test_full_text.FullTextTests.test_absence_unlisted_file_duplicate_and_changed_bytes",
+        "test_full_text.FullTextTests.test_approved_views_preserve_catalogue_and_include_readable_evidence",
+        "test_full_text.FullTextTests.test_depositor_checksum_must_match_member",
+        "test_full_text.FullTextTests.test_failed_reader_join_does_not_change_existing_pages",
+        "test_full_text.FullTextTests.test_full_stage_with_synthetic_pdf",
+        "test_full_text.FullTextTests.test_linked_sources_and_parent_directories_rejected",
+        "test_full_text.FullTextTests.test_new_section_retains_the_earlier_decision",
+        "test_full_text.FullTextTests.test_owner_permission_and_printed_review_credit",
+        "test_full_text.FullTextTests.test_unbound_manifest_bytes_ids_dates_approvals_and_destinations_rejected",
+        "test_full_text.FullTextTests.test_zip_inventory_and_local_notice_checked",
+        "test_full_text_discovery.DiscoveryTests.test_catalogue_without_local_files",
+        "test_full_text_discovery.DiscoveryTests.test_distinct_artifacts_and_per_record_evidence",
+        "test_full_text_discovery.DiscoveryTests.test_one_offline_map_with_the_verified_bytes_and_native_read_links",
+        "test_full_text_discovery.DiscoveryTests.test_reject_invalid_holdings_without_partial_updates",
+        "test_identity_deposit.IdentityDepositTests.test_deposit_not_in_approved_public_scope",
+        "test_identity_deposit.IdentityDepositTests.test_pinned_snapshot_and_receipt",
+        "test_ledger.EvidenceIsolationTests.test_gnu_byte_parity_and_channel_isolation",
+        "test_ledger.EvidenceIsolationTests.test_no_silent_encoding_repair",
+        "test_ledger.EvidenceIsolationTests.test_refuse_links_and_in_tree_output",
+        "test_legacy.LegacyTests.test_distinct_local_editions_and_prior_holding",
+        "test_legacy.LegacyTests.test_every_source_identity_resolves_to_unchanged_downloads",
+        "test_open_library.OpenLibraryTests.test_citation_type_rosters_and_persistent_ids",
+        "test_open_library.OpenLibraryTests.test_homepage_links_open_files_in_the_portable_edition",
+        "test_open_library.OpenLibraryTests.test_preservation_rights_and_repository_evidence",
+        "test_open_library.OpenLibraryTests.test_public_routes_are_named_and_discoverable",
+        "test_reader_scholar.ReaderScholarTests.test_local_citations_preserve_credits_without_borrowing_registry_dates_or_dois",
+        "test_reader_scholar.ReaderScholarTests.test_recorded_machine_bylines_retain_their_names",
+        "test_reader_scholar.ReaderScholarTests.test_registry_only_stage_needs_no_academia_manifest",
+        "test_reader_scholar.ReaderScholarTests.test_related_records_use_declared_relations_and_explicit_programmes",
+        "test_reader_scholar.ReaderScholarTests.test_ris_preserves_registry_identity_date_type_and_prevents_field_injection",
+        "test_scholarly.ScholarlyTests.test_every_citation_and_pdf_is_bound_to_its_own_edition",
+        "test_scholarly.ScholarlyTests.test_jsonld_cannot_close_its_script_element",
+        "test_scholarly.ScholarlyTests.test_sitemap_equals_public_html_and_reports_its_location",
+        "test_stage.PagesTests.test_added_file_or_symlink_fails_verification",
+        "test_stage.PagesTests.test_added_manuscript_fails_even_after_allowlist_repin",
+        "test_stage.PagesTests.test_catalog_and_home_publish_only_reviewed_collection_references",
+        "test_stage.PagesTests.test_changed_input_fails_closed",
+        "test_stage.PagesTests.test_directory_target_with_an_existing_index_is_rejected",
+        "test_stage.PagesTests.test_held_identifier_fails_even_if_static_file_rehashed",
+        "test_stage.PagesTests.test_private_capture_locations_only_in_input",
+        "test_stage.PagesTests.test_public_roster_and_all_legacy_fragments",
+        "test_stage.PagesTests.test_rehashed_ancillary_file_with_unapproved_doi_is_rejected",
+        "test_stage.PagesTests.test_source_document_locations_and_licence_bytes",
+        "test_stage.PagesTests.test_unapproved_mirror_registry_fails_closed",
+        "test_stage.PagesTests.test_unlisted_input_never_copied",
+        "test_stage.PagesTests.test_unreviewed_grand_library_detail_fails_closed",
+        "test_unified.UnifiedSearchTests.test_deposit_collection_includes_the_existing_zenodo_catalogue",
+        "test_unified.UnifiedSearchTests.test_full_text_and_deposit_flags_come_from_verified_holdings",
+        "test_unified.UnifiedSearchTests.test_manuscript_dates_and_programmes_are_not_inferred",
+        "test_unified.UnifiedSearchTests.test_registry_and_local_identities_are_complete_and_distinct",
+        "test_unified.UnifiedSearchTests.test_search_has_offline_data_and_crawlable_fallback"
+      ]
+    },
+    "distribution": {
+      "command": "uv run --no-project python -B -m unittest discover -s tools/distribution -p 'test_*.py' -v",
+      "exit": 0,
+      "passed": 7,
+      "identities": [
+        "test_distribution.ApprovedCitationTests.test_extra_author_is_outside_approved_fields",
+        "test_distribution.ApprovedCitationTests.test_stable_ids_and_approved_citation_types",
+        "test_distribution.ApprovedCitationTests.test_type_drift_fails_even_if_all_byline_fields_match",
+        "test_distribution.FingerprintTests.test_existing_destinations_are_preserved",
+        "test_distribution.FingerprintTests.test_independent_pin_fails_closed",
+        "test_distribution.LocalDownloadTests.test_offline_downloads_reproduce_all_four_standalone_files",
+        "test_distribution.LocalDownloadTests.test_old_sibling_file_anchor_fails_offline_download_requirement"
+      ]
+    },
+    "alexandria": {
+      "command": "uv run --no-project python -B -m unittest discover -s tools/alexandria -p 'test_*.py' -v",
+      "exit": 0,
+      "passed": 13,
+      "identities": [
+        "test_mirrors.MirrorTests.test_coverage_against_independent_manifest",
+        "test_mirrors.MirrorTests.test_derivative_rejected",
+        "test_mirrors.MirrorTests.test_http_vs_dns",
+        "test_mirrors.MirrorTests.test_original_readback",
+        "test_mirrors.MirrorTests.test_owner_record_requires_named_owner_and_real_date",
+        "test_mirrors.MirrorTests.test_padded_unknown_terms_fail_closed",
+        "test_mirrors.MirrorTests.test_rebuild_same_bytes_and_no_automatic_approval",
+        "test_mirrors.MirrorTests.test_remote_mutation",
+        "test_mirrors.MirrorTests.test_unknown_rights_privacy_and_source_tamper",
+        "test_mirrors.MirrorTests.test_unsafe_or_ambiguous_registry",
+        "test_replay_etq303.ReplayBoundaryTests.test_exact_checker_result",
+        "test_replay_etq303.ReplayBoundaryTests.test_private_input_alias_and_substitution_rejected",
+        "test_replay_etq303.RetainedReplayTests.test_receipts_match_pins_and_original_evidence"
+      ]
+    },
+    "manuscript-vault": {
+      "command": "uv run --no-project python -B -m unittest discover -s tools/manuscript-vault -p 'test_*.py' -v",
+      "exit": 0,
+      "passed": 18,
+      "identities": [
+        "test_vault.Reviews.test_changed_original_path_is_rejected",
+        "test_vault.Reviews.test_changed_source",
+        "test_vault.Reviews.test_duplicate_ledger_occurrence_is_rejected",
+        "test_vault.Reviews.test_edition_must_match_item",
+        "test_vault.Reviews.test_human_review_is_occurrence_bound",
+        "test_vault.Reviews.test_index_tamper",
+        "test_vault.Reviews.test_manifest_size_must_match_bytes",
+        "test_vault.Reviews.test_missing_queue_occurrence_is_rejected",
+        "test_vault.Reviews.test_owner_receipt",
+        "test_vault.Reviews.test_privacy_hold",
+        "test_vault.Reviews.test_renamed_zip_retains_manifest_edition_scope",
+        "test_vault.Reviews.test_report_html_escapes_claims",
+        "test_vault.Reviews.test_repository_output_blocked",
+        "test_vault.Reviews.test_scope_cannot_expand",
+        "test_vault.Reviews.test_subsequent_review_can_hold_previously_staged_bytes",
+        "test_vault.Reviews.test_term_contradiction",
+        "test_vault.Reviews.test_two_ids_cannot_claim_one_published_original",
+        "test_vault.Reviews.test_unknown_rights_fail_closed"
+      ]
+    },
+    "doi-harvest": {
+      "command": "uv run --no-project python -B -m unittest discover -s tools/doi-harvest -p 'test_*.py' -v",
+      "exit": 0,
+      "passed": 29,
+      "identities": [
+        "test_harvest.HarvestTests.test_404_and_rate_limit",
+        "test_harvest.HarvestTests.test_activity_history",
+        "test_harvest.HarvestTests.test_bad_response_stays_replayable",
+        "test_harvest.HarvestTests.test_competing_versions_stay_held",
+        "test_harvest.HarvestTests.test_direct_contributor_order_roles_and_date_precision_survive_reconciliation",
+        "test_harvest.HarvestTests.test_discovery_pagination",
+        "test_harvest.HarvestTests.test_event_identity_collision_invalidates_both_versions",
+        "test_harvest.HarvestTests.test_explicit_reentry_does_not_reconstruct_gap",
+        "test_harvest.HarvestTests.test_gap_does_not_propagate_creator",
+        "test_harvest.HarvestTests.test_generic_negative_does_not_suppress_a_later_request",
+        "test_harvest.HarvestTests.test_historical_import_requires_exact_bytes_and_doi",
+        "test_harvest.HarvestTests.test_history_gap",
+        "test_harvest.HarvestTests.test_identity",
+        "test_harvest.HarvestTests.test_incomplete",
+        "test_harvest.HarvestTests.test_invalid_direct_creator_objects_preserve_response",
+        "test_harvest.HarvestTests.test_malformed_200_activity_is_retained_and_replayable",
+        "test_harvest.HarvestTests.test_missing_pagination_cursor_retains_partial_history_and_is_retryable",
+        "test_harvest.HarvestTests.test_partial_activity_page_limit",
+        "test_harvest.HarvestTests.test_plan",
+        "test_harvest.HarvestTests.test_private_output_rejects_repository",
+        "test_harvest.HarvestTests.test_real_activity_projection",
+        "test_harvest.HarvestTests.test_replay_checks_recorded_lengths_and_page_bound",
+        "test_harvest.HarvestTests.test_resume_404_429_and_tampered_source",
+        "test_harvest.HarvestTests.test_resume_checkpoint_and_classify_offline",
+        "test_harvest.HarvestTests.test_retry_and_tamper",
+        "test_harvest.HarvestTests.test_review_queue_is_not_admission",
+        "test_harvest.HarvestTests.test_reviewed_direct_error_is_a_completed_observation_only",
+        "test_harvest.HarvestTests.test_unfollowed_next_must_match_scoped_endpoint_on_capture_and_import",
+        "test_harvest.HarvestTests.test_wrong_doi_and_unsafe_next"
+      ]
+    },
+    "lost-library": {
+      "command": "uv run --no-project python -B -m unittest discover -s tools/lost-library -p 'test_*.py' -v",
+      "exit": 0,
+      "passed": 8,
+      "identities": [
+        "test_inventory.InventoryTests.test_cover_and_next_page_roles_do_not_merge",
+        "test_inventory.InventoryTests.test_cover_citation_and_collection_roles",
+        "test_inventory.InventoryTests.test_doi_suffix_parentheses",
+        "test_inventory.InventoryTests.test_exact_byte_join_preserves_per_occurrence_holds",
+        "test_inventory.InventoryTests.test_private_output_and_digest_pins",
+        "test_inventory.InventoryTests.test_reference_url_and_identifier_checksum",
+        "test_inventory.InventoryTests.test_reject_unsafe_or_ambiguous_xml",
+        "test_inventory.InventoryTests.test_review_roles_preserved"
+      ]
+    },
+    "syntax": {
+      "command": "node --check app.js",
+      "exit": 0
+    },
+    "bun-catalog": {
+      "command": "bun scripts/validate-catalog.cjs",
+      "exit": 0
+    },
+    "node-catalog": {
+      "command": "node scripts/validate-catalog.cjs",
+      "exit": 0
+    },
+    "browser-policy": {
+      "command": "node --test tools/distribution/browser_acceptance.test.cjs",
+      "exit": 0
+    },
+    "citations": {
+      "command": "uv run --no-project python -B tools/library/test_citations.py research/publications/records.json research/library",
+      "exit": 0,
+      "result": {
+        "result": "pass",
+        "records": 40,
+        "formats": [
+          "BibTeX",
+          "CSL-JSON"
+        ],
+        "fields": [
+          "id",
+          "doi",
+          "title",
+          "ordered byline",
+          "date",
+          "version"
+        ]
+      }
+    },
+    "distribution-qualification": {
+      "command": "uv run --no-project python -B tools/distribution/qualify.py --commit 9bf3482d66fd2dab841566af81c3b3bb715838d1 --cycles 2",
+      "exit": 0,
+      "result": {
+        "schema": "qsol.distribution.qualification.v1",
+        "source_commit": "9bf3482d66fd2dab841566af81c3b3bb715838d1",
+        "members": 54,
+        "zip_bytes": 380480,
+        "zip_sha256": "12cccdbf9b10080f214f7ee15ef8deeff13694a83e4d40ca7d07952ff1cef1ae",
+        "cycles_completed": 2,
+        "cycles_failed": 0,
+        "mutation_rejections": {
+          "altered-bytes": "byte mismatch: index.html",
+          "missing-file": "unexpected outer ZIP byte count",
+          "unexpected-file": "unexpected outer ZIP byte count",
+          "forged-manifest": "unexpected outer ZIP byte count",
+          "unsafe-path": "unexpected outer ZIP byte count",
+          "symlink": "unexpected archive member type: index.html",
+          "comment": "unexpected outer ZIP byte count",
+          "trailing-bytes": "unexpected outer ZIP byte count",
+          "equal-size-mode": "noncanonical ZIP envelope"
+        },
+        "timing_ms": {
+          "minimum": 1.049371,
+          "median": 1.049951,
+          "p95": 1.050531,
+          "p99": 1.050531,
+          "maximum": 1.050531,
+          "sum": 2.099902
+        },
+        "independent_rebuild_byte_equal": true,
+        "restored_set_and_bytes_equal": true,
+        "navigation": {
+          "pages": 44,
+          "internal_targets_checked": 252,
+          "embedded_downloads_checked": 16
+        }
+      }
+    }
+  }
+}
