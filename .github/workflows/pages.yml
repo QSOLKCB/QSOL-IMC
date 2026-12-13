@@ -53,8 +53,7 @@ jobs:
           APPROVED_STAGE_SHA256: '0cf817c1ee22d057f0a8556c448b3047bb37f53acd73ea0ccf16fc16d93e8010'
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP/qsol-pages"
-          find . -type f -printf '%P\0' | LC_ALL=C sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/pages-files.sha256"
+          python3 -B tools/pages/ledger.py "$RUNNER_TEMP/qsol-pages" "$RUNNER_TEMP/pages-files.sha256"
           printf 'Tested commit: %s\n' "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD)"
           printf 'Tested tree: %s\n' "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD^{tree})"
           python3 --version

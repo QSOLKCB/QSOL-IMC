@@ -74,6 +74,9 @@ def home_hero(stats):
     )
     manuscripts = ('<a href="research/academia/index.html">manuscripts</a>, '
                    if 'local_manuscript_records' in stats else '')
+    accessions = (f'<p class="institute-browse"><a href="research/accessions/index.html">'
+                  f'{stats["research_accessions"]} research accessions</a> · Reviewed metadata and source evidence</p>'
+                  if 'research_accessions' in stats else '')
     return (
         '<section class="institute-introduction" aria-labelledby="institute-title">'
         '<p class="eyebrow">Independent research · Adelaide, Australia</p>'
@@ -87,7 +90,7 @@ def home_hero(stats):
         '<p class="institute-browse">Browse ' + manuscripts +
         '<a href="preprints/index.html">preprints</a>, <a href="papers/index.html">papers</a> '
         'and <a href="deposits/index.html">research deposits</a>.</p>'
-        '<dl class="institute-statistics">' + numbers + '</dl>'
+        + accessions + '<dl class="institute-statistics">' + numbers + '</dl>'
         '<p class="institute-count-note">Bibliography records and manuscript editions can describe the same work. '
         'Original files are counted once by SHA-256.</p>'
         '<p class="institute-count-note">Cite QSOL-IMC v2.0.0 (software metadata record): '
@@ -161,6 +164,16 @@ def apply_institute(files):
     files[ICON] = (HERE.parents[1] / 'assets/favicon.svg').read_bytes()
     files['404.html'] = missing_page()
     stats = json.loads(files['research/publications/statistics.json'])
+    if 'research/accessions/manifest.json' in files:
+        records = json.loads(files['research/accessions/manifest.json'])['records']
+        stats['research_accessions'] = len(records)
+        # The homepage retains its original protocol fragment and DOI.
+        for row in records:
+            if (row['doi'] or '').casefold() == '10.17605/osf.io/q3xh8':
+                anchor = b'Registration metadata supplied by the author; independent registry verification pending.'
+                status = (f'<a href="research/accessions/{row["id"].lower()}/index.html">'
+                          f'Registration evidence</a> · {row["verification"]}.')
+                files['index.html'] = files['index.html'].replace(anchor, status.encode(), 1)
     for path in list(files):
         if not path.endswith('.html'):
             continue

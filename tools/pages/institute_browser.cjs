@@ -50,7 +50,7 @@ function expectedRecords(files) {
     const membership = programmes.filter(programme => programme.members.includes(source.id));
     const assets = holdings.filter(asset => asset.publication_ids.includes(source.id));
     const row = {
-      id: source.id, title: source.title, authors, doi: source.doi || '',
+      collection: local ? 'manuscript' : 'registry', id: source.id, title: source.title, authors, doi: source.doi || '',
       date: source.publication_date || '', type: local ? 'Manuscript' : source.resource_type,
       subjects: source.subjects || [], programmes: membership,
       full_text: assets.some(asset => ['original pdf', 'original docx', 'original manuscript'].includes(asset.artifact_type.toLowerCase())),
@@ -65,6 +65,23 @@ function expectedRecords(files) {
     row.names = normalize(names.join(' '));
     return row;
   });
+  assert.equal(registry.length, 1077);
+  assert.equal(manuscripts.length, 297);
+  const accessions = json('research/accessions/manifest.json').records;
+  const identities = new Map([...registry, ...manuscripts, ...accessions].map(r => [r.id, r.doi]));
+  for (const r of accessions) {
+    const title = [r.title, r.subtitle].filter(Boolean).join(': ');
+    const authors = (r.authors || []).map(p => p.name);
+    const names = authors.flatMap(name => [name, name.split(', ').reverse().join(' ')]);
+    const related = r.relationships.flatMap(e => [e.target, e.label, identities.get(e.target)]);
+    const search = normalize([r.id, r.doi, title, ...names, ...r.subjects, ...r.keywords, r.discipline,
+      ...r.identifiers, ...related, ...r.sources.map(s => s.repository), r.programme.id,
+      r.programme.title, ...r.contributors.map(c => c.name)].join(' '));
+    rows.push({id: r.id, title, authors, doi: r.doi || '', date: r.publication_date || r.registration_date || '',
+      type: r.classification, collection: 'accession', programmes: [r.programme], subjects: r.subjects,
+      full_text: false, files: 0, deposit: r.classification === 'Repository research deposit', links: [],
+      names: normalize(names.join(' ')), search, route: 'research/accessions/' + r.id.toLowerCase() + '/index.html'});
+  }
   assert.equal(new Set(rows.map(row => row.id)).size, rows.length, 'duplicate catalogue identities');
   return rows;
 }
@@ -82,8 +99,7 @@ function selectExpected(rows, fields) {
         && !row.programmes.some(programme => programme.id === fields.programme)) return false;
     if (fields.access === 'full' && !row.full_text) return false;
     if (fields.access === 'metadata' && row.full_text) return false;
-    if (fields.collection === 'registry' && !row.doi) return false;
-    if (fields.collection === 'manuscript' && row.doi) return false;
+    if (['registry','manuscript','accession'].includes(fields.collection) && row.collection !== fields.collection) return false;
     if (fields.collection === 'preprint' && !['Preprint', 'posted-content'].includes(row.type)) return false;
     if (fields.collection === 'deposit' && !row.deposit) return false;
     return true;
@@ -248,9 +264,9 @@ async function checkKeyboard(page, base) {
 }
 
 async function checkCitations(page, base, row, related) {
-  await page.goto(new URL('research/publications/' + row.id + '/index.html', base).href);
+  await page.goto(new URL(row.route || 'research/publications/' + row.id + '/index.html', base).href);
   const result = {};
-  for (const format of ['txt', 'bib', 'ris']) {
+  for (const format of ['txt', 'bib', 'ris', 'json']) {
     await page.locator('#record-citation select[name=format]').selectOption(format);
     const source = await page.locator('#record-citation [data-citation="' + format + '"]').textContent();
     assert(source.trim(), 'empty citation export');
@@ -259,7 +275,15 @@ async function checkCitations(page, base, row, related) {
     ]);
     const bytes = fs.readFileSync(await download.path());
     assert.equal(bytes.toString(), source + '\n', 'downloaded citation differs from visible citation');
-    assert.equal(download.suggestedFilename(), row.id + '.' + format);
+    assert.equal(download.suggestedFilename(), row.id + (format === 'json' ? '.csl.json' : '.' + format));
+    if (format === 'json' && row.route) {
+      const [csl] = JSON.parse(source);
+      assert.equal(csl.id, row.id);
+      assert.equal(csl.title, row.title);
+      assert.equal(csl.DOI, row.doi || undefined);
+      assert.deepEqual((csl.author || []).map(person => person.literal), row.authors);
+      assert.deepEqual(csl.issued?.['date-parts'][0], row.date ? row.date.split('-').map(Number) : undefined);
+    }
     if (format === 'ris') {
       assert(source.includes('TI  - ' + row.title), 'RIS title differs from source');
       for (const author of row.authors) assert(source.includes('AU  - ' + author), 'RIS dropped a credited author');
@@ -276,6 +300,19 @@ async function checkCitations(page, base, row, related) {
     result[format] = {sha256: digest(bytes), bytes: bytes.length, copy_status: copyStatus};
   }
   assert(await page.locator('#record-provenance').count(), 'missing edition provenance');
+  if (row.route) {
+    assert.equal(await page.locator('#research-artifacts, a[download]').count(), 0);
+    if (row.id === 'ALEXANDRIA-004') {
+      result.outbound = [];
+      for (const target of ['https://doi.org/10.6084/m9.figshare.35307301.v1',
+        'https://archive.org/details/qsol-imc-etq-303-v3.0.1']) {
+        const outbound = page.locator('main a[href="' + target + '"]');
+        assert.equal(await outbound.count(), 1);
+        result.outbound.push(await outbound.evaluate(a => a.href));
+      }
+    }
+    return result;
+  }
   assert.equal(await page.locator('#related-research').count(), related.length ? 1 : 0,
     'related research differs from the machine catalogue');
   const relatedTargets = await page.locator('#related-research a').evaluateAll(
@@ -292,7 +329,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
   const related = new Map(JSON.parse(files.get('research/catalogue.json')).records.map(
     row => [row.id, row.related_research || []]));
   const ledger = [...files.keys()].sort().map(name => digest(files.get(name)) + '  ' + name + '\n').join('');
-  const report = {schema: 'qsol.archive007.browser-qualification.v1', status: 'INCOMPLETE',
+  const report = {schema: 'qsol.archive008.browser-qualification.v1', status: 'INCOMPLETE',
     measured_utc: new Date().toISOString(), stage_sha256: digest(ledger), catalogue_identities: rows.length,
     methodology: 'Local immutable HTTP map and fully offline file URLs. Query measurements use five full-input events after a blank reset, forced layout and two animation frames. Timing observations describe this runner and have no pass/fail threshold. Compare performance across receipts only with their environment differences in view. Legacy views retain the baseline search scope. Unified search covers the combined catalogue.',
     modes: {}};
@@ -311,6 +348,8 @@ async function qualify(site, receipt, chrome, baselinePath) {
     report.browser = browser.version();
     const doiSample = rows.find(row => row.id === 'qsol-r0034');
     const manuscriptSample = rows.find(row => row.id === 'qsol-m-dfcae0f488994693');
+    const accessions = rows.filter(row => row.collection === 'accession');
+    const accessionPages = Object.fromEntries(accessions.map(r => [r.id.toLowerCase(), r.route]));
     assert(doiSample && manuscriptSample, 'missing qualification samples');
     for (const mode of ['root', 'subpath', 'offline-file']) {
       const host = mode === 'offline-file' ? {base: pathToFileURL(site + path.sep).href}
@@ -332,6 +371,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
           page.on('pageerror', error => checks.errors.push(error.message));
           try {
             for (const [name, route] of Object.entries({home: 'index.html', search: 'research/find/index.html',
+              accessions: 'research/accessions/index.html', ...accessionPages,
               publication: 'research/publications/' + doiSample.id + '/index.html',
               manuscript: 'research/publications/' + manuscriptSample.id + '/index.html', missing: '404.html'})) {
               await page.goto(new URL(route, host.base).href);
@@ -349,7 +389,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
               }
               if (mode === 'root') {
                 const filename = device + '-' + name + '.png';
-                await page.screenshot({path: path.join(screenshotDir, filename), animations: 'disabled'});
+                await page.screenshot({path: path.join(screenshotDir, filename), animations: 'disabled', fullPage: name in accessionPages || name === 'accessions'});
                 metrics.screenshot = filename;
               }
             }
@@ -361,7 +401,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
             for (const row of rows) {
               const actual = data.find(item => item.id === row.id);
               assert(actual, 'search omitted an existing identity');
-              for (const field of ['title','authors','doi','date','type','subjects','full_text','files','deposit','links']) {
+              for (const field of ['collection','title','authors','doi','date','type','subjects','full_text','files','deposit','links']) {
                 assert.deepEqual(actual[field], row[field], 'search changed source field ' + field + ' for ' + row.id);
               }
               assert.deepEqual(actual.programmes, row.programmes.map(programme => ({id: programme.id, title: programme.title})),
@@ -369,9 +409,35 @@ async function qualify(site, receipt, chrome, baselinePath) {
               const destination = path.posix.normalize('research/find/' + actual.path);
               assert(files.has(destination), 'search points outside existing publication pages');
             }
+            const required = {
+              Alexandria: 'ALEXANDRIA-004', 'ALEXANDRIA-004': 'ALEXANDRIA-004', 'ETQ-303': 'ALEXANDRIA-004',
+              '10.6084/m9.figshare.35307301.v1': 'ALEXANDRIA-004', 'IDENTITY-001': 'IDENTITY-001',
+              'Review Freshness': 'IDENTITY-001', 'Research Sovereignty': 'OSF-Q3XH8',
+              '10.17605/OSF.IO/Q3XH8': 'OSF-Q3XH8'
+            };
+            checks.discovery = {};
+            for (const [q, id] of Object.entries(required)) {
+              await page.goto(new URL('research/find/index.html?q=' + encodeURIComponent(q), host.base).href);
+              await checkResults(page, selectExpected(rows, {q}), rows.length);
+              const card = page.locator('[data-result-id="' + id + '"]');
+              assert(await card.isVisible(), 'missing ' + id + ' for ' + q);
+              assert.match(await card.innerText(), /Full text unavailable locally/);
+              const link = card.locator('h2 a');
+              assert.equal(await link.getAttribute('href'), '../accessions/' + id.toLowerCase() + '/index.html');
+              checks.discovery[q] = id;
+              if (q === 'Alexandria') {
+                if (mode === 'root') await page.screenshot({path: path.join(screenshotDir, device + '-alexandria-query.png'), fullPage: true});
+                await link.focus();
+                await page.keyboard.press('Enter');
+                await page.waitForURL('**/accessions/alexandria-004/index.html');
+              }
+            }
             const sampleProgramme = rows.find(row => row.programmes.length && row.date && row.full_text);
             const queryCases = terms.map(q => ({q}));
-            queryCases.push({q: doiSample.title}, {q: 'Trent Slade'}, {q: doiSample.doi},
+            queryCases.push({collection: 'accession'}, {collection: 'accession', access: 'full'},
+              {collection: 'accession', programme: 'alexandria'}, {q: '10.5281/zenodo.21494678'},
+              {q: 'Research Preservation'}, {q: 'AIPAP'}, {collection: 'registry'}, {collection: 'manuscript'},
+              {q: doiSample.title}, {q: 'Trent Slade'}, {q: doiSample.doi},
               {q: 'https://doi.org/' + doiSample.doi}, {q: manuscriptSample.id},
               {q: 'qsol-no-result-007'}, {collection: 'manuscript', year: 'unknown', programme: 'unknown'},
               {collection: 'preprint', access: 'full'}, {collection: 'deposit'},
@@ -415,6 +481,9 @@ async function qualify(site, receipt, chrome, baselinePath) {
             checks.restored_search_state = true;
             checks.citations[doiSample.id] = await checkCitations(page, host.base, doiSample, related.get(doiSample.id));
             checks.citations[manuscriptSample.id] = await checkCitations(page, host.base, manuscriptSample, related.get(manuscriptSample.id));
+            for (const row of accessions) {
+              checks.citations[row.id] = await checkCitations(page, host.base, row);
+            }
             if (mode === 'root' && device !== 'tablet') {
               checks.legacy_performance = {};
               for (const [name, route, selector, count] of [

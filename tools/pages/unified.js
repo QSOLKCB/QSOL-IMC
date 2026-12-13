@@ -8,7 +8,7 @@
   const rows = JSON.parse(document.getElementById('unified-data').textContent).map(row => {
     const names = row.authors.flatMap(name => [name, name.split(', ').reverse().join(' ')]);
     return {...row, titleKey: normalize(row.title), namesKey: normalize(names.join(' ')),
-      searchKey: normalize([row.id, row.doi, row.title, ...names, ...row.subjects,
+      searchKey: normalize([row.id, row.doi, row.title, ...names, ...row.subjects, ...(row.terms || []),
         ...row.programmes.map(p => p.title), ...row.credits.map(p => p.name)].join(' '))};
   });
   const output = document.getElementById('unified-results');
@@ -27,7 +27,8 @@
       : !fields.programme || row.programmes.some(p => p.id === fields.programme);
     const yearMatch = fields.year === 'unknown' ? !row.date
       : !fields.year || row.date.startsWith(fields.year);
-    const collectionMatch = !fields.collection || ({registry: !!row.doi, manuscript: !row.doi,
+    const collectionMatch = !fields.collection || ({registry: row.collection === 'registry',
+      manuscript: row.collection === 'manuscript', accession: row.collection === 'accession',
       preprint: ['Preprint','posted-content'].includes(row.type), deposit: row.deposit})[fields.collection];
     return programmeMatch && yearMatch && collectionMatch && terms.every(t => row.searchKey.includes(t))
       && (!fields.type || row.type === fields.type)
@@ -58,8 +59,10 @@
       const link = element('a',row.title);
       link.href = row.path;
       heading.append(link);
-      article.append(heading, element('p',row.authors.join(' · ')));
-      article.append(element('p', [row.id, row.doi, row.date ? 'Published ' + row.date : 'Date unrecorded'].filter(Boolean).join(' · '), 'result-identity'));
+      article.append(heading);
+      if (row.authors.length) article.append(element('p',row.authors.join(' · ')));
+      if (row.status) article.append(element('p', 'Reviewed metadata · ' + row.status));
+      article.append(element('p', [row.id, row.doi, row.date ? (row.date_label || 'Published') + ' ' + row.date : 'Date unrecorded'].filter(Boolean).join(' · '), 'result-identity'));
       const availability = element('p', row.full_text ? 'Downloadable full text' : 'Full text unavailable locally');
       if (row.files) {
         const downloads = element('a', 'View ' + row.files + ' research ' + (row.files === 1 ? 'file' : 'files'));

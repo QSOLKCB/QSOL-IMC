@@ -1,0 +1,220 @@
+# SPDX-License-Identifier: MPL-2.0
+# Copyright (c) 2026 Trent Slade / QSOL-IMC
+"""Test admission, publication boundaries and reader projections separately."""
+import copy
+import hashlib
+import json
+from pathlib import Path
+import re
+import unittest
+
+import accessions as acc
+from accession_reader import apply_accessions, citations
+from stage import POLICY, ROOT, assemble
+from test_scholarly import Metadata
+from unified import apply_unified, search_records
+
+SITE = 'https://qsol-imc.com/'
+ALEX = 'ALEXANDRIA-004'
+FIGSHARE = '10.6084/m9.figshare.35307301.v1'
+OSF = '10.17605/OSF.IO/Q3XH8'
+IA = 'https://archive.org/details/qsol-imc-etq-303-v3.0.1'
+
+
+class AccessionTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.policy = json.loads(POLICY.read_bytes())
+        cls.stage, _ = assemble(ROOT, cls.policy)
+        cls.source = {name: json.loads((ROOT / name).read_bytes())
+                      for name in (acc.INDEX, acc.REVIEWS, acc.SCHEMA)}
+        cls.rows = {r['id']: r for r in cls.source[acc.INDEX]['records']}
+
+    def setUp(self):
+        self.inputs = copy.deepcopy(self.source)
+        self.records = self.inputs[acc.INDEX]['records']
+        self.reviews = self.inputs[acc.REVIEWS]['reviews']
+        self.files = {k: self.stage[k] for k in ('standards/policy.json', 'research/library/programmes.json',
+                      'research/publications/records.json', 'research/academia/manifest.json')}
+        self.approved = self.policy['accession_ids'].copy()
+
+    def admit(self):
+        return acc.admit(self.inputs, self.approved, self.files)
+
+    def bind(self, index):
+        raw = json.dumps(self.records[index], ensure_ascii=False, sort_keys=True, separators=(',', ':'))
+        self.reviews[index]['record_sha256'] = hashlib.sha256(raw.encode()).hexdigest()
+
+    def test_review_is_scoped_fresh_and_complete(self):
+        self.assertEqual(self.admit(), self.stage[acc.INDEX])
+        self.records[0]['summary'] += ' Material change.'
+        with self.assertRaisesRegex(ValueError, 'stale'):
+            self.admit()
+        self.bind(0)
+        self.reviews[0]['scope'] = 'Repository only'
+        with self.assertRaisesRegex(ValueError, 'scope'):
+            self.admit()
+        self.reviews[0]['scope'] = acc.SCOPE
+        self.reviews[0]['checks'][3]['state'] = 'unknown'
+        with self.assertRaisesRegex(ValueError, 'rights'):
+            self.admit()
+        self.reviews[0]['checks'][3]['state'] = 'not-applicable'
+        with self.assertRaisesRegex(ValueError, 'rights'):
+            self.admit()
+
+    def test_unauthorized_visibility_fields_and_states(self):
+        self.approved.pop()
+        with self.assertRaisesRegex(ValueError, 'unauthorized'):
+            self.admit()
+        self.approved.append('OSF-Q3XH8')
+        for key, value in [('visibility', 'full text'), ('editorial_status', 'pending'),
+                           ('classification', 'Peer-reviewed article'), ('private_note', 'hidden'),
+                           ('publication_date', '2026-02-29'), ('doi', 'https://doi.org/' + FIGSHARE),
+                           ('title', 'x\nDO  - injected'), ('doi_status', 'unknown'), ('local_artifacts', True)]:
+            with self.subTest(key=key):
+                self.records[0] = dict(self.rows[ALEX], **{key: value})
+                self.bind(0)
+                with self.assertRaises(ValueError):
+                    self.admit()
+        with self.assertRaisesRegex(ValueError, 'duplicate JSON'):
+            json.loads('{"doi":null,"doi":"x"}', object_pairs_hook=acc.unique_object)
+
+    def test_duplicate_and_reserved_identifiers(self):
+        for doi in [FIGSHARE.upper(), '10.5281/ZENODO.21494678', '10.6084/m9.figshare.35275345.v1']:
+            with self.subTest(doi=doi):
+                self.records[1].update(doi=doi, doi_status='assigned')
+                self.bind(1)
+                with self.assertRaisesRegex(ValueError, 'persistent identifier'):
+                    self.admit()
+        self.records[1] = dict(self.rows['IDENTITY-001'], identifiers=['https://osf.io/q3xh8'])
+        self.bind(1)
+        with self.assertRaisesRegex(ValueError, 'persistent identifier'):
+            self.admit()
+        self.records[1]['id'] = ALEX
+        self.approved[1] = ALEX
+        with self.assertRaisesRegex(ValueError, 'duplicate'):
+            self.admit()
+
+    def test_paths_sources_and_relationships(self):
+        for path in ('../secret', 'dir/../file', '/abs', '.git/config', 'a\\b', 'dir//x', 'a/%2e%2e'):
+            with self.subTest(path=path):
+                self.records[0]['sources'][0]['paths'][0] = path
+                self.bind(0)
+                with self.assertRaises(ValueError):
+                    self.admit()
+        for target in ('MISSING-001', ALEX, 'http://example.org/', '//example.org', 'javascript:alert(1)',
+                       'https://private@example.org/x', 'https://example.org/%2e%2e/x',
+                       'https://example.org/../x', 'https://doi.org/' + OSF):
+            with self.subTest(target=target):
+                self.records[0] = copy.deepcopy(self.rows[ALEX])
+                self.records[0]['relationships'][0]['target'] = target
+                self.bind(0)
+                with self.assertRaises(ValueError):
+                    self.admit()
+        for relation in ('research protocol', 'preservation copy', 'inherits rights'):
+            self.records[0] = copy.deepcopy(self.rows[ALEX])
+            self.records[0]['relationships'][0]['relation'] = relation
+            self.bind(0)
+            with self.assertRaises(ValueError):
+                self.admit()
+
+    def test_deterministic_roster_and_separate_historical_catalogue(self):
+        self.records.reverse()
+        self.reviews.reverse()
+        self.assertEqual(self.admit(), self.stage[acc.INDEX])
+        catalog = json.loads(self.stage['research/catalogue.json'])
+        self.assertEqual((catalog['registry_records'], catalog['academia_accessions'],
+                          len(catalog['records'])), (1077, 297, 1374))
+        self.assertEqual(catalog['research_accessions'], len(self.approved))
+        self.assertEqual(catalog['searchable_identities'], 1374 + len(self.approved))
+        self.assertEqual([r['id'] for r in catalog['accessions']], sorted(self.approved))
+        for path, digest in {
+            'research/publications/records.json': '1e8f7dcdf0976e0d80745027e004908af9a00370a5062e0352efe887ba073025',
+            'research/academia/manifest.json': '3714802277451ea781a2d7362f397b16cfeb3de6543afa54cc9779cd4eb9c1cd',
+            'research/full-text/holdings.json': 'c90a6504ec85194ba25c67ea7cbc9b6a61421f0e723a684119a2b4724aea66c6',
+        }.items():
+            self.assertEqual(hashlib.sha256(self.stage[path]).hexdigest(), digest)
+        self.assertFalse(any(k.startswith('research/evidence/IDENTITY-001/') for k in self.stage))
+
+    def test_offline_readers_and_citation_bindings(self):
+        for key, doi, issued in [(ALEX, FIGSHARE, [2026, 12, 13]), ('OSF-Q3XH8', OSF, [2026, 12, 10]),
+                                 ('IDENTITY-001', None, None)]:
+            path = 'research/accessions/' + key.lower() + '/index.html'
+            page = self.stage[path]
+            url = SITE + path.removesuffix('index.html')
+            head = Metadata(page)
+            self.assertEqual(head.canonicals, [url])
+            self.assertEqual(head.jsonld['@id'], url)
+            self.assertEqual(head.tags.get('citation_doi'), [doi] if doi else None)
+            self.assertEqual(head.tags.get('citation_publication_date'), ['2026/12/13'] if key == ALEX else None)
+            self.assertIn(url.encode(), self.stage['sitemap.xml'])
+            self.assertIn(b'href="../../find/index.html"', page)
+            self.assertNotIn(b'citation_pdf_url', page)
+            self.assertNotIn(b' download=', page)
+            entries = citations(self.rows[key], url)
+            entry, = json.loads(entries['json'])
+            self.assertEqual(entry['id'], key)
+            self.assertEqual(entry.get('DOI'), doi)
+            self.assertEqual(entry.get('issued'), {'date-parts': [issued]} if issued else None)
+            self.assertEqual(entry.get('author'), [{'literal': 'Trent Slade'}] if doi else None)
+            self.assertTrue(entries['bib'].startswith('@misc{' + key + ','))
+            self.assertEqual(re.findall(r'^DO  - (.+)$', entries['ris'], re.M), [doi] if doi else [])
+            self.assertEqual(re.findall(r'^  doi = \{(.*?)\}', entries['bib'], re.M), [doi] if doi else [])
+            for value in entries.values():
+                self.assertNotIn('10.5281/', value)
+                if not doi:
+                    self.assertNotIn('2026', value)
+                    self.assertNotIn('10.', value)
+
+    def test_original_copy_and_supplement_are_distinct(self):
+        page = self.stage[acc.path_for(ALEX)].decode()
+        for url in ['https://doi.org/' + FIGSHARE, IA, 'https://doi.org/' + OSF,
+                    'https://doi.org/10.5281/zenodo.21494678', 'https://doi.org/10.5281/zenodo.21404223']:
+            self.assertIn('href="' + url + '"', page)
+        for file in ['check_archive.py', 'ETQ303.sha256', 'README.md']:
+            self.assertIn('AIPAP/blob/916d72eb3058af3d5e29f114d99a2e3f31737432/research/musical_invariants/' + file, page)
+        self.assertIn('No new computational replay', page)
+        note = self.stage[acc.path_for('IDENTITY-001')].decode()
+        for number in ('007', '008', '009'):
+            self.assertIn('INV-' + number, note)
+        self.assertNotRegex(note, 'INV-01[01]')
+        self.assertNotIn('10.6084/m9.figshare.35275345.v1', self.stage[acc.INDEX].decode())
+
+    def test_synthetic_admission_escapes_data_and_preserves_unknowns(self):
+        fixture = json.loads(Path(__file__).with_name('fixtures').joinpath('accession.json').read_bytes())
+        fixture['title'] = 'A "</script><b> & {test}'
+        fixture['relationships'] = [dict(relation='preservation copy', target='https://example.org/item',
+                                         label='Reported location', verification='owner-reported')]
+        fixture['authors'].append(dict(name='B Author', orcid=None, affiliation=None))
+        self.records.append(fixture)
+        self.approved.append(fixture['id'])
+        self.reviews.append(dict(self.reviews[0], record_id=fixture['id'], checks=[
+            dict(check, evidence='Synthetic review fixture') for check in self.reviews[0]['checks']]))
+        self.bind(-1)
+        files = self.files
+        files[acc.INDEX] = self.admit()
+        apply_accessions(files, SITE)
+        apply_unified(files)
+        rows, programmes = search_records(files)
+        result, = [r for r in rows if r['id'] == fixture['id']]
+        self.assertFalse(result['full_text'])
+        self.assertEqual(result['collection'], 'accession')
+        self.assertIn('synthetic', result['terms'])
+        self.assertIn(fixture['programme'], programmes)
+        path = 'research/accessions/example-001/index.html'
+        page = files[path]
+        self.assertIn(b'Reported location</a> \xc2\xb7 owner-reported', page)
+        self.assertIn(b'Licence \xc2\xb7 unconfirmed', page)
+        self.assertNotIn(b'bytes checked', page)
+        self.assertNotIn(b'</script><b>', page)
+        search = files['research/find/index.html'].decode()
+        self.assertNotIn('</script><b>', search)
+        embedded = json.loads(search.split('id="unified-data">')[1].split('</script>')[0])
+        self.assertIn(result, embedded)
+        self.assertEqual(Metadata(page).jsonld['name'], fixture['title'])
+        exports = citations(fixture, SITE + path.removesuffix('index.html'))
+        self.assertIn(r'\& \{test\}', exports['bib'])
+        self.assertIn('AU  - Example Research Group\nAU  - B Author', exports['ris'])
+        self.assertNotIn('PY  - ', exports['ris'])
+        self.assertNotIn('DO  - ', exports['ris'])
+        self.assertNotIn(b'EXAMPLE-001', self.stage[acc.INDEX])

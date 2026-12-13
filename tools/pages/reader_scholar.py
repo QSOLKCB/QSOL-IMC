@@ -28,7 +28,7 @@ def bib_value(value):
     return "".join(replacements.get(char, char) for char in str(value))
 
 
-def ris_entry(record, url):
+def ris_entry(record, url, *, genre=None):
     def field(tag, value):
         # A source line break must not become a second RIS field.
         return tag + "  - " + " ".join(str(value).splitlines())
@@ -44,6 +44,8 @@ def ris_entry(record, url):
                        field("DA", record["publication_date"].replace("-", "/"))])
     if record.get("version"):
         fields.append(field("N1", "Recorded version " + record["version"]))
+    if genre:
+        fields.append(field("M3", genre))
     fields.extend([field("UR", url), "ER  - "])
     return "\n".join(fields)
 
@@ -66,7 +68,7 @@ def local_citations(row, url):
             "ris": ris_entry(record, url)}
 
 
-def citation_section(record_id, entries, local):
+def citation_section(record_id, entries, local, *, accession=False):
     labels = {"txt": "Plain text", "bib": "BibTeX", "ris": "RIS", "json": "CSL-JSON"}
     blocks = []
     for fmt, label in labels.items():
@@ -76,6 +78,9 @@ def citation_section(record_id, entries, local):
     title = "Cite this manuscript edition" if local else "Cite this bibliographic record"
     note = ("The citation identifies this original file through its local catalogue page."
             if local else "The citation follows the recorded title, byline, date and DOI.")
+    if accession:
+        title = "Cite this accession"
+        note = "Only recorded authors and dates appear in the citation. Accession dates are excluded."
     return (f'<section class="index panel record-citation" id="record-citation" data-record-id="{record_id}">'
             f'<h2>{title}</h2><p>{note}</p>' + "".join(blocks)
             + '<div class="citation-actions" data-citation-actions hidden><label>Format '
