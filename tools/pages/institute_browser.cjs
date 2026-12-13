@@ -323,13 +323,74 @@ async function checkCitations(page, base, row, related) {
   return result;
 }
 
+async function checkSoftware(page, base, catalogue) {
+  const target = new URL('research/software/index.html', base).href;
+  const search = new URL('research/find/index.html', base).href;
+  await page.goto(new URL('index.html', base).href);
+  await page.getByRole('link', {name: 'Software', exact: true}).click();
+  assert.equal(page.url(), target);
+  const input = page.locator('#sw-query');
+  const visible = page.locator('.sw-project:visible');
+  const checks = [];
+  for (const project of catalogue.projects) {
+    const name = project.name, slug = name.toLowerCase();
+    const article = page.locator('#' + slug);
+    const repo = 'https://github.com/' + project.repository;
+    await input.fill(name);
+    assert.deepEqual(await visible.evaluateAll(nodes => nodes.map(n => n.id)), [slug]);
+    const urls = await article.locator('a').evaluateAll(links => links.map(a => a.href));
+    const expected = [repo, repo + '/tree/' + project.development.commit,
+      ...project.documents.map(d => repo + '/blob/' + project.development.commit + '/' + d.path)];
+    if (project.demo) expected.push(project.demo);
+    for (const release of [project.latest_release, ...project.versions.flatMap(v => v.releases)]) {
+      expected.push(repo + '/releases/tag/' + release.tag, repo + '/tree/' + release.commit);
+    }
+    for (const row of [project.concept, ...project.versions]) {
+      expected.push(new URL(row.path, base).href, 'https://doi.org/' + row.doi);
+      await input.fill('https://doi.org/' + row.doi);
+      assert.deepEqual(await visible.evaluateAll(nodes => nodes.map(n => n.id)), [slug]);
+    }
+    for (const url of expected) assert(urls.includes(url), 'missing software link ' + url);
+    await input.press('Enter');
+    await page.waitForURL(target + '#' + slug);
+    await article.getByRole('link', {name: 'Cite record', exact: true}).first().click();
+    assert.equal(page.url(), new URL(project.versions[0].path, base).href);
+    await page.getByRole('link', {name: name + ' · Software observatory', exact: true}).click();
+    await page.waitForURL(target + '#' + slug);
+    await page.goto(search);
+    const query = page.locator('#unified-search input');
+    await query.fill(name);
+    const shortcut = page.locator('#software-matches a:visible');
+    assert.equal(await shortcut.getAttribute('href'), '../software/index.html#' + slug);
+    for (const row of [project.concept, ...project.versions]) {
+      await query.fill(row.doi);
+      assert.equal(await page.locator('[data-result-id]').first().getAttribute('data-result-id'), row.id);
+      assert.equal(await shortcut.count(), 1);
+      if (row.recovery_id) {
+        await query.fill(row.recovery_id);
+        assert.equal(await page.locator('[data-result-id]').first().getAttribute('data-result-id'), row.id);
+      }
+    }
+    await query.fill(name);
+    await shortcut.click();
+    await page.waitForURL(target + '#' + slug);
+    checks.push({name, destinations: new Set(expected).size, identities: project.versions.length + 1});
+  }
+  await input.fill('no-such-software-009');
+  assert.equal(await visible.count(), 0);
+  await page.locator('.sw-tools button').click();
+  assert.equal(await visible.count(), catalogue.projects.length);
+  assert(await input.evaluate(node => node === document.activeElement));
+  return checks;
+}
+
 async function qualify(site, receipt, chrome, baselinePath) {
   const files = readStage(site);
   const rows = expectedRecords(files);
   const related = new Map(JSON.parse(files.get('research/catalogue.json')).records.map(
     row => [row.id, row.related_research || []]));
   const ledger = [...files.keys()].sort().map(name => digest(files.get(name)) + '  ' + name + '\n').join('');
-  const report = {schema: 'qsol.archive008.browser-qualification.v1', status: 'INCOMPLETE',
+  const report = {schema: 'qsol.archive009.browser-qualification.v1', status: 'INCOMPLETE',
     measured_utc: new Date().toISOString(), stage_sha256: digest(ledger), catalogue_identities: rows.length,
     methodology: 'Local immutable HTTP map and fully offline file URLs. Query measurements use five full-input events after a blank reset, forced layout and two animation frames. Timing observations describe this runner and have no pass/fail threshold. Compare performance across receipts only with their environment differences in view. Legacy views retain the baseline search scope. Unified search covers the combined catalogue.',
     modes: {}};
@@ -371,7 +432,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
           page.on('pageerror', error => checks.errors.push(error.message));
           try {
             for (const [name, route] of Object.entries({home: 'index.html', search: 'research/find/index.html',
-              accessions: 'research/accessions/index.html', ...accessionPages,
+              software: 'research/software/index.html', accessions: 'research/accessions/index.html', ...accessionPages,
               publication: 'research/publications/' + doiSample.id + '/index.html',
               manuscript: 'research/publications/' + manuscriptSample.id + '/index.html', missing: '404.html'})) {
               await page.goto(new URL(route, host.base).href);
@@ -393,6 +454,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
                 metrics.screenshot = filename;
               }
             }
+            checks.software = await checkSoftware(page, host.base, JSON.parse(files.get('research/software/projects.json')));
             checks.keyboard = await checkKeyboard(page, host.base);
             await page.goto(new URL('research/find/index.html', host.base).href);
             const embedded = await page.locator('#unified-data').textContent();

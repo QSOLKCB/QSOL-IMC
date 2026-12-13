@@ -103,9 +103,11 @@
     "research/artifacts/manifest.json": "47e8613ceeff741f6a2ef9a59b447b7e498db50caec6a462d359fac9a2bc47a8",
     "research/evidence/ZENODO-001/observations.json": "4bfb9ca57a98cde87588469befbe9604f266aa18f86a475ec55d5d17ee4b768f",
     "tools/pages/repository-bundles.json": "e40a4167168e35b39427f41cf53dd2ac7eb8e80a89c9e03d6f0921ef04418ca9",
-    "research/accessions/manifest.json": "1cacc2e91ad2807b92df1c6a5c32b4fa0244c7730a4c474689034bdf4edd39ab",
+    "research/accessions/manifest.json": "7d73446057b351e499d531bb7ca5ffc8742f7105e050c9903a684c7829525b90",
     "research/accessions/schema.json": "2aaaff41368b5807be5d7890334086e67da30a4d5a01ba33ae7955c9ae8ae006",
-    "research/accessions/reviews.json": "50bdf1cfed6de3c9349e237440055d9c95a3d175df48631f7137d343030c118e"
+    "research/accessions/reviews.json": "e4d91a45715e18f6166b4cfea06bd8027f6388aad14704dc4ac4de3270cec9d6",
+    "research/evidence/SOFTWARE-002/registry.json": "4241729814185b33c0b7df7063427e40cbad20647c5c775b46b56857f858263e",
+    "research/software/projects.json": "3a2d9199302030ca0588cc83888fcacee43526c1baeec41a7487d6f578cf5a46"
   },
   "optional_citation": "e632bd26e3bcb34caad213272d961cafa60ed927339c6548fd4b569e311853b8",
   "optional_mirrors": {
@@ -138,7 +140,18 @@
   "scholar_tools": true,
   "accession_ids": [
     "ALEXANDRIA-004",
+    "GALAXY-050",
+    "GALAXY-060",
+    "GALAXY-070-080",
     "IDENTITY-001",
+    "NEXUS-100",
+    "OPT-110",
     "OSF-Q3XH8"
+  ],
+  "software_projects": [
+    "GALAXY",
+    "GLUBALL",
+    "NEXUS",
+    "OPT"
   ]
 }

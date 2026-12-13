@@ -1,0 +1,71 @@
+{
+  "GALAXY": {
+    "directory": [
+      "https://github.com/QSOLKCB/GALAXY"
+    ],
+    "ids": [
+      "qsol-r0022",
+      "qsol-r0633"
+    ]
+  },
+  "GLUBALL": {
+    "directory": [
+      "https://github.com/QSOLKCB/GLUBALL"
+    ],
+    "ids": [
+      "qsol-r0097",
+      "qsol-r0636",
+      "qsol-r0624"
+    ]
+  },
+  "NEXUS": {
+    "directory": [
+      "https://github.com/QSOLKCB/QSOL-NEXUS",
+      "https://github.com/QSOLKCB/NEXUS",
+      "https://github.com/QSOLKCB/QSOL-ORACLE"
+    ],
+    "ids": [
+      "qsol-r0646",
+      "qsol-r0619",
+      "qsol-r1124"
+    ]
+  },
+  "OPT": {
+    "directory": [
+      "https://github.com/QSOLKCB/OPT",
+      "https://github.com/QSOLKCB/QSOL-MORPH"
+    ],
+    "ids": [
+      "qsol-r0332",
+      "qsol-r0851",
+      "qsol-r0532",
+      "qsol-r1051",
+      "qsol-m-48775b93db6b2e06",
+      "qsol-r0047",
+      "qsol-r0048",
+      "qsol-r0597",
+      "qsol-r0016",
+      "qsol-r0130",
+      "qsol-m-e7e70cd124af5e16",
+      "qsol-m-09856c7c5d2e3db1",
+      "qsol-r0361",
+      "qsol-r0880",
+      "qsol-r0651"
+    ]
+  },
+  "23511710": {
+    "ids": []
+  },
+  "22774400": {
+    "ids": []
+  },
+  "23000018": {
+    "ids": []
+  },
+  "22776702": {
+    "ids": []
+  },
+  "22273909": {
+    "ids": []
+  }
+}

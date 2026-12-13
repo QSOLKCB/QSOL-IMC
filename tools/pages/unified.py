@@ -93,6 +93,15 @@ def apply_unified(files):
                 if 'research/academia/index.html' in files else '')
     count = sum(r['collection'] == 'accession' for r in rows)
     accession_link = (f' · <a href="../accessions/index.html">Research accessions ({count})</a>' if count else '')
+    software = ''
+    if 'research/software/projects.json' in files:
+        projects = json.loads(files['research/software/projects.json'])['projects']
+        links = []
+        for p in projects:
+            ids = ' '.join(r['id'] for r in [p['concept'], *p['versions']])
+            links.append(f'<a hidden data-records="{ids}" href="../software/index.html#{p["name"].lower()}">'
+                         f'{p["name"]} · releases and evidence →</a>')
+        software = '<nav id="software-matches" aria-label="Software project" hidden>' + ''.join(links) + '</nav>'
     fields = [
         ('programme', 'Research discipline / programme', [('','All established programmes'),
             *((p['id'], p['title']) for p in programmes), ('unknown','Programme unrecorded')]),
@@ -124,7 +133,7 @@ def apply_unified(files):
 <form id="unified-search" role="search" hidden><label class="unified-query">Search the collection
 <input type="search" name="q" placeholder="Title, author, DOI, ID, programme or subject" autocomplete="off"></label>
 <div class="unified-fields">''' + controls + '''</div><button type="reset">Reset search</button></form>
-<p id="unified-count" role="status" aria-live="polite"></p>
+''' + software + '''<p id="unified-count" role="status" aria-live="polite"></p>
 <p class="search-scope">Results count catalogue identities. Research accessions, manuscript editions and DOI records retain their own identifiers.
 Programmes and dates use recorded metadata.</p>
 <div id="unified-results"></div><p id="unified-empty" hidden>No research matches these filters. Try fewer terms or reset the search.</p>

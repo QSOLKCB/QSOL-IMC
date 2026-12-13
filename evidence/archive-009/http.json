@@ -1,0 +1,401 @@
+[
+  {
+    "url": "https://qsol-imc.com/",
+    "status": 200,
+    "final": "https://qsol-imc.com/",
+    "size": 25460,
+    "sha256": "2e1644775ed6aa4a4caee84179ad4fcb2623876a10230d040b42274fa8fcfff4",
+    "matches_release": true
+  },
+  {
+    "url": "https://qsol-imc.com/research/find/index.html",
+    "status": 200,
+    "final": "https://qsol-imc.com/research/find/index.html",
+    "size": 934150,
+    "sha256": "915e10e37c5b4c6ec458dbe58b16ec1a21052fa82ee811e0bf270551e426fa18",
+    "matches_release": true
+  },
+  {
+    "url": "https://qsol-imc.com/research/find/search.js",
+    "status": 200,
+    "final": "https://qsol-imc.com/research/find/search.js",
+    "size": 6902,
+    "sha256": "6795b3d0a73d07df1d2871d96b68edab32265a9375b4cc2a386055eecd150f2a",
+    "matches_release": true
+  },
+  {
+    "url": "https://qsol-imc.com/app.js",
+    "status": 200,
+    "final": "https://qsol-imc.com/app.js",
+    "size": 26844,
+    "sha256": "c135450f8683a81eb296936e640003277078b760e5c61d85dcfd10a022da58ef",
+    "matches_release": true
+  },
+  {
+    "url": "https://qsol-imc.com/research/catalogue.json",
+    "status": 200,
+    "final": "https://qsol-imc.com/research/catalogue.json",
+    "size": 1709555,
+    "sha256": "fe34e5b3f91f3023d0db7c3b284c9557019a7486ce32eae84f963c38f2312688",
+    "matches_release": true
+  },
+  {
+    "url": "https://qsol-imc.com/research/publications/records.json",
+    "status": 200,
+    "final": "https://qsol-imc.com/research/publications/records.json",
+    "size": 2207712,
+    "sha256": "1e8f7dcdf0976e0d80745027e004908af9a00370a5062e0352efe887ba073025",
+    "matches_release": true
+  },
+  {
+    "url": "https://qsol-imc.com/research/accessions/manifest.json",
+    "status": 200,
+    "final": "https://qsol-imc.com/research/accessions/manifest.json",
+    "size": 11942,
+    "sha256": "1cacc2e91ad2807b92df1c6a5c32b4fa0244c7730a4c474689034bdf4edd39ab",
+    "matches_release": true
+  },
+  {
+    "url": "https://qsol-imc.com/research/software/",
+    "status": 404,
+    "final": "https://qsol-imc.com/research/software/",
+    "size": 2284,
+    "sha256": "8111b06de7c7b24d804b42c31a648ecbef229b89fc7086ff16a7215c4be0874e",
+    "matches_release": false
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22756968",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22756968",
+    "size": 13851,
+    "sha256": "92542af39951065c752e1fe10e81d1da9c77d192336df1cf6f2e9c8dfb4cf324",
+    "state": "findable",
+    "version": "v0.4.0"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22756968/activities",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22756968/activities",
+    "size": 67781,
+    "sha256": "5b33de91cff6c80e7019c039f231fe1b03135884a257a5d249c2dfbeaf779b9e",
+    "events_match": true
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22756968",
+    "status": 410,
+    "final": "https://zenodo.org/records/22756969",
+    "size": 40712,
+    "sha256": "ef1956eee473f1e5111d7dc0176a5a2bf29328c7de3fa923b4bc350d33dcb4c8"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22756969",
+    "status": 404,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22756969",
+    "size": 87,
+    "sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22756969/activities",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22756969/activities",
+    "size": 6489,
+    "sha256": "77e1a00937b471fa9afcc45e4a3cf4c0c1d34632cfff34ff60c353e7ba9096ae",
+    "events_match": true
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22756969",
+    "status": 410,
+    "final": "https://zenodo.org/records/22756969",
+    "size": 40712,
+    "sha256": "ef1956eee473f1e5111d7dc0176a5a2bf29328c7de3fa923b4bc350d33dcb4c8"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.4.0",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.4.0",
+    "size": 164135,
+    "sha256": "f0cd6000499780cf897910acd7df7b4a26717a2bedabca4e658a84f4fba9153e"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22774400",
+    "status": 404,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22774400",
+    "size": 87,
+    "sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22774400/activities",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22774400/activities",
+    "size": 5665,
+    "sha256": "d2d8af3b207e7256a3980a4b37c832026c9b61e1d9865ed5b638fa21a1757c72",
+    "events_match": true
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22774400",
+    "status": 410,
+    "final": "https://zenodo.org/records/22774400",
+    "size": 38722,
+    "sha256": "f99b84342216420ecfaa0ea7aa784df3435227b4357e0561fbbb62bac815a7c3"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.5.0",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.5.0",
+    "size": 179735,
+    "sha256": "a2a73a4b8b7dcce4f2f42887e58116b9fb980e2718934c0bcac1658cfe0e8851"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22776702",
+    "status": 404,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22776702",
+    "size": 87,
+    "sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22776702/activities",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22776702/activities",
+    "size": 6139,
+    "sha256": "0fcdbefdf6f951050ed028c31aaa34bfb6452eb84ea71b1eb476f2068bc4ebbd",
+    "events_match": true
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22776702",
+    "status": 410,
+    "final": "https://zenodo.org/records/22776702",
+    "size": 39206,
+    "sha256": "3c6dc4881396ff90f2a893a9bc59d05c87d02cdbaf1cb8800f6cb59ff18a6f81"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.6.0",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.6.0",
+    "size": 174044,
+    "sha256": "e96f7f63a78dc935c54eb82ed31c395387786107f761c1e6797c77bc8a0060f3"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.23000018",
+    "status": 404,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.23000018",
+    "size": 87,
+    "sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.23000018/activities",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.23000018/activities",
+    "size": 16204,
+    "sha256": "db5f9195933a35bf7e5a0f54051ebb1a02fd2e4cb0eac6a3367447070fc923d8",
+    "events_match": true
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.23000018",
+    "status": 410,
+    "final": "https://zenodo.org/records/23000018",
+    "size": 66871,
+    "sha256": "63d8b6748ca5029bb6b3d82de811464c4fffe6eed9a4961fad06cbd7d9bd7acd"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.7.0",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.7.0",
+    "size": 164542,
+    "sha256": "179cb09db98726aa55ee61e93033de00f925b44755115b44ecce996cb70ce685"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.8.0",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.8.0",
+    "size": 165362,
+    "sha256": "6de3575ad01de19b996d699c687f64d663a60c850268d740bf76744944dbca81"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22921028",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22921028",
+    "size": 15882,
+    "sha256": "cb857918fe11e7d038a39077fedc51e142b83781cabdc341779aac87ae9245e5",
+    "state": "findable",
+    "version": "v1.1.0"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22921028/activities",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22921028/activities",
+    "size": 7809,
+    "sha256": "6bb3713feea51788d4706051bbb655d302a119ece02c1b73d32937c914914c00",
+    "events_match": true
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22921028",
+    "status": 410,
+    "final": "https://zenodo.org/records/22921029",
+    "size": 44844,
+    "sha256": "b1e7f16e00e93d955535184d791228b7ebdfb29761421429fbe554fb160b362a"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22921029",
+    "status": 404,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22921029",
+    "size": 87,
+    "sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22921029/activities",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22921029/activities",
+    "size": 7429,
+    "sha256": "d5ca320599a5ff795224232be89967ac9ad2a2a8d70fd6d4041c2909a6f1886e",
+    "events_match": true
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22921029",
+    "status": 410,
+    "final": "https://zenodo.org/records/22921029",
+    "size": 44844,
+    "sha256": "b1e7f16e00e93d955535184d791228b7ebdfb29761421429fbe554fb160b362a"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GLUBALL/releases/tag/v1.1.0",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/GLUBALL/releases/tag/v1.1.0",
+    "size": 188909,
+    "sha256": "db3126843ec7dc517608cdc3142ec946d27a337063d9fa59732d7af6d64fff9d"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.23511709",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.23511709",
+    "size": 10458,
+    "sha256": "791da08c8e5587623ef8c422d889ccdc3f1372c1eaab41defdf00f9c181f6e3b",
+    "state": "findable",
+    "version": "1.0.0"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.23511709/activities",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.23511709/activities",
+    "size": 9264,
+    "sha256": "4a4037c37439e577b0777f5c2013434d967885ce4bb265a7d60ded735c9e9466",
+    "events_match": true
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.23511709",
+    "status": 410,
+    "final": "https://zenodo.org/records/23511710",
+    "size": 39540,
+    "sha256": "28dccd6ec653f570635cdc5dc5527518f4753ca366db143c4afe37d5761e1716"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.23511710",
+    "status": 404,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.23511710",
+    "size": 87,
+    "sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.23511710/activities",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.23511710/activities",
+    "size": 7446,
+    "sha256": "09cb6046c4025105eb1484ecd55ff51f9f4024759ee6493733a88a2090ddcef0",
+    "events_match": true
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.23511710",
+    "status": 410,
+    "final": "https://zenodo.org/records/23511710",
+    "size": 39540,
+    "sha256": "28dccd6ec653f570635cdc5dc5527518f4753ca366db143c4afe37d5761e1716"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/NEXUS/releases/tag/v1.0.0",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/NEXUS/releases/tag/v1.0.0",
+    "size": 154773,
+    "sha256": "8b9721460f6d4f3ae92a938af06049ecfa494958eb09402874928305fd950428"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22273908",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22273908",
+    "size": 12582,
+    "sha256": "0a8502c8955f9d9e4ecd272733cf8e94ee772fc6679b4c416fa8ad7f948e1576",
+    "state": "findable",
+    "version": "v1.4.0"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22273908/activities",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22273908/activities",
+    "size": 17241,
+    "sha256": "e311bdb2d64537e2d4326fbdec69564e448bb4374e2b1ba3b7dd668822896553",
+    "events_match": true
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22273908",
+    "status": 410,
+    "final": "https://zenodo.org/records/23237223",
+    "size": 36811,
+    "sha256": "0882c547a225cfc20f777ae6fbd3db622bc5740a9bb353f929a29b2d7718f470"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22273909",
+    "status": 404,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22273909",
+    "size": 87,
+    "sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22273909/activities",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.22273909/activities",
+    "size": 7100,
+    "sha256": "4e09aef84265402a54210c2f89f3e3334fe3ab24e1f7d7a295cacd668dea8db2",
+    "events_match": true
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22273909",
+    "status": 410,
+    "final": "https://zenodo.org/records/22273909",
+    "size": 38535,
+    "sha256": "2976a7a2222abb9a36a5e05b396994e1b9cdac0071e4fea445624baef0f19667"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/releases/tag/v1.1.0",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/OPT/releases/tag/v1.1.0",
+    "size": 159889,
+    "sha256": "dc8b295e2ceb7838d82d98875882e4e39f69c27f8653da4a0e04172064bc4052"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.23237223",
+    "status": 404,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.23237223",
+    "size": 87,
+    "sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b"
+  },
+  {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.23237223/activities",
+    "status": 200,
+    "final": "https://api.datacite.org/dois/10.5281/zenodo.23237223/activities",
+    "size": 5952,
+    "sha256": "2784c2da10a4d496343444ff9699cf6e1afd927f6c2a76ca628ad0eaf210d856",
+    "events_match": true
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.23237223",
+    "status": 410,
+    "final": "https://zenodo.org/records/23237223",
+    "size": 36811,
+    "sha256": "0882c547a225cfc20f777ae6fbd3db622bc5740a9bb353f929a29b2d7718f470"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/releases/tag/v1.4.0",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/OPT/releases/tag/v1.4.0",
+    "size": 155124,
+    "sha256": "10c98bb01027ee1519b76f44e127f91fc0a576df154c9f51fcb9a6d20581e935"
+  }
+]

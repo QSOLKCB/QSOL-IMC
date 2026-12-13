@@ -1,0 +1,419 @@
+[
+  {
+    "url": "https://doi.org/10.5281/zenodo.22273908",
+    "status": 410,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22273909",
+    "status": 410,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22756968",
+    "status": 410,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22756969",
+    "status": 410,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22774400",
+    "status": 410,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22776702",
+    "status": 410,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22921028",
+    "status": 410,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.22921029",
+    "status": 410,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.23000018",
+    "status": 410,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.23237223",
+    "status": 410,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.23511709",
+    "status": 410,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.23511710",
+    "status": 410,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY",
+    "method": "GET",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/GALAXY"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/blob/7fe4dc63d40bb4afbb93f51c07d05b49f21e9756/README.md",
+    "method": "Git object",
+    "object": "a3810b0eec73df36b01b535839b6bf5e07bcd0da",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/blob/b2e860309a04d7591c86f71d2b4ab1e5eec4c4d7/README.md",
+    "method": "Git object",
+    "object": "c01d63e282d50b2d1afe0f1d183b5b2b079a9f49",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/blob/e051324b1263f20ebb88d0e585992c7c1838504a/README.md",
+    "method": "Git object",
+    "object": "1fd4eb8b37fc92735db4709c229b369f21801c1d",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/blob/f219bb427b3a9b0c93900169d903f48f410ae67a/NOTICE.md",
+    "method": "Git object",
+    "object": "025398b9df686875092bff17d2c9eb173fe04d0c",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/blob/f219bb427b3a9b0c93900169d903f48f410ae67a/docs/BARNES-HUT.md",
+    "method": "Git object",
+    "object": "05494a1c67d637b860edab06f4d049b661d3f422",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/blob/f219bb427b3a9b0c93900169d903f48f410ae67a/docs/CPU-RUNTIME.md",
+    "method": "Git object",
+    "object": "4fe4a6d075835c91603e4e352cc558411b4efee1",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/blob/f219bb427b3a9b0c93900169d903f48f410ae67a/evidence/cpu-range-oracle-2026-09-23/README.md",
+    "method": "Git object",
+    "object": "e0d89a7fe7b8b4d6dd684666ed2e9b8ae70b8f97",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/blob/fa1c76fb49664ae4cdd6dc090cccd702399c2b60/README.md",
+    "method": "Git object",
+    "object": "c01d63e282d50b2d1afe0f1d183b5b2b079a9f49",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.4.0",
+    "status": 200,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.5.0",
+    "status": 200,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.6.0",
+    "status": 200,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.7.0",
+    "status": 200,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.8.0",
+    "status": 200,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/tree/6f17a734b9241359d36a9bf3d208b8527a456327",
+    "method": "Git object",
+    "object": "3e91db54af909ff47b132d87b693c387dcce9367",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/tree/7fe4dc63d40bb4afbb93f51c07d05b49f21e9756",
+    "method": "Git object",
+    "object": "d9869b98298e0da351b773b007a3d37e634a4ddf",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/tree/b2e860309a04d7591c86f71d2b4ab1e5eec4c4d7",
+    "method": "Git object",
+    "object": "52362597418b09ca582507563f99baa4e1a5a693",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/tree/e051324b1263f20ebb88d0e585992c7c1838504a",
+    "method": "Git object",
+    "object": "662cfdc92adc12d909a1dbb6ef5faec31037a5c5",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/tree/f219bb427b3a9b0c93900169d903f48f410ae67a",
+    "method": "Git object",
+    "object": "83742145ee6f79a5d14a83c07113904b3cc3399f",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GALAXY/tree/fa1c76fb49664ae4cdd6dc090cccd702399c2b60",
+    "method": "Git object",
+    "object": "acdbed9f33d718371119e8587634287c4fef3770",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GLUBALL",
+    "method": "GET",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/GLUBALL"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GLUBALL/blob/d25da2a1ade877e2fe048fd4dabf019728cb25e7/LICENSE",
+    "method": "Git object",
+    "object": "d0a1fa1482eea82e19510e7920cbe3a03e41f691",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GLUBALL/blob/d25da2a1ade877e2fe048fd4dabf019728cb25e7/docs/EVIDENCE.md",
+    "method": "Git object",
+    "object": "0c99471dae1bd7ecb0387b87c8965aa6f0ff79a7",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GLUBALL/blob/d25da2a1ade877e2fe048fd4dabf019728cb25e7/docs/RUST_RUNTIME.md",
+    "method": "Git object",
+    "object": "59922db663bda70f358a9398b88d958d48550801",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GLUBALL/blob/d25da2a1ade877e2fe048fd4dabf019728cb25e7/docs/physical-evidence/CUDA_RUNTIME_V31_GTX1650_RUN_39230458215.json",
+    "method": "Git object",
+    "object": "3ca0fe58f4850552271fe3ee5890d95a0c9a6a6a",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GLUBALL/releases/tag/v1.1.0",
+    "status": 200,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GLUBALL/tree/4a36736c91f69f299cb4be19beb87b15f0f5f0b3",
+    "method": "Git object",
+    "object": "d07ab060ce64fd52430a494465706c98aa656e83",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/GLUBALL/tree/d25da2a1ade877e2fe048fd4dabf019728cb25e7",
+    "method": "Git object",
+    "object": "0869f355127578e8bf81f676ae21c3a2db997f9d",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/NEXUS",
+    "method": "GET",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/NEXUS"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/NEXUS/blob/24c7b5bb8b158d84e08b10ccc8fdd16b6889b7e4/README.md",
+    "method": "Git object",
+    "object": "18cc18cad58adb5d1e750872e4cacc9ef0e3e995",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/NEXUS/blob/a9486c34eebd395c8060f8b2b03885eff10115c6/docs/FORMALISATION.md",
+    "method": "Git object",
+    "object": "9f8aebb2f73fc42eca275bb44a8e6a1f71749877",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/NEXUS/blob/a9486c34eebd395c8060f8b2b03885eff10115c6/formal/source-lock.json",
+    "method": "Git object",
+    "object": "b980a04d931d3d4f92bf6a8d9fcb373a99402eaf",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/NEXUS/blob/ac9ef5ac79008b46be3351c57cab946b93dd37e8/LICENSE",
+    "method": "Git object",
+    "object": "d0a1fa1482eea82e19510e7920cbe3a03e41f691",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/NEXUS/blob/ac9ef5ac79008b46be3351c57cab946b93dd37e8/README.md",
+    "method": "Git object",
+    "object": "8f3af235ded1b5314fec68ec9076932ad367b14f",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/NEXUS/blob/ac9ef5ac79008b46be3351c57cab946b93dd37e8/docs/FORMALISATION.md",
+    "method": "Git object",
+    "object": "9f8aebb2f73fc42eca275bb44a8e6a1f71749877",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/NEXUS/blob/ac9ef5ac79008b46be3351c57cab946b93dd37e8/formal/source-lock.json",
+    "method": "Git object",
+    "object": "b980a04d931d3d4f92bf6a8d9fcb373a99402eaf",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/NEXUS/blob/ac9ef5ac79008b46be3351c57cab946b93dd37e8/formal/theorems.json",
+    "method": "Git object",
+    "object": "142cd85ed63fe2a1f71d6b3c736aaf943426c26a",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/NEXUS/releases/tag/v1.0.0",
+    "status": 200,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/NEXUS/tree/24c7b5bb8b158d84e08b10ccc8fdd16b6889b7e4",
+    "method": "Git object",
+    "object": "77b25e6c53b8f946cabcceb16bd81ea1d0fc5831",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/NEXUS/tree/ac9ef5ac79008b46be3351c57cab946b93dd37e8",
+    "method": "Git object",
+    "object": "03cdef54ea3a0c0ffc9c85a3f911bc59069b42b1",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT",
+    "method": "GET",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/OPT"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/blob/10c2e27075b9174ef2f2d586c281dc1da45588b5/README.md",
+    "method": "Git object",
+    "object": "6275e94ed234d245962c295757ae8c068e3a0065",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/blob/90ac117a0cf9473b48f8a045bdb02fffce5941c8/EVIDENCE-SCOPE.md",
+    "method": "Git object",
+    "object": "5eb6d7cb4b6e46892530b6f886e248687e36d4aa",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/blob/90ac117a0cf9473b48f8a045bdb02fffce5941c8/FORMALIZATION.md",
+    "method": "Git object",
+    "object": "65c0730bc507ae18ab69d5a71b640534387586f5",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/blob/90ac117a0cf9473b48f8a045bdb02fffce5941c8/LICENSE",
+    "method": "Git object",
+    "object": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/blob/90ac117a0cf9473b48f8a045bdb02fffce5941c8/README.md",
+    "method": "Git object",
+    "object": "25034a6d8da50b81ab8d4767b2380d5c34665535",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/blob/90ac117a0cf9473b48f8a045bdb02fffce5941c8/examples/evidence/pair-join-characterization.md",
+    "method": "Git object",
+    "object": "1b8ac061e67eac1aec2f724e750c0d389a4ee2f9",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/releases/tag/v1.1.0",
+    "status": 200,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/releases/tag/v1.4.0",
+    "status": 200,
+    "method": "GET (see http.json)"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/releases/tag/v1.7.0",
+    "method": "GET",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/OPT/releases/tag/v1.7.0"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/tree/10c2e27075b9174ef2f2d586c281dc1da45588b5",
+    "method": "Git object",
+    "object": "911530a8297ca8df5ae2baef385d954e1f051279",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/tree/130eb90c1889d89bab19df27b3afd68e5f06796c",
+    "method": "Git object",
+    "object": "c9816e14b8cdc76d125cfda7a97fe4c0de22e5bf",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/tree/1ddd93198991c2d296447693c040466ed2ed13cb",
+    "method": "Git object",
+    "object": "d59f5758c148a404aad1cbfa4c62e12833c54103",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/OPT/tree/90ac117a0cf9473b48f8a045bdb02fffce5941c8",
+    "method": "Git object",
+    "object": "77ea8215cdcd650ec45a0363ca5379f155ee5c79",
+    "kind": "tree"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/QSOL-IMC",
+    "method": "GET",
+    "status": 200,
+    "final": "https://github.com/QSOLKCB/QSOL-IMC"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/QSOL-IMC/blob/26ee87e58631af3ea1b8ba588dd07bee4ee30d1d/research/evidence/SOFTWARE-002/project_activity.py",
+    "method": "Git object",
+    "object": "fb9ac9ec6639fd2e67ea029de37e56be97d01f3c",
+    "kind": "blob"
+  },
+  {
+    "url": "https://github.com/QSOLKCB/QSOL-IMC/blob/26ee87e58631af3ea1b8ba588dd07bee4ee30d1d/research/evidence/SOFTWARE-002/registry.json",
+    "method": "Git object",
+    "object": "c0ec7a1e90d499b656361f402b61690a4c039b8c",
+    "kind": "blob"
+  },
+  {
+    "url": "https://orcid.org/0009-0002-4515-9237",
+    "method": "GET",
+    "status": 200,
+    "final": "https://orcid.org/0009-0002-4515-9237"
+  },
+  {
+    "url": "https://qsolkcb.github.io/GALAXY/",
+    "method": "GET",
+    "status": 200,
+    "final": "https://qsolkcb.github.io/GALAXY/"
+  },
+  {
+    "url": "https://qsolkcb.github.io/GLUBALL/",
+    "method": "GET",
+    "status": 200,
+    "final": "https://qsolkcb.github.io/GLUBALL/"
+  },
+  {
+    "url": "https://qsolkcb.github.io/NEXUS/",
+    "method": "GET",
+    "status": 200,
+    "final": "https://qsolkcb.github.io/NEXUS/"
+  }
+]

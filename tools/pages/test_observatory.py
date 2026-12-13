@@ -1,0 +1,126 @@
+# SPDX-License-Identifier: MPL-2.0
+# Copyright (c) 2026 Trent Slade / QSOL-IMC
+"""Offline ARCHIVE-009 selection, attribution, release and projection checks."""
+import copy
+import json
+import unittest
+
+import accessions
+import observatory as sw
+from accession_reader import citations
+from full_text import CATALOGUE
+from stage import POLICY, ROOT, assemble
+from unified import search_records
+
+
+class ObservatoryTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.policy = json.loads(POLICY.read_bytes())
+        cls.files, _ = assemble(ROOT, cls.policy)
+        cls.selection = cls.policy['software_projects']
+        cls.inputs = {k: json.loads((ROOT/k).read_bytes()) for k in
+                      [sw.PROJECTS, sw.REGISTRY, 'research/records.json']}
+        cls.data = json.loads(cls.files[sw.PROJECTS])
+        cls.census = json.loads((ROOT / 'research/evidence/SOFTWARE-002/census.json').read_bytes())
+
+    def test_explicit_selection_and_order_invariance(self):
+        source = copy.deepcopy(self.inputs)
+        source[sw.PROJECTS]['projects'].reverse()
+        source[sw.REGISTRY]['observations'].reverse()
+        self.assertEqual(sw.join(source, self.selection, self.files), self.data)
+        for roster in ([], self.selection[:-1], self.selection + ['RSH'], self.selection * 2):
+            with self.assertRaises(ValueError):
+                sw.join(source, roster, self.files)
+        self.assertNotIn(sw.REGISTRY, self.files)
+        self.assertNotIn('research/evidence/SOFTWARE-002/census.json', self.files)
+        self.assertEqual({p['name'] for p in self.data['projects']}, {'GLUBALL', 'NEXUS', 'OPT', 'GALAXY'})
+
+    def test_reject_changed_release_family_identity_or_role(self):
+        for field in ['doi', 'creator', 'contributor', 'tag', 'commit', 'concept', 'proof', 'recovery',
+                      'unrelated', 'date', 'rights', 'version', 'availability', 'demo', 'traversal']:
+            with self.subTest(field=field):
+                inputs = copy.deepcopy(self.inputs)
+                observations = {r['id']: r for r in inputs[sw.REGISTRY]['observations']}
+                obs = observations['NEXUS-100']
+                data = obs['datacite']
+                proj = inputs[sw.PROJECTS]['projects'][0]
+                actions = {
+                    'doi': (obs, 'doi', '10.5281/zenodo.23511709'),
+                    'creator': (data['creators'][0], 'name', 'Different byline'),
+                    'contributor': (data['contributors'][0], 'contributorType', 'Editor'),
+                    'tag': (obs['source_releases'][0], 'tag', 'v1.0.1'),
+                    'commit': (obs['source_releases'][0], 'commit', 'f' * 40),
+                    'concept': (data, 'relations', []),
+                    'proof': (obs['proof_supplement'], 'commit', '0' * 40),
+                    'recovery': (obs, 'recovery_id', 'qsol-r0103'),
+                    'unrelated': (obs, 'project', 'QSOL-NEXUS'),
+                    'date': (data, 'issued', '2026-10-20'),
+                    'rights': (data['rights'][0], 'rightsIdentifier', 'other'),
+                    'version': (data, 'version', '0.1.0'),
+                    'availability': (obs['zenodo'], 'status', 'available'),
+                    'demo': (proj, 'demo', 'http://example.org'),
+                    'traversal': (proj['documents'][0], 'path', '../private')}
+                obj, key, value = actions[field]
+                obj[key] = value
+                with self.assertRaises(ValueError):
+                    sw.join(inputs, self.selection, self.files)
+
+    def test_versions_citations_and_recovery_aliases(self):
+        aliases = {'qsol-r0103': 'GALAXY-070-080', 'qsol-r0104': 'NEXUS-100', 'qsol-r0106': 'GALAXY-050'}
+        rows = {r['id']: r for r in search_records(self.files)[0]}
+        self.assertEqual(len(rows), 1382)
+        admitted = [r for r in accessions.records(self.files) if r['classification'] == 'Software']
+        self.assertEqual({r['id'] for r in admitted}, {*aliases.values(), 'GALAXY-060', 'OPT-110'})
+        for key, target in aliases.items():
+            self.assertNotIn(key, rows)
+            self.assertIn(key, rows[target]['terms'])
+        for r in admitted:
+            entry = citations(r, 'https://qsol-imc.com/' + accessions.path_for(r['id']))
+            csl, = json.loads(entry['json'])
+            self.assertEqual((csl['type'], csl['version'], csl['DOI']), ('software', r['version'], r['doi']))
+            self.assertEqual(csl['author'], [{'literal': r['authors'][0]['name']}])
+            self.assertIn('TY  - COMP', entry['ris'])
+            self.assertIn('DO  - ' + r['doi'], entry['ris'])
+            for value in entry.values():
+                self.assertEqual(value.count('10.5281/'), 1)
+                self.assertNotIn('ChatGPT', value)
+                self.assertNotIn('2026-12-13', value)
+
+    def test_local_join_and_backlinks(self):
+        self.assertIn(b'research/software/', self.files['sitemap.xml'])
+        self.assertNotIn(b'fetch(', self.files[sw.ROOT + 'software.js'])
+        local = accessions.targets(self.files)
+        keys = []
+        for p in self.data['projects']:
+            slug = p['name'].lower()
+            self.assertIn(f'id="{slug}"'.encode(), self.files[sw.INDEX])
+            for r in [p['concept'], *p['versions']]:
+                keys.append(r['id'])
+                self.assertEqual(local[r['id']], (r['path'], r['doi']))
+                self.assertIn(('software/index.html#' + slug).encode(), self.files[r['path']])
+                self.assertIn(('href="https://doi.org/' + r['doi'] + '"').encode(), self.files[sw.INDEX])
+        self.assertEqual(len(keys), len(set(keys)))
+        self.assertEqual(len(keys), 12)
+        combined = json.loads(self.files[CATALOGUE])['records'] + accessions.records(self.files)
+        dois = [r['doi'].casefold() for r in combined if r['doi']]
+        self.assertEqual(len(dois), len(set(dois)))
+
+    def test_census_and_public_boundary(self):
+        repositories, leads = self.census['repositories'], self.census['identifiers']
+        self.assertEqual(len(repositories), len({r['github_id'] for r in repositories}))
+        self.assertEqual(len(repositories), 159)
+        self.assertEqual(sum(r['release_count'] for r in repositories), 1296)
+        by_doi = {r['doi']: r for r in leads}
+        self.assertEqual(len(by_doi), len(leads))
+        self.assertTrue(all(set(r['references']) <= by_doi.keys() for r in repositories))
+        self.assertTrue(all(set(r['concepts']) <= by_doi.keys() for r in leads))
+        admitted = accessions.targets(self.files)
+        for lead in leads:
+            key = lead['proposed_id'] or lead['existing_id']
+            if key:
+                self.assertEqual(admitted[key][1].lower(), lead['doi'])
+            else:
+                self.assertNotIn(lead['doi'].encode(), self.files[sw.PROJECTS])
+        self.assertEqual(by_doi['10.5281/zenodo.21959297']['role'], 'version')
+        self.assertIsNone(by_doi['10.5281/zenodo.21959297']['proposed_id'])

@@ -1,0 +1,20 @@
+{
+  "census_trees": 159,
+  "citation_paths": 42,
+  "development_documents": 18,
+  "identifiers": 140,
+  "proposals": {
+    "GALAXY-050": "10.5281/zenodo.22774400",
+    "GALAXY-060": "10.5281/zenodo.22776702",
+    "GALAXY-070-080": "10.5281/zenodo.23000018",
+    "NEXUS-100": "10.5281/zenodo.23511710",
+    "OPT-110": "10.5281/zenodo.22273909"
+  },
+  "release_tags": 9,
+  "repositories": {
+    "curated": 4,
+    "no-doi-observed": 118,
+    "references-only": 37
+  },
+  "result": "PASS"
+}

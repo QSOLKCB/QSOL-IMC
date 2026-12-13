@@ -1,0 +1,218 @@
+# SPDX-License-Identifier: MPL-2.0
+# Copyright (c) 2026 Trent Slade / QSOL-IMC
+"""Join explicitly selected software projects to already admitted identities."""
+from html import escape
+import json
+from pathlib import Path
+import posixpath
+import re
+
+import accessions
+from accession_reader import anchor, page
+from full_text import CATALOGUE, require
+
+ROOT = 'research/software/'
+INDEX = ROOT + 'index.html'
+PROJECTS = ROOT + 'projects.json'
+REGISTRY = 'research/evidence/SOFTWARE-002/registry.json'
+HERE = Path(__file__).parent
+
+
+def check_revision(revision):
+    for key in ('commit', 'tree'):
+        require(re.fullmatch('[a-f0-9]{40}', revision[key]), 'invalid source revision')
+    if 'tag' in revision:
+        require(re.fullmatch(r'v\d+\.\d+\.\d+', revision['tag']), 'invalid tag')
+
+
+def join(inputs, roster, files):
+    selection, evidence = inputs[PROJECTS], inputs[REGISTRY]
+    require(selection['schema'] == 'qsol.research.software.v1'
+            and evidence['schema'] == 'qsol.software.registry.v1'
+            and selection['observed_on'] == evidence['observed_on'], 'software source mismatch')
+    projects = selection['projects']
+    require(roster and len(roster) == len(set(roster))
+            and sorted(p['name'] for p in projects) == sorted(roster),
+            'unauthorized software selection')
+    observations = {o['id']: o for o in evidence['observations']}
+    require(len(observations) == len(evidence['observations']), 'duplicate observation')
+    local = accessions.targets(files)
+    rows = {r['id']: r for r in json.loads(files[CATALOGUE])['records'] + accessions.records(files)}
+    recovered = {r['id']: r['doi'] for r in inputs['research/records.json']['records']}
+    used = set()
+
+    def identity(key, project, role):
+        obs = observations[key]
+        record, data = rows[key], obs['datacite']
+        doi = obs['doi']
+        require(key not in used and obs['project'] == project and obs['role'] == role
+                and local[key][1] == doi == data['doi'] and local[key][0] in files
+                and record['title'] == data['title'] and record['version'] == data['version']
+                and record['publication_date'] == data['issued']
+                and record.get('classification', record.get('resource_type')) == data['type'] == 'Software',
+                'software identity mismatch')
+        used.add(key)
+        prior = obs['recovery_id']
+        if prior:
+            require(recovered.get(prior) == doi and prior not in local and prior in record['keywords'],
+                    'unbound recovery identity')
+        return dict(id=key, doi=doi, title=record['title'], version=record['version'],
+                    issued=record['publication_date'], path=local[key][0], recovery_id=prior)
+
+    result = []
+    for p in sorted(projects, key=lambda r: r['name']):
+        name = p['name']
+        require(re.fullmatch('[A-Z][A-Z0-9-]*', name) and p['repository'] == 'QSOLKCB/' + name
+                and p['demo'] in (None, f'https://qsolkcb.github.io/{name}/'), 'invalid project link')
+        check_revision(p['development'])
+        check_revision(p['latest_release'])
+        for doc in p['documents']:
+            require(re.fullmatch(r'[A-Za-z0-9_-][A-Za-z0-9_./-]*', doc['path'])
+                    and all(part and not part.startswith('.') for part in doc['path'].split('/'))
+                    and re.fullmatch('[a-f0-9]{40}', doc['blob']), 'invalid document')
+        if p['related']:
+            require(p['related']['id'] in rows, 'unknown related work')
+        concept = identity(p['concept'], name, 'concept')
+        family = observations[p['concept']]['datacite']['historical_versions']
+        versions = []
+        for key in p['versions']:
+            v = identity(key, name, 'version')
+            obs, row = observations[key], rows[key]
+            data = obs['datacite']
+            require(v['doi'] in family and [r['relatedIdentifier'] for r in data['relations']
+                    if r['relationType'] == 'IsVersionOf'] == [concept['doi']], 'wrong version family')
+            require(obs['zenodo']['status'] == 'removed' and obs['zenodo']['removed'] == '2026-12-01'
+                    and data['rights'][0]['rightsIdentifier'] == 'cc-by-4.0',
+                    'unreviewed availability or rights change')
+            releases = obs['source_releases']
+            require([r['tag'] for r in releases] == ['v' + s.removeprefix('v')
+                    for s in v['version'].split('–')], 'version and release differ')
+            for release in releases:
+                check_revision(release)
+            if 'sources' in row:
+                require([e['target'] for e in row['relationships'] if e['relation'] == 'software implementation']
+                        == ['https://github.com/' + p['repository'] + '/releases/tag/' + r['tag'] for r in releases],
+                        'wrong release location')
+                if 'proof_supplement' in obs:
+                    proof = obs['proof_supplement']
+                    check_revision(proof)
+                    require(any(s['commit'] == proof['commit'] and proof['path'] in s['paths']
+                                and s['role'] == 'computational verification supplement'
+                                and s['repository'] == p['repository'] for s in row['sources']),
+                            'unbound proof supplement')
+                sources = [s for s in row['sources'] if s['role'] == 'software implementation']
+                require([(s['repository'], s['commit']) for s in sources] ==
+                        [(p['repository'], r['commit']) for r in releases], 'unbound source')
+                require([e['target'] for e in row['relationships'] if e['relation'] == 'concept DOI']
+                        == [concept['id']], 'wrong concept link')
+                require([(a['name'], a['orcid']) for a in row['authors']] ==
+                        [(a['name'], a['nameIdentifiers'][0]['nameIdentifier']) for a in data['creators']]
+                        and row['contributors'] == [{'name': c['name'], 'role': c['contributorType']}
+                                                    for c in data['contributors']], 'wrong attribution')
+            versions.append(dict(v, releases=releases, availability=obs['zenodo']['status'],
+                                 removed=obs['zenodo']['removed']))
+        require(versions and {v['doi'] for v in versions} == set(family), 'incomplete software family')
+        result.append(dict(p, versions=versions, concept=concept))
+    require(used == set(observations), 'unselected software identity')
+    return dict(selection, projects=result)
+
+
+def release_links(repo, release):
+    tag, sha = release['tag'], release['commit']
+    return (anchor(repo + '/releases/tag/' + tag, tag) + ' · ' +
+            anchor(repo + '/tree/' + sha, sha[:10]))
+
+
+def local_link(record, label):
+    return anchor(posixpath.relpath(record['path'], ROOT), label)
+
+
+def project_html(p, local):
+    name, concept = p['name'], p['concept']
+    repo = 'https://github.com/' + p['repository']
+    sha = p['development']['commit']
+    versions = []
+    for v in p['versions']:
+        bindings = ' &nbsp; '.join(release_links(repo, r) for r in v['releases'])
+        title = v['title'].split(': ', 1)[-1]
+        prior = ' · recovered from ' + escape(v['recovery_id']) if v['recovery_id'] else ''
+        versions.append(f'''<li>
+<div class="sw-date"><strong>{escape(v['version'])}</strong> <time>{v['issued']}</time></div>
+<h4>{local_link(v, title)}</h4>
+<p class="sw-id">{escape(v['id'])}{prior}</p>
+<p>{anchor('https://doi.org/' + v['doi'], v['doi'])} · {local_link(v, 'Cite record')}</p>
+<p class="sw-source">Source {bindings}</p></li>''')
+    links = ''.join('<li>' + anchor(repo + '/blob/' + sha + '/' + d['path'], d['label']) + '</li>'
+                    for d in p['documents'])
+    related = p['related']
+    if related:
+        links += '<li>' + anchor(posixpath.relpath(local[related['id']][0], ROOT), related['label']) + '</li>'
+    demo = anchor(p['demo'], 'Open live demo ↗') if p['demo'] else ''
+    return f'''<article class="sw-project" id="{name.lower()}" tabindex="-1">
+<header><div><p class="eyebrow">{escape(p['discipline'])} / {escape(p['programme'])}</p>
+<h2>{name}</h2></div><nav>{anchor(repo, 'Repository ↗')}{demo}<a href="#collection">All projects ↑</a></nav></header>
+<p class="sw-lede">{escape(p['description'])}</p>
+<div class="sw-columns"><section><h3>Archived citations</h3>
+<p class="sw-family">Concept DOI · {local_link(concept, concept['id'])}<br>
+{anchor('https://doi.org/' + concept['doi'], concept['doi'])}</p>
+<p class="sw-note">Use the concept for the family and a version for a specific result.
+Zenodo retains citations after removal on 1 December 2026. Local records contain metadata only.</p>
+<ol>{''.join(versions)}</ol></section>
+<section><h3>Development</h3>
+<p>Latest GitHub release &nbsp; {release_links(repo, p['latest_release'])}</p>
+<p>Inspected main &nbsp; {anchor(repo + '/tree/' + sha, sha[:10])}</p>
+<p>{escape(' · '.join(p['languages']))}</p>
+<p class="sw-note">{escape(p['code_licence'])}</p>
+<h3>Evidence and reproduction</h3><ul>{links}</ul>
+<h3>Verification scope</h3><p>{escape(p['formal_scope'])}</p>
+<p class="sw-note">{escape(p['limitations'])}</p></section></div></article>'''
+
+
+def mark(name):
+    # Decorative paths only. No timing, simulation or measured data.
+    paths = {
+        'GALAXY': '<ellipse cx="24" cy="24" rx="22" ry="9" transform="rotate(-35 24 24)"/>'
+                  '<ellipse cx="24" cy="24" rx="16" ry="6" transform="rotate(-60 24 24)"/>'
+                  '<circle cx="24" cy="24" r="3" fill="currentColor"/>',
+        'GLUBALL': '<path d="M24 31 C-7 12 10 1 24 15 C38 1 55 12 24 31 '
+                   'C10 40 5 22 24 15 C43 22 38 40 24 31Z" transform="rotate(30 24 24)"/>'
+                   '<ellipse cx="24" cy="24" rx="9" ry="19"/>',
+        'NEXUS': '<path d="M24 3 42 14V34L24 45 6 34V14Z M24 3 6 34H42Z M6 14H42L24 45Z"/>',
+        'OPT': '<path d="M5 37V9 M5 37H44 M10 13H18V22H25V28H39"/>'
+               '<circle cx="18" cy="13" r="2"/><circle cx="25" cy="22" r="2"/><circle cx="39" cy="28" r="2"/>'
+    }
+    return ('<svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" '
+            'stroke-width="1.5" aria-hidden="true">' + paths.get(name, '') + '</svg>')
+
+
+def apply_software(files, inputs, roster):
+    require(not any(k.startswith(ROOT) for k in files), 'software output collision')
+    data = join(inputs, roster, files)
+    local = accessions.targets(files)
+    files[PROJECTS] = (json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode()
+    links, articles = [], []
+    for p in data['projects']:
+        slug = p['name'].lower()
+        count = len(p['versions'])
+        links.append(f'''<a href="#{slug}" class="sw-tile sw-{slug}"><strong>{p['name']}{mark(p['name'])}</strong>
+<span>{escape(p['programme'])}</span><small>{count} version{'s' if count != 1 else ''} →</small></a>''')
+        articles.append(project_html(p, local))
+        for record in [p['concept'], *p['versions']]:
+            path = record['path']
+            back = anchor('../../software/index.html#' + slug, p['name'] + ' · Software observatory')
+            require(files[path].count(b'</main>') == 1, 'ambiguous software reader')
+            files[path] = files[path].replace(b'</main>', ('<nav>' + back + '</nav></main>').encode())
+    body = f'''<section class="sw" id="collection"><p class="eyebrow">Research software / {data['observed_on']}</p>
+<h1>Software observatory</h1>
+<p class="sw-lede">Find a citable release, inspect its source and see what the evidence supports.</p>
+<div class="sw-tools"><form hidden role="search"><label for="sw-query">Filter projects</label>
+<input id="sw-query" type="search" placeholder="Project, language, version or DOI">
+<button type="reset">Clear</button><span role="status"></span></form>
+<a href="projects.json">Project data (JSON)</a></div>
+<nav class="sw-grid" aria-label="Software projects">{''.join(links)}</nav>
+<p class="sw-note">Citations work offline. Source links and demos need a connection. DataCite lists CC BY 4.0 for the deposits. Code licences vary.</p>
+{''.join(articles)}<p><a href="../find/index.html">Search all research</a></p></section>'''
+    files[INDEX] = page('Software observatory', body,
+                        '<link rel="stylesheet" href="software.css"><script defer src="software.js"></script>')
+    for name in ('software.css', 'software.js'):
+        files[ROOT + name] = (HERE / name).read_bytes()

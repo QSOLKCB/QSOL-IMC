@@ -2,7 +2,7 @@
 
 [Manifest](manifest.json) · [JSON Schema](schema.json) · [Scoped reviews](reviews.json) · [Record template](../../tools/pages/fixtures/accession.json)
 
-ARCHIVE-008 proposes three public metadata entries for owner review. The [Academic Standards](../../ACADEMIC_STANDARDS.md) apply. A structural pass means the evidence is ready for editorial review. Only the owner can authorize publication. The candidate branch, synthetic cases and a computed digest provide no human sign-off. AI assisted metadata preparation, implementation and qualification.
+ARCHIVE-008 introduced three public metadata entries. The [Academic Standards](../../ACADEMIC_STANDARDS.md) apply. A structural pass means the evidence is ready for editorial review. Only the owner can authorize publication. The candidate branch, synthetic cases and a computed digest provide no human sign-off. AI assisted metadata preparation, implementation and qualification.
 
 | Local identity | Scope | Evidence |
 | --- | --- | --- |
@@ -11,6 +11,12 @@ ARCHIVE-008 proposes three public metadata entries for owner review. The [Academ
 | OSF-Q3XH8 | Institutional research protocol registered 10 December 2026 | [Registration](../evidence/OSF-Q3XH8/registration.json), [DataCite observation](../../evidence/archive-008/remote.json) |
 
 The July ETQ-303 publication and its concept remain qsol-r0034 and qsol-r0126. The Internet Archive copy preserves July’s original files. The December recovery record retains the title after the local ID prefix, with the full registry string recorded in the observation. The Figshare software citation for QSOL-IMC v2.0.0 already appears on the homepage and stays there. These references add no search identities.
+
+## ARCHIVE-009 software proposals
+
+The [Software Observatory review](../evidence/SOFTWARE-002/README.md) proposes five metadata entries using the existing scope and schema. The reviewed mappings preserve qsol-r0106 as GALAXY-050, qsol-r0103 as GALAXY-070-080 and qsol-r0104 as NEXUS-100. The earlier numbers remain recovery references. GALAXY-060 and OPT-110 came from historical version links. The combined GALAXY registration spans two source tags and has one citation.
+
+The four project profiles reuse seven bibliography entries. No project receives a new publication ID of its own. The [qualification record](../../evidence/archive-009/README.md) describes the five proposals, the original holdings and the proposed stage fingerprint. Owner review remains pending.
 
 ## Admission procedure
 

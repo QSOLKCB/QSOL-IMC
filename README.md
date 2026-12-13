@@ -14,6 +14,12 @@ QSOL-IMC is an independent multidisciplinary research institute founded by [Tren
 
 ## Research library
 
+**Software Observatory · v2.4.0 candidate**
+
+Explore GALAXY, GLUBALL, NEXUS and OPT in the [portable edition](#portable-edition). Open `research/software/index.html` to find archived citations, compare them with the latest observed releases and inspect the evidence behind each project. Search also accepts earlier recovery IDs such as `qsol-r0104`.
+
+[Project profiles](research/software/projects.json) · [Software census and DOI history](research/evidence/SOFTWARE-002/README.md) · [Screenshots and qualification](evidence/archive-009/README.md)
+
 [Research accession catalogue and admission procedure](research/accessions/README.md) · Metadata candidates for owner review.
 
 **New repository research deposit:** [IDENTITY-001 — The Identity Boundaries](research/evidence/IDENTITY-001/README.md) · 13 December 2026. Three source-pinned identity contracts (INV-007–009), executable references and evidence; separate editorial review and public-stage admission pending.

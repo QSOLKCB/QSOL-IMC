@@ -1,0 +1,325 @@
+{
+  "implementation": "0613574086d798a272067d9425c28bd2efc0351a",
+  "tree": "74b4c0d1230f325e616ffd6e175d5659423511ba",
+  "versions": {
+    "python": "Python 3.12.16",
+    "uv": "uv 0.13.13 (x86_64-unknown-linux-gnu)",
+    "bun": "1.4.5",
+    "node": "v24.24.0",
+    "biber": "biber version: 2.24",
+    "chromium": "Chromium 149.0.7827.0",
+    "git": "git version 2.56.1",
+    "playwright-core": "1.62.1"
+  },
+  "results": [
+    {
+      "name": "pages",
+      "command": "uv run --no-project python -B -m unittest discover -s tools/pages -p 'test_*.py' -v",
+      "exit": 0,
+      "count": 64,
+      "passed": [
+        "pages/test_deterministic_roster_and_separate_historical_catalogue",
+        "pages/test_duplicate_and_reserved_identifiers",
+        "pages/test_offline_readers_and_citation_bindings",
+        "pages/test_original_copy_and_supplement_are_distinct",
+        "pages/test_paths_sources_and_relationships",
+        "pages/test_review_is_scoped_fresh_and_complete",
+        "pages/test_synthetic_admission_escapes_data_and_preserves_unknowns",
+        "pages/test_unauthorized_visibility_fields_and_states",
+        "pages/test_absence_unlisted_file_duplicate_and_changed_bytes",
+        "pages/test_approved_views_preserve_catalogue_and_include_readable_evidence",
+        "pages/test_depositor_checksum_must_match_member",
+        "pages/test_failed_reader_join_does_not_change_existing_pages",
+        "pages/test_full_stage_with_synthetic_pdf",
+        "pages/test_linked_sources_and_parent_directories_rejected",
+        "pages/test_new_section_retains_the_earlier_decision",
+        "pages/test_owner_permission_and_printed_review_credit",
+        "pages/test_unbound_manifest_bytes_ids_dates_approvals_and_destinations_rejected",
+        "pages/test_zip_inventory_and_local_notice_checked",
+        "pages/test_catalogue_without_local_files",
+        "pages/test_distinct_artifacts_and_per_record_evidence",
+        "pages/test_one_offline_map_with_the_verified_bytes_and_native_read_links",
+        "pages/test_reject_invalid_holdings_without_partial_updates",
+        "pages/test_deposit_not_in_approved_public_scope",
+        "pages/test_pinned_snapshot_and_receipt",
+        "pages/test_gnu_byte_parity_and_channel_isolation",
+        "pages/test_no_silent_encoding_repair",
+        "pages/test_refuse_links_and_in_tree_output",
+        "pages/test_distinct_local_editions_and_prior_holding",
+        "pages/test_every_source_identity_resolves_to_unchanged_downloads",
+        "pages/test_census_and_public_boundary",
+        "pages/test_explicit_selection_and_order_invariance",
+        "pages/test_local_join_and_backlinks",
+        "pages/test_reject_changed_release_family_identity_or_role",
+        "pages/test_versions_citations_and_recovery_aliases",
+        "pages/test_citation_type_rosters_and_persistent_ids",
+        "pages/test_homepage_links_open_files_in_the_portable_edition",
+        "pages/test_preservation_rights_and_repository_evidence",
+        "pages/test_public_routes_are_named_and_discoverable",
+        "pages/test_local_citations_preserve_credits_without_borrowing_registry_dates_or_dois",
+        "pages/test_recorded_machine_bylines_retain_their_names",
+        "pages/test_registry_only_stage_needs_no_academia_manifest",
+        "pages/test_related_records_use_declared_relations_and_explicit_programmes",
+        "pages/test_ris_preserves_registry_identity_date_type_and_prevents_field_injection",
+        "pages/test_every_citation_and_pdf_is_bound_to_its_own_edition",
+        "pages/test_jsonld_cannot_close_its_script_element",
+        "pages/test_sitemap_equals_public_html_and_reports_its_location",
+        "pages/test_added_file_or_symlink_fails_verification",
+        "pages/test_added_manuscript_fails_even_after_allowlist_repin",
+        "pages/test_catalog_and_home_publish_only_reviewed_collection_references",
+        "pages/test_changed_input_fails_closed",
+        "pages/test_directory_target_with_an_existing_index_is_rejected",
+        "pages/test_held_identifier_fails_even_if_static_file_rehashed",
+        "pages/test_private_capture_locations_only_in_input",
+        "pages/test_public_roster_and_all_legacy_fragments",
+        "pages/test_rehashed_ancillary_file_with_unapproved_doi_is_rejected",
+        "pages/test_source_document_locations_and_licence_bytes",
+        "pages/test_unapproved_mirror_registry_fails_closed",
+        "pages/test_unlisted_input_never_copied",
+        "pages/test_unreviewed_grand_library_detail_fails_closed",
+        "pages/test_deposit_collection_includes_the_existing_zenodo_catalogue",
+        "pages/test_full_text_and_deposit_flags_come_from_verified_holdings",
+        "pages/test_manuscript_dates_and_programmes_are_not_inferred",
+        "pages/test_registry_and_local_identities_are_complete_and_distinct",
+        "pages/test_search_has_offline_data_and_crawlable_fallback"
+      ]
+    },
+    {
+      "name": "distribution",
+      "command": "uv run --no-project python -B -m unittest discover -s tools/distribution -p 'test_*.py' -v",
+      "exit": 0,
+      "count": 7,
+      "passed": [
+        "distribution/test_extra_author_is_outside_approved_fields",
+        "distribution/test_stable_ids_and_approved_citation_types",
+        "distribution/test_type_drift_fails_even_if_all_byline_fields_match",
+        "distribution/test_existing_destinations_are_preserved",
+        "distribution/test_independent_pin_fails_closed",
+        "distribution/test_offline_downloads_reproduce_all_four_standalone_files",
+        "distribution/test_old_sibling_file_anchor_fails_offline_download_requirement"
+      ]
+    },
+    {
+      "name": "alexandria",
+      "command": "uv run --no-project python -B -m unittest discover -s tools/alexandria -p 'test_*.py' -v",
+      "exit": 0,
+      "count": 13,
+      "passed": [
+        "alexandria/test_coverage_against_independent_manifest",
+        "alexandria/test_derivative_rejected",
+        "alexandria/test_http_vs_dns",
+        "alexandria/test_original_readback",
+        "alexandria/test_owner_record_requires_named_owner_and_real_date",
+        "alexandria/test_padded_unknown_terms_fail_closed",
+        "alexandria/test_rebuild_same_bytes_and_no_automatic_approval",
+        "alexandria/test_remote_mutation",
+        "alexandria/test_unknown_rights_privacy_and_source_tamper",
+        "alexandria/test_unsafe_or_ambiguous_registry",
+        "alexandria/test_exact_checker_result",
+        "alexandria/test_private_input_alias_and_substitution_rejected",
+        "alexandria/test_receipts_match_pins_and_original_evidence"
+      ]
+    },
+    {
+      "name": "manuscript-vault",
+      "command": "uv run --no-project python -B -m unittest discover -s tools/manuscript-vault -p 'test_*.py' -v",
+      "exit": 0,
+      "count": 18,
+      "passed": [
+        "manuscript-vault/test_changed_original_path_is_rejected",
+        "manuscript-vault/test_changed_source",
+        "manuscript-vault/test_duplicate_ledger_occurrence_is_rejected",
+        "manuscript-vault/test_edition_must_match_item",
+        "manuscript-vault/test_human_review_is_occurrence_bound",
+        "manuscript-vault/test_index_tamper",
+        "manuscript-vault/test_manifest_size_must_match_bytes",
+        "manuscript-vault/test_missing_queue_occurrence_is_rejected",
+        "manuscript-vault/test_owner_receipt",
+        "manuscript-vault/test_privacy_hold",
+        "manuscript-vault/test_renamed_zip_retains_manifest_edition_scope",
+        "manuscript-vault/test_report_html_escapes_claims",
+        "manuscript-vault/test_repository_output_blocked",
+        "manuscript-vault/test_scope_cannot_expand",
+        "manuscript-vault/test_subsequent_review_can_hold_previously_staged_bytes",
+        "manuscript-vault/test_term_contradiction",
+        "manuscript-vault/test_two_ids_cannot_claim_one_published_original",
+        "manuscript-vault/test_unknown_rights_fail_closed"
+      ]
+    },
+    {
+      "name": "doi-harvest",
+      "command": "uv run --no-project python -B -m unittest discover -s tools/doi-harvest -p 'test_*.py' -v",
+      "exit": 0,
+      "count": 29,
+      "passed": [
+        "doi-harvest/test_404_and_rate_limit",
+        "doi-harvest/test_activity_history",
+        "doi-harvest/test_bad_response_stays_replayable",
+        "doi-harvest/test_competing_versions_stay_held",
+        "doi-harvest/test_direct_contributor_order_roles_and_date_precision_survive_reconciliation",
+        "doi-harvest/test_discovery_pagination",
+        "doi-harvest/test_event_identity_collision_invalidates_both_versions",
+        "doi-harvest/test_explicit_reentry_does_not_reconstruct_gap",
+        "doi-harvest/test_gap_does_not_propagate_creator",
+        "doi-harvest/test_generic_negative_does_not_suppress_a_later_request",
+        "doi-harvest/test_historical_import_requires_exact_bytes_and_doi",
+        "doi-harvest/test_history_gap",
+        "doi-harvest/test_identity",
+        "doi-harvest/test_incomplete",
+        "doi-harvest/test_invalid_direct_creator_objects_preserve_response",
+        "doi-harvest/test_malformed_200_activity_is_retained_and_replayable",
+        "doi-harvest/test_missing_pagination_cursor_retains_partial_history_and_is_retryable",
+        "doi-harvest/test_partial_activity_page_limit",
+        "doi-harvest/test_plan",
+        "doi-harvest/test_private_output_rejects_repository",
+        "doi-harvest/test_real_activity_projection",
+        "doi-harvest/test_replay_checks_recorded_lengths_and_page_bound",
+        "doi-harvest/test_resume_404_429_and_tampered_source",
+        "doi-harvest/test_resume_checkpoint_and_classify_offline",
+        "doi-harvest/test_retry_and_tamper",
+        "doi-harvest/test_review_queue_is_not_admission",
+        "doi-harvest/test_reviewed_direct_error_is_a_completed_observation_only",
+        "doi-harvest/test_unfollowed_next_must_match_scoped_endpoint_on_capture_and_import",
+        "doi-harvest/test_wrong_doi_and_unsafe_next"
+      ]
+    },
+    {
+      "name": "lost-library",
+      "command": "uv run --no-project python -B -m unittest discover -s tools/lost-library -p 'test_*.py' -v",
+      "exit": 0,
+      "count": 8,
+      "passed": [
+        "lost-library/test_cover_and_next_page_roles_do_not_merge",
+        "lost-library/test_cover_citation_and_collection_roles",
+        "lost-library/test_doi_suffix_parentheses",
+        "lost-library/test_exact_byte_join_preserves_per_occurrence_holds",
+        "lost-library/test_private_output_and_digest_pins",
+        "lost-library/test_reference_url_and_identifier_checksum",
+        "lost-library/test_reject_unsafe_or_ambiguous_xml",
+        "lost-library/test_review_roles_preserved"
+      ]
+    },
+    {
+      "name": "syntax",
+      "command": "node --check app.js && node --check tools/pages/software.js && node --check tools/pages/unified.js && node --check tools/pages/institute_browser.cjs",
+      "exit": 0
+    },
+    {
+      "name": "bun",
+      "command": "bun scripts/validate-catalog.cjs",
+      "exit": 0
+    },
+    {
+      "name": "catalogue",
+      "command": "node scripts/validate-catalog.cjs",
+      "exit": 0
+    },
+    {
+      "name": "browser-policy",
+      "command": "node --test tools/distribution/browser_acceptance.test.cjs",
+      "exit": 0,
+      "stats": [
+        "tests 3",
+        "pass 3",
+        "fail 0",
+        "skipped 0"
+      ]
+    },
+    {
+      "name": "assets",
+      "command": "test -f index.html && test -f styles.css && test -f effects.css && test -f app.js && test -f assets/qsol-constellation.svg && grep -q styles.css index.html && grep -q effects.css index.html && grep -q app.js index.html",
+      "exit": 0
+    },
+    {
+      "name": "citations",
+      "command": "uv run --no-project python -B tools/library/test_citations.py research/publications/records.json research/library",
+      "exit": 0,
+      "receipt": {
+        "result": "pass",
+        "records": 40,
+        "formats": [
+          "BibTeX",
+          "CSL-JSON"
+        ],
+        "fields": [
+          "id",
+          "doi",
+          "title",
+          "ordered byline",
+          "date",
+          "version"
+        ]
+      }
+    },
+    {
+      "name": "mutations",
+      "command": "uv run --no-project python -B tools/distribution/qualify.py --commit 0613574086d798a272067d9425c28bd2efc0351a --cycles 2",
+      "exit": 0,
+      "receipt": {
+        "schema": "qsol.distribution.qualification.v1",
+        "source_commit": "0613574086d798a272067d9425c28bd2efc0351a",
+        "members": 54,
+        "zip_bytes": 380480,
+        "zip_sha256": "f610c1c7cfc6c53df69cacc1b2a0758152c67d56765805f4afc4113f7030ac63",
+        "cycles_completed": 2,
+        "cycles_failed": 0,
+        "mutation_rejections": {
+          "altered-bytes": "byte mismatch: index.html",
+          "missing-file": "unexpected outer ZIP byte count",
+          "unexpected-file": "unexpected outer ZIP byte count",
+          "forged-manifest": "unexpected outer ZIP byte count",
+          "unsafe-path": "unexpected outer ZIP byte count",
+          "symlink": "unexpected archive member type: index.html",
+          "comment": "unexpected outer ZIP byte count",
+          "trailing-bytes": "unexpected outer ZIP byte count",
+          "equal-size-mode": "noncanonical ZIP envelope"
+        },
+        "timing_ms": {
+          "minimum": 0.992273,
+          "median": 1.1620615,
+          "p95": 1.33185,
+          "p99": 1.33185,
+          "maximum": 1.33185,
+          "sum": 2.324123
+        },
+        "independent_rebuild_byte_equal": true,
+        "restored_set_and_bytes_equal": true,
+        "navigation": {
+          "pages": 44,
+          "internal_targets_checked": 252,
+          "embedded_downloads_checked": 16
+        }
+      }
+    },
+    {
+      "name": "legacy-browser",
+      "command": "uv run --no-project python -B tools/library/test_browser.py --browser \"$(command -v dom)\"",
+      "exit": 0,
+      "receipt": {
+        "result": "pass",
+        "transport": "file",
+        "connect_src": "none",
+        "queries": 10,
+        "download_links": 2,
+        "baseline_records": 40
+      }
+    },
+    {
+      "name": "accession-citations",
+      "command": "uv run --no-project python -B evidence/archive-009/verify_citations.py",
+      "exit": 0,
+      "receipt": {
+        "passed": [
+          "ALEXANDRIA-004",
+          "GALAXY-050",
+          "GALAXY-060",
+          "GALAXY-070-080",
+          "IDENTITY-001",
+          "NEXUS-100",
+          "OPT-110",
+          "OSF-Q3XH8"
+        ]
+      }
+    }
+  ]
+}

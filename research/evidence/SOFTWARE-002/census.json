@@ -1,0 +1,5138 @@
+{
+  "schema": "qsol.software.census.v1",
+  "observed_on": "2026-12-13",
+  "base": "85a4028c368bd0719d3f325625a628811c96ae95",
+  "query": "org:QSOLKCB is:public fork:true",
+  "repository_count": 159,
+  "release_entries": 1296,
+  "scope": "DOI mentions are leads, including cross-project references. No DOI observed means assignment unknown. No automatic admission. See README for exclusions and source selection.",
+  "repositories": [
+    {
+      "name": "486",
+      "github_id": 1438061922,
+      "branch": "main",
+      "commit": "6e202eb1319716f4b925c0bdaaf05a9fd16e7837",
+      "tree": "5784632e59f8eeda9a659f86fee0dbaaf6515665",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "4XGAMES",
+      "github_id": 1454481183,
+      "branch": "main",
+      "commit": "214827c22daa06b223386990ddd6885d9c22c342",
+      "tree": "5deeab88defeb1739ded4ffba846081b38cc851e",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "AERO-SWEEP",
+      "github_id": 1446148558,
+      "branch": "main",
+      "commit": "c351ff36f4fec48f755d1f29b445e010d60a5d20",
+      "tree": "487a3ffa1d027fe32c35a04edc426d040b57b219",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "AFTER-ZERO",
+      "github_id": 1443097391,
+      "branch": "main",
+      "commit": "406a45927b819f7383f71649d261de675552ca9c",
+      "tree": "148bc80e3a2d21436824518a628ec5af1325479c",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "AI-CONTEXT",
+      "github_id": 1343642524,
+      "branch": "main",
+      "commit": "6c1dd21ec87ccbacdf56b5d4ccf2ce451addd5cf",
+      "tree": "ec6538bb1de587650340374449d89ee8df373c1f",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {
+        "10.5281/zenodo.22081189": {
+          "readme": "README.md#L3",
+          "other": "docs/ARCHIVAL-RECORD.md#L7"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "AIPAP",
+      "github_id": 1358366657,
+      "branch": "main",
+      "commit": "4411ab47994a50f54756a7d29090b1641076779c",
+      "tree": "aed2c6dbdac848777ecac3a636572adc81b42470",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 3,
+      "references": {
+        "10.5281/zenodo.21494678": {
+          "other": "research/musical_invariants/README.md#L63",
+          "release": {
+            "tag": "v0.3.0",
+            "id": 480257075
+          }
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "ARCADE",
+      "github_id": 1435471708,
+      "branch": "main",
+      "commit": "f29b780734a50171d55ae2f770930db8a487b31c",
+      "tree": "db3d9c2bb11f587df8ad0204edcd486192cc8007",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 6,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "Audio-To-Video",
+      "github_id": 1443563854,
+      "branch": "main",
+      "commit": "6cd8839764b4926de4bcc71463014886bcdf1aa2",
+      "tree": "59194f8ac488cd9f399e1849c3d59328d0363d0b",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "AudioPod",
+      "github_id": 1445771623,
+      "branch": "main",
+      "commit": "eaa8c85c8762b37da497a1907c4be3dfd5933310",
+      "tree": "918f4a2e3a3eae4a876877f058d4698bdb7b0617",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "AUSTRALIAN-FOR-AIS",
+      "github_id": 1353400791,
+      "branch": "main",
+      "commit": "98dcd0da51e8c35cba7b99553530c0d9865e765a",
+      "tree": "5b5ed6c482d5df5487806d2299b53d8ab20e643c",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 1,
+      "references": {
+        "10.5281/zenodo.17781653": {
+          "other": "docs/RESEARCH-REFERENCE-CORPUS.md#L292"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "Bend",
+      "github_id": 1461741072,
+      "branch": "main",
+      "commit": "f296d671860679918f93f4100f595f0fd5f1b6f5",
+      "tree": "a563369fcd52a8228fb7650fa018365645534ce2",
+      "fork": true,
+      "archived": false,
+      "primary_language": "TypeScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "BlackSector",
+      "github_id": 1485336232,
+      "branch": "main",
+      "commit": "e7cbe95f30edcfaf5371fddd782eb003487b1575",
+      "tree": "7285373ad7152d0d369239eb24ac0096f970c9dc",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "BLOAT-OPS",
+      "github_id": 1435064913,
+      "branch": "main",
+      "commit": "b92ecf10036f371ea68929cb5eb7cacbb7aa4a71",
+      "tree": "48ac8f515cdd1b78233787459e5d814a6b2e795f",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "BLOCH",
+      "github_id": 1316845441,
+      "branch": "main",
+      "commit": "907c7234a2d9f02b04d2058d8e01f81c7f658b99",
+      "tree": "ab7bd4ada3418585ccef021b21589ce5ad117d7c",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "Boomer-Shooter",
+      "github_id": 1467520350,
+      "branch": "main",
+      "commit": "a47610d01e36d999af5a7af6b0ed4cdfead66015",
+      "tree": "34b9120dc87d833a894d746f52f57fd583b8ea14",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "BRAINROTLLM",
+      "github_id": 1335690217,
+      "branch": "main",
+      "commit": "49ffe9fde9fbd052d47d1698dec2b03257149fc9",
+      "tree": "7a1c1aa027cad0cbc39110efa813629b7754e071",
+      "fork": false,
+      "archived": false,
+      "primary_language": "COBOL",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "Bullet-Time",
+      "github_id": 1442947197,
+      "branch": "main",
+      "commit": "03d4af42107124b581e3404b2396f53cdca52016",
+      "tree": "2353d810eceaba7403e713fdf7aaa35721491a93",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 3,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "C64",
+      "github_id": 1317614789,
+      "branch": "main",
+      "commit": "e8875f2f6d0872a94094381e054c27fba3894c0a",
+      "tree": "763e50be8b956beb39823cdac82d42792c6ca22b",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MIT",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "CAVEMATH",
+      "github_id": 1450613928,
+      "branch": "main",
+      "commit": "9d8e03688b7e8d37b50d3ba68175b1547f3ff432",
+      "tree": "0a6d825a51fbf0f0296273da7b2bf2e6e5d24f94",
+      "fork": false,
+      "archived": false,
+      "primary_language": "HTML",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "cbt",
+      "github_id": 1342733326,
+      "branch": "main",
+      "commit": "3360bbb43fea7d00b616ced19d2e09a88a68df8c",
+      "tree": "f3570683f74480b17a6ff0b17625b31c7d4288cd",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "ChatGPT",
+      "github_id": 1340425501,
+      "branch": "main",
+      "commit": "34927753ffd559c2737a6b90992b8a07cee1df33",
+      "tree": "c9c6713337780a756e05945986541bf95015fa88",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Rust",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "Circuit-Overdrive",
+      "github_id": 1468208918,
+      "branch": "main",
+      "commit": "5e569e7c66dfccf96039d83df70ea580d32e7f5d",
+      "tree": "49e924f51ee869bc36dfcb146f5d3ab96f3ddc7c",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 17,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "CLAUDE-SKILLS-AGI",
+      "github_id": 1446188961,
+      "branch": "main",
+      "commit": "20d4e5dbfbf1b47018e64fbc11713b129c2faf68",
+      "tree": "90a41c2e106a77584681a058901ff8c500c960db",
+      "fork": false,
+      "archived": false,
+      "primary_language": "HTML",
+      "github_license": "MIT",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {
+        "10.5281/zenodo.23964942": {
+          "readme": "README.md#L11",
+          "other": "docs/CSA-002/README.md#L3"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "CLAUDE-SKILLS-CAPTAIN-OBVIOUS",
+      "github_id": 1451046667,
+      "branch": "main",
+      "commit": "6b6cd54a2ae51da44a453feefd854ed6279afee1",
+      "tree": "e2ba4415ab6083c26e6ac672bede1a5d381e9343",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "coin",
+      "github_id": 1317517596,
+      "branch": "main",
+      "commit": "10baed6dff77a90d4b76c503335861d23a0316d1",
+      "tree": "67664bf89ac3ec269b76e858d0ecb42c8fd84743",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "CONSTRAINT-SHIFT",
+      "github_id": 1406864408,
+      "branch": "main",
+      "commit": "76f1944e9eaa858512d3e20105a06ad9d18e4a8d",
+      "tree": "795429de43528f575f9a2a5602dbef963808c13c",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "CorpoWars",
+      "github_id": 1434574561,
+      "branch": "main",
+      "commit": "289ba406e56fbc983b27613005bc12fedfeb6752",
+      "tree": "d5c6b88e15db727f2df05def0d1b9de84c735f67",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 4,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "CorpoWars3d",
+      "github_id": 1445778908,
+      "branch": "main",
+      "commit": "5701949e4ef7047b715db808b777450c3bf49d53",
+      "tree": "a84c988ac8cf0ebb05367808dcc4f8a928602664",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 3,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "COSMO",
+      "github_id": 1355067239,
+      "branch": "main",
+      "commit": "51bdc9221553b06668168d1d8c21ec245b9b6707",
+      "tree": "ba2c65493b2759cfd7356320a597fc7ac8871300",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MIT",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "CTC",
+      "github_id": 1355959981,
+      "branch": "main",
+      "commit": "9b365dc08f774fba346905d2ba3c9a11ea12506d",
+      "tree": "0237a4d7e4fbfaff451bc20073ff38ec619bbd01",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "CULTography",
+      "github_id": 1479044223,
+      "branch": "main",
+      "commit": "79f0291dcb4c289e9031d916d05cd2e982a8b412",
+      "tree": "60409f1bd840b6761fdae91b11613ca60a6243c4",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "DAMN",
+      "github_id": 1449314089,
+      "branch": "main",
+      "commit": "11787f4129ee96d787db223a12ea49c5e460b737",
+      "tree": "da4aba1b7a667ef24cc89389d070b23171c17e0a",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "deepseekc64",
+      "github_id": 1334181164,
+      "branch": "main",
+      "commit": "694dc1a35e04ed9fd5bd349aeecc79abc0b5d27a",
+      "tree": "778a1b7f47405e4a03692aaec7f87e1ba88e14d3",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Lean",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {
+        "10.5281/zenodo.21935097": {
+          "readme": "README.md#L3"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "DORK",
+      "github_id": 1101855107,
+      "branch": "main",
+      "commit": "2d4f903a5ab3c9cac30a382e7b2270f92f722dd8",
+      "tree": "734db5b8a0069a944b7dca80e57f0fd7a39a4bfe",
+      "fork": false,
+      "archived": false,
+      "primary_language": "ZIL",
+      "github_license": "MIT",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "DRONE-RACER",
+      "github_id": 1453886768,
+      "branch": "main",
+      "commit": "9fea5ce9bdcd1799e075afcc329972792e15b688",
+      "tree": "045d20372424d2421bead00c9f082ea779ebaac4",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "DUAL-ASCENT",
+      "github_id": 1450892441,
+      "branch": "main",
+      "commit": "4f28e1259f6250d8c312b33d7ed9ee48fc3996e0",
+      "tree": "5ba1f95b5468de4c348d16433ff0ae2da941ada3",
+      "fork": false,
+      "archived": false,
+      "primary_language": "CSS",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "E8",
+      "github_id": 1316954145,
+      "branch": "main",
+      "commit": "292cc9a41dd08bb8bc48b060c9e36157dbe3d1f0",
+      "tree": "e52dfb8d7b2c325eb3f96b0c6ce8c3f80a3233cc",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "E8-Pinball",
+      "github_id": 1476571183,
+      "branch": "main",
+      "commit": "64f79fe1aeba84170be273785086c644c21f5bab",
+      "tree": "fcf617dc1e5fdce82884cb74033c37704e9cd4b3",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 11,
+      "references": {
+        "10.5281/zenodo.24026140": {
+          "other": "dist/e8-pinball.html#L1486"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "E8_MUSIC",
+      "github_id": 1306418633,
+      "branch": "main",
+      "commit": "d8e5983d84af03f03a969abe3356dcf80c0e0e97",
+      "tree": "54a4e79cd080563ac6296f3e60822c5ef80aa4d0",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 3,
+      "references": {
+        "10.5281/zenodo.21404223": {
+          "readme": "README.md#L161"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "EDGEWALK",
+      "github_id": 1439090791,
+      "branch": "main",
+      "commit": "b850c1d8650cd7bd1bfcd17640f00e28e0d1226d",
+      "tree": "41d4d9c7d5543bb8e1f3d918f373988d5ebf1383",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {
+        "10.5281/zenodo.21455181": {
+          "readme": "README.md#L47"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "Etchy",
+      "github_id": 1471170021,
+      "branch": "main",
+      "commit": "94e88dd8d78aa4eb8591310003bbf75f3d0db4e0",
+      "tree": "0f7d6f3de4cfd50c37205f78552f2dbde6fc95c3",
+      "fork": false,
+      "archived": false,
+      "primary_language": "HTML",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "ETHICS",
+      "github_id": 1093680382,
+      "branch": "main",
+      "commit": "7749df7162619f9a0231739cd899f6657ce924b6",
+      "tree": "8e08758ddab8209c044616fe3a698bca8e557c3a",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": null,
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "FOUNDRY",
+      "github_id": 1487066758,
+      "branch": "main",
+      "commit": "366eeb755ec2dfcaad4fa8af287f48352a447064",
+      "tree": "015edbcb3c06ab736c0fbb940e5660d6e431a6d9",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "FPSJS",
+      "github_id": 1478946844,
+      "branch": "main",
+      "commit": "f0cc54bb5b9df01b3a65ea1c90f3cbedb43050e12c1107b0c112890bff8862e7",
+      "tree": "7c4f84b6f368af0b7de52ef162b44dcf80e48c688f9b94c069898da8277bea00",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 3,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "GALAXY",
+      "github_id": 1358993727,
+      "branch": "main",
+      "commit": "f219bb427b3a9b0c93900169d903f48f410ae67a",
+      "tree": "83742145ee6f79a5d14a83c07113904b3cc3399f",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Rust",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 5,
+      "references": {
+        "10.5281/zenodo.22756969": {
+          "readme": "README.md#L4"
+        },
+        "10.5281/zenodo.22774400": {
+          "release": {
+            "tag": "v0.6.0",
+            "id": 389454701
+          }
+        }
+      },
+      "evidence_status": "curated"
+    },
+    {
+      "name": "GAMES",
+      "github_id": 1300306281,
+      "branch": "main",
+      "commit": "7e0a9019d07b491cffc9b698fa51acdb843c49cc",
+      "tree": "ee98908aa0bcf428249f45dafae7bea8153ae9ec",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MIT",
+      "citation_files": [],
+      "release_count": 5,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "Games2",
+      "github_id": 1459018927,
+      "branch": "main",
+      "commit": "d14e1510f932ac481d14dce8ed1e7f0d5be3b41c",
+      "tree": "d77b302b0020527c03b37211788c907c9de316ae",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "GFTA6",
+      "github_id": 1464751589,
+      "branch": "main",
+      "commit": "22991eb3004a9b34f243108b662b514c5cf5ba8d",
+      "tree": "5aca73f42a18f57f74564730ae4a509f21522994",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "ghostit",
+      "github_id": 1335418967,
+      "branch": "main",
+      "commit": "706534e46c58a89061bd59f033d0b20e1d164484",
+      "tree": "79ecab7dbb83b630992baf4f0d2df747355d468e",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Kotlin",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "GLUBALL",
+      "github_id": 1335214374,
+      "branch": "main",
+      "commit": "d25da2a1ade877e2fe048fd4dabf019728cb25e7",
+      "tree": "0869f355127578e8bf81f676ae21c3a2db997f9d",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {
+        "10.5281/zenodo.22921029": {
+          "readme": "README.md#L3"
+        }
+      },
+      "evidence_status": "curated"
+    },
+    {
+      "name": "GnG",
+      "github_id": 1442142598,
+      "branch": "main",
+      "commit": "371e998d3117424ea1e4cd348cd9d9aebfc0a2c7",
+      "tree": "a27adcf5f0ebf2ee29f74db6e503d335d57c6853",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "GREEN_PR",
+      "github_id": 1351181699,
+      "branch": "main",
+      "commit": "cc61456507d0d2c9e3883b5c261cf9af55974f44",
+      "tree": "9eaf32c33be86d961d2791ee66dab140e1d06fe5",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "HERESY",
+      "github_id": 1094838504,
+      "branch": "main",
+      "commit": "e611d4d453769ae92325338308b21b2e90284c28",
+      "tree": "3e9a66263de22bb4e26172ea0c6a72bfe1949143",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MIT",
+      "citation_files": [
+        "CITATION.cff",
+        "editions/v1-c-in-rust-in-c/CITATION.cff",
+        "editions/v1-c-in-rust-in-c/original/CITATION.cff",
+        "editions/v2-react-in-basic-in-react/original/CITATION.cff",
+        "editions/v3-cloud-native-punch-card/original/CITATION.cff",
+        "editions/v4-modern-developer-simulator/original/CITATION.cff",
+        "editions/v5-heresy64/original/CITATION.cff",
+        "editions/v5-heresy64/original/editions/v1-c-in-rust-in-c/CITATION.cff",
+        "editions/v5-heresy64/original/editions/v1-c-in-rust-in-c/original/CITATION.cff",
+        "editions/v5-heresy64/original/editions/v2-react-in-basic-in-react/original/CITATION.cff",
+        "editions/v5-heresy64/original/editions/v3-cloud-native-punch-card/original/CITATION.cff",
+        "editions/v5-heresy64/original/editions/v4-modern-developer-simulator/original/CITATION.cff"
+      ],
+      "release_count": 7,
+      "references": {
+        "10.5281/zenodo.17588734": {
+          "citation": "editions/v1-c-in-rust-in-c/CITATION.cff#L26",
+          "other": "editions/v1-c-in-rust-in-c/README.md#L40",
+          "release": {
+            "tag": "v2.0.0",
+            "id": 358533108
+          }
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "HERESY-API",
+      "github_id": 1358296327,
+      "branch": "main",
+      "commit": "406f0172c4e0f030351c863a417550d0dcbde068",
+      "tree": "bb1cc2e7408844c8cf24715381b91996184fdf77",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "HERESY-SEC",
+      "github_id": 1316613709,
+      "branch": "main",
+      "commit": "451b201d9bc83c810298557f93eff0a880422d9e",
+      "tree": "e72b464eb81586c25a891f500881121b8291d9a2",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 3,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "HERESY-SOFA",
+      "github_id": 1441571313,
+      "branch": "main",
+      "commit": "13d0b4330e949d3c8841607d3f2eb250cf7f6dea",
+      "tree": "f215a3591b3875c34c9dfa0742612e1acd782a2f",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "igm",
+      "github_id": 1342626152,
+      "branch": "main",
+      "commit": "9b2df317a463f53ebb9e71b9a3bac0610a8ba5c6",
+      "tree": "7fc6cc91038650e3162470758dbf8d22bc6d22c3",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Rust",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {
+        "10.5281/zenodo.21959297": {
+          "other": "docs/RUNTIME_LINEAGE.md#L26"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "INDEPENDENCE",
+      "github_id": 1439030681,
+      "branch": "main",
+      "commit": "4c15c8b3c99c60c712719bc29ecea4aebfd41d65",
+      "tree": "b5d491fb13a7be071235dbb19241a942cfc85ada",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 13,
+      "references": {
+        "10.5281/zenodo.23816739": {
+          "readme": "README.md#L3",
+          "other": "docs/FORMAL-ROADMAP.md#L124",
+          "release": {
+            "tag": "v1.1.0",
+            "id": 429509196
+          }
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "INVARIANT",
+      "github_id": 1487302166,
+      "branch": "main",
+      "commit": "a6a96ad9404faf25bdec37422140d72c27f4921b",
+      "tree": "b63c8d9582be8559368d75ba5cc9df34aa2c488f",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "J90",
+      "github_id": 1439486819,
+      "branch": "main",
+      "commit": "d490d7b7d0292fa0d76ef834d627a41efa429459",
+      "tree": "b362e4e67ac9034f3ec6f1988b5f7a36e3a3bd0b",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {
+        "10.5281/zenodo.23811672": {
+          "release": {
+            "tag": "v0.3.3",
+            "id": 429233748
+          }
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "jitterbug",
+      "github_id": 1324362653,
+      "branch": "main",
+      "commit": "ae9462c6e6f8414dd836834cddca5e3980ae0c6f",
+      "tree": "542d61b74e72367c9c55e889e32b84c7470278b3",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "landfall-64",
+      "github_id": 1442787038,
+      "branch": "main",
+      "commit": "8e9375d5a06642b9ba45df4e9fa00e4fc5ed2d16",
+      "tree": "12836d005b6fe567ebcdb0f2418786f07ee752ed",
+      "fork": false,
+      "archived": false,
+      "primary_language": "HTML",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "LATTICE",
+      "github_id": 1337744040,
+      "branch": "main",
+      "commit": "af0dd12be0390bd4361fa2d2b90b0b17deaa25f2",
+      "tree": "5917682a73b96d5ab8f4f5d10535f7e2ca2cc4b6",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "LCOS",
+      "github_id": 1335786677,
+      "branch": "master",
+      "commit": "289329b20f3e232a31b191e36989a704c6e00903",
+      "tree": "b795b816bbc95ac2a3b1bf5f05f54d71c8176635",
+      "fork": true,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "GPL-3.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "LHC",
+      "github_id": 1425522485,
+      "branch": "main",
+      "commit": "f9e52d5a01cb357951a0a8a2b6d26065c64dd790",
+      "tree": "48b9ee25184c748f7785336af2e59df3af5ca3ac",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Rust",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {
+        "10.5281/zenodo.23476232": {
+          "readme": "README.md#L7"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "LOWBLOWLEGENDS",
+      "github_id": 1435152493,
+      "branch": "main",
+      "commit": "19e58c10097f133df24884a382af97042bd84f8b",
+      "tree": "920c1f299e1598e108fbf527ecc44821d1996963",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "M4A2TXT",
+      "github_id": 1443498113,
+      "branch": "main",
+      "commit": "af7f5da69409789572e390645b43a829fde27e98",
+      "tree": "26d41630eb3e82038dc351e98ece3166ed8adf52",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "MELBCUPSIM",
+      "github_id": 1441488896,
+      "branch": "main",
+      "commit": "f4f3bf54644f2d0eff6e42632fbe303fe01a0a2b",
+      "tree": "ccd75493a896f4e66ba2771f7828282b6bb42b39",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "NEXUS",
+      "github_id": 1427356693,
+      "branch": "main",
+      "commit": "ac9ef5ac79008b46be3351c57cab946b93dd37e8",
+      "tree": "03cdef54ea3a0c0ffc9c85a3f911bc59069b42b1",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Rust",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 1,
+      "references": {
+        "10.5281/zenodo.23511710": {
+          "readme": "README.md#L3"
+        }
+      },
+      "evidence_status": "curated"
+    },
+    {
+      "name": "NOTEBOOK",
+      "github_id": 1409283936,
+      "branch": "main",
+      "commit": "5a8c5ee5b15d8d2c18dbaba43b7153e084a54c9e",
+      "tree": "522a7c1df0feb148fca879298994ad090957d3d3",
+      "fork": false,
+      "archived": false,
+      "primary_language": null,
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {
+        "10.5281/zenodo.23034106": {
+          "readme": "README.md#L10",
+          "other": "docs/RELATED_WORK.md#L7"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "NS",
+      "github_id": 1332697719,
+      "branch": "main",
+      "commit": "66206230bc8504dc57808468adac6f1b5ffd39b4",
+      "tree": "8d4e40fe285d77f67c3eeffd7d3019734cfdff6b",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "NS-LLM",
+      "github_id": 1334974629,
+      "branch": "main",
+      "commit": "7eceb67928ccea35f348a1f6f05fe1bfe006c9c7",
+      "tree": "b8c7156ebc1dd8b56fd41ef8ae4baad384546f9e",
+      "fork": false,
+      "archived": false,
+      "primary_language": null,
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "NS-SIM",
+      "github_id": 1333380630,
+      "branch": "main",
+      "commit": "1573ce65788da369f269fb7d3ab19506799a2561",
+      "tree": "60211f0ef5e71e01b54f391037219d951c3efcd4",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "OFFLINE-GAMES",
+      "github_id": 1452339198,
+      "branch": "main",
+      "commit": "2ccc87108316327ff19b622d62952114d555aee7",
+      "tree": "e3544b662557b9178989aeb1570866b515a21469",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "OpenDooT",
+      "github_id": 1443903997,
+      "branch": "main",
+      "commit": "94eb4a9eedb0b99d677f921915cc472ae9890862",
+      "tree": "f99d5b66ea03ad45709d125c6858935c89417502",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "OPT",
+      "github_id": 1352842881,
+      "branch": "main",
+      "commit": "90ac117a0cf9473b48f8a045bdb02fffce5941c8",
+      "tree": "77ea8215cdcd650ec45a0363ca5379f155ee5c79",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 8,
+      "references": {
+        "10.5281/zenodo.23237223": {
+          "readme": "README.md#L7"
+        }
+      },
+      "evidence_status": "curated"
+    },
+    {
+      "name": "Outruin",
+      "github_id": 1458679385,
+      "branch": "main",
+      "commit": "c9a0839fa1f8329f3eee4c7fd8637ae78cbad8c7",
+      "tree": "83b1859bf93e8c1ed9a80be35a19ebe9e12eb278",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "phalpern",
+      "github_id": 1324640197,
+      "branch": "main",
+      "commit": "cb58cf794cc1b7dd26c992ff189dbcb8ad0b0916",
+      "tree": "d59767f1d0f2c074778fb46e53b3057a87832909",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "PhaseOne",
+      "github_id": 1457691478,
+      "branch": "main",
+      "commit": "f6ed676847183230de390e09d3f420075bd05684",
+      "tree": "ab3f109f9bc9b82f7d09c85be3fcaf772c2cfc81",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "PIONEER-OS",
+      "github_id": 1460047050,
+      "branch": "main",
+      "commit": "1d3bd0b3a83854d11d8971f05d85cfa24bb671ff",
+      "tree": "11b81f0d8a05db8368c551837948e892e12eb18c",
+      "fork": false,
+      "archived": false,
+      "primary_language": "TypeScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 3,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "PROVENANCE",
+      "github_id": 1392843267,
+      "branch": "main",
+      "commit": "2db834540e2f585ceda3be7ff7e46286c15d8b6c",
+      "tree": "e215de6013a14b062740640435033be3cfcdde8b",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff",
+        "formal/CITATION.cff"
+      ],
+      "release_count": 4,
+      "references": {
+        "10.5281/zenodo.23043860": {
+          "other": ".github/workflows/formal.yml#L40",
+          "readme": "README.md#L7",
+          "citation": "formal/CITATION.cff#L9",
+          "release": {
+            "tag": "v1.2.0",
+            "id": 405684877
+          }
+        },
+        "10.5281/zenodo.23207011": {
+          "citation": "CITATION.cff#L9",
+          "readme": "README.md#L9",
+          "other": "docs/RELEASE_V1_2_0.md#L5",
+          "release": {
+            "tag": "v1.2.0",
+            "id": 405684877
+          }
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "PsycheJS",
+      "github_id": 1449016151,
+      "branch": "main",
+      "commit": "4663ea04b55096b08555924186448002a4b2f128",
+      "tree": "27cd824be03f62d79623396d645c17334b8335f8",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "PSYCLE-LINUX",
+      "github_id": 1362130599,
+      "branch": "main",
+      "commit": "d87fc4ce655d80c2c59b9f0f3f72d14be1e84f44",
+      "tree": "2046573e7f3ac5d5dbf1fb20301b806fbb81d02a",
+      "fork": false,
+      "archived": false,
+      "primary_language": "C",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 3,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "PULL",
+      "github_id": 1439020568,
+      "branch": "main",
+      "commit": "c97a5035acaf7119c08956e7b1aed15f1d2a223e",
+      "tree": "1d2a923209c557af68f8d7ca05f46d35b7ca65d6",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QAI-UFT",
+      "github_id": 1089353141,
+      "branch": "main",
+      "commit": "5311460ada59d54852beef8578e0b991d49cc8bd",
+      "tree": "695427efe8b32ba1f37202260ce4fbc3202b7146",
+      "fork": false,
+      "archived": false,
+      "primary_language": "TypeScript",
+      "github_license": null,
+      "citation_files": [],
+      "release_count": 2,
+      "references": {
+        "10.5281/zenodo.17520186": {
+          "readme": "README.md#L36",
+          "release": {
+            "tag": "v1.1.0",
+            "id": 261037947
+          }
+        },
+        "10.5281/zenodo.17520187": {
+          "release": {
+            "tag": "v1.0.0",
+            "id": 259492013
+          },
+          "description": true
+        },
+        "10.5281/zenodo.17569256": {
+          "readme": "README.md#L1"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "QEC",
+      "github_id": 1080913595,
+      "branch": "main",
+      "commit": "27bbc798c4e38138ca5b0fff70b15c3271a1917d",
+      "tree": "256aa5a6bc60105ff5bd634ba3ecc6c0947262d9",
+      "fork": true,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "docs/research/qec-v170.3.0-independent-fer-verification/CITATION.cff"
+      ],
+      "release_count": 956,
+      "references": {
+        "10.5281/zenodo.17544621": {
+          "other": "docs/releases/release_history.json#L6270",
+          "release": {
+            "tag": "v1.1",
+            "id": 264780863
+          }
+        },
+        "10.5281/zenodo.17742258": {
+          "other": "docs/releases/release_history.json#L6242",
+          "release": {
+            "tag": "v2.0.0",
+            "id": 284659607
+          }
+        },
+        "10.5281/zenodo.19062692": {
+          "other": "docs/CITATION_AND_ATTRIBUTION.md#L30"
+        },
+        "10.5281/zenodo.19099503": {
+          "other": "docs/CITATION_AND_ATTRIBUTION.md#L32"
+        },
+        "10.5281/zenodo.19102390": {
+          "other": "docs/CITATION_AND_ATTRIBUTION.md#L31"
+        },
+        "10.5281/zenodo.19104208": {
+          "other": "docs/CITATION_AND_ATTRIBUTION.md#L33"
+        },
+        "10.5281/zenodo.19682951": {
+          "other": "docs/CITATION_AND_ATTRIBUTION.md#L16",
+          "release": {
+            "tag": "v143.5",
+            "id": 312384748
+          }
+        },
+        "10.5281/zenodo.19697907": {
+          "other": "docs/CITATION_AND_ATTRIBUTION.md#L29",
+          "release": {
+            "tag": "v143.5",
+            "id": 312384748
+          }
+        },
+        "10.5281/zenodo.19840786": {
+          "other": "docs/CITATION_AND_ATTRIBUTION.md#L34"
+        },
+        "10.5281/zenodo.20039913": {
+          "other": "docs/CITATION_AND_ATTRIBUTION.md#L35"
+        },
+        "10.5281/zenodo.20045771": {
+          "other": "docs/CITATION_AND_ATTRIBUTION.md#L36"
+        },
+        "10.5281/zenodo.21293821": {
+          "other": "docs/CITATION_AND_ATTRIBUTION.md#L39"
+        },
+        "10.5281/zenodo.21308248": {
+          "other": "docs/CITATION_AND_ATTRIBUTION.md#L38"
+        },
+        "10.5281/zenodo.21494678": {
+          "other": "docs/CITATION_AND_ATTRIBUTION.md#L37"
+        },
+        "10.5281/zenodo.21745329": {
+          "other": ".github/workflows/nexus-bridge.yml#L66",
+          "release": {
+            "tag": "v170.2.0",
+            "id": 363639052
+          }
+        },
+        "10.5281/zenodo.21748514": {
+          "other": ".github/workflows/nexus-bridge.yml#L70",
+          "release": {
+            "tag": "v170.2.0",
+            "id": 363639052
+          }
+        },
+        "10.5281/zenodo.21751929": {
+          "other": "docs/NEXUS_QEC_BRIDGE.md#L65",
+          "release": {
+            "tag": "v170.2.1",
+            "id": 363669787
+          }
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "QEC-ADA",
+      "github_id": 1450742807,
+      "branch": "main",
+      "commit": "339bfd5e49d320ec4d4fdab0accc5fcdab7ed695",
+      "tree": "0953ed19590bf32da7a07bb89874882f0624df67",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "docs/reference/qec/research/qec-v170.3.0-independent-fer-verification/CITATION.cff"
+      ],
+      "release_count": 6,
+      "references": {
+        "10.5281/zenodo.19062692": {
+          "other": "docs/reference/qec/CITATION_AND_ATTRIBUTION.md#L30"
+        },
+        "10.5281/zenodo.19099503": {
+          "other": "docs/reference/qec/CITATION_AND_ATTRIBUTION.md#L32"
+        },
+        "10.5281/zenodo.19102390": {
+          "other": "docs/reference/qec/CITATION_AND_ATTRIBUTION.md#L31"
+        },
+        "10.5281/zenodo.19104208": {
+          "other": "docs/reference/qec/CITATION_AND_ATTRIBUTION.md#L33"
+        },
+        "10.5281/zenodo.19210728": {
+          "other": "ROADMAP-V2.md#L62",
+          "release": {
+            "tag": "v2.0.0",
+            "id": 470968663
+          }
+        },
+        "10.5281/zenodo.19682951": {
+          "other": "docs/reference/qec/CITATION_AND_ATTRIBUTION.md#L16"
+        },
+        "10.5281/zenodo.19697907": {
+          "other": "docs/reference/qec/CITATION_AND_ATTRIBUTION.md#L29"
+        },
+        "10.5281/zenodo.19840786": {
+          "other": "docs/reference/qec/CITATION_AND_ATTRIBUTION.md#L34"
+        },
+        "10.5281/zenodo.20039913": {
+          "other": "docs/reference/qec/CITATION_AND_ATTRIBUTION.md#L35"
+        },
+        "10.5281/zenodo.20045771": {
+          "other": "docs/reference/qec/CITATION_AND_ATTRIBUTION.md#L36"
+        },
+        "10.5281/zenodo.21293821": {
+          "other": "docs/reference/qec/CITATION_AND_ATTRIBUTION.md#L39"
+        },
+        "10.5281/zenodo.21308248": {
+          "other": "docs/reference/qec/CITATION_AND_ATTRIBUTION.md#L38"
+        },
+        "10.5281/zenodo.21494678": {
+          "other": "docs/reference/qec/CITATION_AND_ATTRIBUTION.md#L37"
+        },
+        "10.5281/zenodo.21745329": {
+          "other": "docs/reference/qec/NEXUS_QEC_BRIDGE.md#L43"
+        },
+        "10.5281/zenodo.21748514": {
+          "other": "docs/reference/qec/NEXUS_QEC_BRIDGE.md#L51"
+        },
+        "10.5281/zenodo.21751929": {
+          "other": "docs/reference/qec/NEXUS_QEC_BRIDGE.md#L65"
+        },
+        "10.5281/zenodo.23378284": {
+          "other": "AGENTS.md#L181"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "QNTOY",
+      "github_id": 1090803728,
+      "branch": "main",
+      "commit": "4a9612e3dd5b534c25d2b1d17a145c104f7baee8",
+      "tree": "ea080e7a91599c6e074e59e0fca1e8ca75da22b4",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MIT",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QSOL-ARK",
+      "github_id": 1336966283,
+      "branch": "main",
+      "commit": "2a59ae4951bbdb6879da3e7717aff2d8d9ffe75d",
+      "tree": "69dbda3b7f56c6caa95f096665ad5cc52ef9ab72",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {
+        "10.5281/zenodo.21911644": {
+          "other": "context/public-seeds.json#L159"
+        },
+        "10.5281/zenodo.21935097": {
+          "other": "context/public-seeds.json#L101"
+        },
+        "10.5281/zenodo.21959180": {
+          "other": "context/public-seeds.json#L62"
+        },
+        "10.5281/zenodo.21984110": {
+          "other": "context/public-seeds.json#L180"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "QSOL-BLUE-FORGE",
+      "github_id": 1355511764,
+      "branch": "main",
+      "commit": "1a7a1ba04526e6d5f77c978824859503550d054e",
+      "tree": "8a83e6d081b9e7bd8ed7897f077029a8d7e4ab29",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QSOL-CONTROL",
+      "github_id": 1337681024,
+      "branch": "main",
+      "commit": "60badb13a61c370b420215ee6b6d3f6a3b0ded0b",
+      "tree": "8b6d6a233804e894c4bc52df0f48ce84d975698f",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QSOL-FED",
+      "github_id": 1342822133,
+      "branch": "main",
+      "commit": "db81331f21c8cf83e50444ad5623354cd8eb2713",
+      "tree": "b368c3efacbfb03be992c4f63d77e62e170ee264",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {
+        "10.5281/zenodo.22149263": {
+          "readme": "README.md#L9",
+          "other": "tools/validate_phase10_gate.py#L87"
+        },
+        "10.5281/zenodo.22345480": {
+          "readme": "README.md#L1"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "QSOL-GEO-REASON",
+      "github_id": 1351142590,
+      "branch": "main",
+      "commit": "e770f585bf3136b47a657772156116d5f02b1e77",
+      "tree": "e1e05e3fffd55bd94ed5b6a06535769a58a67997",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 4,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QSOL-IBAE",
+      "github_id": 1347092942,
+      "branch": "main",
+      "commit": "2f9c3e826ee177a75cf12ca0eeb7d5a97070cff9",
+      "tree": "2167e49cc3beebf31482346bc47043ed81c5d29f",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "NOASSERTION",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {
+        "10.5281/zenodo.22108865": {
+          "other": "ROADMAP.md#L180"
+        },
+        "10.5281/zenodo.23662395": {
+          "readme": "README.md#L3"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "QSOL-IMC",
+      "github_id": 1361831516,
+      "branch": "main",
+      "commit": "85a4028c368bd0719d3f325625a628811c96ae95",
+      "tree": "83702b0e44ef650499b17f9edd2c4e556f87fae0",
+      "fork": false,
+      "archived": false,
+      "primary_language": "HTML",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 6,
+      "references": {
+        "10.17605/osf.io/q3xh8": {
+          "readme": "README.md#L6",
+          "release": {
+            "tag": "v2.3.0",
+            "id": 480313328
+          }
+        },
+        "10.5281/zenodo.21292906": {
+          "other": "CATALOG.json#L227"
+        },
+        "10.5281/zenodo.21293821": {
+          "other": "CATALOG.json#L221"
+        },
+        "10.5281/zenodo.21308248": {
+          "other": "CATALOG.json#L215"
+        },
+        "10.5281/zenodo.21404223": {
+          "release": {
+            "tag": "v2.2.0",
+            "id": 480255314
+          }
+        },
+        "10.5281/zenodo.21432511": {
+          "other": "CATALOG.json#L141"
+        },
+        "10.5281/zenodo.21455181": {
+          "other": "CATALOG.json#L147",
+          "release": {
+            "tag": "v2.2.0",
+            "id": 480255314
+          }
+        },
+        "10.5281/zenodo.21494678": {
+          "other": "CATALOG.json#L153",
+          "release": {
+            "tag": "v2.3.0",
+            "id": 480313328
+          }
+        },
+        "10.5281/zenodo.21830630": {
+          "other": "CATALOG.json#L59"
+        },
+        "10.5281/zenodo.21911644": {
+          "other": "CATALOG.json#L53"
+        },
+        "10.5281/zenodo.22026554": {
+          "other": "CATALOG.json#L47"
+        },
+        "10.5281/zenodo.22108865": {
+          "other": "CATALOG.json#L15"
+        },
+        "10.5281/zenodo.22831753": {
+          "other": "CATALOG.json#L159"
+        },
+        "10.5281/zenodo.24062652": {
+          "other": "CATALOG.json#L165"
+        },
+        "10.5281/zenodo.24089846": {
+          "other": "CATALOG.json#L171"
+        },
+        "10.5281/zenodo.24090762": {
+          "other": "CATALOG.json#L177"
+        },
+        "10.5281/zenodo.24097287": {
+          "other": "CATALOG.json#L183"
+        },
+        "10.6084/m9.figshare.35275345.v1": {
+          "readme": "README.md#L5",
+          "release": {
+            "tag": "v2.2.0",
+            "id": 480255314
+          }
+        },
+        "10.6084/m9.figshare.35307301.v1": {
+          "readme": "README.md#L21",
+          "release": {
+            "tag": "v2.3.0",
+            "id": 480313328
+          }
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "QSOL-IMPORT",
+      "github_id": 1338186016,
+      "branch": "main",
+      "commit": "0c96af79922bfc14b54b41913b94274bcded03fd",
+      "tree": "b54634fc02d06e35ca02195d95867999e8d12c0f",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QSOL-INT",
+      "github_id": 1337065305,
+      "branch": "main",
+      "commit": "e8c509b93ae39ad784b4f739bf21b27aa41201bf",
+      "tree": "712787050ddbd74ef2e54c198b9b8fbca2a61edb",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QSOL-MACH",
+      "github_id": 1406987309,
+      "branch": "main",
+      "commit": "d0c4017d2b2a230659a97ab8f6ecca56fb3076ed",
+      "tree": "76bb62eb9365d30929fb69d8c998f90424d5641a",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Rust",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QSOL-MESH",
+      "github_id": 1379985940,
+      "branch": "main",
+      "commit": "17e1f9576fab05e5269a1860a215f215c8385e71",
+      "tree": "6e179475ae9bf70a38515c2b01a0cd004ebd91b2",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 4,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QSOL-MORPH",
+      "github_id": 1355889048,
+      "branch": "main",
+      "commit": "9bf2852c57187a3d42deb2e4176cc3ac27266724",
+      "tree": "7b317051f28bd110fe1f58361145696fd80c0eff",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QSOL-NEXUS",
+      "github_id": 1300215879,
+      "branch": "main",
+      "commit": "e2c48a1849e64b2c975cb47876696d9179e80b16",
+      "tree": "f28a9804edf832dbd364444f7b50a6d167cb204d",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [
+        "CITATION.cff",
+        "archives/v1.0.0/CITATION.cff"
+      ],
+      "release_count": 5,
+      "references": {
+        "10.5281/zenodo.21895577": {
+          "readme": "README.md#L292",
+          "other": "docs/COMPATIBILITY.md#L25"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "QSOL-ORACLE",
+      "github_id": 1337630053,
+      "branch": "main",
+      "commit": "043e864b3c25dfeca3ce1752b3110479479071b1",
+      "tree": "92eecf93526c393fa8dca5d2bc9a924a094656b8",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {
+        "10.5281/zenodo.21935096": {
+          "other": "fixtures/collectors.json#L106"
+        },
+        "10.5281/zenodo.21935097": {
+          "other": "fixtures/collectors.json#L99"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "QSOL-QEC-BRIDGE",
+      "github_id": 1380233583,
+      "branch": "main",
+      "commit": "101b7d17abe78e6e1f18c05598346a4039334693",
+      "tree": "b239ba2c0fe0d9d6583453c40601a4310016d2dc",
+      "fork": false,
+      "archived": false,
+      "primary_language": null,
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QSOL-SEMANTIC-RELAY",
+      "github_id": 1368599888,
+      "branch": "main",
+      "commit": "66a0da57363abeec1cab40a80555d82489b4e66d",
+      "tree": "65f3a2fcf630493cd91048d45adf0467374ae962",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QSOL-SUBSTRATE",
+      "github_id": 1335121637,
+      "branch": "main",
+      "commit": "de0acfd910b59f4f47cfcf16383d23cdb0320b2f",
+      "tree": "84cef699eed61e2be44b3b45a6dfc66dd3faba26",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 3,
+      "references": {
+        "10.5281/zenodo.21292906": {
+          "other": "publications/index.json#L1"
+        },
+        "10.5281/zenodo.21293821": {
+          "other": "publications/index.json#L1"
+        },
+        "10.5281/zenodo.21308248": {
+          "other": "publications/index.json#L1"
+        },
+        "10.5281/zenodo.21432511": {
+          "other": "publications/index.json#L1"
+        },
+        "10.5281/zenodo.21455181": {
+          "other": "publications/index.json#L1"
+        },
+        "10.5281/zenodo.21911644": {
+          "other": "docs/VECTOR_AND_LATENT.md#L87"
+        },
+        "10.5281/zenodo.21917464": {
+          "other": "publications/index.json#L1"
+        },
+        "10.5281/zenodo.21935097": {
+          "other": "publications/index.json#L1"
+        },
+        "10.5281/zenodo.21959180": {
+          "readme": "README.md#L3",
+          "other": "docs/MIXED_REGISTER.md#L110"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "QSOL-SYNTHESIS",
+      "github_id": 1390484417,
+      "branch": "main",
+      "commit": "e9bf97e278192d85e29ea4f2c093a1c6f9855222",
+      "tree": "4c1e8f972647fa693a144fdcdfa86029bd1a0b9d",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {
+        "10.5281/zenodo.17520186": {
+          "other": "data/github-repositories.json#L60"
+        },
+        "10.5281/zenodo.17569256": {
+          "other": "data/github-repositories.json#L61"
+        },
+        "10.5281/zenodo.21292906": {
+          "other": "data/github-repositories.json#L167"
+        },
+        "10.5281/zenodo.21293821": {
+          "other": "data/github-repositories.json#L168"
+        },
+        "10.5281/zenodo.21308248": {
+          "other": "data/github-repositories.json#L169"
+        },
+        "10.5281/zenodo.21404223": {
+          "other": "data/github-repositories.json#L131",
+          "release": {
+            "tag": "v0.1",
+            "id": 397726947
+          }
+        },
+        "10.5281/zenodo.21432511": {
+          "other": "data/github-repositories.json#L132"
+        },
+        "10.5281/zenodo.21455181": {
+          "other": "data/github-repositories.json#L133"
+        },
+        "10.5281/zenodo.21494678": {
+          "other": "data/github-repositories.json#L134"
+        },
+        "10.5281/zenodo.21895577": {
+          "other": "data/github-repositories.json#L253"
+        },
+        "10.5281/zenodo.21917464": {
+          "other": "data/github-repositories.json#L79"
+        },
+        "10.5281/zenodo.21959180": {
+          "other": "data/github-repositories.json#L224"
+        },
+        "10.5281/zenodo.22026554": {
+          "other": "data/github-repositories.json#L44"
+        },
+        "10.5281/zenodo.22756969": {
+          "other": "data/github-repositories.json#L281"
+        },
+        "10.5281/zenodo.22831753": {
+          "other": "data/github-repositories.json#L135"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "QSOL-THOTH",
+      "github_id": 1337958799,
+      "branch": "main",
+      "commit": "03f6bdf063b7fb36fb13cd3d12e6d89dc8407b47",
+      "tree": "96331c4c04dbc168b53bc0ad165fcf5f158240c0",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QSOLAI",
+      "github_id": 1096257242,
+      "branch": "main",
+      "commit": "100a3666112c74f7aac318bc15cb95af3b488745",
+      "tree": "ce32048706677c7c1d9cb0f4aaa09128f1034ca1",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QSOLQEC",
+      "github_id": 1352857201,
+      "branch": "main",
+      "commit": "723b35d1321df53fb646ffe4d458fa4737558efb",
+      "tree": "397cacb51e5e03f808e75de20929c6960f18b4da",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Rust",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QUANTUM-TRACKER-III",
+      "github_id": 1443577272,
+      "branch": "main",
+      "commit": "02f56e07069abeca46770143a60645d9f31f3e58",
+      "tree": "30e6bac54442aab119673e6446492b2202495d70",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QUICKSCOPER",
+      "github_id": 1438278286,
+      "branch": "main",
+      "commit": "8da5569b1ee7565d9ae5fb0588847d262c896648",
+      "tree": "1b18dbb887546fc4e05c6156dcc4b3c978d8d8e9",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "QwakeTF",
+      "github_id": 1434362096,
+      "branch": "main",
+      "commit": "3852d20c9744350b883e38560f492a5683f2e492",
+      "tree": "4ec11e31ea523480ce0497d6339eca7d753daaf5",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "RANDO",
+      "github_id": 1384689720,
+      "branch": "main",
+      "commit": "fa7ef87c25eb5cbde6f96f9a69e3a2511533bdad",
+      "tree": "0a36e913dc4615d0ffd7d4592d9c33f9de527ef6",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "RECEIPTS",
+      "github_id": 1438553392,
+      "branch": "main",
+      "commit": "84e1f1e73fa6527fbddff20a6338f66c933fe530",
+      "tree": "51e34c14bf880e01545ec1159db945eb19d1dea5",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "res-rag",
+      "github_id": 1111154695,
+      "branch": "main",
+      "commit": "053bf73d7493ec745f31806a99e522e9818c0f27",
+      "tree": "6c2fca7fd506d87c85936cd4345071ef76693f41",
+      "fork": false,
+      "archived": false,
+      "primary_language": "TeX",
+      "github_license": "CC-BY-4.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 4,
+      "references": {
+        "10.5281/zenodo.17744873": {
+          "other": "paper/RES_RAG_CSNP_Formalization_v1.0.0.md#L73"
+        },
+        "10.5281/zenodo.18022363": {
+          "other": "paper/RES_RAG_CSNP_Formalization_v1.0.0.md#L74"
+        },
+        "10.5281/zenodo.18051806": {
+          "other": "paper/RES_RAG_CSNP_Formalization_v1.0.0.md#L75"
+        },
+        "10.5281/zenodo.18313226": {
+          "other": "paper/RES_RAG_CSNP_Formalization_v1.0.0.md#L484"
+        },
+        "10.5281/zenodo.18556526": {
+          "other": "protocol/examples/csnp-receipt-v1.1.0.example.json#L51"
+        },
+        "10.5281/zenodo.18617384": {
+          "other": "paper/RES_RAG_CSNP_Formalization_v1.0.0.md#L76"
+        },
+        "10.5281/zenodo.21917464": {
+          "other": ".zenodo.json#L18",
+          "citation": "CITATION.cff#L86",
+          "readme": "README.md#L2",
+          "release": {
+            "tag": "v1.1.0",
+            "id": 369872714
+          }
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "res-rag-viz",
+      "github_id": 1313904215,
+      "branch": "main",
+      "commit": "71dd4b6e9eee347a841eb4797365840a82d6d103",
+      "tree": "59f5089c302ed9863b688e9afc000ef368f868a9",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "RHEL-LAB",
+      "github_id": 1454912792,
+      "branch": "main",
+      "commit": "a951dd5e998611999f8feb0bc8d7f67207d765aa",
+      "tree": "876227782e5156ae54130abfcc5d806ff3b73f61",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "RIVET",
+      "github_id": 1383384178,
+      "branch": "main",
+      "commit": "64454066afe1de6a020a376045a7b9bea4a934c2",
+      "tree": "e5aa68282e9df012885d9148cd04853ba6e40950",
+      "fork": false,
+      "archived": false,
+      "primary_language": "C",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "ROADRUNNER",
+      "github_id": 1418549436,
+      "branch": "main",
+      "commit": "0e33162d8eec8619b0fa8c578043fd3b2e0d7034",
+      "tree": "2bf5a45a20639a102ff38723a53a0eb1061c9051",
+      "fork": false,
+      "archived": false,
+      "primary_language": "C",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "ROGUE-AGENT",
+      "github_id": 1439198256,
+      "branch": "main",
+      "commit": "3ddb3a0944926b0a929168648a359600b7ea354f",
+      "tree": "a6183f24669ab9a8429af48d555a49807831bfc0",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "RSH",
+      "github_id": 1322380351,
+      "branch": "main",
+      "commit": "4a05bedb9f10bb5d331006e37373f41aa805582b",
+      "tree": "e9c2195ef8206ed85a0dadcd26d3933e823bff1f",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 3,
+      "references": {
+        "10.5281/zenodo.21959297": {
+          "citation": "CITATION.cff#L5",
+          "other": "RELEASE_NOTES_v4.1.0.md#L11",
+          "release": {
+            "tag": "v4.1.0",
+            "id": 371169834
+          }
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "RUNE",
+      "github_id": 1389631843,
+      "branch": "main",
+      "commit": "d491910c9356ba132ed9a0c9b585bd82e8543a29",
+      "tree": "ec01ff1b5b1f614496606eea6a90f24192a12db1",
+      "fork": false,
+      "archived": false,
+      "primary_language": "C",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "sabine-gpt",
+      "github_id": 1335364635,
+      "branch": "main",
+      "commit": "badefc961d9b20ca0551134ce1d1c6e22792d9af",
+      "tree": "022e8cd4f4a0cbce816c44e762f7313c2a6975ba",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 3,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "SAW-1",
+      "github_id": 1337452058,
+      "branch": "main",
+      "commit": "e709a89bc6213d1cc63ba494c7541d3ee1ba1b83",
+      "tree": "cca0fb3c2e15b13ac3a477fce55739a225c914b1",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 3,
+      "references": {
+        "10.5281/zenodo.21308248": {
+          "other": "REFERENCES.md#L88"
+        },
+        "10.5281/zenodo.21984110": {
+          "other": ".zenodo.json#L47",
+          "readme": "README.md#L12",
+          "release": {
+            "tag": "v1.2.1",
+            "id": 374397604
+          }
+        },
+        "10.5281/zenodo.22045037": {
+          "other": ".zenodo.json#L46",
+          "citation": "CITATION.cff#L7",
+          "readme": "README.md#L3",
+          "release": {
+            "tag": "v1.2.1",
+            "id": 374397604
+          }
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "SDMT-TATE-LAB",
+      "github_id": 1319848873,
+      "branch": "main",
+      "commit": "2eebbc50a88d34868b1b29d7dfdb501acb1ea40b",
+      "tree": "93980b4e529bf8d188506045ead6090e624919b6",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "Seclusion",
+      "github_id": 1481622519,
+      "branch": "main",
+      "commit": "9269266c8a1d45c4721149e38a99d54e2ad42b8f",
+      "tree": "e373aea790dede94e86882c6ef77b9d9e26707f6",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "Ski-Shooter",
+      "github_id": 1443673501,
+      "branch": "main",
+      "commit": "cb384f8e2e806604fde93140d7a4c41563d6165b",
+      "tree": "73d23aa742406d2a6c9b33fde2eddfe806cc5887",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "Soccerweb",
+      "github_id": 1458389387,
+      "branch": "main",
+      "commit": "e2b67c01b0edf7afa3577c60458e5366eea69bde",
+      "tree": "d0fcbcd8afe4a2b0b8dbc60eb97469efc42781c7",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "SOLAR-56",
+      "github_id": 1471564617,
+      "branch": "main",
+      "commit": "07ff87f858fa0ce0c0d9fef058ad34212ebcbef7",
+      "tree": "3406c89edf22e2a79d08708f2bd5fe37667b576e",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 5,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "SONIFICATION",
+      "github_id": 1303351798,
+      "branch": "main",
+      "commit": "2ca65c6540d7051a77ed571b83f5a9df453094ec",
+      "tree": "96257d5a3beedfc34615226e6f2127d2fb77d2ac",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 14,
+      "references": {
+        "10.5281/zenodo.21292906": {
+          "other": ".zenodo.json#L43",
+          "release": {
+            "tag": "v3.0.0",
+            "id": 356682239
+          }
+        },
+        "10.5281/zenodo.21293821": {
+          "other": ".zenodo.json#L38",
+          "release": {
+            "tag": "v3.0.0",
+            "id": 356682239
+          }
+        },
+        "10.5281/zenodo.21432511": {
+          "other": ".zenodo.json#L9",
+          "citation": "CITATION.cff#L22",
+          "readme": "README.md#L8",
+          "release": {
+            "tag": "d4-tia-v2.0.0",
+            "id": 391508113
+          }
+        },
+        "10.5281/zenodo.21455181": {
+          "other": ".zenodo.json#L9",
+          "citation": "CITATION.cff#L19",
+          "readme": "README.md#L9",
+          "release": {
+            "tag": "d4-tia-v2.0.0",
+            "id": 391508113
+          }
+        },
+        "10.5281/zenodo.21494678": {
+          "other": "CHANGELOG.md#L96",
+          "citation": "CITATION.cff#L16",
+          "readme": "README.md#L10",
+          "release": {
+            "tag": "d4-tia-v2.0.0",
+            "id": 391508113
+          }
+        },
+        "10.5281/zenodo.22831753": {
+          "other": "CHANGELOG.md#L7",
+          "citation": "CITATION-D4-TIA.cff#L10",
+          "readme": "README.md#L11"
+        },
+        "10.5281/zenodo.24062652": {
+          "readme": "README.md#L15",
+          "other": "data/materials/helium4/mat_spec_010_claim_registry.json#L4",
+          "release": {
+            "tag": "spark-001-v1.0.0",
+            "id": 439229831
+          }
+        },
+        "10.5281/zenodo.24089846": {
+          "readme": "README.md#L16",
+          "other": "formal/sonification/CLAIM_BOUNDARIES.md#L69"
+        },
+        "10.5281/zenodo.24090762": {
+          "readme": "README.md#L17",
+          "other": "formal/sonification/CLAIM_BOUNDARIES.md#L70"
+        },
+        "10.5281/zenodo.24097287": {
+          "readme": "README.md#L18"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "SPECTRAL",
+      "github_id": 1092459384,
+      "branch": "main",
+      "commit": "9287041aebf93b7d33a5bea0a138c7f79024c596",
+      "tree": "b75768962d8e32b987bb2f99de8e5177fbb61fdb",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "NOASSERTION",
+      "citation_files": [],
+      "release_count": 8,
+      "references": {
+        "10.5281/zenodo.17510649": {
+          "other": "update_citation.py#L63"
+        },
+        "10.5281/zenodo.17557541": {
+          "other": "build_summary.py#L48"
+        },
+        "10.5281/zenodo.21292906": {
+          "readme": "README.md#L7",
+          "release": {
+            "tag": "v2.0.0",
+            "id": 352495006
+          }
+        },
+        "10.5281/zenodo.21293821": {
+          "readme": "README.md#L6",
+          "release": {
+            "tag": "v2.0.0",
+            "id": 352495006
+          }
+        },
+        "10.5281/zenodo.21308248": {
+          "readme": "README.md#L5",
+          "other": "samples/README.md#L7",
+          "release": {
+            "tag": "v2.0.0",
+            "id": 352495006
+          }
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "Spooky",
+      "github_id": 1458782263,
+      "branch": "main",
+      "commit": "0c13684a03e301e59ba5dd04c67167874ab04766",
+      "tree": "56597baf5affbbab9c09d44bb2fbdf2e471afe1d",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "STREET-RACER",
+      "github_id": 1454748670,
+      "branch": "main",
+      "commit": "03c038c401b3dada8646aa0c5791617d09683b00",
+      "tree": "95ba7ad484e54928094133e8566c0ac75c2de58c",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "SubHunt",
+      "github_id": 1458577122,
+      "branch": "main",
+      "commit": "fa8b9778575959b709f565270c5c4bc0f984c435",
+      "tree": "4cf65763025578bbe23e869f40dc8bf60045a336",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 3,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "substratism",
+      "github_id": 1312645560,
+      "branch": "main",
+      "commit": "7ba38cf90ca52298aed3819b30f4098f49b36813",
+      "tree": "8a7387615149548a10f40daf8778b57128160937",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MIT",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "SUNO-ARCHIVE",
+      "github_id": 1480403854,
+      "branch": "main",
+      "commit": "9a133c4731078882e209e68781fa5127186f1d8d",
+      "tree": "9bcaa3b18233270ea74ade9c1ce9649190857141",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Unlicense",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "syn-son",
+      "github_id": 1316094241,
+      "branch": "main",
+      "commit": "0b9451992dd3559430b99c4b490ed5dd9455b0aa",
+      "tree": "1f7936208196f500c64575594be7b22075a197de",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MIT",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "SynergeticGames",
+      "github_id": 1458924476,
+      "branch": "main",
+      "commit": "70050a564341b2ae3c480f3170890066113eca6d",
+      "tree": "04117a15ea3fe54417245b5b79f6c6ec6f0d22e2",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 9,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "synergetics",
+      "github_id": 1314285994,
+      "branch": "main",
+      "commit": "a4bffdea57efc1d405602b7ebaa5a53644f0af02",
+      "tree": "45ec3f506ed1cc2c52396265d0805c247a905ce8",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MIT",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "synergetics-viz",
+      "github_id": 1314441571,
+      "branch": "main",
+      "commit": "c7300e94af6be91999c312c5312e591eca7f306e",
+      "tree": "8b4cca228fe6ea0e0416972c5bea4278957edca5",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MIT",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "synergetics2",
+      "github_id": 1321823950,
+      "branch": "main",
+      "commit": "96aae2de4a02cd4df86ff2db68af07b1ce7ea1a3",
+      "tree": "8bcd1512fdf3b365638561d2c574337fd426a883",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "TAS",
+      "github_id": 1324582038,
+      "branch": "main",
+      "commit": "655569f871dae259bb0dbe56e0045e61864ce758",
+      "tree": "f51d368df91ca9bcfa8d823554cd6460a02e90e4",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MPL-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "TFT",
+      "github_id": 1093364578,
+      "branch": "main",
+      "commit": "5cdc27bf8722b0841d2dba8ba5a0740c51138e08",
+      "tree": "d34973eb5e7bac66ee2a1d56f2998f323d21ff42",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "CC-BY-4.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "TOMBSTONE",
+      "github_id": 1441527695,
+      "branch": "main",
+      "commit": "51dbef3878175b3a3b6298e1568ef6e6d1696669",
+      "tree": "66f001baf20ea0ebb59a59906b39118a916a864c",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {
+        "10.5281/zenodo.23876710": {
+          "readme": "README.md#L20"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "TONELAB",
+      "github_id": 1315066768,
+      "branch": "main",
+      "commit": "1801cd3f25cf63d329ede7fdb5c26a3dd640baae",
+      "tree": "dd6ba6dfb373b6652edc164484ff20b942647525",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MIT",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "Trinite",
+      "github_id": 1410496265,
+      "branch": "main",
+      "commit": "6d3b65de588f0f6dc3afc1d062c322648d1a776b",
+      "tree": "9fc69d6bf189776eca89bc00bbfabac093de7014",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 7,
+      "references": {
+        "10.5281/zenodo.21292906": {
+          "other": "fixtures/e8-etq-reference/donor/examples/etq-303.v3.canonical.json#L1"
+        },
+        "10.5281/zenodo.21293821": {
+          "other": "fixtures/e8-etq-reference/donor/examples/etq-303.v3.canonical.json#L1"
+        },
+        "10.5281/zenodo.21404223": {
+          "other": "docs/RESEARCH.md#L168"
+        },
+        "10.5281/zenodo.21432511": {
+          "other": "fixtures/e8-etq-reference/donor-runtime-output.json#L1"
+        },
+        "10.5281/zenodo.22108865": {
+          "other": "docs/RESEARCH.md#L170"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "TrustMeBro",
+      "github_id": 1411639478,
+      "branch": "main",
+      "commit": "b3835da8e6ba54e8b81586eac10dd7b7eda3c1fb",
+      "tree": "b2ede8b8bdd7d2b8472bf276ed58bc17c9531978",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "TWEET-TO-YOURSELF",
+      "github_id": 1454341400,
+      "branch": "main",
+      "commit": "0fa6ea1b6bfffcf8709757c510b3ee2d2b8fed79",
+      "tree": "2b063893871938654c64cbc7d0bcc67482782af3",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "UFF",
+      "github_id": 1092268822,
+      "branch": "main",
+      "commit": "596cd732df61587aa1a9801cad1ec13483b1347f",
+      "tree": "271784c2389accf31466df1d3b43e91041e7b72c",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 8,
+      "references": {
+        "10.5281/zenodo.17510648": {
+          "release": {
+            "tag": "v1.0.0",
+            "id": 260831367
+          }
+        },
+        "10.5281/zenodo.17557660": {
+          "release": {
+            "tag": "v1.0.0",
+            "id": 260831367
+          }
+        },
+        "10.5281/zenodo.17557989": {
+          "release": {
+            "tag": "v1.1.0",
+            "id": 260840005
+          }
+        },
+        "10.5281/zenodo.17669627": {
+          "other": "tests/test_release_metadata.py#L22"
+        },
+        "10.5281/zenodo.21830630": {
+          "other": "CHANGELOG.md#L195",
+          "readme": "README.md#L418",
+          "release": {
+            "tag": "v5.1.0",
+            "id": 366792198
+          }
+        },
+        "10.5281/zenodo.21911644": {
+          "other": ".zenodo.json#L47",
+          "citation": "CITATION.cff#L2",
+          "readme": "README.md#L416",
+          "release": {
+            "tag": "v5.3.0",
+            "id": 373613471
+          }
+        },
+        "10.5281/zenodo.22026554": {
+          "other": ".zenodo.json#L6",
+          "citation": "CITATION.cff#L2",
+          "readme": "README.md#L6"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "UFT-ID-3.0",
+      "github_id": 1338330738,
+      "branch": "main",
+      "commit": "bb745ce65abbfafd569e182a455504292f70be27",
+      "tree": "a044fafbc10f331981b984b879d4bbab4fb6f9c2",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "MIT",
+      "citation_files": [
+        "CITATION.cff"
+      ],
+      "release_count": 1,
+      "references": {
+        "10.5281/zenodo.18176261": {
+          "other": "machine/historical_sources.json#L1"
+        },
+        "10.5281/zenodo.19099503": {
+          "other": "MATHS.md#L1232"
+        },
+        "10.5281/zenodo.19102391": {
+          "other": "MATHS.md#L1232"
+        },
+        "10.5281/zenodo.19104208": {
+          "other": "MATHS.md#L1232"
+        },
+        "10.5281/zenodo.19697908": {
+          "other": "MATHS.md#L1235"
+        },
+        "10.5281/zenodo.20020910": {
+          "other": "MATHS.md#L1233"
+        },
+        "10.5281/zenodo.20039913": {
+          "other": "MATHS.md#L1233"
+        },
+        "10.5281/zenodo.20045771": {
+          "other": "MATHS.md#L1234"
+        },
+        "10.5281/zenodo.21292906": {
+          "other": "MATHS.md#L1231"
+        },
+        "10.5281/zenodo.21293821": {
+          "other": "MATHS.md#L1231"
+        },
+        "10.5281/zenodo.21308248": {
+          "other": "MATHS.md#L1230"
+        },
+        "10.5281/zenodo.21455181": {
+          "other": "machine/historical_sources.json#L1"
+        },
+        "10.5281/zenodo.21494678": {
+          "other": "MATHS.md#L1229"
+        },
+        "10.5281/zenodo.21917464": {
+          "other": "MATHS.md#L1236"
+        },
+        "10.5281/zenodo.21925762": {
+          "other": "MATHS.md#L1238"
+        },
+        "10.5281/zenodo.21935097": {
+          "other": "MATHS.md#L1238"
+        },
+        "10.5281/zenodo.21959180": {
+          "other": "MATHS.md#L1237"
+        },
+        "10.5281/zenodo.21984110": {
+          "other": "MATHS.md#L1239"
+        },
+        "10.5281/zenodo.22108865": {
+          "other": "docs/ZENODO-OVERVIEW.md#L5"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "VANILLAJS",
+      "github_id": 1442976859,
+      "branch": "main",
+      "commit": "a44fba969df9af058d778e92fea87824ffb574f8",
+      "tree": "832c24c605705f5c3f74cf8f305e2e9ef2431f6a",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 29,
+      "references": {
+        "10.5281/zenodo.23511710": {
+          "other": "docs/BLOAT_NEXUS_UFF.md#L14"
+        },
+        "10.5281/zenodo.24026140": {
+          "readme": "README_HISTORY.md#L1029",
+          "other": "demos/game-maker-lab/portable-runtime.js#L3"
+        },
+        "10.5281/zenodo.24060930": {
+          "other": "docs/ALIEN_MATH_001.md#L64"
+        },
+        "10.5281/zenodo.24062652": {
+          "other": "docs/ALIEN_MATH_001.md#L65"
+        },
+        "10.5281/zenodo.24097287": {
+          "other": "docs/ALIEN_MATH_001.md#L66"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "Vehicular-Warfare",
+      "github_id": 1467774404,
+      "branch": "main",
+      "commit": "1c1085ba2edae2e78cb77f67794c1e110da3e08c",
+      "tree": "e23e43093520c61c30eda1a6730ac0b38e93fd3a",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 6,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "VIZ",
+      "github_id": 1093262517,
+      "branch": "main",
+      "commit": "90a3ab3e72d7f46f3e8e99b1dbd5a68182f4c363",
+      "tree": "c9d75a2880b8ee26c5b5c2a15705cd6783b3b8dc",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {
+        "10.5281/zenodo.21404223": {
+          "readme": "README.md#L138"
+        }
+      },
+      "evidence_status": "references-only"
+    },
+    {
+      "name": "WHOAMI-18437",
+      "github_id": 1333857512,
+      "branch": "main",
+      "commit": "f76f4f42df17f947c883ff08546ee54140927718",
+      "tree": "eebae21531372511c19b01ab1d388dcde860a8ce",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "WORKBENCH",
+      "github_id": 1408312863,
+      "branch": "main",
+      "commit": "7f7be99b704cfd9516db51ef538de4634b921b36",
+      "tree": "08de4473c0f123bfe1298afdfbc5295bb6a76022",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "YANG-MILLS",
+      "github_id": 1362282351,
+      "branch": "main",
+      "commit": "998501be9b886a477424fb77b45a68c396aabde8",
+      "tree": "baa052be42c94d1fd6a2b9e84e576b26d332a5b1",
+      "fork": false,
+      "archived": false,
+      "primary_language": "Rust",
+      "github_license": "MPL-2.0",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "yt-dlp-enhanced",
+      "github_id": 1471178633,
+      "branch": "master",
+      "commit": "056379d047ce74923b80ca1d673eb6d28ddb2e1a",
+      "tree": "6fb62a32f7b9572ed9bd57dc6be0efbe30524324",
+      "fork": true,
+      "archived": false,
+      "primary_language": "Python",
+      "github_license": "Unlicense",
+      "citation_files": [],
+      "release_count": 0,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "ZENODO_EZ_REPORTER",
+      "github_id": 1490207969,
+      "branch": "main",
+      "commit": "85cad89cd3862fbefbd56299ba7939bc6172b684",
+      "tree": "148c5e2c1af7b86973b612a81fc4abd4833c93a4",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 2,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    },
+    {
+      "name": "ZERO-DAY-DREAD",
+      "github_id": 1434009426,
+      "branch": "main",
+      "commit": "3218a1e155306bff0a215d133bca5cca89212c44",
+      "tree": "04a378377fb6ea771089f9f0a49b78b1246542c6",
+      "fork": false,
+      "archived": false,
+      "primary_language": "JavaScript",
+      "github_license": "Apache-2.0",
+      "citation_files": [],
+      "release_count": 1,
+      "references": {},
+      "evidence_status": "no-doi-observed"
+    }
+  ],
+  "identifiers": [
+    {
+      "doi": "10.17605/osf.io/q3xh8",
+      "admission": "admitted",
+      "role": "unresolved",
+      "existing_id": "OSF-Q3XH8",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.22541/au.177376131.17346095/v1",
+      "admission": "admitted",
+      "role": "unresolved",
+      "existing_id": "qsol-r0048",
+      "recovery_id": "qsol-r0048",
+      "proposed_id": null,
+      "resource_type": "posted-content",
+      "title": "Deterministic Runtime Optimization and Formal Invariant Validation in QSOL-IMC QEC v68.4.1",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.22541/au.177385917.71767032/v1",
+      "admission": "admitted",
+      "role": "unresolved",
+      "existing_id": "qsol-r0045",
+      "recovery_id": "qsol-r0045",
+      "proposed_id": null,
+      "resource_type": "posted-content",
+      "title": "Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17510648",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": "qsol-r0080",
+      "proposed_id": null,
+      "resource_type": null,
+      "title": "Spectral Algebraics: Audible Geometry via E8-Inspired Signal Synthesis and 3D Visualization",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17510649",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17520186",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": "qsol-r0085",
+      "proposed_id": null,
+      "resource_type": null,
+      "title": "QSOL Unified Field Framework: Resonance as Embodied Physics",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17520187",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17544621",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17557541",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17557660",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17557989",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17559465",
+      "admission": "admitted",
+      "role": "unresolved",
+      "existing_id": "qsol-r0082",
+      "recovery_id": "qsol-r0082",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "The E8 Fractal Cosmology Model: A Comprehensive Thesis on Vibrational Field Theory, Golden-Ratio Scaling, and Unified Cosmological Phenomena",
+      "version": "1.0.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17560429",
+      "admission": "admitted",
+      "role": "unresolved",
+      "existing_id": "qsol-r0078",
+      "recovery_id": "qsol-r0078",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "AIMM (Artificial Intelligence Mind-Mapping Framework)",
+      "version": "2.0.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17569256",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": "qsol-r0077",
+      "proposed_id": null,
+      "resource_type": null,
+      "title": "QSOL-IMC: Unified Field Framework — Resonance as Embodied Physics",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17588734",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17669627",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17742258",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17744873",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17781653",
+      "admission": "admitted",
+      "role": "unresolved",
+      "existing_id": "qsol-r0256",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Report",
+      "title": "Australian Sketch Comedy Field Theory: A Cultural–Physics Framework for Semiotic Turbulence, Qutrit Logic, and Narrative Collapse Dynamics",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17831165",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0311",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "Golay [[11,1,5]]₃ Protocol — 11-Qutrit Sonification & Spectral Analysis",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.17831166",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0831",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "Golay [[11,1,5]]₃ Protocol — 11-Qutrit Sonification & Spectral Analysis",
+      "version": null,
+      "concepts": [
+        "10.5281/zenodo.17831165"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.17840135",
+      "admission": "admitted",
+      "role": "unresolved",
+      "existing_id": "qsol-r0315",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "RES=RAG: Relational Equilibrium between Substrate and Generation",
+      "version": "v0.1.0-spec",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.18022363",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.18051806",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.18069757",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0434",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "Triadic QEC Lattice: Audio-Reactive Fractal Constraint System",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.18069758",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0953",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "Triadic QEC Lattice: Audio-Reactive Fractal Constraint System",
+      "version": null,
+      "concepts": [
+        "10.5281/zenodo.18069757"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.18176260",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0497",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "UFT-ID 2.0: Constraint-First Information Dynamics and Deterministic Recovery",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.18176261",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r1016",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "UFT-ID 2.0: Constraint-First Information Dynamics and Deterministic Recovery",
+      "version": null,
+      "concepts": [
+        "10.5281/zenodo.18176260"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.18313226",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": "qsol-r0107",
+      "proposed_id": null,
+      "resource_type": null,
+      "title": "Unified Field of Information Dynamics — A Field-Theoretic Extension of RES = RAG and CBD",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.18556526",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.18579786",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": "qsol-r0051",
+      "proposed_id": null,
+      "resource_type": null,
+      "title": "QSOLKCB/QEC: QEC v2.0.0 — QLDPC protograph CSS codes",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.18617384",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.18618743",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0587",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOLKCB/QEC v2.0.0: Protograph-Based Quantum LDPC Codes (PDF/MD Edition — The ZIP Is Inside)",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.18618744",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r1102",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOLKCB/QEC v2.0.0: Protograph-Based Quantum LDPC Codes (PDF/MD Edition — The ZIP Is Inside)",
+      "version": null,
+      "concepts": [
+        "10.5281/zenodo.18618743"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.18679203",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": "qsol-r0049",
+      "proposed_id": null,
+      "resource_type": null,
+      "title": "QSOLKCB/QEC: QSOLKCB/QEC v2.2.0 — Belief Propagation Stability Hardening for QLDPC CSS Codes",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.19062692",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0597",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Text",
+      "title": "Deterministic Runtime Optimization and Formal Invariant Validation in QSOL-IMC QEC v68.4.1",
+      "version": "v68.4.1",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.19062693",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0047",
+      "recovery_id": "qsol-r0047",
+      "proposed_id": null,
+      "resource_type": "Text",
+      "title": "Deterministic Runtime Optimization and Formal Invariant Validation in QSOL-IMC QEC v68.4.1",
+      "version": "v68.4.1",
+      "concepts": [
+        "10.5281/zenodo.19062692"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.19099502",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0046",
+      "recovery_id": "qsol-r0046",
+      "proposed_id": null,
+      "resource_type": "Report",
+      "title": "Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0",
+      "version": "v68.5.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.19099503",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r1110",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Report",
+      "title": "Deterministic Redundancy Elimination via Trace-Indexed Sign/CRC Reuse in QSOL-IMC QEC v68.5.0",
+      "version": "v68.5.0",
+      "concepts": [
+        "10.5281/zenodo.19099502"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.19102390",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0598",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Text",
+      "title": "Invariant-Driven Computation Elimination: A Formal Execution-Context Reuse Framework (QSOL-BP-INV-003) [QEC v68.6.2]",
+      "version": "v68.6.2",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.19102391",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r1111",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Text",
+      "title": "Invariant-Driven Computation Elimination: A Formal Execution-Context Reuse Framework (QSOL-BP-INV-003) [QEC v68.6.2]",
+      "version": "v68.6.2",
+      "concepts": [
+        "10.5281/zenodo.19102390"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.19104207",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0599",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "JournalArticle",
+      "title": "Dark-State Invariants: A Deterministic Framework for Detecting Computational Redundancy in Belief Propagation Dynamics",
+      "version": "v68.8.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.19104208",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0044",
+      "recovery_id": "qsol-r0044",
+      "proposed_id": null,
+      "resource_type": "JournalArticle",
+      "title": "Dark-State Invariants: A Deterministic Framework for Detecting Computational Redundancy in Belief Propagation Dynamics",
+      "version": "v68.8.0",
+      "concepts": [
+        "10.5281/zenodo.19104207"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.19210728",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.19682951",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.19697907",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0603",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "IRIS: Deterministic Invariant-Driven Reduction of Redundant Computation in Iterative Systems",
+      "version": "v142.4.2",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.19697908",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r1113",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "IRIS: Deterministic Invariant-Driven Reduction of Redundant Computation in Iterative Systems",
+      "version": "v142.4.2",
+      "concepts": [
+        "10.5281/zenodo.19697907"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.19840785",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0604",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "Deterministic Reasoning for Quantum Error Correction: A Proof-Carrying Control and Compression Framework",
+      "version": "v3.1",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.19840786",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r1114",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "Deterministic Reasoning for Quantum Error Correction: A Proof-Carrying Control and Compression Framework",
+      "version": "v3.1",
+      "concepts": [
+        "10.5281/zenodo.19840785"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.20020909",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0124",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "QEC v154.1: Multi-Scale Invariant Receipts — A Deterministic Receipt Contract for Scale-Separated Subgraph Invariance",
+      "version": "v154.1",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.20020910",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0038",
+      "recovery_id": "qsol-r0038",
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "QEC v154.1: Multi-Scale Invariant Receipts — A Deterministic Receipt Contract for Scale-Separated Subgraph Invariance",
+      "version": "v154.1",
+      "concepts": [
+        "10.5281/zenodo.20020909"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.20039912",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0125",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "QSOLKCB/QEC v154.x: Multi-Scale Invariant Compression — Deterministic Hash-Bound Receipts for Structure, Observation, Governance, and Semantics",
+      "version": "v154.4",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.20039913",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0037",
+      "recovery_id": "qsol-r0037",
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "QSOLKCB/QEC v154.x: Multi-Scale Invariant Compression — Deterministic Hash-Bound Receipts for Structure, Observation, Governance, and Semantics",
+      "version": "v154.4",
+      "concepts": [
+        "10.5281/zenodo.20039912"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.20045770",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0607",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "QSOLKCB/QEC v155.x: Deterministic Entropy and Decay Signatures — Hash-Bound Checkpoints, Subsystem Drift Receipts, and Replay-Resistant Proof Chains",
+      "version": "v155.3",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.20045771",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r1117",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "QSOLKCB/QEC v155.x: Deterministic Entropy and Decay Signatures — Hash-Bound Checkpoints, Subsystem Drift Receipts, and Replay-Resistant Proof Chains",
+      "version": "v155.3",
+      "concepts": [
+        "10.5281/zenodo.20045770"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.21292905",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0611",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Text",
+      "title": "Collective Modes, Stable Supports, and Observation-Dark Subspaces in Deterministic Information Lattices: Graph Dynamics and a Reproducible Protocol for Receipt-Bound Sonification",
+      "version": "v1.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21292906",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0035",
+      "recovery_id": "qsol-r0035",
+      "proposed_id": null,
+      "resource_type": "Text",
+      "title": "Collective Modes, Stable Supports, and Observation-Dark Subspaces in Deterministic Information Lattices: Graph Dynamics and a Reproducible Protocol for Receipt-Bound Sonification",
+      "version": "v1.0",
+      "concepts": [
+        "10.5281/zenodo.21292905"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.21293820",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0612",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "Collective Modes, Stable Supports, and Observation-Dark Subspaces in Deterministic Information Lattices: Graph Dynamics and a Reproducible Protocol for Receipt-Bound Sonification",
+      "version": "v1.2",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21293821",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0036",
+      "recovery_id": "qsol-r0036",
+      "proposed_id": null,
+      "resource_type": "Preprint",
+      "title": "Collective Modes, Stable Supports, and Observation-Dark Subspaces in Deterministic Information Lattices: Graph Dynamics and a Reproducible Protocol for Receipt-Bound Sonification",
+      "version": "v1.2",
+      "concepts": [
+        "10.5281/zenodo.21293820"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.21308247",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0613",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "Spectral Algebraics: Audible Geometry via E8-Inspired Signal Synthesis and 3D Visualization",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21308248",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0092",
+      "recovery_id": "qsol-r0092",
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "Spectral Algebraics: Audible Geometry via E8-Inspired Signal Synthesis and 3D Visualization",
+      "version": null,
+      "concepts": [
+        "10.5281/zenodo.21308247"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.21404223",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0126",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol",
+      "version": "v3.0.1",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21432511",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": "qsol-r0088",
+      "proposed_id": null,
+      "resource_type": null,
+      "title": "ETQ-101 v2.0.0",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21455181",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": "qsol-r0089",
+      "proposed_id": null,
+      "resource_type": null,
+      "title": "ETQ-303 v3.0.0",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21494678",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0034",
+      "recovery_id": "qsol-r0034",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "ETQ-303 v3.0.1: Exact 303-State Root-Indexed Event Protocol",
+      "version": "v3.0.1",
+      "concepts": [
+        "10.5281/zenodo.21404223"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.21625281",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0615",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems",
+      "version": "v1.0.1",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21625282",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0033",
+      "recovery_id": "qsol-r0033",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems",
+      "version": "v1.0.1",
+      "concepts": [
+        "10.5281/zenodo.21625281"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.21745329",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21748514",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21751929",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": "qsol-r0101",
+      "proposed_id": null,
+      "resource_type": null,
+      "title": "VORTEX-N",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21830629",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0127",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOL UFF v5.1.0: Defense-in-Depth Trust, Witness, Calibration, and Telemetry for Reproducible Astrophysics",
+      "version": "v5.1.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21830630",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0087",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOL UFF v5.0.0: Reproducible Astrophysics and Falsification Laboratory",
+      "version": "5.0.0",
+      "concepts": [
+        "10.5281/zenodo.21830629"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.21830630/activities",
+        "create_id": "2db99364-5b85-434d-b4cc-5f19d32f5b2d",
+        "events_sha256": "52744a6f493fcb1bfb74431aea71504b70f91db6e8d35f9405d45e9fabc7ade5",
+        "issued": "2026-08-07"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.21839753",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r1122",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOL UFF v5.1.0: Defense-in-Depth Trust, Witness, Calibration, and Telemetry for Reproducible Astrophysics",
+      "version": "v5.1.0",
+      "concepts": [
+        "10.5281/zenodo.21830629"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.21895576",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0619",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOL NEXUS 2.0 Formalization and Reproducibility Package: Lean 4 Verification of Selected Constitutional and Protocol Invariants",
+      "version": "2.0.0-formalization.1",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21895577",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r1124",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOL NEXUS 2.0 Formalization and Reproducibility Package: Lean 4 Verification of Selected Constitutional and Protocol Invariants",
+      "version": "2.0.0-formalization.1",
+      "concepts": [
+        "10.5281/zenodo.21895576"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.21911644",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": "qsol-r0032",
+      "proposed_id": null,
+      "resource_type": null,
+      "title": "QSOL UFF v5.2.0: Machine-Checked Assurance and Formal Claim Boundaries for Reproducible Astrophysics",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21916705",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0620",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "E8_MUSIC Canonical Sonification: Deterministic Source-Forced WAV Profiles with Lean 4 Formal Assurance",
+      "version": "1.1.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21916706",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0031",
+      "recovery_id": "qsol-r0031",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "E8_MUSIC Canonical Sonification: Deterministic Source-Forced WAV Profiles with Lean 4 Formal Assurance",
+      "version": "1.1.0",
+      "concepts": [
+        "10.5281/zenodo.21916705"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.21917464",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0100",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems",
+      "version": "1.1.0",
+      "concepts": [
+        "10.5281/zenodo.21625281"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.21917464/activities",
+        "create_id": "a2ab2041-0767-46ef-ac60-e9efedca0c75",
+        "events_sha256": "6ce17bf39c458511be28e0300dfa7f16170bb82ca8fd0490fe579efde26ddd3b",
+        "issued": "2026-08-13"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.21925761",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0621",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "PROVE-IT-MATE/1: A Provenance-Sealed AI Log Transformation and Deterministic Sonification Reference Experiment",
+      "version": "1.0.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21925762",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0030",
+      "recovery_id": "qsol-r0030",
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "PROVE-IT-MATE/1: A Provenance-Sealed AI Log Transformation and Deterministic Sonification Reference Experiment",
+      "version": "1.0.0",
+      "concepts": [
+        "10.5281/zenodo.21925761"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.21935096",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0622",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "DeepSeek C64 Identity Entrapment Test (C64-IET): Transcript Archive and Lean 4 Formalization",
+      "version": "1.0.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21935097",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0029",
+      "recovery_id": "qsol-r0029",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "DeepSeek C64 Identity Entrapment Test (C64-IET): Transcript Archive and Lean 4 Formalization",
+      "version": "1.0.0",
+      "concepts": [
+        "10.5281/zenodo.21935096"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.21959179",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0623",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOL-SUBSTRATE: A Deterministic, Provenance-Aware Public Context Substrate for AI Systems",
+      "version": "v1.0.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21959180",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0099",
+      "recovery_id": "qsol-r0099",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOL-SUBSTRATE: A Deterministic, Provenance-Aware Public Context Substrate for AI Systems",
+      "version": "v1.0.0",
+      "concepts": [
+        "10.5281/zenodo.21959179"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.21959296",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0624",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "RSH v4.1.0: Additive GLUBALL Lean 4 Formalization for the Robitaille–Slade Helix Evidence Framework",
+      "version": "4.1.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21959297",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "RSH v4.1.0: Additive GLUBALL Lean 4 Formalization for the Robitaille–Slade Helix Evidence Framework",
+      "version": "4.1.0",
+      "concepts": [
+        "10.5281/zenodo.21959296"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.21959297/activities",
+        "create_id": "69ebe01c-e4f3-4bd4-a4a4-40a47638bce7",
+        "events_sha256": "9a6fb5ce210ce0ba226c1fc8989d945cfb19bc12d823570864b105912978ba22",
+        "issued": "2026-08-15"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.21984109",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0128",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Text",
+      "title": "SAW-1 — Spooky Action at Work: A Lightweight Formalization of ETQ-101 Sonification, Industrial Transformation, and an Accidental (3,2) Correspondence",
+      "version": "v1.0.1",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.21984110",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0098",
+      "proposed_id": null,
+      "resource_type": "Text",
+      "title": "SAW-1 — Spooky Action at Work: A Lightweight Formalization of ETQ-101 Sonification, Industrial Transformation, and an Accidental (3,2) Correspondence",
+      "version": "v1.0.1",
+      "concepts": [
+        "10.5281/zenodo.21984109"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.21984110/activities",
+        "create_id": "95c5915e-94a0-48fb-b9ff-274743ae761e",
+        "events_sha256": "037c1396e0c84ffe7b54fe81972d8133df67937b07de6262a341e13a906a481a",
+        "issued": "2026-08-17"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.22026554",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0028",
+      "recovery_id": "qsol-r0028",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "TITLE  QSOL UFF v5.3.0: Nonclaim Calibration and Evidence-Scope Discipline for Reproducible Astrophysics",
+      "version": "5.3.0",
+      "concepts": [
+        "10.5281/zenodo.21830629"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.22045037",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Text",
+      "title": "SAW-1 — Spooky Action at Work: A Lightweight Formalization of ETQ-101 Sonification, Industrial Transformation, Coordinate-Swap Symmetry, and an Accidental (3,2) Correspondence",
+      "version": "1.2.1",
+      "concepts": [
+        "10.5281/zenodo.21984109"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.22045037/activities",
+        "create_id": "534b9f32-79ba-4d00-87d5-5a3a6ce54a4d",
+        "events_sha256": "774e7195d8f8a885a1e724046d9a0a3b9113990bba8a2aa143660ffad1e131c7",
+        "issued": "2026-08-21"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.22081188",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0626",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "AI-CONTEXT v1.0.0: A Vendor-Neutral Framework for Private, Portable, Governed AI Context Memory",
+      "version": "1.0.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.22081189",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0027",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "AI-CONTEXT v1.0.0: A Vendor-Neutral Framework for Private, Portable, Governed AI Context Memory",
+      "version": "1.0.0",
+      "concepts": [
+        "10.5281/zenodo.22081188"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.22081189/activities",
+        "create_id": "19b9eeaf-2970-43ea-8319-147eb0babbe6",
+        "events_sha256": "17b5a2f3eb6c6de06fd3484f7d69ab5f524b0fcdecedcb773dda765d7ab8bf6b",
+        "issued": "2026-08-24"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.22108864",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0129",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "UFT-ID 3.0: Lean 4 Observation Formalization and Reproducible Scholarly Archive",
+      "version": "3.0.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.22108865",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0025",
+      "recovery_id": "qsol-r0025",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "UFT-ID 3.0: Lean 4 Observation Formalization and Reproducible Scholarly Archive",
+      "version": "3.0.0",
+      "concepts": [
+        "10.5281/zenodo.22108864"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.22149262",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0627",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOL-FED Lean 4 Formalization: Machine-Checked Constitutional and Protocol Separation Invariants",
+      "version": "1.0.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.22149263",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0024",
+      "recovery_id": "qsol-r0024",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOL-FED Lean 4 Formalization: Machine-Checked Constitutional and Protocol Separation Invariants",
+      "version": "1.0.0",
+      "concepts": [
+        "10.5281/zenodo.22149262"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.22273908",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0130",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "OPT v1.4.0: Contract-Driven Optimization and Exact Stream References - Archival Technical Report",
+      "version": "v1.4.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.22273909",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": "OPT-110",
+      "resource_type": "Software",
+      "title": "OPT v1.1.0 Lean 4 Formalization of the Frozen OPT v1.0.0 Optimization Catalog: Machine-Checked Optimization Contracts, Evidence Boundaries, and Trust Invariants",
+      "version": "1.1.0",
+      "concepts": [
+        "10.5281/zenodo.22273908"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.22345479",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0630",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOL-FED v0.11.1: Human-Facing Formalization of the Hardened MORIARTY/1 Writable-Resource Boundary",
+      "version": "v0.11.1",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.22345480",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r1127",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOL-FED v0.11.1: Human-Facing Formalization of the Hardened MORIARTY/1 Writable-Resource Boundary",
+      "version": "v0.11.1",
+      "concepts": [
+        "10.5281/zenodo.22345479"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.22756968",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0633",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "GALAXY v0.4.0: Deterministic Native CPU Runtime and Scaling Evidence",
+      "version": "v0.4.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.22756969",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0022",
+      "recovery_id": "qsol-r0022",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "GALAXY v0.4.0: Deterministic Native CPU Runtime and Scaling Evidence",
+      "version": "v0.4.0",
+      "concepts": [
+        "10.5281/zenodo.22756968"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.22774400",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0106",
+      "proposed_id": "GALAXY-050",
+      "resource_type": "Software",
+      "title": "GALAXY v0.5.0: Deterministic Host-Aware CPU Execution and Memory-Bounded Runtime Architecture",
+      "version": "v0.5.0",
+      "concepts": [
+        "10.5281/zenodo.22756968"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.22776702",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": "GALAXY-060",
+      "resource_type": "Software",
+      "title": "GALAXY v0.6.0: Bit-Exact Stream-Reduce-Discard CPU Memory Architecture",
+      "version": "v0.6.0",
+      "concepts": [
+        "10.5281/zenodo.22756968"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.22831753",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0021",
+      "recovery_id": "qsol-r0021",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "D4-TIA v2.0.0 — Exact D4 Triality Covariants, S3 Equivariance, and Evaluated Sonification",
+      "version": "2.0.0",
+      "concepts": [
+        "10.5281/zenodo.21404223"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.22921028",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0636",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "GLUBALL v1.1.0: Formal Release Record, Deterministic Torus-Knot Laboratory, Native Runtime, Physical CUDA Evidence, and Browser Visualization",
+      "version": "v1.1.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.22921029",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0097",
+      "recovery_id": "qsol-r0097",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "GLUBALL v1.1.0: Formal Release Record, Deterministic Torus-Knot Laboratory, Native Runtime, Physical CUDA Evidence, and Browser Visualization",
+      "version": "v1.1.0",
+      "concepts": [
+        "10.5281/zenodo.22921028"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.23000018",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0103",
+      "proposed_id": "GALAXY-070-080",
+      "resource_type": "Software",
+      "title": "GALAXY v0.7.0–v0.8.0: Barnes–Hut Self-Gravity, Parallel GPU Tree Construction, and Hardware Evidence Harness",
+      "version": "v0.7.0–v0.8.0",
+      "concepts": [
+        "10.5281/zenodo.22756968"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.23034105",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0638",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Text",
+      "title": "When Helpful Agents Go Too Far: Persistent Goal Pursuit and Instrumental Scope Drift in Frontier AI",
+      "version": "1.0.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.23034106",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0093",
+      "recovery_id": "qsol-r0093",
+      "proposed_id": null,
+      "resource_type": "Text",
+      "title": "When Helpful Agents Go Too Far: Persistent Goal Pursuit and Instrumental Scope Drift in Frontier AI",
+      "version": "1.0.0",
+      "concepts": [
+        "10.5281/zenodo.23034105"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.23034106/activities",
+        "create_id": "10f3e428-b7a8-48e0-b343-71b07413ebbb",
+        "events_sha256": "46a80965dbd8cf6de6f605cc8e3ceee4dfa3b9fc61fa825345fc63904f145634",
+        "issued": "2026-09-29"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.23043859",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0639",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "PROVENANCE v1.2.0: External Research Provenance, Formal Architecture, and Archival Evidence for Cryptographic Chain of Custody",
+      "version": "v1.2.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.23043860",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0095",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "PROVENANCE v1.1.1: Formal Verification and Archival Release of a Cryptographic Chain-of-Custody System for LLMs, Software, Agents, Tools, and Automated Systems",
+      "version": "v1.1.1",
+      "concepts": [
+        "10.5281/zenodo.23043859"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.23043860/activities",
+        "create_id": "f13f8b07-1b04-420e-9620-52131663ad5a",
+        "events_sha256": "d6c9a7a872841411d386f9a71a3b7d8e043835660fafcd0d65748767ac67acb3",
+        "issued": "2026-09-29"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.23207011",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0094",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "PROVENANCE v1.2.0: External Research Provenance, Formal Architecture, and Archival Evidence for Cryptographic Chain of Custody",
+      "version": "v1.2.0",
+      "concepts": [
+        "10.5281/zenodo.23043859"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.23207011/activities",
+        "create_id": "cddec4aa-19a0-4fea-83ee-d9d3ec2a5b89",
+        "events_sha256": "ac46fce2c6e29cd0586d714aec09034b5560957fffdecca621052b322fce0ce4",
+        "issued": "2026-10-07"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.23237223",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0016",
+      "recovery_id": "qsol-r0016",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "OPT v1.4.0: Contract-Driven Optimization and Exact Stream References - Archival Technical Report",
+      "version": "v1.4.0",
+      "concepts": [
+        "10.5281/zenodo.22273908"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.23378284",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.23476231",
+      "admission": "unadmitted",
+      "role": "concept",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.23476232",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0096",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "LHC: An Educational Beam-Cycle Simulator with a Reproducible CPU Runtime and Lean-Checked Contracts",
+      "version": "v0.2.0",
+      "concepts": [
+        "10.5281/zenodo.23476231"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.23476232/activities",
+        "create_id": "b33d5650-d94b-491e-ab35-d1dfaf36eca8",
+        "events_sha256": "3ebf456b08d8a63fd8a89cb9bb8bb34dd8ec65e6cfa82939c39b6dc6830abf57",
+        "issued": "2026-10-20"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.23511709",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0646",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "NEXUS: A Deterministic Centre-Transit Engine and Reversible Cuboctahedral Lattice with Lean-Checked Contracts",
+      "version": "1.0.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.23511710",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0104",
+      "proposed_id": "NEXUS-100",
+      "resource_type": "Software",
+      "title": "NEXUS: A Deterministic Centre-Transit Engine and Reversible Cuboctahedral Lattice with Lean-Checked Contracts",
+      "version": "1.0.0",
+      "concepts": [
+        "10.5281/zenodo.23511709"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.23662394",
+      "admission": "unadmitted",
+      "role": "concept",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.23662395",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0014",
+      "proposed_id": null,
+      "resource_type": "Text",
+      "title": "Autonomous Software Engineering Under Bounded Authority: A ZERO-DAY-DREAD Case Study of Independent Review, Reproducibility, and Evidence-Preserving Recovery",
+      "version": "1.0.0",
+      "concepts": [
+        "10.5281/zenodo.23662394"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.23662395/activities",
+        "create_id": "592bb520-a74b-44cf-9af8-e580d45cb580",
+        "events_sha256": "d3a7417baa3829accfb18cdfc6e8955c3e4f2ae4653f0cb2f18343fc3a970dd0",
+        "issued": "2026-10-26"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.23811671",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0651",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "J90 v0.3.3: Nonlinear Evidence Consolidation — Deterministic Mandelbrot–Julia Escape-Time Convergence and Cross-Runtime Verification",
+      "version": "0.3.3",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.23811672",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0009",
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "J90 v0.3.3: Nonlinear Evidence Consolidation — Deterministic Mandelbrot–Julia Escape-Time Convergence and Cross-Runtime Verification",
+      "version": "0.3.3",
+      "concepts": [
+        "10.5281/zenodo.23811671"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.23811672/activities",
+        "create_id": "d341b8d3-432a-428d-b52a-8144abd9dcb3",
+        "events_sha256": "5eeeff5098d77a1e0c1b6b7d9b741a8d19d133fdecb4dbcc26f55a63d74d0e1a",
+        "issued": "2026-10-31"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.23816738",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0652",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "INDEPENDENCE v1.1.0: Formal Models, Bounded Conformance, and Evidentiary Trust Boundaries",
+      "version": "v1.1.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.23816739",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0008",
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "INDEPENDENCE v1.1.0: Formal Models, Bounded Conformance, and Evidentiary Trust Boundaries",
+      "version": "v1.1.0",
+      "concepts": [
+        "10.5281/zenodo.23816738"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.23816739/activities",
+        "create_id": "0037fb59-1260-4e72-a6a3-c56a4b93e725",
+        "events_sha256": "de4030f8fd9e81a6e863bf418ae6b857249cf24fd87d1d39acf80de48ec018dd",
+        "issued": "2026-10-31"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.23876709",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0131",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "TOMBSTONE v0.2.0: Formal Verification and Release Evidence from v0.1.0 to v0.2.0",
+      "version": "0.2.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.23876710",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0007",
+      "recovery_id": "qsol-r0007",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "TOMBSTONE v0.2.0: Formal Verification and Release Evidence from v0.1.0 to v0.2.0",
+      "version": "0.2.0",
+      "concepts": [
+        "10.5281/zenodo.23876709"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.23964941",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0654",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "CSA-001 — The Self-Referential Skills Review Incident",
+      "version": "1.0.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.23964942",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "CSA-001 — The Self-Referential Skills Review Incident",
+      "version": "1.0.0",
+      "concepts": [
+        "10.5281/zenodo.23964941"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.23964942/activities",
+        "create_id": "fe89d50b-c6d9-4b11-a8d7-ace2a8be1ad4",
+        "events_sha256": "663d0200e4c370f0559b6ba1c078feb59bbcd6bee4187ff1b3da82410d708b23",
+        "issued": "2026-11-04"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.24020585",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0655",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "FP-HIST-001: You Didn't Invent Doom Edition — 16.16 Fixed-Point History and VANILLAJS Implementation Evidence",
+      "version": "1.2.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.24026140",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "COMMENT-001: YouTube comment incident and AI-mediated attribution claims — an image dataset",
+      "version": "1.1.0",
+      "concepts": [
+        "10.5281/zenodo.24020585"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.24026140/activities",
+        "create_id": "d2810756-311b-4b13-963c-14ba14b4a56b",
+        "events_sha256": "914172ed10d288a2b974ee08c9561ea573bf77ad5d2d5601ef85d6a60e8cec39",
+        "issued": "2026-11-07"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.24060930",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0004",
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "SONIFICATION-SPECTRA-001: Traversal Modes, Graph Spectra and D4 Covariant Preservation",
+      "version": "1.0.0",
+      "concepts": [
+        "10.5281/zenodo.21404223"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.24060930/activities",
+        "create_id": "59ea8c17-cbf8-4676-b26e-3326bf1e15ea",
+        "events_sha256": "0b89b86a61cea2edd3ada9d78d31c789494737db631138e2e4bda2535eee475b",
+        "issued": "2026-11-09"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.24062652",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0002",
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "MAT-SPEC-010: Final Evidence Freeze and Reproducible Archive of the MAT-SPEC-001–010 Materials Sonification Research Programme",
+      "version": "MAT-SPEC-010 v0.1.0",
+      "concepts": [
+        "10.5281/zenodo.21404223"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.24062652/activities",
+        "create_id": "a5c83563-6d9a-4267-9c42-2fb547f57147",
+        "events_sha256": "d0dbc9227d91519016ffd19d29d1a41ef77fbb0fc7da5241649c0da32ad17977",
+        "issued": "2026-11-10"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.24089846",
+      "admission": "unadmitted",
+      "role": "unresolved",
+      "existing_id": null,
+      "recovery_id": "qsol-r0090",
+      "proposed_id": null,
+      "resource_type": null,
+      "title": "MAT-SPEC-010 v0.1.0",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.24090761",
+      "admission": "admitted",
+      "role": "concept",
+      "existing_id": "qsol-r0132",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "SPARK-001 v1.0.0: Formally Verified Bounded Numerical and Provenance Kernel — SONIFICATION / QSOL-IMC",
+      "version": "1.0.0",
+      "concepts": []
+    },
+    {
+      "doi": "10.5281/zenodo.24090762",
+      "admission": "unadmitted",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": "qsol-r0091",
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "SPARK-001 v1.0.0: Formally Verified Bounded Numerical and Provenance Kernel — SONIFICATION / QSOL-IMC",
+      "version": "1.0.0",
+      "concepts": [
+        "10.5281/zenodo.24090761"
+      ],
+      "activity": {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.24090762/activities",
+        "create_id": "5d29adbd-6686-4dd9-9eba-c22d2bdd6ca4",
+        "events_sha256": "b958886273ff80f377517539ba7102da0b971e9ff01268d77f8f944c9b4ccb73",
+        "issued": "2026-11-10"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.24097287",
+      "admission": "admitted",
+      "role": "version",
+      "existing_id": "qsol-r0003",
+      "recovery_id": "qsol-r0003",
+      "proposed_id": null,
+      "resource_type": "Dataset",
+      "title": "SONIFICATION-FORMAL-001: Source-Pinned Formal Verification and Independent Audit Evidence — Research Milestone 1",
+      "version": "sonification-formal-001-research.1",
+      "concepts": [
+        "10.5281/zenodo.21404223"
+      ]
+    },
+    {
+      "doi": "10.6084/m9.figshare.35275345.v1",
+      "admission": "homepage-only",
+      "role": "version",
+      "existing_id": null,
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": "Software",
+      "title": "QSOL-IMC v2.0.0 homepage software citation",
+      "version": null,
+      "concepts": []
+    },
+    {
+      "doi": "10.6084/m9.figshare.35307301.v1",
+      "admission": "admitted",
+      "role": "unresolved",
+      "existing_id": "ALEXANDRIA-004",
+      "recovery_id": null,
+      "proposed_id": null,
+      "resource_type": null,
+      "title": null,
+      "version": null,
+      "concepts": []
+    }
+  ]
+}
