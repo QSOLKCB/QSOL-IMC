@@ -1,0 +1,152 @@
+{
+  "schema": "qsol.accession-reviews.v1",
+  "reviews": [
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "ALEXANDRIA-004",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "5a9c4726ca91400e872ca1ca8fddaf700b083774e6328941ccccfac10ae90cb4",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "Figshare v1 and DataCite match the DOI, type and title with accession prefix."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "DataCite identifies Trent Slade and ORCID. The affiliation follows the owner record."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Pinned record and original fingerprints match the seven Internet Archive readbacks. See evidence/archive-008/remote.json."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "Original wording and factual metadata with links only. No third-party full text, code, binary or licence grant included."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Public research credits and references only. No correspondence, account metadata or private paths."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "Registry metadata and byte identity are separate from the reported reconstruction. Both licence observations retained."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Use the original checksums. AIPAP also needs the private metadata snapshot."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Use the QSOL-IMC issue tracker with the accession ID and affected field. Retain the previous version in Git."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "IDENTITY-001",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "5ab60a5457b905eeb2bf48ac0bc94c4178e0dee28a0494429d5eca8ec27a1edd",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "The repository manifest specifies 1.0.0 and exactly INV-007 through INV-009."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The source note names research direction and project credits without a formal byline. AI assistance disclosed."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The snapshot manifest pins the source commit, tree and 12 files."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "Original wording and factual metadata with links only. No third-party full text, code, binary or licence grant included."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Public research credits and references only. No correspondence, account metadata or private paths."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "Only bounded contracts described. Owner qualification results remain reported."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Run the checksum and test instructions in the pinned README."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Use the QSOL-IMC issue tracker with the accession ID and affected field. Retain the previous version in Git."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "OSF-Q3XH8",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "4267203cf918117b9cbf869cd5f15568cf8f2fbcbce8d2f86b344c6b0298b0f7",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "OSF DOI and registration date match the preserved citation and DataCite creation date."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "DataCite and the owner citation agree on Trent Slade."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Pinned registration observation plus DataCite response fingerprint in evidence/archive-008/remote.json."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "Original wording and factual metadata with links only. No third-party full text, code, binary or licence grant included."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Public research credits and references only. No correspondence, account metadata or private paths."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "Study registration only. No implementation or review claims."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Compare registration.json with DataCite study registration metadata. No experiment is asserted."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Use the QSOL-IMC issue tracker with the accession ID and affected field. Retain the previous version in Git."
+        }
+      ]
+    }
+  ]
+}

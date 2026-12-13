@@ -1,0 +1,288 @@
+{
+  "schema": "qsol.research.accessions.v1",
+  "records": [
+    {
+      "id": "ALEXANDRIA-004",
+      "title": "Archival Recovery, Byte-Level Integrity and Computational Reconstruction of the ETQ-303 Finite-State Event Protocol",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "alexandria",
+        "title": "ALEXANDRIA — Research Preservation"
+      },
+      "discipline": "Digital preservation",
+      "classification": "Preprint",
+      "version": "v1",
+      "doi": "10.6084/m9.figshare.35307301.v1",
+      "doi_status": "assigned",
+      "identifiers": [],
+      "publication_date": "2026-12-13",
+      "registration_date": null,
+      "accession_date": "2026-12-13",
+      "summary": "This December recovery study examines the integrity and reconstruction of ETQ-303. The July 2026 protocol describes a 303-event traversal. The Internet Archive item preserves that earlier deposit. The Figshare DOI identifies the recovery study.",
+      "keywords": [
+        "ETQ-303",
+        "archival recovery",
+        "AIPAP",
+        "SHA-256",
+        "SONIFICATION"
+      ],
+      "subjects": [
+        "Finite-state event protocols",
+        "Research preservation"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "5928a6de552cdd1372113f97781eca6b3a6cd032",
+          "paths": [
+            "research/evidence/ALEXANDRIA-004/record.json",
+            "research/evidence/ALEXANDRIA-004/ORIGINALS-SHA256SUMS.txt",
+            "research/evidence/ALEXANDRIA-004/README.md",
+            "research/evidence/ALEXANDRIA-004/review.json"
+          ]
+        },
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "49bb6d91c9b5c5cbc6b9b8916abd8aad9cf3d41e",
+          "paths": [
+            "evidence/archive-008/remote.json"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/AIPAP",
+          "commit": "916d72eb3058af3d5e29f114d99a2e3f31737432",
+          "paths": [
+            "research/musical_invariants/check_archive.py",
+            "research/musical_invariants/ETQ303.sha256",
+            "research/musical_invariants/README.md"
+          ]
+        },
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/SONIFICATION",
+          "commit": "2ca65c6540d7051a77ed571b83f5a9df453094ec",
+          "paths": [
+            "docs/ETQ_V3_EVENT_PROTOCOL.md"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "original publication",
+          "target": "qsol-r0034",
+          "label": "ETQ-303 v3.0.1 · 22 July 2026",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "preservation copy",
+          "target": "https://archive.org/details/qsol-imc-etq-303-v3.0.1",
+          "label": "Internet Archive · original ETQ-303 v3.0.1 deposit",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "concept DOI",
+          "target": "qsol-r0126",
+          "label": "ETQ-303 version family",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "research protocol",
+          "target": "OSF-Q3XH8",
+          "label": "Research Sovereignty by Design",
+          "verification": "metadata checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "registry checked",
+      "evidence": [
+        "On 13 December 2026, Figshare recorded version 1 as a preprint. DataCite confirmed the DOI, creator and ORCID. Figshare lists ten files. Separate recovery manuscript full text remains unconfirmed.",
+        "All seven original files retrieved from Internet Archive matched the preserved SHA-256 values and sizes (1,282,756 bytes). Earlier local checks covered ZIP integrity, six member comparisons and the upload manifest.",
+        "AIPAP v0.3.0 supplies an executable checker and eight matching fingerprints. The reported reconstruction covers 303 events, 5,364 edges and phase closure."
+      ],
+      "licence": null,
+      "rights": "DataCite reports CC BY 4.0. Figshare returned no licence value. Redistribution remains unresolved. The saved July record declared MPL-2.0 for the original deposit.",
+      "limitations": [
+        "No new computational replay was run. The checker also requires the owner-retained 21494678.json. The three reported TeX changes were not rechecked.",
+        "No claim of independent peer review, physical validation or mathematical priority. AI assisted the repository metadata preparation."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "IDENTITY-001",
+      "title": "The Identity Boundaries",
+      "subtitle": "Review Freshness, Semantic Test Identity and Explicit Selection",
+      "authors": null,
+      "contributors": [
+        {
+          "name": "Trent Slade / QSOL-IMC",
+          "role": "Research direction and local qualification"
+        },
+        {
+          "name": "INVARIANT project contributors",
+          "role": "Source records and executable references"
+        },
+        {
+          "name": "Jody Bruchon",
+          "role": "yt-dlp-enhanced project credit"
+        },
+        {
+          "name": "mbway",
+          "role": "Browser settings proposal credit"
+        }
+      ],
+      "programme": {
+        "id": "invariant",
+        "title": "INVARIANT — Computational Invariants"
+      },
+      "discipline": "Software engineering",
+      "classification": "Repository research deposit",
+      "version": "1.0.0",
+      "doi": null,
+      "doi_status": "unassigned",
+      "identifiers": [],
+      "publication_date": null,
+      "registration_date": null,
+      "accession_date": "2026-12-13",
+      "summary": "This repository note asks when a change in context should preserve a review, a test or a resource selection. Its scope is INV-007 — Review Freshness, INV-008 — Semantic Test Identity and INV-009 — Explicit Selection.",
+      "keywords": [
+        "INV-007",
+        "INV-008",
+        "INV-009"
+      ],
+      "subjects": [
+        "Review Freshness",
+        "Semantic Test Identity",
+        "Explicit Selection"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "5928a6de552cdd1372113f97781eca6b3a6cd032",
+          "paths": [
+            "research/evidence/IDENTITY-001/README.md",
+            "research/evidence/IDENTITY-001/manifest.json",
+            "research/evidence/IDENTITY-001/SHA256SUMS",
+            "research/evidence/IDENTITY-001/review.json"
+          ]
+        },
+        {
+          "role": "source snapshot",
+          "repository": "QSOLKCB/INVARIANT",
+          "commit": "ccbe80553955ee124d8e02a21eee53e8126ba11b",
+          "paths": [
+            "invariants/INV-007.md",
+            "invariants/INV-008.md",
+            "invariants/INV-009.md"
+          ]
+        }
+      ],
+      "relationships": [],
+      "local_artifacts": "repository snapshot",
+      "external_full_text": "https://github.com/QSOLKCB/QSOL-IMC/blob/5928a6de552cdd1372113f97781eca6b3a6cd032/research/evidence/IDENTITY-001/README.md",
+      "verification": "source pinned",
+      "evidence": [
+        "The repository manifest binds 12 source files to Git blobs and SHA-256 values at tree 1807e22ad3ff0dd18ad73c581ba7c471d9303760. The project qualification results are owner-reported."
+      ],
+      "licence": null,
+      "rights": "The snapshot retains its Apache-2.0 source licence. Note rights and file-level redistribution remain open. This page provides metadata and links only.",
+      "limitations": [
+        "The note has no declared author byline or assigned DOI. It is a repository deposit without independent manuscript publication or peer review.",
+        "These conditional engineering contracts establish no universal proof or novelty. Prior-art review is incomplete. AI assisted derivation, implementation, analysis and drafting."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "OSF-Q3XH8",
+      "title": "QSOL-IMC — Research Sovereignty by Design: A Protocol for Evaluating Independent Scholarly Preservation, Reproducibility and Infrastructure Resilience",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": null
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "sovereignty",
+        "title": "QSOL-IMC — Research Sovereignty by Design"
+      },
+      "discipline": "Scholarly communication",
+      "classification": "Institutional research protocol registration",
+      "version": null,
+      "doi": "10.17605/OSF.IO/Q3XH8",
+      "doi_status": "assigned",
+      "identifiers": [
+        "https://osf.io/q3xh8/"
+      ],
+      "publication_date": null,
+      "registration_date": "2026-12-10",
+      "accession_date": "2026-12-13",
+      "summary": "The institute registered a protocol for evaluating independent scholarly preservation, reproducibility and infrastructure resilience. It sets out a research question and evaluation approach. Registration alone establishes no outcome.",
+      "keywords": [
+        "OSF",
+        "Research Sovereignty",
+        "registration"
+      ],
+      "subjects": [
+        "Independent scholarly preservation",
+        "Infrastructure resilience",
+        "Reproducibility"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "5928a6de552cdd1372113f97781eca6b3a6cd032",
+          "paths": [
+            "research/evidence/OSF-Q3XH8/registration.json"
+          ]
+        },
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "49bb6d91c9b5c5cbc6b9b8916abd8aad9cf3d41e",
+          "paths": [
+            "evidence/archive-008/remote.json"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "associated research",
+          "target": "ALEXANDRIA-004",
+          "label": "ETQ-303 recovery case study",
+          "verification": "metadata checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "registry checked",
+      "evidence": [
+        "DataCite identified the OSF study registration, author and ORCID on 13 December 2026. Its creation date agrees with the owner-supplied registration date."
+      ],
+      "licence": "MPL-2.0",
+      "rights": "DataCite lists MPL-2.0 for this registration. No file-level redistribution review was performed.",
+      "limitations": [
+        "Protocol registration is separate from software publication and peer review. No independent assessment of the proposed methodology is claimed."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    }
+  ]
+}

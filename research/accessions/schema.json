@@ -1,0 +1,437 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QSOL-IMC research accessions, version 1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "enum": [
+        "qsol.research.accessions.v1"
+      ]
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema",
+    "records"
+  ],
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f\\u2028\\u2029]+$"
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "person": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "orcid": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}[0-9X]$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "affiliation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "orcid",
+        "affiliation"
+      ]
+    },
+    "programme": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]{1,60}$"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "id",
+        "title"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "role": {
+          "enum": [
+            "evidence",
+            "computational verification supplement",
+            "software implementation",
+            "source snapshot"
+          ]
+        },
+        "repository": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][-A-Za-z0-9]*/[A-Za-z0-9][-A-Za-z0-9._]*$"
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "paths": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-][A-Za-z0-9_./-]*$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "role",
+        "repository",
+        "commit",
+        "paths"
+      ]
+    },
+    "relationship": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "relation": {
+          "enum": [
+            "references",
+            "original publication",
+            "preservation copy",
+            "computational verification supplement",
+            "research protocol",
+            "software implementation",
+            "prior version",
+            "associated research",
+            "concept DOI"
+          ]
+        },
+        "target": {
+          "$ref": "#/$defs/text"
+        },
+        "label": {
+          "$ref": "#/$defs/text"
+        },
+        "verification": {
+          "enum": [
+            "owner-reported",
+            "metadata checked",
+            "bytes checked",
+            "source pinned",
+            "unverified"
+          ]
+        }
+      },
+      "required": [
+        "relation",
+        "target",
+        "label",
+        "verification"
+      ]
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+$"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "subtitle": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "authors": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/person"
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "contributors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "$ref": "#/$defs/text"
+              },
+              "role": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "name",
+              "role"
+            ]
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "programme": {
+          "$ref": "#/$defs/programme"
+        },
+        "discipline": {
+          "$ref": "#/$defs/text"
+        },
+        "classification": {
+          "enum": [
+            "Preprint",
+            "Repository research deposit",
+            "Institutional research protocol registration",
+            "Computational investigation",
+            "Preservation record",
+            "Software",
+            "Research report",
+            "Dataset"
+          ]
+        },
+        "version": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "doi": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/doi"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "doi_status": {
+          "enum": [
+            "assigned",
+            "unassigned",
+            "unknown"
+          ]
+        },
+        "identifiers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "publication_date": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "registration_date": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "accession_date": {
+          "$ref": "#/$defs/date"
+        },
+        "summary": {
+          "$ref": "#/$defs/text"
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "subjects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "relationships": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/relationship"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "local_artifacts": {
+          "enum": [
+            "metadata only",
+            "repository snapshot"
+          ]
+        },
+        "external_full_text": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "enum": [
+                false
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "verification": {
+          "enum": [
+            "owner-reported",
+            "registry checked",
+            "source pinned"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "licence": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rights": {
+          "$ref": "#/$defs/text"
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "editorial_status": {
+          "enum": [
+            "reviewed metadata"
+          ]
+        },
+        "visibility": {
+          "enum": [
+            "metadata only"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "subtitle",
+        "authors",
+        "contributors",
+        "programme",
+        "discipline",
+        "classification",
+        "version",
+        "doi",
+        "doi_status",
+        "identifiers",
+        "publication_date",
+        "registration_date",
+        "accession_date",
+        "summary",
+        "keywords",
+        "subjects",
+        "sources",
+        "relationships",
+        "local_artifacts",
+        "external_full_text",
+        "verification",
+        "evidence",
+        "licence",
+        "rights",
+        "limitations",
+        "editorial_status",
+        "visibility"
+      ]
+    },
+    "doi": {
+      "type": "string",
+      "pattern": "^10\\.[0-9]{4,9}/[A-Za-z0-9](?:[-A-Za-z0-9._/:]*[A-Za-z0-9])?$"
+    }
+  }
+}
