@@ -50,7 +50,7 @@ jobs:
         id: stage-ledger
         shell: bash
         env:
-          APPROVED_STAGE_SHA256: 'dacf00e1fec86a89b5f90768585a2f915fb99508c5aa01a0252d1076bb6971cd'
+          APPROVED_STAGE_SHA256: '0cf817c1ee22d057f0a8556c448b3047bb37f53acd73ea0ccf16fc16d93e8010'
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/qsol-pages"
