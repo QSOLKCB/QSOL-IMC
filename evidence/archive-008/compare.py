@@ -6,6 +6,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
+import shutil
 import subprocess
 from zipfile import ZipFile
 
@@ -40,10 +41,18 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
+def gnu_command(name):
+    command = shutil.which('gnu' + name) or name
+    version = subprocess.check_output([command, '--version']).decode().splitlines()[0]
+    require('(GNU coreutils)' in version, 'GNU coreutils required for independent comparison')
+    return command, version
+
+
 def gnu(site):
     # cwd is selected directly. Only the completed checksum pipeline owns stdout.
     return subprocess.check_output(['bash', '-euo', 'pipefail', '-c',
-        r"find . -type f -printf '%P\0' | LC_ALL=C sort -z | xargs -0 sha256sum --"], cwd=site)
+        r"""find . -type f -printf '%P\0' | LC_ALL=C "$1" -z | xargs -0 "$2" --""",
+        'ledger', gnu_command('sort')[0], gnu_command('sha256sum')[0]], cwd=site)
 
 
 def compare(work):
@@ -95,6 +104,7 @@ def compare(work):
     return dict(schema='qsol.archive008.comparison.v1', base_commit=BASE, base_ledger_sha256=HISTORICAL,
                 base_files=len(before), candidate_files=len(after), candidate_ledger_sha256=sha256(ledger).hexdigest(),
                 equal_ledgers=['stage1', 'stage2', 'restored'], gnu_parity=True,
+                reference_tools=[gnu_command(name)[1] for name in ('sort', 'sha256sum')],
                 unchanged=len(before) - len(changed), removed=[],
                 paths={name: dict(reason=reason, before=before.get(name), after=after[name])
                        for name, reason in (CHANGES | ADDITIONS).items()},

@@ -4,6 +4,7 @@ from contextlib import redirect_stderr, redirect_stdout
 from io import StringIO
 import os
 from pathlib import Path
+import shutil
 import subprocess
 import tempfile
 import unittest
@@ -26,7 +27,8 @@ class EvidenceIsolationTests(unittest.TestCase):
     def test_gnu_byte_parity_and_channel_isolation(self):
         expected = subprocess.check_output(
             ['bash', '-euo', 'pipefail', '-c',
-             r"find . -type f -printf '%P\0' | LC_ALL=C sort -z | xargs -0 sha256sum --"],
+             r"""find . -type f -printf '%P\0' | LC_ALL=C "$1" -z | xargs -0 "$2" --""",
+             'ledger', shutil.which('gnusort') or 'sort', shutil.which('gnusha256sum') or 'sha256sum'],
             cwd=self.site)
         with redirect_stdout(StringIO()), redirect_stderr(StringIO()):
             print('d' * 408, end='')
