@@ -1,0 +1,24 @@
+{
+  "scope": "Internet Archive grouped recovery ZIP only. Firebase verification is independent.",
+  "date_adelaide": "2026-12-15",
+  "url": "https://archive.org/download/qsol-recovery-grouped-163.private/QSOL-Recovery-Grouped-163.private.zip",
+  "anonymous_download": true,
+  "bytes": 247627614,
+  "sha256": "8a99f92ec930e5839ac6138cb8adf3f2bed6cd1802182f0cfc89c77c33ab26d1",
+  "byte_equal_to_saved_zip": true,
+  "zip_entries": 165,
+  "extracted_research_files": 163,
+  "extracted_research_bytes": 250016492,
+  "project_groups": 44,
+  "folders": 82,
+  "embedded_sha256sums_digest": "92515abac3934c0b241c9b0c0cd87d95cd8060098c01588dedf78e344a6d3dd0",
+  "embedded_checks_passed": 163,
+  "inventory_path_size_sha256_matches": 163,
+  "inventory_source_doi": "10.6084/m9.figshare.35324578.v1",
+  "saved_catalogue_zip_sha256": "16b99867278da67f3ac379d1b0645dc8081c2973049c51c580230d915098deae",
+  "verifier_output": [
+    "PASS | 17 public files | 179 inventory entries | 163 grouped files | 6 evidence tables",
+    "PASS | 163 recovered files | 50 unique packages | 2600 distinct member hashes | 6 tables regenerated"
+  ],
+  "result": "PASS"
+}
