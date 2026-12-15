@@ -1,0 +1,46 @@
+ZENODO RECORD FIELDS — READY TO PASTE
+====================================
+
+RECORD DOI: 10.5281/zenodo.23811672
+Record status: user-supplied DOI; confirm whether Zenodo draft or published before citing as released.
+Resource type: Dataset (already selected)
+Title: J90 v0.3.3: Nonlinear Evidence Consolidation - Deterministic Mandelbrot-Julia Escape-Time Convergence and Cross-Runtime Verification
+Creator: Slade, Trent
+ORCID: 0009-0002-4515-9237
+Affiliation: Independent Researcher — QSOL-IMC, Australia (free-text if an exact matching institutional affiliation is unavailable)
+Version: 0.3.3
+Publication year: 2026
+Publication date: Use actual Zenodo publication date; do not backdate automatically.
+Publisher: Zenodo
+Language: English
+Access: Open access
+Suggested license for data/report/figures: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Software/code: Apache-2.0 at source repository (different licensed object; no source vendored in dataset ZIP)
+
+DESCRIPTION / ABSTRACT (HTML — paste into Zenodo Description):
+<p><strong>J90 v0.3.3</strong> is a deterministic nonlinear-dynamics research dataset documenting finite escape-time convergence and reproducibility for Mandelbrot parameter-plane and fixed-parameter Julia initial-state computations.</p>
+<p>The record includes an 18-grid study (two model families, horizontal spans 2/1/0.5, and iteration caps 48/96/160; each grid 33 &times; 25 pixels), together with a machine-readable manifest, source digests, SHA-256 checksums, reproduction instructions and a methodological research report. The supplied evidence records 14,850 Node.js/Python pixel comparisons with zero mismatches, no changed previously observed escape times as iteration limits increase, and no discrepancies at 100 exactly matched complex-coordinate pairs across zoom scales.</p>
+<p><strong>Scientific scope:</strong> finite-budget non-escape is not proof of Mandelbrot/Julia set membership, numerical agreement is not proof of universal cross-platform bitwise consistency, and these software experiments do not establish physical chaos, a universal dimensional-transposition law, emergence or consciousness.</p>
+<p><strong>Provenance:</strong> independent J90 source code is pinned to <a href="https://github.com/QSOLKCB/J90/tree/d490d7b7d0292fa0d76ef834d627a41efa429459">GitHub commit d490d7b7d029</a>. The full code remains at GitHub under Apache-2.0; the deposited evidence and report are recommended for CC BY 4.0. DOI: <a href="https://doi.org/10.5281/zenodo.23811672">10.5281/zenodo.23811672</a>.</p>
+
+KEYWORDS (one keyword per Zenodo entry):
+J90; nonlinear dynamics; Mandelbrot set; Julia set; escape-time iteration; numerical reproducibility; computational provenance; deterministic computing; IEEE 754; floating-point arithmetic; cross-runtime verification; convergence audit; scientific datasets; Node.js; Python
+
+RELATED WORKS / IDENTIFIERS (suggested):
+* Is derived from: https://github.com/QSOLKCB/J90/tree/d490d7b7d0292fa0d76ef834d627a41efa429459
+  (Pinned source-code revision used to produce deposited results.)
+* Is documented by: https://github.com/QSOLKCB/J90/blob/d490d7b7d0292fa0d76ef834d627a41efa429459/docs/CONSOLIDATION.md
+  (Research protocol.)
+* References: https://github.com/QSOLKCB/J90
+  (Project repository, if a separate project-level reference is desired.)
+Do not enter this record's DOI as its own related identifier.
+Do not add unrelated earlier DOIs or imply derivation from Robert Dumont's unverified manuscript.
+
+SUGGESTED CITATION:
+SLADE, T. (2026). J90 v0.3.3: Nonlinear Evidence Consolidation - Deterministic Mandelbrot-Julia Escape-Time Convergence and Cross-Runtime Verification (Version 0.3.3) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.23811672
+
+DEPOSITOR NOTES:
+- Please review licensing and creator/affiliation before publishing.
+- Do not assume the reserved DOI is registered until Zenodo publishes the draft.
+- The archive ZIP is the core deposit. Optionally also upload the PDF report as a separate preview file; if doing so, note it duplicates the report inside ZIP.
+- No other creator, funder, or contributor should be inferred without evidence.

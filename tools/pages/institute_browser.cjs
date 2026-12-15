@@ -323,6 +323,26 @@ async function checkCitations(page, base, row, related) {
   return result;
 }
 
+async function checkRecoveredDocuments(page, base) {
+  await page.goto(new URL('research/recovery/index.html', base).href);
+  const visible = page.locator('#documents article:visible');
+  assert.equal(await visible.count(), 90);
+  await page.locator('#filters [name=project]').selectOption('QEC');
+  await page.locator('#filters [name=kind]').selectOption('docx');
+  await page.locator('#filters [name=query]').fill('dark-state');
+  assert.equal(await visible.count(), 1);
+  assert.equal(await visible.locator('nav .primary').getAttribute('href'), 'previews/F040.pdf');
+  assert.equal(await visible.locator('nav a[download]').getAttribute('href'), 'files/F040.docx');
+  await page.locator('#filters [type=reset]').click();
+  await page.waitForFunction(() => document.querySelectorAll('#documents article:not([hidden])').length === 90);
+  await page.locator('#filters [name=query]').fill('F077');
+  assert.equal(await visible.count(), 1);
+  await visible.locator('nav .primary').click();
+  await page.locator('article.reading').waitFor();
+  assert((await page.locator('article.reading').textContent()).includes('TT-003'));
+  return {documents: 90, preview: 'F040', alias: 'F077'};
+}
+
 async function checkSoftware(page, base, catalogue) {
   const target = new URL('research/software/index.html', base).href;
   const search = new URL('research/find/index.html', base).href;
@@ -432,6 +452,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
           page.on('pageerror', error => checks.errors.push(error.message));
           try {
             for (const [name, route] of Object.entries({home: 'index.html', search: 'research/find/index.html',
+              recovery: 'research/recovery/index.html', report: 'research/recovery/F076/index.html',
               software: 'research/software/index.html', accessions: 'research/accessions/index.html', ...accessionPages,
               publication: 'research/publications/' + doiSample.id + '/index.html',
               manuscript: 'research/publications/' + manuscriptSample.id + '/index.html', missing: '404.html'})) {
@@ -454,6 +475,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
                 metrics.screenshot = filename;
               }
             }
+            checks.recovery = await checkRecoveredDocuments(page, host.base);
             checks.software = await checkSoftware(page, host.base, JSON.parse(files.get('research/software/projects.json')));
             checks.keyboard = await checkKeyboard(page, host.base);
             await page.goto(new URL('research/find/index.html', host.base).href);

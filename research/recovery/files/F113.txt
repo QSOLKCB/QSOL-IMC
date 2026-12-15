@@ -1,0 +1,47 @@
+Title
+GALAXY v0.6.0: Bit-Exact Stream-Reduce-Discard CPU Memory Architecture
+
+Description
+GALAXY v0.6.0 formalizes PE #15, the Stream-Reduce-Discard CPU memory-wall experiment, building on the host-aware CPU architecture archived in v0.5.0. On the tested AMD Ryzen 9 5950X, the selected fused-hash/reduce path with the canonical full 16K sine/cosine Q2.30 LUT and a 128-particle worker microtile reduced the declared algorithmic working set from 1,310,720 bytes (1,280 KiB; 1.25 MiB) to 245,760 bytes (240 KiB), an 81.25% reduction, while preserving exact deterministic checksum 1de0cecbb0955e44. Under the recorded 1,048,576-resident, 8-frame, 32-worker, five-repeat workload, the selected candidate measured a 9.424647 ms median versus 9.521277 ms for the materialized 1024-particle baseline. The release also preserves exact cosine and quarter-wave LUT-compression experiments, the complete 30-cell reduction/LUT/microtile matrix, isolated-process Linux VmHWM evidence, and native SIMD disassembly. Performance values are host- and workload-specific observations; exact checksum parity is the correctness gate. GALAXY remains an independent-test-particle instrument in prescribed potentials and does not claim self-consistent N-body dynamics.
+
+Additional Description - Notes
+This is the v0.6.0 version of the GALAXY software record and is a new version of the v0.5.0 Zenodo record (10.5281/zenodo.22774400). The archived software identity is immutable Git tag v0.6.0 at commit fa1c76fb49664ae4cdd6dc090cccd702399c2b60. The primary PE #15 result selects fused hash/reduce with the canonical full 16K BAM LUT and a 128-particle microtile: 245,760 bytes of declared algorithmic working set versus 1,310,720 bytes for the materialized 1024-particle baseline, with exact checksum parity. The 64-particle and compressed-LUT configurations are retained as secondary/negative evidence; they are not promoted as universal defaults. Performance evidence is environment-specific.
+
+Separate licensing note (keep separate)
+Documentation, benchmark data, and record materials are licensed under CC BY 4.0. Software source files retain their repository-defined Apache-2.0 and MPL-2.0 licences.
+
+Keywords
+- GALAXY
+- galaxy dynamics
+- scientific visualization
+- deterministic simulation
+- high-performance computing
+- native CPU
+- memory optimization
+- memory wall
+- stream reduce discard
+- microtiling
+- cache locality
+- SIMD
+- AVX2
+- structure of arrays
+- worker-local memory
+- exact reduction
+- wrapping u64
+- BAM32
+- Q2.30
+- lookup table
+- reproducibility
+- u64 addressing
+- Rust
+- computational physics
+- GPU computing
+
+Suggested subjects
+- Computer science - High-performance computing
+- Computer science - Parallel and distributed computing
+- Computer science - Scientific computing
+- Computer science - Performance engineering
+- Physics - Computational physics
+- Astronomy and astrophysics - Galaxy dynamics
+- Research methods - Reproducible computational research

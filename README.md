@@ -24,7 +24,7 @@ Explore GALAXY, GLUBALL, NEXUS and OPT in the [portable edition](#portable-editi
 
 **Restore the 15 December 2026 research files**
 
-[Download the 163 research files (ZIP, 236 MiB)](https://archive.org/download/qsol-recovery-grouped-163.private/QSOL-Recovery-Grouped-163.private.zip) · [Internet Archive files](https://archive.org/download/qsol-recovery-grouped-163.private/) · [Restore instructions and SHA-256 checks](research/evidence/ARCHIVE-010/restore-2026-12-15.md)
+[Read recovered documents](https://qsol-imc.com/research/recovery/) · [Download the 163 research files (ZIP, 236 MiB)](https://archive.org/download/qsol-recovery-grouped-163.private/QSOL-Recovery-Grouped-163.private.zip) · [Internet Archive files](https://archive.org/download/qsol-recovery-grouped-163.private/) · [Restore instructions and SHA-256 checks](research/evidence/ARCHIVE-010/restore-2026-12-15.md)
 
 The ZIP restores 44 project groups across 82 folders. On 15 December, all 163 paths and SHA-256 hashes matched across the Internet Archive download, the [Firebase readback](research/evidence/ARCHIVE-010/firebase-163-readback-summary.json) and the grouped inventory.
 

@@ -80,6 +80,9 @@ def home_hero(stats):
     accessions = (f'<p class="institute-browse"><a href="research/accessions/index.html">'
                   f'{stats["research_accessions"]} research accessions</a> · Reviewed metadata and source evidence</p>'
                   if 'research_accessions' in stats else '')
+    if stats.get('recovered_documents'):
+        accessions += ('<p class="institute-browse"><a href="research/recovery/index.html">'
+                       'Read recovered documents</a> · Reports, drafts and original files from 15 December 2026</p>')
     return (
         '<section class="institute-introduction" aria-labelledby="institute-title">'
         '<p class="eyebrow">Independent research · Adelaide, Australia</p>'
@@ -167,6 +170,7 @@ def apply_institute(files):
     files[ICON] = (HERE.parents[1] / 'assets/favicon.svg').read_bytes()
     files['404.html'] = missing_page()
     stats = json.loads(files['research/publications/statistics.json'])
+    stats['recovered_documents'] = 'research/recovery/index.html' in files
     if 'research/accessions/manifest.json' in files:
         records = json.loads(files['research/accessions/manifest.json'])['records']
         stats['research_accessions'] = len(records)

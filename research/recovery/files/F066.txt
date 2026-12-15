@@ -1,0 +1,35 @@
+TITLE
+SONIFICATION-SPECTRA-001: Traversal Modes, Graph Spectra and D4 Covariant Preservation
+
+DOI
+10.5281/zenodo.24060930
+
+VERSION
+1.0.0
+
+RESOURCE TYPE
+Dataset
+
+CREATOR
+Trent Slade / QSOL-IMC
+ORCID: 0009-0002-4515-9237
+
+LICENCE
+MPL-2.0
+
+DESCRIPTION
+This record presents a reproducible computational comparison of the exact ETQ-303 traversal spectrum, the Laplacian spectrum of its E8-root-derived Cartesian graph, and the evaluated covariant behaviour of D4-TIA v2.0.0.
+The study is pinned to QSOLKCB/SONIFICATION commit 7aa6df165d0ad70297365dbf0d69072634ed4314 (tag d4-tia-v2.0.0). It is a separate research supplement to DOI 10.5281/zenodo.22831753 and the ETQ-303 formalization 10.5281/zenodo.21494678.
+The traversal is conjugate to a single 303-cycle, with simple roots-of-unity spectrum. The graph Laplacian satisfies an exact Kronecker-sum identity, giving one unshifted and two shifted spectral branches. The traversal and graph operators remain distinct: none of the 303 traversal transitions is a Cartesian graph edge.
+The preservation audit passes all 225 canonical within-generator equality/order comparisons, 2,520 exact evaluation checks and 6,300 pairwise comparisons across 28 declared coefficient probes. All five order-zero covariants retain their exact values and symbolic performance controls across the six frozen modular representatives.
+Positive coefficient rescaling changes all 90 canonical exact values while preserving their performance controls. Exact values remain present in canonical MIDI text metadata and JSON/CSV, so the information-loss result is specific to the performance projection. A separately declared listening profile normalizes register, channel and timing; its fifteen rows produce eight distinct MIDI contours. The study also records anchor degeneracies and an explicit counterexample to representative-independent action on generic binary-form coefficients.
+The bundle contains a report, exact data, auxiliary numerical spectra, an unmodified source subset, executable analysis, verification receipts, checksums, symbolic MIDI stimuli and a prospective listening protocol.
+Evidence status: computational study complete; listener study NOT_TESTED. There are zero participants and zero responses. No rendered audio, physical validation, unique natural tuning or empirical string-theory claim is made. This record supplements the earlier releases without changing their identities.
+
+RELATED IDENTIFIERS
+Is supplement to: 10.5281/zenodo.22831753
+Is supplement to: 10.5281/zenodo.21494678
+References: https://arxiv.org/abs/2504.00546v2
+
+UPLOAD
+Upload the versioned ZIP, report PDF and outer SHA-256 checksum file. This is a separate supplement record, not a replacement for either predecessor.

@@ -1,0 +1,37 @@
+NOTBOK-001 - ZENODO COPY/PASTE METADATA
+Version: 1.0.0
+DOI assigned by depositor: 10.5281/zenodo.23761417
+DOI URL: https://doi.org/10.5281/zenodo.23761417
+Publication date: 2026-10-29 (use the actual deposit publication date if different)
+Resource type: Dataset
+Creator: Slade, Trent
+Affiliation: QSOL-IMC (Independent Researcher), Adelaide, Australia
+ORCID: 0009-0002-4515-9237
+
+TITLE
+NOTBOK-001: The Missing Screws Incident - Source-Conditioned Procedural Constraint Drift and Epistemic Framing in a Fictional IKEA/NotebookLM Audio Overview
+
+DESCRIPTION (paste below)
+NOTBOK-001 is a single-case, transcript-grounded observational study of an AI-generated NotebookLM Audio Overview, created from a satirical source presenting a fictional IKEA acquisition of NotebookLM and an eight-step knowledge-bookcase assembly manual. A customized prompt required two hosts to enact the numbered sequence, avoid the exact phrase "Let's unpack this," identify six specifically missing evidence "screws" (M1-M6), postpone conclusions until the inventory was complete, report an incomplete assembly, and end with a prescribed sentence.
+
+The supplied transcript shows a distinctive mixed outcome: the prohibited phrase occurs once and is corrected within the generated dialogue; all six missing-evidence identifiers are discussed; the four required inspection counts and caveats are reported; the hosts explicitly mark the scenario as fictional; and the programme largely becomes an explanatory critical-thinking discussion instead of a strict eight-step performance. The individually prescribed spoken MISSING declarations, exact interruption line and exact final sentence are not reproduced as requested.
+
+This deposit contains the generated audio and transcript uploaded by the depositor, with a companion formal report, exact fictional source, exact customization prompt, coded observations, evidence anchors, machine-readable results and integrity checks in the supplemental ZIP. It is not evidence of an actual acquisition, and it does not establish a generalizable model effect. The present report was prepared from supplied text; direct audio-to-transcript verification was not performed.
+
+NOTES
+Observational case study; n=1 generated overview. Fictional corporate document and fictional transaction. Generated speech may diverge from supplied transcript. The depositor supplied the text transcript's MD5: b838ab0d7d053df9e462a6a94389118f, which was independently verified against the locally provided TXT. The M4A is already uploaded by the depositor but was not accessible for independent listening or hashing when preparing this analysis. AI-assisted research drafting and evidence annotation; human review recommended before release. No affiliation with or endorsement by IKEA, Google or NotebookLM is claimed.
+
+KEYWORDS
+NotebookLM; audio overview; source-conditioned generation; instruction following; procedural compliance; epistemic framing; linguistic inhibition; conversational self-correction; prompt evaluation; missing evidence; satire; human-AI interaction; transcript audit; reproducibility; NOTBOK-001
+
+SUGGESTED LICENSE
+Select the license you intend to grant for your original text and annotations (for example CC BY 4.0), after checking any platform terms applicable to the generated audio. Do not assert that the audio is licensed on behalf of third parties. No license has been presumed by this package.
+
+RELATED IDENTIFIERS
+The record DOI itself is not a Related Identifier. Link a genuinely separate previous experiment only if you can substantiate a direct relationship; do not invent an IsDerivedFrom relation to IKEA or Google. Suggested qualified relationship to any separately published predecessor: IsSupplementTo / References, according to the actual scholarly relationship.
+
+UPLOAD STEPS
+1. Leave the existing standalone An IKEA Satire on Critical Thinking.txt and An_IKEA_Satire_on_Critical_Thinking.m4a in place.
+2. Add NOTBOK-001_Report.pdf as the immediately visible human-readable research report.
+3. Add NOTBOK-001_v1.0.0.zip as the reproducibility supplement (source, exact custom prompt, transcript redundancy, codebook, CSV, JSON, integrity checks).
+4. Paste the fields above into Zenodo and check that the actual generated audio is complete/processed before publishing.

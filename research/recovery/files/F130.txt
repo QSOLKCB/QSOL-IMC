@@ -1,0 +1,68 @@
+Resource type
+Software
+
+Title
+PROVENANCE v1.1.1: Formal Verification and Archival Release for Cryptographic Chain of Custody in LLMs, Software, Agents, Tools, and Automated Systems
+
+Description / Abstract
+PROVENANCE is a framework-neutral evidence and cryptographic chain-of-custody system for LLMs, software, agents, tools, automated workflows, and human-in-the-loop systems. It records who did what, when, where, why, and how - backed by evidence - while preserving explicit uncertainty, append-only custody, deterministic cryptographic identity, independent verification, selective disclosure, distributed transfer, and non-authoritative presentation.
+
+This archival release binds two deliberately separate identities. The immutable implementation target is PROVENANCE v1.0.0 at commit 0b1a2eea6c3c2b40a7f2a390fcd3410c75fab742. The formal/archive release is v1.1.1 at commit c24a7c14f162b19df9ad0b674f5d28ae0cf4029f. Phase 18 adds a pinned Lean 4.34.1 proof project and machine-readable archival evidence. The machine-checked proof set covers exactly four selected claims: FV-01 self-hash exclusion, FV-02 append-only history extension, FV-03 classification non-promotion, and FV-04 presentation non-interference.
+
+The accompanying human-facing PDF formalizes the complete repository architecture and its 119 invariant-level contracts, then clearly distinguishes that broader system formalization from the narrower Lean theorem set. The Lean result is not presented as whole-program verification of the Python/Rust runtime. Runtime correspondence is supported by a documented bridge to frozen code paths and regression evidence.
+
+The final archival tag v1.1.1 triggered the authoritative GitHub Actions formal-verification run 36620535919. That run verified the frozen v1.0.0 target, checksum-verified the official Lean 4.34.1 bundle, executed `lake build` and `lake env leanchecker ProvenanceFormal`, scanned tracked Lean sources for forbidden placeholder/axiom tokens, emitted a canonical verification attestation and formal evidence manifest, archived the frozen implementation and formal sources, and retained SHA-256 checksums and checker logs.
+
+Notes - Technical Info
+Frozen implementation target:
+  tag: v1.0.0
+  commit: 0b1a2eea6c3c2b40a7f2a390fcd3410c75fab742
+
+Formal / archival release:
+  tag: v1.1.1
+  commit: c24a7c14f162b19df9ad0b674f5d28ae0cf4029f
+  release: https://github.com/QSOLKCB/PROVENANCE/releases/tag/v1.1.1
+
+Authoritative formal verification:
+  workflow run: 36620535919
+  ref: refs/tags/v1.1.1
+  result: PASSED
+  workflow artifact ID: 11058427562
+  workflow artifact digest: sha256:3348e69a659b7c973a4177f68c5cbd544ae169c7d44c69d489f2ab3f1ac2e08a
+
+Formal toolchain:
+  Lean 4.34.1
+  official Lean bundle SHA-256: 47bf4bbd78f70c2e9670598ab7124d92b6efb7330ff33e5fbb4030f6fd72e4e4
+
+Executed checks:
+  lake build - PASSED
+  lake env leanchecker ProvenanceFormal - PASSED
+  formal-source placeholder / explicit-axiom token scan - PASSED
+
+Formal claims:
+  FV-01 self-hash exclusion
+  FV-02 append-only history extension
+  FV-03 classification non-promotion
+  FV-04 presentation non-interference
+
+License:
+  Mozilla Public License 2.0 (MPL-2.0)
+
+DOI:
+  10.5281/zenodo.23043860
+
+Notes - Any other important info of note
+The machine-checked Lean proof applies to the encoded model for FV-01 through FV-04. It does not claim whole-program formal verification of the complete Python/Rust implementation, operating system, filesystem, lock implementation, compilers/interpreters, GitHub Actions, external providers, source-data truth, or legal/factual identity.
+
+The immutable v1.0.0 implementation target is not moved or reinterpreted by v1.1.1. A custody-format first-construction race discovered after v1.0.0 was frozen was fixed later on main; the Phase 18 Lean claim does not model that filesystem-concurrency property, and the archival record retains that limitation explicitly.
+
+Related identifiers:
+  Repository: https://github.com/QSOLKCB/PROVENANCE
+  Frozen implementation release: https://github.com/QSOLKCB/PROVENANCE/releases/tag/v1.0.0
+  Final formal/archive release: https://github.com/QSOLKCB/PROVENANCE/releases/tag/v1.1.1
+  Authoritative formal run: https://github.com/QSOLKCB/PROVENANCE/actions/runs/36620535919
+  ORCID: https://orcid.org/0009-0002-4515-9237
+  DOI: https://doi.org/10.5281/zenodo.23043860
+
+Keywords
+provenance; chain of custody; cryptographic evidence; AI provenance; LLM provenance; software provenance; formal verification; Lean 4; reproducibility; evidence integrity; append-only custody; independent verification; selective disclosure; distributed custody; forensic software; auditability; AI agents; MCP; cryptographic identity; evidence architecture

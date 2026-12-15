@@ -1,0 +1,53 @@
+{
+  "title": "QSOL UFF v5.0.0: Reproducible Astrophysics and Falsification Laboratory",
+  "upload_type": "software",
+  "publication_date": "2026-08-07",
+  "creators": [
+    {
+      "name": "Slade, Trent",
+      "orcid": "0009-0002-4515-9237",
+      "affiliation": "QSOL-IMC"
+    }
+  ],
+  "description": "<p><strong>QSOL UFF v5.0.0</strong> is a transparent Python research laboratory spanning validated galaxy rotation-curve and compact-object analysis, preregistered catalogue-level celestial-node falsification through UFF-SLFA, and survey-aware adversarial evaluation through the Sheridan Crucible.</p>\n\n<p>The software provides frozen machine-readable contracts, deterministic null models, survey masks and completeness handling, spherical von Mises–Fisher density reconstruction, nuisance-model comparison, synthetic injection calibration, SHA-256 evidence bundles, public-claim provenance, and deterministic numerical replay.</p>\n\n<p>Version 5.0.0 combines four intentionally separated layers: (1) galaxy and compact-object modelling; (2) UFF-SLFA frozen celestial-node audits; (3) the survey-aware Sheridan Crucible; and (4) provenance and independent-assessment governance. Existing executable schemas remain <code>uff.sky-lattice-claim.v1</code> and <code>uff.sheridan-crucible.v1</code>. The proposed <code>uff.sheridan-crucible.v2</code> contract is a future roadmap and is not implemented in this release.</p>\n\n<p><strong>Scientific boundary:</strong> these controls establish computational consistency and calibrated catalogue-level tests. They do not establish a physical ontology, turn catalogue diagnostics into physical objects, prove that multiple catalogues are statistically independent, or validate an extraordinary causal claim.</p>",
+  "version": "5.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "keywords": [
+    "reproducible astrophysics",
+    "galaxy rotation curves",
+    "SPARC",
+    "MOND",
+    "dark matter",
+    "supermassive black holes",
+    "loop quantum gravity",
+    "preregistration",
+    "celestial-node falsification",
+    "astronomical survey selection functions",
+    "survey systematics",
+    "spherical statistics",
+    "von Mises-Fisher kernel density estimation",
+    "synthetic injection",
+    "deterministic replay",
+    "research software"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/QSOLKCB/UFF/releases/tag/v5.0.0",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/QSOLKCB/UFF",
+      "relation": "isVersionOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.3847/1538-4357/ae5bac",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Archive of the exact GitHub v5.0.0 release. The obsolete DOI formerly present in repository metadata is intentionally not reused. A new Zenodo DOI should be minted for this record and added to the repository in a separate post-publication metadata update."
+}

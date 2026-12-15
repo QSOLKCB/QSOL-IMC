@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "title": "VORTEX-N: A Deterministic Variable-N Centre-Transfer Receiver with Bounded Logical Sampling",
+    "upload_type": "software",
+    "description": "[TODO: paste the final abstract and clearly identify software, paper, and dataset components.]",
+    "creators": [
+      {
+        "name": "Verschoor, Dave Levi",
+        "affiliation": "[TODO]",
+        "orcid": "[TODO or remove]"
+      },
+      {
+        "name": "Slade, Trent",
+        "affiliation": "QSOL-IMC",
+        "orcid": "[TODO or remove]"
+      }
+    ],
+    "version": "0.1-formalization-draft",
+    "license": "mpl-2.0",
+    "keywords": [
+      "vortexmouth",
+      "cyclic symmetry",
+      "deterministic sampling",
+      "centre transfer",
+      "visualization",
+      "dimension audit",
+      "reproducibility"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/QSOLKCB/VORTEX",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://qsolkcb.github.io/VORTEX/",
+        "relation": "hasPart",
+        "scheme": "url"
+      }
+    ],
+    "notes": "Working template. Confirm authorship, contribution statements, licence coverage, and deposit contents before publication."
+  }
+}

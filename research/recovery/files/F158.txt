@@ -1,0 +1,155 @@
+ZENODO METADATA - COPY/PASTE SHEET
+==================================
+
+RECORD TITLE
+Sonified Demoscene Works: 29 Tracker-Inspired Audiovisual Compositions
+
+RESOURCE TYPE
+Video/Audio
+
+PUBLICATION DATE
+2026-07-15
+
+VERSION
+1.0
+
+LANGUAGE
+English
+
+VISIBILITY
+Public / Open
+
+CREATOR
+Name type: Person
+Family name: Slade
+Given names: Trent
+ORCID: 0009-0002-4515-9237
+Affiliation: QSOL-IMC / SPECTRAL
+
+PUBLISHER
+Zenodo
+
+LICENSE
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+DESCRIPTION / ABSTRACT
+Sonified Demoscene Works is an open audiovisual collection of 29 original tracker-inspired compositions by Trent Slade / QSOL-IMC. Many tracks incorporate or derive from WAV files generated through astronomical, experimental, mathematical or computational sonification. These source sounds are transformed through tracker-style sampling, pattern sequencing, looping, retriggering, resampling, filtering, distortion and arrangement. Each MP4 combines the finished audio with its associated artwork. The collection documents a contemporary creative practice inspired by the technical constraints and cultural language of the demoscene; it is not presented as a set of recordings from the historical tracker era or as unmodified scientific measurement. The record is released to support preservation, study, citation, education, community goodwill and creative reuse.
+
+ADDITIONAL DESCRIPTION - METHODS
+The collection follows a source-to-record chain: source data, formal structure or reference signal; a declared mapping implemented in software; a rendered sonified WAV or generated audio source; creative transformation through sample slicing, looping, retriggering, resampling, pitch/time manipulation, filtering, distortion and tracker-style pattern sequencing; and final assembly as an MP4 containing audio and artwork. Track-level provenance classes distinguish observational or experimental data sonification (A), mathematical or computational sonification (B), sonification-derived composition (C), and contextual tracker work without a declared direct sonification source (D). The companion PDF and JSON manifest provide source links, boundary statements and per-track metadata. E8 Triality [Fault Line] includes a reproducible four-column QEC comparison input table and the declared sonify_triality.py generation script.
+
+ADDITIONAL DESCRIPTION - TECHNICAL INFORMATION
+The release contains 29 MP4 files. Each MP4 binds a completed track and its associated artwork in one compact audiovisual carrier. The collection is predominantly instrumental and supplies no lyric text. Long-form creator metadata is retained in metadata.md; normalized per-track metadata, exact filenames, provenance classes, source links, scientific-boundary statements and the reproducible E8 Triality [Fault Line] input table are supplied in Sonified_Demoscene_Works_manifest.json. The companion PDF formalizes the sonification-to-composition workflow and the purpose of the open release.
+
+ADDITIONAL DESCRIPTION - CULTURAL AND SCIENTIFIC BOUNDARY
+This is a contemporary digital-cultural and creative-research collection inspired by tracker-era demoscene production. It is not represented as an archival set of recordings created during the original 1990s tracker period. Sonified sources are human-designed auditory mappings and compositional materials. The finished tracks are not presented as literal sounds emitted by galaxies, mathematical structures, quantum computers or laboratory systems; nor are they offered as unique scientific encodings or evidence for a physical theory.
+
+OPEN-RELEASE PURPOSE
+The collection is released under one persistent record to support preservation, listening, education, citation, community goodwill, remixes, independent audiovisual work, game and demo culture, and further creative research. Reusers must follow the published licence and the attribution requirements of CC BY 4.0.
+
+STREAMING / DISCOVERY PLAYLIST
+https://www.youtube.com/watch?v=ayStnW-HQ6Y&list=PLAziaq72Go20
+
+KEYWORDS - ENTER SEPARATELY
+- sonification
+- data sonification
+- scientific sonification
+- computational music
+- tracker music
+- demoscene
+- Impulse Tracker
+- ProTracker
+- Scream Tracker
+- MOD
+- chiptune
+- industrial electronic
+- cybercore
+- creative coding
+- audiovisual art
+- open music
+- E8
+- quantum error correction
+- astronomy
+- JWST
+- Hubble Space Telescope
+- QSOL-IMC
+- SPECTRAL
+
+RELATED IDENTIFIER 1
+Identifier: 10.5281/zenodo.21308248
+Scheme: DOI
+Relation: References
+Resource type: Dataset
+Label: Spectral Algebraics: Audible Geometry via E8-Inspired Signal Synthesis and 3D Visualization
+
+RELATED IDENTIFIER 2
+Identifier: https://github.com/QSOLKCB/SPECTRAL
+Scheme: URL
+Relation: References
+Resource type: Software
+Label: SPECTRAL repository
+
+RELATED IDENTIFIER 3
+Identifier: https://github.com/QSOLKCB/QEC
+Scheme: URL
+Relation: References
+Resource type: Software
+Label: QEC repository
+
+RECOMMENDED CITATION
+Slade, Trent. (2026). Sonified Demoscene Works: 29 Tracker-Inspired Audiovisual Compositions (Version 1.0) [Video/Audio]. Zenodo. https://doi.org/[COLLECTION DOI]
+
+RECOMMENDED TRACK ATTRIBUTION
+"[Track Title]" by Trent Slade / QSOL-IMC, from Sonified Demoscene Works: 29 Tracker-Inspired Audiovisual Compositions (2026), Zenodo DOI: [DOI], licensed under CC BY 4.0. Indicate changes where applicable.
+
+RIGHTS NOTE
+CC BY 4.0 should be applied only to compositions, master recordings, artwork, metadata and other material for which the creator has sufficient rights. External datasets, scientific imagery, source code, publications, reference audio and third-party material remain subject to their own terms. The declared third-party source associated with Resonant Gas should have a documented redistribution basis before publication.
+
+RELEASE NOTE
+Triality Lattice is not included in this release. Its retired metadata block was retained in the source Markdown for editorial history but is excluded from the PDF register and JSON release manifest. E8 Triality [Fault Line] is the replacement track.
+
+29 MP4 FILES
+01. Demoscene Never Dies.mp4
+02. NGC3603 Quantum Demoscene.mp4
+03. Tracker Rivalry.mp4
+04. Triality Mod.mp4
+05. 1993 Demoscene Dreams.mp4
+06. ProTracker NGC3603_E8.mp4
+07. E8 Flow.mp4
+08. Hex Code.mp4
+09. FM Doom.mp4
+10. Matrix Warp.mp4
+11. Machine Grid.mp4
+12. E8 Triality [Fault Line].mp4
+13. Psycle.mp4
+14. E8 240 Roots.mp4
+15. Qutrit Loop.mp4
+16. Tracker Doom.mp4
+17. FM Gone Wrong.mp4
+18. Synthetic Echo.mp4
+19. Cybernetic Resonance.mp4
+20. Module Horizon.mp4
+21. Impulse.mp4
+22. 64 Channels Beat 4.mp4
+23. Blue Sherbert.mp4
+24. Resonant Gas.mp4
+25. E8 Triality Tracker.mp4
+26. The Scene.mp4
+27. What the hell is a s3m.mp4
+28. Triality Dust Engine.mp4
+29. Mechanical Dust Rites.mp4
+
+COMPANION FILES TO UPLOAD
+- Sonified_Demoscene_Works_Methodology_v1.0_Final.pdf
+- metadata.md
+- Sonified_Demoscene_Works_manifest.json
+- Zenodo_Metadata_Copy_Paste.txt
+- LICENSE.txt, if prepared
+- SHA256SUMS.txt, after final local checksum generation
+
+LOCAL CHECKSUM COMMAND
+Run from ~/release after placing the final documents in docs/ and metadata/:
+sha256sum mp4/*.mp4 docs/*.pdf metadata/* > SHA256SUMS.txt
+
+FINAL DOI STEP
+Zenodo can assign a DOI on publication or reserve one while the upload is still a draft. Replace [COLLECTION DOI] in the citation and attribution text only when the identifier is available.

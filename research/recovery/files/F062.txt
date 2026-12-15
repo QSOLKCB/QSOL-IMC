@@ -1,0 +1,55 @@
+DOI
+10.5281/zenodo.24062652
+
+TITLE
+MAT-SPEC-001: Measured Helium Spectra, Sonification Preservation and Materials Feasibility
+
+VERSION
+1.0.0
+
+RESOURCE TYPE
+Dataset
+
+PUBLICATION DATE
+2026-11-09
+
+CREATOR
+Slade, Trent
+ORCID: 0009-0002-4515-9237
+Affiliation: QSOL-IMC
+
+DESCRIPTION
+This record combines the MAT-SPEC-001 v1.0.0 physical-data adapter with the original SONIFICATION-MATERIALS-FEASIBILITY-001 exploratory study. It compares which properties of published superfluid-helium excitation data survive an exact common-scale frequency mapping, a rank-contour mapping and quantized symbolic MIDI.
+
+The adapter preserves the original ancillary table from Godfrin et al., Physical Review B 103, 104516 (2021), arXiv:2012.09067v1, including attribution, source SHA-256, units, reported errors and missingness. It retains 7,118 valid energy/error pairs and 232 missing pairs across seven pressures and 1,050 wavevectors. These are attributed published measurements below 100 mK, not new experimental observations. A fixed, authored scale of 400 Hz/meV preserves all represented energy ratios and scales the reported errors; 7,118 energy/error roundtrips and reference-ratio checks pass using exact rational arithmetic on the published decimals.
+
+At six declared wavevectors, the seven pressure profiles produce seven distinct common-scale control sequences, six quantized MIDI sequences and three rank contours. All 105 within-pressure pairwise equality/order comparisons pass. Two matched 42-event MIDI files use the same timing and performance settings. Numerical controls assess positive rescaling, reversed wavevector-energy associations and a synthetic golden-ratio example. Maximum absolute 12-TET quantization error is 49.982211359 cents under the declared A440 tuning. These are numerical distinctions, not listener-discrimination results.
+
+The package contains the combined report, original feasibility bundle, original source table, a focused source-code snapshot, deterministic JSON/CSV/MIDI outputs, validation receipts and SHA-256 checksums. It is pinned to QSOLKCB/SONIFICATION commit 195b325097cd01f16e9ca909edd95482d4863c27, merged through PR #22. Local validation passed 77 Python tests, including 14 MAT-SPEC checks, 79 existing JavaScript tests, the existing ETQ/D4 verifiers and lint. Both the pull-request and post-merge main GitHub tests workflows passed. The adapter and its tests require only the Python 3.11+ standard library on POSIX systems and run offline.
+
+The study preserves the distinct meanings of traversal spectra, graph spectra, D4 covariant behaviour and physical excitation spectra. Emergent E8 behaviour in cobalt niobate is discussed as a future physical benchmark; the included golden-ratio control uses no cobalt-niobate measurements. The Distler-Garibaldi no-go result is retained as a theoretical consistency constraint. No claim is made of E8 symmetry in helium, a theory of everything, measurements at absolute zero, normal/superfluid phase classification, or listener discrimination. No sampled audio is generated; MIDI files are symbolic controls whose playback depends on the receiver.
+
+KEYWORDS
+sonification; superfluid helium; helium-4; excitation spectrum; dispersion relation; phonons; rotons; materials spectroscopy; information preservation; rank mapping; MIDI quantization; uncertainty; reproducible research; exact rational arithmetic; symbolic MIDI; E8 symmetry; MAT-SPEC-001
+
+LICENSE
+CC BY 4.0 for original attributed data, derived research data, report and figures.
+Included implementation code is separately licensed MPL-2.0; see source/LICENSE.
+
+RELATED IDENTIFIERS
+10.1103/PhysRevB.103.104516 — Is derived from (original helium publication and accompanying data).
+10.5281/zenodo.24060930 — References (SONIFICATION-SPECTRA-001).
+10.5281/zenodo.22831753 — References (D4-TIA research).
+10.1126/science.1180085 — References (Coldea et al., emergent E8 benchmark).
+10.1007/s00220-010-1006-y — References (Distler and Garibaldi, theoretical control).
+https://github.com/QSOLKCB/SONIFICATION/tree/195b325097cd01f16e9ca909edd95482d4863c27 — Is supplemented by (pinned implementation).
+
+ACKNOWLEDGEMENTS
+Original experimental data were supplied by H. Godfrin and coauthors. ChatGPT/Codex assisted with research synthesis, implementation, numerical validation and preparation of this record. Data-source authorship and the present study's authorship remain distinct.
+
+UPLOAD
+MAT_SPEC_001_Zenodo_v1.0.0.zip
+MAT_SPEC_001_Report_v1.0.0.pdf
+MAT_SPEC_001_UPLOAD_SHA256SUMS.txt
+
+This text supplies the record fields. Publication on Zenodo remains the author's action; the supplied DOI is not treated as proof that the record has already been published.

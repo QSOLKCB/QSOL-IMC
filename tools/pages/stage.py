@@ -27,6 +27,7 @@ from full_text_discovery import apply_discovery
 from scholarly import apply_scholarly
 import accessions
 import observatory
+import recovery
 from accession_reader import apply_accessions
 from unified import apply_unified
 from institute import RELEASE_DOI, apply_institute
@@ -260,6 +261,15 @@ def verify_site(site, expected, held, collection_dois):
     pages = {}
     edition = HOLDINGS if HOLDINGS in expected else ADMISSION
     originals = {row["public_destination"] for row in json.loads(expected[edition])["artifacts"]} if ADMISSION in expected else set()
+    if recovery.MANIFEST in expected:
+        originals.update(recovery.checked_files(expected))
+        # Restrict historical references to the reading page of the exact source that cites them.
+        for doc in json.loads(expected[recovery.MANIFEST])['documents']:
+            if doc['file'].endswith(('.md', '.txt', '.json')):
+                source = expected[recovery.BASE + doc['file']].decode('utf-8-sig')
+                route = recovery.BASE + doc['entries'][0]['id'] + '/index.html'
+                accession_dois[route] = {m[0].rstrip(".;:)") for m in DOI.finditer(
+                    unquote(html.unescape(source)).casefold())}
     for name in actual:
         data = (site/name).read_bytes()
         require(data == expected[name] and (site/name).resolve() == site/name and (site/name).stat().st_nlink == 1, "staged bytes changed: "+name)
@@ -390,6 +400,8 @@ def assemble(root, policy):
         if "accession_ids" in policy:
             require(accessions.INDEX not in files, "accession manifest collision")
             files[accessions.INDEX] = accessions.admit(inputs, policy["accession_ids"], files)
+            if recovery.MANIFEST in files:
+                recovery.apply_recovery(files, inputs[recovery.MARKDOWN])
             apply_accessions(files, policy["canonical_site"])
         if "software_projects" in policy:
             observatory.apply_software(files, inputs, policy["software_projects"])
