@@ -1,0 +1,51 @@
+{
+  "schema": "qsol.archive.remote-readback.v1",
+  "accession_id": "QSOL-ARCHIVE-010-0002",
+  "observed_on": "2026-12-15",
+  "provider": "Internet Archive",
+  "item": "https://archive.org/details/qsol-fp-hist-recovery-2026-12-15",
+  "verification": "partial byte readback",
+  "results": [
+    {
+      "name": "QSOL-FP-HIST-Recovery-2026-12-15.zip",
+      "error": "HTTP Error 404: Not Found",
+      "match": false,
+      "expected_bytes": 11132301,
+      "expected_sha256": "7f21c9f4e3ef40a6415c2cfc7e0a15e8ad5a98c98eb33588c34f5e3947faac92"
+    },
+    {
+      "name": "QSOL-FP-HIST-Recovery-2026-12-15.zip.sha256",
+      "error": "HTTP Error 404: Not Found",
+      "match": false,
+      "expected_bytes": 103,
+      "expected_sha256": "1fa01af414812d2f9005bfc324c5b1ae96676c7bbc4b071add55d43d76d1df4e"
+    },
+    {
+      "name": "QSOL-FP-HIST-002-v1.6.0-Recovery-Supplement.zip",
+      "bytes": 81319,
+      "sha256": "37e21e2313e0965040cebb98bc85ee6aa745251bfa4513dea0f073c09273c97a",
+      "match": true,
+      "expected_bytes": 81319,
+      "expected_sha256": "37e21e2313e0965040cebb98bc85ee6aa745251bfa4513dea0f073c09273c97a"
+    },
+    {
+      "name": "QSOL-FP-HIST-002-v1.6.0-Recovery-Supplement.zip.sha256",
+      "bytes": 114,
+      "sha256": "19c6a13065330781a8a51c48ddcb838be73a9bccc565e3fa2e32004e1c0fa3fa",
+      "match": true,
+      "expected_bytes": 114,
+      "expected_sha256": "19c6a13065330781a8a51c48ddcb838be73a9bccc565e3fa2e32004e1c0fa3fa"
+    },
+    {
+      "name": "QSOL-ARCHIVE-010-0002-README.md",
+      "error": "HTTP Error 404: Not Found",
+      "match": false,
+      "expected_bytes": 5755,
+      "expected_sha256": "0a89ed84160e6e40fe886866b4f374823ac014c814c8c59189f176b8596e0625"
+    }
+  ],
+  "limitations": [
+    "Upload was still processing; three 404 responses do not establish permanent absence.",
+    "The private Firebase mirror was not read back."
+  ]
+}

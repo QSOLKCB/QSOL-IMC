@@ -54,7 +54,8 @@ jobs:
           # The replay supplement and the prior candidate pin are in evidence/archive-008/replay/delta.json.
           # ARCHIVE-009 proposal and v2.3.0 ledger are in evidence/archive-009/comparison.json.
           # ARCHIVE-010 accession 0001 ledger delta: research/evidence/ARCHIVE-010/public-stage-comparison.json.
-          APPROVED_STAGE_SHA256: 'a0965958ee1890817b9719f7d9f62998c59d20e178296a24d7824f216e70822b'
+          # ARCHIVE-010 accession 0002 ledger delta: research/evidence/ARCHIVE-010/public-stage-comparison-0002.json.
+          APPROVED_STAGE_SHA256: '300cb14daaf4497a672dc52e961553eb294ad69e7280f359be0a0b687b46d16c'
         run: |
           set -euo pipefail
           python3 -B tools/pages/ledger.py "$RUNNER_TEMP/qsol-pages" "$RUNNER_TEMP/pages-files.sha256"

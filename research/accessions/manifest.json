@@ -849,6 +849,150 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "QSOL-ARCHIVE-010-0002",
+      "title": "FP-HIST-001 and FP-HIST-002 — Archival Recovery Collection",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT",
+          "role": "AI-assisted archival preparation and metadata reconciliation"
+        }
+      ],
+      "programme": {
+        "id": "archive-010",
+        "title": "ARCHIVE-010 — THE RESURRECTION"
+      },
+      "discipline": "Digital preservation",
+      "classification": "Preservation record",
+      "version": null,
+      "doi": null,
+      "doi_status": "unassigned",
+      "identifiers": [],
+      "publication_date": null,
+      "registration_date": null,
+      "accession_date": "2026-12-15",
+      "summary": "Archival recovery of five documentary editions concerning fixed-point arithmetic history, software provenance and source audits. The original DOI references and historical catalogue identities remain intact. No new dataset DOI has been assigned. This is a metadata-only entry: readers may follow the Internet Archive link, download the preserved ZIP files and unzip them locally.",
+      "keywords": [
+        "FP-HIST-001",
+        "FP-HIST-002",
+        "fixed-point arithmetic",
+        "software provenance",
+        "digital preservation",
+        "SHA-256"
+      ],
+      "subjects": [
+        "Software history",
+        "Source audits",
+        "Research preservation"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "4ecc962b1eeb1c7ea46876ad0a960eb268cc1bc3",
+          "paths": [
+            "research/evidence/ARCHIVE-010/accession-0002.json",
+            "research/evidence/ARCHIVE-010/accession-0002-readback.json"
+          ]
+        },
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "b14d4b111ad1a5967ae70f4d999b8c4ba7f4110c",
+          "paths": [
+            "research/evidence/ARCHIVE-010/accession-0002-readback-complete.json"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "concept DOI",
+          "target": "qsol-r0655",
+          "label": "FP-HIST-001 historical concept record",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "prior version",
+          "target": "10.5281/zenodo.24020586",
+          "label": "FP-HIST-001 historical version 1.0.1 (retained citation)",
+          "verification": "owner-reported"
+        },
+        {
+          "relation": "prior version",
+          "target": "10.5281/zenodo.24026140",
+          "label": "FP-HIST-001 historical version 1.1.0 (retained citation)",
+          "verification": "owner-reported"
+        },
+        {
+          "relation": "prior version",
+          "target": "10.5281/zenodo.24049474",
+          "label": "FP-HIST-001 historical version 1.2.0 (retained citation)",
+          "verification": "owner-reported"
+        },
+        {
+          "relation": "original publication",
+          "target": "10.5281/zenodo.24061487",
+          "label": "FP-HIST-001 v1.3.0 (original DOI reference)",
+          "verification": "owner-reported"
+        },
+        {
+          "relation": "original publication",
+          "target": "10.5281/zenodo.24129672",
+          "label": "FP-HIST-001 v1.4.0 (original DOI reference)",
+          "verification": "owner-reported"
+        },
+        {
+          "relation": "original publication",
+          "target": "10.5281/zenodo.24136823",
+          "label": "FP-HIST-001 v1.5.0 (original DOI reference)",
+          "verification": "owner-reported"
+        },
+        {
+          "relation": "original publication",
+          "target": "10.5281/zenodo.24298148",
+          "label": "FP-HIST-002 v1.6.0 (original DOI reference)",
+          "verification": "owner-reported"
+        },
+        {
+          "relation": "original publication",
+          "target": "10.5281/zenodo.24363016",
+          "label": "FP-HIST-002 v1.7.0 (original DOI reference)",
+          "verification": "owner-reported"
+        },
+        {
+          "relation": "preservation copy",
+          "target": "https://archive.org/details/qsol-fp-hist-recovery-2026-12-15",
+          "label": "Internet Archive — download the recovery ZIPs and unzip locally",
+          "verification": "bytes checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "owner-reported",
+      "evidence": [
+        "Four supplied ZIPs preserved unchanged; nine distinct ZIP archives, 389 archive member hashes and all 357 original checksum entries verified locally.",
+        "FP-HIST-002 v1.6.0 recovered from six individually saved files. All five entries in its original checksum manifest matched; its nested data ZIP passed CRC. The supplement wrapper is newly assembled.",
+        "Internet Archive metadata resolved on 15 December 2026. Initial readback matched two of five files during upload processing. After completion, all five expected public files were downloaded and matched local bytes, sizes and SHA-256 hashes.",
+        "The private Firebase mirror lists all five expected files in the owner console. Its locators and credentials are intentionally excluded from the public repository; the local recovery simulation is not a remote readback."
+      ],
+      "licence": null,
+      "rights": "Mixed rights; original file-specific licences and attribution remain applicable. Metadata and external references only; no local payload redistribution or blanket licence grant.",
+      "limitations": [
+        "Original DOI references follow the supplied preparation metadata; current registry resolution, published version lineage and original Zenodo byte equality are not independently verified.",
+        "The preservation checks do not independently establish research findings, rights clearance, disputed claims, priority, peer review or the cause of any platform action. AI-assisted archival preparation.",
+        "The site does not render or serve original reports, screenshots, source packages or private mirror paths. Access to preserved material is through the external archive ZIPs."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

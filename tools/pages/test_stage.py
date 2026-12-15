@@ -172,6 +172,16 @@ class PagesTests(unittest.TestCase):
             stage(self.root,self.out,policy)
         self.assertFalse(self.out.exists())
 
+    def test_fp_hist_held_reference_not_permitted_in_static_file(self):
+        held = "10.5281/zenodo.24298148"
+        target = self.root / "styles.css"
+        target.write_text(target.read_text() + "/* " + held + " */")
+        policy = copy.deepcopy(self.policy)
+        policy["copy"]["styles.css"] = hashlib.sha256(target.read_bytes()).hexdigest()
+        with self.assertRaisesRegex(ValueError, "held record evidence"):
+            stage(self.root, self.out, policy)
+        self.assertFalse(self.out.exists())
+
     def test_source_document_locations_and_licence_bytes(self):
         stage(self.root,self.out,self.policy)
         original=json.loads((ROOT/"research/artifacts/manifest.json").read_bytes())["artifacts"]

@@ -1,0 +1,66 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "accession": "QSOL-ARCHIVE-010-0002",
+  "baseline": {
+    "commit": "6d3ff466a59a32d3e05fa35cba3d6f1ccf13dffc",
+    "tree": "0c977a2aca4ecb38916c449dcccb2bf3770cc9b5",
+    "ledger_sha256": "a0965958ee1890817b9719f7d9f62998c59d20e178296a24d7824f216e70822b",
+    "files": 2137
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "300cb14daaf4497a672dc52e961553eb294ad69e7280f359be0a0b687b46d16c",
+    "files": 2138,
+    "internal_links_checked": 40236,
+    "evidence_commit": "4ecc962b1eeb1c7ea46876ad0a960eb268cc1bc3",
+    "complete_readback_commit": "b14d4b111ad1a5967ae70f4d999b8c4ba7f4110c"
+  },
+  "comparison": {
+    "method": "Independently staged baseline and candidate with standard library tools; exact ledger row comparison. Prior stage pin reproduced.",
+    "unchanged": 2131,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "index.html",
+        "before": "53e11c98f3004320de7a48ee23119d2a86382796dccdf1633c750e87ea01c9bf",
+        "after": "39da8705909b8aefbaa6f6948f378f3038ca404106c10b85a080dde35e614c52"
+      },
+      {
+        "path": "research/accessions/index.html",
+        "before": "3c0d73e6776230da2ae8246f55e2bc36d7197a3261dc23afaae7f15214553f72",
+        "after": "59448560335ab894282064a9745432b5bd853cd2619c08f24851ddf27183596d"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "80842addd698d0a1bf3429d603971e71ec839128de33a7d245422775214e0e57",
+        "after": "2da36b494f2a5ecc05126cd4e9e6f3d7d93139b35b990eabf93839ddaccd68f8"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "5e09cf7c152f2fc99643dd6014627b61dc062cd2aa6ce72be17b71f886ae4e3e",
+        "after": "189b2b97e3667c7e90a86f66a577dd5ae4e13244b827c5afed5dbb4673e8fc63"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "07bc6c695b6af1511849776079d93544a59a7faffb2e7a0d27c657b31bdd5655",
+        "after": "24d1d5c7929a013c91926478ce688076fb7af5af998c923bd56751beed6b8635"
+      },
+      {
+        "path": "sitemap.xml",
+        "before": "4c9eb5d9d02d4f3726324841d854ef87837c0378d18fe6365915b1ca2ad75618",
+        "after": "2172cd026733da61761510c7946f9042398e9c61ef52c33b37125cb9d6982f8c"
+      }
+    ],
+    "added": [
+      {
+        "path": "research/accessions/qsol-archive-010-0002/index.html",
+        "sha256": "5fea9ba506a99ab611bf955d929d1652ddd8763ec197db7f9511ac61307f42f4"
+      }
+    ],
+    "result": "pass"
+  },
+  "limitations": [
+    "Local stage and ledger comparison. Candidate exact-commit CI and owner approval remain separate.",
+    "No remote Firebase readback or scientific validation claimed."
+  ]
+}
