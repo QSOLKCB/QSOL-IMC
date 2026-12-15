@@ -1043,9 +1043,11 @@
         {
           "role": "evidence",
           "repository": "QSOLKCB/QSOL-IMC",
-          "commit": "50bca219ddcaf27204ed8a272498a3531dfcf9a6",
+          "commit": "7c4f7cd25d23040beb0f347bd7a997b611f627a0",
           "paths": [
-            "research/evidence/ARCHIVE-010/restore-2026-12-15.md"
+            "research/evidence/ARCHIVE-010/restore-2026-12-15.md",
+            "research/evidence/ARCHIVE-010/internet-archive-163-readback.json",
+            "research/evidence/ARCHIVE-010/firebase-163-readback-summary.json"
           ]
         }
       ],
@@ -1058,8 +1060,14 @@
         },
         {
           "relation": "preservation copy",
+          "target": "https://archive.org/download/qsol-recovery-grouped-163.private/QSOL-Recovery-Grouped-163.private.zip",
+          "label": "Download QSOL-Recovery-Grouped-163.private.zip (236 MiB, 163 files)",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "preservation copy",
           "target": "https://archive.org/download/qsol-recovery-grouped-163.private/",
-          "label": "Internet Archive file list — look for QSOL-Recovery-Grouped-163.private.zip",
+          "label": "Internet Archive file list and recovery utilities",
           "verification": "metadata checked"
         }
       ],
@@ -1068,13 +1076,14 @@
       "verification": "registry checked",
       "evidence": [
         "DataCite lists Trent Slade as creator of the 53,122-byte Figshare dataset, version 1. The saved dataset ZIP passed all 17 internal checks.",
-        "The grouped ZIP contains 247,627,614 bytes. Its SHA-256 is 8a99f92ec930e5839ac6138cb8adf3f2bed6cd1802182f0cfc89c77c33ab26d1.",
-        "After extraction, all 163 files under docs/ matched the inventory. Run sha256sum --check SHA256SUMS in the extracted directory to check them again."
+        "On 15 December 2026 an anonymous Internet Archive download matched the saved grouped ZIP byte for byte (247,627,614 bytes). SHA-256 8a99f92ec930e5839ac6138cb8adf3f2bed6cd1802182f0cfc89c77c33ab26d1.",
+        "After extraction, all 163 files under docs/ matched the inventory. Run sha256sum --check SHA256SUMS in the extracted directory to check them again.",
+        "Firebase readback passed for 163/163 files. The owner’s verifier resumed 159 unchanged objects and read four more. An offline comparison matched every receipt path and SHA-256 to the grouped inventory and extracted Internet Archive files."
       ],
       "licence": "CC BY 4.0",
       "rights": "CC BY 4.0 applies to the Figshare dataset. Original file-specific rights apply to the grouped archive.",
       "limitations": [
-        "Local restoration and evidence extraction were tested. Remote ZIP availability and byte equality remain unverified.",
+        "The Internet Archive check covers the grouped ZIP. Firebase verification relies on the owner’s receipt for individual files. The Figshare ZIP was checked from a saved copy.",
         "The inventory covers the defined recovery set. The original scientific experiments were not repeated."
       ],
       "editorial_status": "reviewed metadata",
@@ -1127,7 +1136,7 @@
         {
           "role": "evidence",
           "repository": "QSOLKCB/QSOL-IMC",
-          "commit": "50bca219ddcaf27204ed8a272498a3531dfcf9a6",
+          "commit": "7c4f7cd25d23040beb0f347bd7a997b611f627a0",
           "paths": [
             "research/evidence/ARCHIVE-010/restore-2026-12-15.md"
           ]
