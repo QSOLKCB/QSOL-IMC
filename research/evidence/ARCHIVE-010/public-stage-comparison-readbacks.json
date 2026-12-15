@@ -1,0 +1,53 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "accessions": [
+    "FIGSHARE-35324578-V1",
+    "OSF-KQZ42"
+  ],
+  "baseline": {
+    "commit": "fa9289dac9b9f690e60c7064bfda1f7d8a436b79",
+    "tree": "89ff779e80a39786211797a7d12ef7c92e4a7cb5",
+    "ledger_sha256": "f40be3ada3806ee8f573e9b8e34bad09b6db814f54bfd754f13dca7ca483bb0e",
+    "files": 2140
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "1c4420b19a42b023a2152762e261081e7d6ff91408cb88c147dd6a473c0f9b2e",
+    "files": 2140,
+    "internal_links_checked": 40280,
+    "evidence_commit": "7c4f7cd25d23040beb0f347bd7a997b611f627a0"
+  },
+  "comparison": {
+    "method": "Compared every ledger entry from separate baseline and candidate builds.",
+    "unchanged": 2135,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "research/accessions/figshare-35324578-v1/index.html",
+        "before": "570cd917d87ceffa4cb063b251484d7962a55e456470c7ea18bb358bc6229dd4",
+        "after": "703ae464d0934dfb264071b2d3225c42a8ac246a4d3550ba3dcd8a75b2039c3b"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "451006375f756bdbed2b61c29f5c424d5fd07b82144f5fe193d0f474bf377c13",
+        "after": "17230879cfd6d02b1ee325c19ba8a5b92272ad86e8844e7d1140e67c53759864"
+      },
+      {
+        "path": "research/accessions/osf-kqz42/index.html",
+        "before": "15f7e5a3eecc29d4430990fe6b427ac8e9242f91c1e3cd544c0b56341e896a98",
+        "after": "2d3d727a64bd6cc159997a3f9930cdbd84eecc01532e4f391e88dd0ae7b5c541"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "c1d0edf6115c4b25eeb7605cb1d4c6f39e52fc7c154e1f58c497d2ee835c1c91",
+        "after": "b57f6981b91c9e2ac88578056a5b21a545e4282f5f2de15a453a8a96bdebdf13"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "bc73ca615159786485904876617ab903a39ad94aef84e5b139bc88f0e804b103",
+        "after": "b77e22c56d7a3d549faf491aef8849b73600b188c3a27b6bf57166285c216aeb"
+      }
+    ],
+    "added": []
+  }
+}

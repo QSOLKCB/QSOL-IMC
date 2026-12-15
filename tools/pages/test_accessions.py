@@ -184,6 +184,37 @@ class AccessionTests(unittest.TestCase):
             self.assertIn(term.encode(), self.stage['research/find/index.html'])
         self.assertFalse(any(path.endswith('QSOL-Recovery-Grouped-163.private.zip') for path in self.stage))
 
+    def test_grouped_readbacks_share_one_verified_download(self):
+        row = self.rows['FIGSHARE-35324578-V1']
+        page = self.stage[acc.path_for(row['id'])].decode()
+        source, = row['sources']
+        directory = 'research/evidence/ARCHIVE-010/'
+        receipts = []
+        for name in ('internet-archive-163-readback.json', 'firebase-163-readback-summary.json'):
+            path = directory + name
+            self.assertIn(path, source['paths'])
+            self.assertIn(f"/blob/{source['commit']}/{path}", page)
+            receipts.append(json.loads((ROOT / path).read_bytes()))
+        archive, firebase = receipts
+        direct = ('https://archive.org/download/qsol-recovery-grouped-163.private/'
+                  'QSOL-Recovery-Grouped-163.private.zip')
+        self.assertEqual(archive['url'], direct)
+        self.assertIn(f'href="{direct}"', page)
+        edge, = (link for link in row['relationships'] if link['target'] == direct)
+        self.assertEqual(edge['verification'], 'bytes checked')
+        self.assertTrue(archive['anonymous_download'] and archive['byte_equal_to_saved_zip'])
+        self.assertEqual(archive['sha256'], firebase['grouped_zip_sha256'])
+        self.assertIn(archive['sha256'], page)
+        self.assertEqual(archive['embedded_sha256sums_digest'], firebase['embedded_sha256sums_digest'])
+        self.assertEqual(archive['inventory_path_size_sha256_matches'], 163)
+        self.assertEqual(firebase['path_and_sha256_matches'], 163)
+        self.assertEqual((firebase['resumed_unchanged'], firebase['read_this_run']), (159, 4))
+        self.assertEqual(firebase['ignored_empty_markers'], 1)
+        self.assertEqual(firebase['excluded_tool'], 'QSOL-Cloud-Shell-163-v3.py')
+        self.assertFalse({'target', 'verified'} & firebase.keys())
+        self.assertIn('163/163', page)
+        self.assertNotIn('Remote ZIP availability and byte equality remain unverified', page)
+
     def test_original_copy_and_supplement_are_distinct(self):
         page = self.stage[acc.path_for(ALEX)].decode()
         for url in ['https://doi.org/' + FIGSHARE, IA, 'https://doi.org/' + OSF,

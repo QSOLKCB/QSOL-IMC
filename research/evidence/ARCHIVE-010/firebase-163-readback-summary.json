@@ -1,0 +1,18 @@
+{
+  "scope": "Owner-supplied Firebase object readback reconciled offline against the grouped inventory and the downloaded Internet Archive ZIP.",
+  "result": "PASS",
+  "receipt_schema": "qsol.readback.v3",
+  "receipt_sha256": "4d29f0689074538d1996eab49b56a0ee43bc57c21bd14921f81aa16f37f5247e",
+  "completed_utc": "2026-12-15T11:05:41.623166+00:00",
+  "grouped_zip_sha256": "8a99f92ec930e5839ac6138cb8adf3f2bed6cd1802182f0cfc89c77c33ab26d1",
+  "original_inventory_sha256": "9ceb0a0eca578b0ef4113f8a4e6f3f0fd30b97e50c6167987104dc39f1bb8aa2",
+  "inventory_entries": 179,
+  "grouped_files": 163,
+  "resumed_unchanged": 159,
+  "read_this_run": 4,
+  "ignored_empty_markers": 1,
+  "excluded_tool": "QSOL-Cloud-Shell-163-v3.py",
+  "path_and_sha256_matches": 163,
+  "embedded_sha256sums_digest": "92515abac3934c0b241c9b0c0cd87d95cd8060098c01588dedf78e344a6d3dd0",
+  "method": "Prefix each receipt path with docs/ and require exactly one matching SHA-256 per grouped inventory path. Compare with SHA256SUMS and hash the extracted file bytes. The Cloud Shell invocation excluded the verifier script before listing comparisons."
+}

@@ -496,7 +496,7 @@
       "policy_version": "1.0.0",
       "record_id": "FIGSHARE-35324578-V1",
       "scope": "ARCHIVE-008 Pages metadata only",
-      "record_sha256": "b07dc7bcbb0579fd028fdf17007f9836dc9257153fa081fe51c48dd4ea4ed6ba",
+      "record_sha256": "a49890b0817c43d362b11880c0b0eef33e7b6beed12498b6849e6083a8af83d2",
       "checks": [
         {
           "id": "identity",
@@ -511,7 +511,7 @@
         {
           "id": "provenance",
           "state": "pass",
-          "evidence": "Pinned restore instructions identify both local checksums and the scope of the registry observation."
+          "evidence": "The pinned restore guide links the anonymous Internet Archive readback and the summary of the owner’s Firebase receipt."
         },
         {
           "id": "rights",
@@ -521,17 +521,17 @@
         {
           "id": "privacy",
           "state": "pass",
-          "evidence": "Only descriptive metadata, checksums and public links are staged. No account details or research payloads are copied."
+          "evidence": "The summary omits the storage address, object generations and raw receipt. The site links to the public ZIP."
         },
         {
           "id": "claims",
           "state": "pass",
-          "evidence": "Local restoration and evidence extraction were tested. Remote ZIP availability and byte equality remain unverified."
+          "evidence": "The Internet Archive check covers the grouped ZIP. Firebase verification relies on the owner’s receipt for individual files. The Figshare ZIP was checked from a saved copy."
         },
         {
           "id": "reproducibility",
           "state": "pass",
-          "evidence": "Both saved ZIPs matched the verification report. Extraction matched all 163 inventory rows. The supplied verifier regenerated the six tables."
+          "evidence": "All 163 paths and SHA-256 values matched across the inventory, downloaded ZIP and Firebase receipt. The offline verifier regenerated all six tables."
         },
         {
           "id": "corrections",
@@ -545,7 +545,7 @@
       "policy_version": "1.0.0",
       "record_id": "OSF-KQZ42",
       "scope": "ARCHIVE-008 Pages metadata only",
-      "record_sha256": "dc51dd046d74d31b7ffb3397d015a6309cd193f72c5d0cec0a0dab89b6b049ad",
+      "record_sha256": "71bb2109918d4ee228d6843963b23e1e8fff0d0c3a7fb09b1716e63eed0312a3",
       "checks": [
         {
           "id": "identity",
