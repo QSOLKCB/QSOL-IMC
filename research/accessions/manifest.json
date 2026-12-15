@@ -903,6 +903,14 @@
             "research/evidence/ARCHIVE-010/accession-0002.json",
             "research/evidence/ARCHIVE-010/accession-0002-readback.json"
           ]
+        },
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "b14d4b111ad1a5967ae70f4d999b8c4ba7f4110c",
+          "paths": [
+            "research/evidence/ARCHIVE-010/accession-0002-readback-complete.json"
+          ]
         }
       ],
       "relationships": [
@@ -964,7 +972,7 @@
           "relation": "preservation copy",
           "target": "https://archive.org/details/qsol-fp-hist-recovery-2026-12-15",
           "label": "Internet Archive — download the recovery ZIPs and unzip locally",
-          "verification": "metadata checked"
+          "verification": "bytes checked"
         }
       ],
       "local_artifacts": "metadata only",
@@ -973,7 +981,7 @@
       "evidence": [
         "Four supplied ZIPs preserved unchanged; nine distinct ZIP archives, 389 archive member hashes and all 357 original checksum entries verified locally.",
         "FP-HIST-002 v1.6.0 recovered from six individually saved files. All five entries in its original checksum manifest matched; its nested data ZIP passed CRC. The supplement wrapper is newly assembled.",
-        "Internet Archive item metadata resolved on 15 December 2026. The v1.6.0 supplement ZIP and checksum sidecar were retrieved and matched local bytes. The other three files returned HTTP 404 while upload was processing; complete remote replica not yet verified.",
+        "Internet Archive metadata resolved on 15 December 2026. Initial readback matched two of five files during upload processing. After completion, all five expected public files were downloaded and matched local bytes, sizes and SHA-256 hashes.",
         "The private Firebase mirror lists all five expected files in the owner console. Its locators and credentials are intentionally excluded from the public repository; the local recovery simulation is not a remote readback."
       ],
       "licence": null,

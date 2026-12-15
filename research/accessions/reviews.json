@@ -447,12 +447,12 @@
       "policy_version": "1.0.0",
       "record_id": "QSOL-ARCHIVE-010-0002",
       "scope": "ARCHIVE-008 Pages metadata only",
-      "record_sha256": "a802d1bbcf2c0f600cdee75bef93061a9a0d2f1b02f17e239d722e0cc036f138",
+      "record_sha256": "251a325ee95613b50e310f54816493d004867ea0a014469b8f2606ed3a5285f5",
       "checks": [
         {
           "id": "identity",
           "state": "pass",
-          "evidence": "Historical FP-HIST-001 concept qsol-r0655 and the held recovery references remain intact. Five recovered edition DOI citations are distinguished from earlier references. The new recovery record has no assigned DOI; Internet Archive item title and creator metadata resolved."
+          "evidence": "Historical FP-HIST-001 concept qsol-r0655 and the held recovery references remain intact. Five recovered edition DOI citations are distinguished from earlier references. The new recovery record has no assigned DOI; Internet Archive metadata and all five file bytes verified."
         },
         {
           "id": "attribution",
@@ -462,7 +462,7 @@
         {
           "id": "provenance",
           "state": "pass",
-          "evidence": "Pinned recovery evidence records original package and supplement SHA-256 and byte lengths, 357 primary and five supplement checksum entries, and a partial Internet Archive readback matching two of five files."
+          "evidence": "Pinned recovery evidence records exact file SHA-256 and byte lengths, 357 primary and five supplement checksum entries, plus complete Internet Archive readback matching all five files. The partial readback is preserved separately."
         },
         {
           "id": "rights",
@@ -477,7 +477,7 @@
         {
           "id": "claims",
           "state": "pass",
-          "evidence": "Archival metadata only. Fixity does not verify source audit claims, authorship, scientific validity or the reason for platform decisions. Complete remote replica remains unverified."
+          "evidence": "Archival metadata only. Fixity does not verify source audit claims, authorship, scientific validity or the reason for platform decisions. Private Firebase readback remains unverified."
         },
         {
           "id": "reproducibility",

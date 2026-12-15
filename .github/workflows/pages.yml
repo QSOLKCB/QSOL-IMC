@@ -55,7 +55,7 @@ jobs:
           # ARCHIVE-009 proposal and v2.3.0 ledger are in evidence/archive-009/comparison.json.
           # ARCHIVE-010 accession 0001 ledger delta: research/evidence/ARCHIVE-010/public-stage-comparison.json.
           # ARCHIVE-010 accession 0002 ledger delta: research/evidence/ARCHIVE-010/public-stage-comparison-0002.json.
-          APPROVED_STAGE_SHA256: '7d1d5027b2edb29a3ea6fe3a9d5bcc440b8512209a4aa8d58d66ffef22cfb766'
+          APPROVED_STAGE_SHA256: '300cb14daaf4497a672dc52e961553eb294ad69e7280f359be0a0b687b46d16c'
         run: |
           set -euo pipefail
           python3 -B tools/pages/ledger.py "$RUNNER_TEMP/qsol-pages" "$RUNNER_TEMP/pages-files.sha256"

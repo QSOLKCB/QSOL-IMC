@@ -9,10 +9,11 @@
   },
   "candidate": {
     "python": "Python 3.12.16",
-    "ledger_sha256": "7d1d5027b2edb29a3ea6fe3a9d5bcc440b8512209a4aa8d58d66ffef22cfb766",
+    "ledger_sha256": "300cb14daaf4497a672dc52e961553eb294ad69e7280f359be0a0b687b46d16c",
     "files": 2138,
     "internal_links_checked": 40236,
-    "evidence_commit": "4ecc962b1eeb1c7ea46876ad0a960eb268cc1bc3"
+    "evidence_commit": "4ecc962b1eeb1c7ea46876ad0a960eb268cc1bc3",
+    "complete_readback_commit": "b14d4b111ad1a5967ae70f4d999b8c4ba7f4110c"
   },
   "comparison": {
     "method": "Independently staged baseline and candidate with standard library tools; exact ledger row comparison. Prior stage pin reproduced.",
@@ -32,17 +33,17 @@
       {
         "path": "research/accessions/manifest.json",
         "before": "80842addd698d0a1bf3429d603971e71ec839128de33a7d245422775214e0e57",
-        "after": "b69774223cc793c2867467723f233b5693ca3ed6b5a792b217fe8b6e4299690e"
+        "after": "2da36b494f2a5ecc05126cd4e9e6f3d7d93139b35b990eabf93839ddaccd68f8"
       },
       {
         "path": "research/catalogue.json",
         "before": "5e09cf7c152f2fc99643dd6014627b61dc062cd2aa6ce72be17b71f886ae4e3e",
-        "after": "5688175e2d5556d402dfdb3b4f68201db0b5079036f96568ac4662866889a15d"
+        "after": "189b2b97e3667c7e90a86f66a577dd5ae4e13244b827c5afed5dbb4673e8fc63"
       },
       {
         "path": "research/find/index.html",
         "before": "07bc6c695b6af1511849776079d93544a59a7faffb2e7a0d27c657b31bdd5655",
-        "after": "ffdd9baebeebe272aaf38bcdc05141e64881967cb05cb49565f05b1ce30a56e7"
+        "after": "24d1d5c7929a013c91926478ce688076fb7af5af998c923bd56751beed6b8635"
       },
       {
         "path": "sitemap.xml",
@@ -53,7 +54,7 @@
     "added": [
       {
         "path": "research/accessions/qsol-archive-010-0002/index.html",
-        "sha256": "bdc24b2f8d5658ff7d496ee4d83c7b0f3c4fe5affa3eb96696926427520f444a"
+        "sha256": "5fea9ba506a99ab611bf955d929d1652ddd8763ec197db7f9511ac61307f42f4"
       }
     ],
     "result": "pass"
