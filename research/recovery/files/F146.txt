@@ -1,0 +1,95 @@
+ZENODO - COPY-READY METADATA
+Prepared 2026-11-02; publication has not been performed.
+
+EXISTING DRAFT / DOI
+10.5281/zenodo.23876710
+Keep the Zenodo-reserved DOI attached to your existing draft. Do not create a second record to enter it as an externally assigned DOI.
+
+TITLE
+TOMBSTONE v0.2.0: Formal Verification and Release Evidence from v0.1.0 to v0.2.0
+
+RESOURCE TYPE
+Software
+
+VERSION
+0.2.0
+
+CREATOR
+Family name: Slade
+Given names: Trent
+ORCID: 0009-0002-4515-9237
+Affiliation: QSOL-IMC
+
+PUBLICATION DATE
+2026-11-02 (change to the actual date if publishing later)
+
+PUBLISHER
+Zenodo
+
+ACCESS
+Open access
+
+LANGUAGE
+English
+
+LICENSE
+Apache License 2.0 (Apache-2.0) for project and new deposit materials.
+Retain included MIT/dual-license and LGPL-2.1 notices; see LICENSE_NOTES.md. The top-level license does not replace file-specific notices.
+
+DESCRIPTION
+TOMBSTONE is an offline C99 evidence engine with Rust CLI, ncurses TUI and optional GTK4 interfaces. It fingerprints caller-supplied bytes, verifies exact deletion-splice relationships and checks linked, canonical receipt evidence.
+
+This software and evidence deposit preserves two immutable release snapshots: v0.1.0 (Phases 0-7) and v0.2.0 (verification work across Phases 8-20 and verified toolchain reuse). It includes exact tagged source trees, the original v0.1.0 release assets, a technical report, source and file manifests, public CI records and original Phase 20 job logs, downloaded proof/model/benchmark artifacts, and a dated ledger of seven open issue trackers.
+
+At the v0.2.0 release commit, all 21 post-merge workflows passed. The Phase 20 run completed all 14 jobs, including 1,392/1,392 positive WP/runtime-error obligations, three designated semantic negative controls and unchanged original Phase 18/19 theorem replays. These results are conditional on the documented provider, libc, memory-model and target premises. The explicit local Frama-C Bytes-model correction and the original failed attempts remain part of the evidence.
+
+Three cold/reuse benchmark pairs recorded median model-preparation-plus-fresh-canary times of 65.469 and 54.044 seconds: a 17.45% reduction for that stage on the observed runner. This is not a whole-CI speedup. Proof-result caching remains disabled; only the validated toolchain build is reused.
+
+Preparation of this deposit rechecked source identities, archive and artifact digests, frozen fixtures, retained evidence, and the exact goal/diagnostic inventories from existing release-run logs. It did not execute a new formal proof campaign. The seven open trackers establish a baseline for later versioned updates; they are not seven equivalent missing theorems.
+
+Actual SHA-provider refinement, complete canonical-JSON/parser semantics, concrete allocation/lifetime and Rust FFI refinement, source-to-executable correctness and external trust obligations remain open. The results do not establish historical deletion, trusted identity or time, secure erasure or general toolchain soundness.
+
+KEYWORDS
+formal verification; C99; Rust FFI; Frama-C WP; CBMC; SHA-256; cryptographic receipts; software provenance; reproducible research; negative controls; HACL*; continuous integration; verified toolchain reuse; memory contracts
+
+RELATED IDENTIFIERS
+Is supplement to (URL): https://github.com/QSOLKCB/TOMBSTONE/tree/881e7db29054a02273b0e924b08409a777ce42ea
+References (URL): https://github.com/QSOLKCB/TOMBSTONE/releases/tag/v0.2.0
+References (URL): https://github.com/QSOLKCB/TOMBSTONE/releases/tag/v0.1.0
+References (URL): https://github.com/QSOLKCB/TOMBSTONE/compare/d6ae7d4016eb4efff6a684737711d809ec9d256f...881e7db29054a02273b0e924b08409a777ce42ea
+
+SOFTWARE FIELDS (IF SHOWN)
+Repository: https://github.com/QSOLKCB/TOMBSTONE
+Languages: C99; Rust; Python
+Development status: Active; formal refinement incomplete
+Archived source: v0.2.0, with immutable v0.1.0 comparison baseline
+
+UPLOAD THESE THREE FILES
+1. TOMBSTONE-v0.2.0-Zenodo-Evidence.zip
+2. TOMBSTONE-v0.2.0-Formal-Verification-Report.pdf
+3. TOMBSTONE-v0.2.0-SHA256SUMS.txt
+Upload the evidence ZIP as one file; do not upload its nested archives separately. The PDF can be selected as the preview.
+This metadata text is a form-filling aid; it does not need to be uploaded.
+
+CITATION AFTER PUBLICATION
+Slade, T. (2026). TOMBSTONE v0.2.0: Formal Verification and Release Evidence from v0.1.0 to v0.2.0 (Version 0.2.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23876710
+
+LATER UPDATES
+Use New version when evidence/source files change. Preserve the old version and report a before/after obligations ledger. Add the README badge after publication and confirmation of the actual DOI; do not guess the all-versions DOI.
+
+CURATOR NOTE
+This deposit preserves two immutable TOMBSTONE releases with a traceable verification baseline. It separates conditional proofs, bounded checks, native observations and byte-integrity validation. Original failures and seven open trackers remain explicit. Publication does not close provider, parser, compiler or external-world assumptions. The record supports inspection and later versioned comparison.
+
+ACADEMIA.EDU INTERESTS
+Formal Methods; Software Verification; Cryptographic Protocols; Software Provenance; Reproducible Research; C Programming; Rust; Software Testing.
+
+ACADEMIA.EDU CONTRIBUTION
+This contribution documents TOMBSTONE's transition from its initial C99 evidence-engine release to source verification, explicit model correction and measured toolchain reuse. It preserves the evidence behind each scoped claim and leaves provider, canonical-format, executable and external-world obligations visible for subsequent research.
+
+AUTHOREA KEYWORDS
+Formal verification; cryptographic receipts; C99; Frama-C/WP; CBMC; SHA-256; memory contracts; provenance; reproducibility; continuous integration.
+
+HELP REFERENCES
+https://help.zenodo.org/docs/deposit/manage-versions/
+https://help.zenodo.org/docs/github/archive-software/manual-upload/
+https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/

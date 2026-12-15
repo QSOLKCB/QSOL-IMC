@@ -1,0 +1,45 @@
+Title
+GALAXY v0.5.0: Deterministic Host-Aware CPU Execution and Memory-Bounded Runtime Architecture
+
+Description
+GALAXY v0.5.0 advances the deterministic native-CPU baseline archived in v0.4.0 into a layered, memory-bounded and host-aware execution architecture. The release freezes the completed CPU optimization sequence from PR #10 through PR #14: deterministic SIMD/autovectorization evidence, bounded worker-local structure-of-arrays (SoA) execution, guarded production integration, persistent topology-aware worker pools, and calibrated host-aware promotion. The canonical BAM-LUT/reference path remains the correctness authority. Optimized candidates must preserve exact deterministic wrapping-u64 checksum parity, and host-auto selection fails closed on any oracle mismatch. Automatic calibration preserves requested frame depth and effective per-worker tile shape, projects candidate timing to the requested particle-frame workload, accounts for full persistent startup plus teardown lifecycle costs, and requires a 5% projected advantage before leaving canonical execution. Performance results remain host- and workload-specific observations. GALAXY continues to evolve independent test particles in prescribed potentials and does not claim self-consistent N-body dynamics.
+
+Additional Description - Notes
+This is the v0.5.0 version of the GALAXY software record and is a new version of the v0.4.0 Zenodo record (10.5281/zenodo.22756969). The archived software identity is immutable Git tag v0.5.0 at commit b2e860309a04d7591c86f71d2b4ab1e5eec4c4d7. The version contains the completed CPU optimization sequence PR #10-#14. The host-auto policy is calibrated-host-auto-v1 and its independent streaming oracle is streaming-canonical-bam-lut-v1. Performance evidence is environment-specific and is not a universal hardware ranking. ROADMAP PE #15 and later items are proposals and are not implemented features of v0.5.0.
+
+Separate licensing note (keep separate)
+Documentation, benchmark data, and record materials are licensed under CC BY 4.0. Software source files retain their repository-defined Apache-2.0 and MPL-2.0 licences.
+
+Keywords
+- GALAXY
+- galaxy dynamics
+- scientific visualization
+- deterministic simulation
+- high-performance computing
+- native CPU
+- multicore
+- SIMD
+- AVX2
+- AVX-512
+- structure of arrays
+- worker-local memory
+- persistent worker pool
+- topology-aware scheduling
+- NUMA
+- automatic tuning
+- reproducibility
+- BAM32
+- Q2.30
+- u64 addressing
+- Rust
+- GPU computing
+- Vulkan
+- CUDA
+
+Suggested subjects
+- Computer science - High-performance computing
+- Computer science - Parallel and distributed computing
+- Computer science - Scientific computing
+- Physics - Computational physics
+- Astronomy and astrophysics - Galaxy dynamics
+- Research methods - Reproducible computational research

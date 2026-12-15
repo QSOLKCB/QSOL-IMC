@@ -1,0 +1,29 @@
+Resource type: Publication / Technical report
+
+Title: Autonomous Engineering Under Bounded Authority: A Five-Pull-Request Case Study of Agent Self-Correction, Interruption Recovery, and Evidence-Governed Integration
+
+Creator: Slade, Trent
+Affiliation: QSOL-IMC
+
+Publication date: 2026-10-14
+Version: 1.0.0
+
+DOI: 10.5281/zenodo.23343468
+Note: DOI supplied by the author. This bundle was prepared for the record; independent publication/resolution was not available at preparation time. Do not assert this bundle is uploaded until Zenodo confirms.
+
+Description:
+This archival technical report documents a five-pull-request QSOL-IBAE engineering mission comprising a defensive v0.5 prerequisite and v0.6A-v0.6D. It separates independently checked GitHub merge/release identities from mission-report attestations, offline synthetic conformance and a newly constructed finite executable recovery model. The bounded abstract checker exhaustively explores 3,240 reachable states and 7,289 transitions while checking eight selected recovery/effect safety properties. The case reports a reviewer-attribution correction, an authorization-aware GitHub publication interruption and a native-extension verification restart. It does not claim source-code-level mathematical verification, universal agent reliability, live OpenAI/GitHub activation, external ChatGPT/Work/Codex session reactivation or remote attestation. Includes PDF, Markdown manuscript, original source report, machine-readable evidence ledger, formal specification, executable bounded checker, verification results, citation metadata and SHA-256 checksums.
+
+Notes:
+Independent case study and bounded formalisation (not peer reviewed); version 1.0.0. Related software: QSOL-IBAE v0.6.0rc2, https://github.com/QSOLKCB/QSOL-IBAE/releases/tag/v0.6.0rc2. Pinned software commit: d4a5ee812b929073c6fa494b3367e85a1fcda0a1; tree: 6658e1f506dc42b18d32bc03ad92e619baca36fe. The finite reference model is independent of the real Python/Rust implementation and should not be represented as a full formal verification. The GitHub release object's prerelease flag was false despite an experimental pre-release designation in its description; retain that metadata distinction. An appropriate reuse license should be selected for the report; the linked software has separate licensing terms.
+
+Keywords:
+QSOL-IBAE; QSOL-IMC; agentic engineering; autonomous software development; artificial intelligence; bounded authority; deterministic execution; provenance; epistemic evidence; interruption recovery; formal specification; finite-state model checking; Rust; Python; Codex; source-bound receipts; synthetic verification; reproducibility; agent governance
+
+Related identifiers:
+https://github.com/QSOLKCB/QSOL-IBAE/releases/tag/v0.6.0rc2 (isSupplementTo - related software)
+https://github.com/QSOLKCB/QSOL-IBAE (references - source repository)
+
+Language: English (Australia)
+
+Rights: Select a license explicitly before publishing; do not inherit QSOL-IBAE's source-available implementation license automatically.

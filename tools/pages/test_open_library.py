@@ -112,8 +112,19 @@ class OpenLibraryTests(unittest.TestCase):
         self.assertIn(b"5fec39922a15c14e36fcfd953cde1524369323b5680caa78996370d4414af344", data)
         formats = (".pdf", ".zip", ".docx")
         binary_rows = [r for r in self.artifacts if r["public_destination"].endswith(formats)]
+        # The recovery supplement has its own manifest. Keep the historical deposits fixed.
+        recovery = json.loads(self.files['research/recovery/manifest.json'])
+        supplement = {}
+        for doc in recovery['documents']:
+            if doc['file'].endswith(formats):
+                supplement['research/recovery/' + doc['file']] = doc['sha256']
+            if 'preview' in doc:
+                supplement['research/recovery/' + doc['preview']] = doc['preview_sha256']
+        self.assertEqual(len(supplement), 48)
+        for path, digest in supplement.items():
+            self.assertEqual(hashlib.sha256(self.files[path]).hexdigest(), digest)
         self.assertEqual({name for name in self.files if name.lower().endswith(formats)},
-                         {r["public_destination"] for r in binary_rows})
+                         {r["public_destination"] for r in binary_rows} | supplement.keys())
         self.assertEqual({a for a in view.links if a.lower().endswith(formats)},
                          {"../" + r["public_destination"] for r in binary_rows if zenodo.intersection(r["publication_ids"])})
         for row in binary_rows:

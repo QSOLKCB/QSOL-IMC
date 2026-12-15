@@ -1,0 +1,114 @@
+ZENODO METADATA BUNDLE - ETQ-303 v3.0.0
+Prepared for a new version of the Zenodo record whose v2 DOI is 10.5281/zenodo.21432511.
+
+TITLE
+ETQ-303 v3: Exact 303-State Root-Indexed Event Protocol
+
+VERSION
+3.0.0
+
+UPLOAD TYPE / RESOURCE TYPE
+Software
+
+PUBLICATION DATE
+2026-07-20
+
+CREATORS
+Slade, Trent
+Affiliation: QSOL-IMC
+
+LANGUAGE
+English
+
+ACCESS RIGHT
+Open Access
+
+LICENSE
+Mozilla Public License 2.0 (MPL-2.0)
+
+KEYWORDS
+- deterministic event protocol
+- E8 root system
+- D4 triality
+- qutrit algebra
+- Cartesian graph product
+- canonical serialization
+- reproducible artifacts
+- symbolic MIDI
+
+DESCRIPTION (HTML)
+<p>ETQ-303 v3.0.0 is an exact finite 303-state event protocol constructed as H_101 tensor C^3 over the preserved ETQ-101 v2 selected-root basis. It defines a single exact 303-step monomial support traversal, aligned Gaussian-unit phase labels, the Cartesian graph lift G_101 square C_3, a canonical event document, deterministic JSON/CSV/MIDI receiver artifacts, and acyclic provenance receipts that bind a normalized v3 implementation source bundle.</p><p>The 303 states are root-indexed tensor states, not 303 distinct E8 roots. Root artifacts are restricted to .json, .csv, and .mid; graph and atlas data are serialized as JSON. The canonical contract contains no hertz, sample rate, waveform, PCM, WAV, floating eigensolver identity, physical validation, or privileged receiver. The archived ETQ-101 v2.0.0 base release is DOI 10.5281/zenodo.21432511.</p><p>This upload package contains the v3 formal mathematical specification, LaTeX source, data workbook, reviewer-facing parameter table, BibTeX references, and SHA-256 upload checksum manifest.</p>
+
+DESCRIPTION (PLAIN TEXT)
+ETQ-303 v3.0.0 is an exact finite 303-state event protocol constructed as H_101 tensor C^3 over the preserved ETQ-101 v2 selected-root basis. It defines a single exact 303-step monomial support traversal, aligned Gaussian-unit phase labels, the Cartesian graph lift G_101 square C_3, a canonical event document, deterministic JSON/CSV/MIDI receiver artifacts, and acyclic provenance receipts that bind a normalized v3 implementation source bundle.
+
+The 303 states are root-indexed tensor states, not 303 distinct E8 roots. Root artifacts are restricted to .json, .csv, and .mid; graph and atlas data are serialized as JSON. The canonical contract contains no hertz, sample rate, waveform, PCM, WAV, floating eigensolver identity, physical validation, or privileged receiver. The archived ETQ-101 v2.0.0 base release is DOI 10.5281/zenodo.21432511.
+
+This upload package contains the v3 formal mathematical specification, LaTeX source, data workbook, reviewer-facing parameter table, BibTeX references, and SHA-256 upload checksum manifest.
+
+NOTES
+Copyright (c) 2026 Trent Slade / QSOL-IMC. Distributed under the Mozilla Public License 2.0. Preserve copyright and licence notices, identify modifications, and use the repository CITATION.cff for scholarly citation. The v3 release preserves ETQ-101 v2.0.0 at Git tag v2.0.0 and DOI 10.5281/zenodo.21432511 as its immutable base lineage.
+
+RELATED IDENTIFIERS
+1. Identifier: https://doi.org/10.5281/zenodo.21432511
+   Relation: isDerivedFrom
+   Resource type: Software
+
+2. Identifier: https://doi.org/10.5281/zenodo.21293821
+   Relation: references
+   Resource type: Publication / Other
+
+3. Identifier: https://doi.org/10.5281/zenodo.21292906
+   Relation: references
+   Resource type: Publication / Other
+
+4. Identifier: https://github.com/QSOLKCB/SONIFICATION
+   Relation: isSupplementTo
+   Resource type: Software
+
+SOURCE / RELEASE REFERENCE
+Repository: https://github.com/QSOLKCB/SONIFICATION
+Merged v3 implementation commit: 6b55e51647226d1c248dc8d79f9ed9336241c2ac
+Recommended release tag: v3.0.0
+Base release tag: v2.0.0
+Base release commit: 8c24d58ca76abbac77c427a4f63ca434570c82b3
+
+FILES TO UPLOAD
+ETQ-303_data_table_v3.0.0.xlsx
+ETQ-303_formal_model_v3.0.0.pdf
+ETQ-303_formal_model_v3.0.0.tex
+ETQ-303_parameter_table_v3.0.0.csv
+ETQ-303_references.bib
+ETQ-303_Zenodo_Submission_v3.0.0.zip
+UPLOAD_SHA256SUMS.txt
+
+PRIMARY FILE SHA-256 CHECKSUMS
+ETQ-303_data_table_v3.0.0.xlsx  d14b61e9756468dfe24021ba020ce1583f3bfe82e414fd0f0b59c056ecdaeb83
+ETQ-303_formal_model_v3.0.0.pdf  1e81d6836afc75287c6f064835470a284c462b8b3c014bb2a2ca3c7ab2b96c63
+ETQ-303_formal_model_v3.0.0.tex  120b248d0af5100aa9720fda971f0fbf5a5f0ee924e4d8be74a9a08e182412f2
+ETQ-303_parameter_table_v3.0.0.csv  798bf95c302a2b3e54dfcd1f4299c75dc4c1a4b3a446b7882d66d9e84c33598d
+ETQ-303_references.bib  3974efe0265bd4e2ed2b9d21b1134bb7a42159d90225252dd73a4cf916f5e93e
+
+PACKAGE CHECKSUMS
+ETQ-303_Zenodo_Submission_v3.0.0.zip
+SHA-256: b95d5a1120604c6951906e1f1ec4c2b2af09e6756953d10587fd759ce57ae135
+MD5: 08aea8a03e5c442d17d32eb4f4a1d295
+
+UPLOAD_SHA256SUMS.txt
+SHA-256: b25c3c8cf887c66c9952727521331f0dc59b047fbf48b546e5ee8dd835880050
+MD5: 685fd48354b5b4ce8ba966ffa1611842
+
+SHORT CITATION TEXT
+Slade, Trent. ETQ-303 v3: Exact 303-State Root-Indexed Event Protocol. Version 3.0.0. QSOL-IMC, 2026. Zenodo. DOI: [pending new v3 DOI].
+
+BIBTEX DRAFT - REPLACE DOI AFTER ZENODO PUBLICATION
+@software{slade_etq303_v3_2026,
+  author    = {Slade, Trent},
+  title     = {ETQ-303 v3: Exact 303-State Root-Indexed Event Protocol},
+  version   = {3.0.0},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {[pending new v3 DOI]},
+  url       = {https://github.com/QSOLKCB/SONIFICATION},
+  note      = {Merged implementation commit 6b55e51647226d1c248dc8d79f9ed9336241c2ac; derived from ETQ-101 v2.0.0, DOI 10.5281/zenodo.21432511}
+}

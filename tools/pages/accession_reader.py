@@ -6,6 +6,7 @@ import json
 import posixpath
 
 import accessions as catalog
+import recovery
 from reader_scholar import bib_value, citation_section, ris_entry
 from scholarly import canonical, meta, structured
 
@@ -57,7 +58,7 @@ def page(title, body, head=''):
             f'<body><main class="terminal-shell recovery">{body}</main></body></html>\n').encode()
 
 
-def reader(row, local, base):
+def reader(row, local, base, documents=False):
     key = row['id']
     path = catalog.path_for(key)
     title = catalog.title(row)
@@ -114,6 +115,12 @@ def reader(row, local, base):
     external = row['external_full_text']
     access = (anchor(external, 'External full text') if external else
               'External full text unavailable' if external is False else 'External full text unconfirmed')
+    availability = 'Institutional edition · metadata only. ' + access + '.'
+    if documents:
+        copies.insert(0, '<a class="terminal-button primary" href="../../recovery/index.html">'
+                         'Read recovered documents</a>')
+        availability = ('Read individual documents in the institute library. '
+                        'The complete grouped ZIP and Figshare catalogue are separate downloads.')
     when = ('Registered ' + row['registration_date'] if row['registration_date'] else
             'Published ' + row['publication_date'] if row['publication_date'] else 'Publication date unrecorded')
     credits = listing([escape(c['name'] + ' · ' + c['role']) for c in row['contributors']])
@@ -129,7 +136,7 @@ def reader(row, local, base):
 <p>{escape(row['summary'])}</p>
 <p class="archive-note">{subjects}</p>
 <h2>Access and attribution</h2>
-<p>Institutional edition · metadata only. {access}.</p>
+<p>{availability}</p>
 {('<h3>Contributors and credits</h3>' + credits) if credits else ''}
 <p>Licence · {escape(row['licence'] or 'unconfirmed')}. {escape(row['rights'])}</p>
 <h2>Verification and limits</h2>
@@ -151,7 +158,8 @@ def apply_accessions(files, base):
     cards = []
     for row in rows:
         key = row['id']
-        files[catalog.path_for(key)] = reader(row, local, base)
+        files[catalog.path_for(key)] = reader(
+            row, local, base, key == recovery.ACCESSION and recovery.INDEX in files)
         cards.append(f'<article><p class="eyebrow">{key} · {escape(row["programme"]["title"])}</p>'
                      f'<h2>{anchor(key.lower() + "/index.html", catalog.title(row))}</h2>'
                      f'<p>{escape(row["classification"])} · {escape(row["verification"])}</p></article>')

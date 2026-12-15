@@ -1,0 +1,61 @@
+ZENODO DEPOSIT GUIDE
+
+Resource type: Publication / Preprint
+Version: 1.0.0
+Compendium DOI: https://doi.org/10.5281/zenodo.23385692
+Author: Slade, Trent
+Affiliation: QSOL-IMC
+ORCID: 0009-0002-4515-9237
+License: Creative Commons Attribution 4.0 International
+
+Title
+QEC Invariant Compendium: Baseline Equivalence, Trace-Indexed Reuse, Decoder Pipelines, and Dark-State Observables
+
+Description
+This research compendium revises and expands four QSOL-IMC studies of deterministic invariants in QEC: baseline min-sum/unit-weight URW equivalence (v68.4.1), trace-indexed sign/CRC32 reuse (v68.5.0), decoder transformation pipelines (v70.0.1), and dark-state observables (v68.8.0). It contains four revised PDFs with editable sources, a dependency-free Lean 4 project with 43 checked theorem declarations, tagged source snapshots, validation scripts, measured data, proof logs and multi-algorithm integrity manifests. New validation includes 576 paired decoder cases, 80 cached/inline metric comparisons, reproduction of 81-to-20 sign calls, 204 selected historical tests, and 18 synthetic dark-state scenario runs. Counterexamples clarify CRC32 collisions, mutation boundaries, damping, NaN handling and the limits of local stability observations. The proofs concern exact mathematical models and do not establish a full Python/NumPy/IEEE-754 refinement, hardware correctness or safe live-decoder update skipping. Historical speedups remain attributed reports rather than new measurements.
+
+Notes
+Prepared on 15 October 2026 as version 1.0.0 of a combined research and reproducibility compendium. This is a preprint deposit and has not undergone independent peer review.
+
+Compendium DOI: https://doi.org/10.5281/zenodo.23385692
+
+The compendium revises and extends four earlier Authorea preprints. Their original DOI records remain distinct:
+
+1. Baseline equivalence:
+https://doi.org/10.22541/au.177376131.17346095/v1
+
+2. Trace-indexed sign and CRC32 reuse:
+https://doi.org/10.22541/au.177385917.71767032/v1
+
+3. Decoder transformation pipelines:
+https://doi.org/10.22541/au.177402835.57989995/v1
+
+4. Dark-state invariants:
+https://doi.org/10.22541/au.177401911.18183687/v1
+
+These identifiers refer to the source preprints from which this compendium is derived; they are not identifiers for the present deposit.
+
+The source audit covers QEC releases v68.4.1, v68.5.0, v68.8.0, and v70.0.1. Historical inconsistencies in invariant identifiers and release references are documented explicitly.
+
+Three supplied original PDFs are preserved unchanged within the archive. The fourth preprint was examined through public PDF text extraction; its original PDF binary could not be retrieved and is not included. The archive documents this source-access limitation.
+
+All 43 Lean theorem declarations compiled without sorry, admit, custom axioms, or native_decide. Standard Lean axiom dependencies and an environment-specific runtime compatibility workaround are documented. These proofs concern the stated mathematical models and do not establish complete Python/NumPy/IEEE-754 implementation correctness or physical quantum-hardware correctness. The 204 historical tests represent selected validation gates, not reproduction of the complete historical repository test suite.
+
+AI tools assisted manuscript revision, code generation, formalization, and validation workflows. The author retains responsibility for the submitted content. Proof scope, empirical evidence, and unresolved implementation obligations are distinguished throughout the deposit.
+
+SHA-256, BLAKE3, and CRC32 records support file-integrity verification. They do not independently establish authorship, scientific validity, or mathematical correctness.
+
+Keywords
+quantum error correction, belief propagation, QLDPC, min-sum decoding, deterministic computation, invariant-driven optimization, trace-indexed reuse, formal verification, Lean 4, Lake, CRC32, BLAKE3, SHA-256, idempotence, dark-state observables, reproducible research, source provenance
+
+FILES TO UPLOAD
+1. QEC-Invariant-Compendium-v1.0.0.zip (complete reproducibility deposit)
+2. QEC-Invariant-Compendium-v1.0.0-CHECKSUMS.txt (outer archive verification)
+3. The four revised PDFs (recommended for direct reading; copies also inside ZIP)
+
+The ZIP already includes all manuscript sources, original PDFs available, Lean source, validation code/data/logs, metadata, citation file, licenses and internal manifests. Do not upload transient build caches.
+
+DOI WORKFLOW
+The author-supplied DOI for this combined work is https://doi.org/10.5281/zenodo.23385692. It is embedded in the four revised papers and citation metadata. The original Authorea identifiers refer to source works and are included in the notes above and structured related identifiers.
+
+Use the regenerated ZIP, checksum files and four revised PDFs together. Replace the earlier versions in your Zenodo draft before publishing. If the record has already been published, use Zenodo's permitted file-update or versioning workflow. This package update does not upload or publish anything to Zenodo.

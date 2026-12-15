@@ -1,0 +1,22 @@
+GALAXY CPU VALIDATION FINAL SUMMARY
+tested_commit_sha=b9e61d20d0fe0fa99f302a2ed13aa1215a60c5f3
+detected_cpu_model=AMD Ryzen 9 5950X 16-Core Processor
+os_kernel=Ubuntu 26.04.1 LTS / Linux 7.0.0-31-generic x86_64
+available_parallelism=32
+largest_successful_resident_population=16777216
+primary_effective_workers=32
+primary_float_scalar_median_ns=1623055331
+primary_float_parallel_median_ns=97367124
+primary_float_speedup=16.669438968
+primary_bam_lut_scalar_median_ns=504572701
+primary_bam_lut_parallel_median_ns=84556211
+primary_bam_lut_speedup=5.967305004
+primary_lut_vs_float_scalar_ratio=3.216692714
+primary_lut_vs_float_parallel_ratio=1.151507652
+deterministic_checksum_status=PASS
+sampled_lut_diagnostic=sample_count:8193,max_abs_q30_error:255
+repository_status=CLEAN
+report_directory=/home/trent/QSOL/reports/GALAXY-cpu-Ryzen5950X-20260914T172151Z
+zip_path=/home/trent/QSOL/reports/GALAXY-cpu-Ryzen5950X-20260914T172151Z.zip
+zip_sha256=f1ac63dfaccd91dd3874c741ae7947c11291d55d88f863e561508c0c1de74f1b
+unzip_test=PASS

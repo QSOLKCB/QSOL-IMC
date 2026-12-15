@@ -1,0 +1,81 @@
+{
+  "doi": "10.5281/zenodo.22756969",
+  "doi_status": "reserved",
+  "title": "GALAXY v0.4.0: Deterministic Native CPU Runtime and Scaling Evidence",
+  "resource_type": "Software",
+  "version": "v0.4.0",
+  "publication_date": "2026-09-15",
+  "creators": [
+    {
+      "name": "Slade, Trent",
+      "affiliation": "QSOL-IMC"
+    }
+  ],
+  "description": "GALAXY v0.4.0 is a deterministic galaxy dynamics and visualization instrument with separate browser, native GPU, and native CPU execution paths. This release freezes the first formally reproducible native-CPU performance milestone. The CPU runtime supports the complete positive u64 logical address space while bounding resident particles to 16,777,216; it compares a float/libm projection against a BAM32 plus 16,384-entry interpolated Q2.30 lookup-table backend using deterministic scalar/parallel checksum parity and an interleaved timing schedule. Local validation on an AMD Ryzen 9 5950X is accompanied by a qBraid/Azure AMD EPYC 7763 replication across 32, 48, 64, and 96 workers. On that EPYC guest, 48 workers were the best measured unpinned point for both backends at 8,388,608 resident particles. Separate 48-worker affinity probes showed a large penalty for a cross-NUMA one-thread-per-exposed-core mask while node-local execution remained near the unpinned baseline. The release preserves raw receipts, topology evidence, affinity-command provenance, deterministic checksums, and explicit claim boundaries. GALAXY does not claim self-consistent N-body dynamics, simultaneous allocation of the full u64 logical population, or a proven causal memory mechanism for the observed topology effect.",
+  "keywords": [
+    "galaxy dynamics",
+    "scientific visualization",
+    "deterministic simulation",
+    "native CPU",
+    "GPU computing",
+    "multicore",
+    "NUMA",
+    "BAM32",
+    "Q2.30",
+    "lookup table",
+    "u64 addressing",
+    "reproducibility",
+    "Rust",
+    "WebAssembly",
+    "Vulkan",
+    "CUDA"
+  ],
+  "access_right": "Open Access",
+  "license_note": "Mixed open-source licensing: Apache-2.0 for the new Rust sampler, native runtimes, build tooling and related files; MPL-2.0 retained for adapted VORTEX browser sources. See NOTICE.md and LICENSES/MPL-2.0.txt in the immutable release.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/QSOLKCB/GALAXY/releases/tag/v0.4.0",
+      "relation": "isIdenticalTo",
+      "scheme": "url",
+      "label": "Immutable GitHub release"
+    },
+    {
+      "identifier": "https://github.com/QSOLKCB/GALAXY",
+      "relation": "isSupplementedBy",
+      "scheme": "url",
+      "label": "Project repository"
+    },
+    {
+      "identifier": "https://github.com/QSOLKCB/GALAXY/commit/6f17a734b9241359d36a9bf3d208b8527a456327",
+      "relation": "isIdenticalTo",
+      "scheme": "url",
+      "label": "Release commit"
+    }
+  ],
+  "source_archive_url": "https://github.com/QSOLKCB/GALAXY/archive/refs/tags/v0.4.0.zip",
+  "release_commit": "6f17a734b9241359d36a9bf3d208b8527a456327",
+  "tested_cpu_runtime_commit": "b9e61d20d0fe0fa99f302a2ed13aa1215a60c5f3",
+  "evidence_archives": [
+    {
+      "name": "GALAXY-v0.4.0-Ryzen5950X-evidence.zip",
+      "sha256": "f1ac63dfaccd91dd3874c741ae7947c11291d55d88f863e561508c0c1de74f1b",
+      "role": "Local Ryzen 9 5950X CPU validation evidence"
+    },
+    {
+      "name": "GALAXY-v0.4.0-qBraid-EPYC7763-evidence.tar.gz",
+      "sha256": "5c0474b9537a0ee34493a58c22b368f4846ad12f41633430d4444a678561e87a",
+      "role": "qBraid/Azure EPYC 7763 topology and benchmark evidence"
+    }
+  ],
+  "recommended_citation": "Slade, T. (2026). GALAXY v0.4.0: Deterministic Native CPU Runtime and Scaling Evidence [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22756969",
+  "notes": "The GitHub release is immutable. Use the GitHub v0.4.0 Source code ZIP as the authoritative source archive. Its identity is anchored by tag v0.4.0 -> commit 6f17a734b9241359d36a9bf3d208b8527a456327. Add the downloaded source ZIP SHA-256 to SHA256SUMS.txt if desired before publication.",
+  "zenodo_upload_files": [
+    "GALAXY-v0.4.0-source.zip (download the GitHub Source code ZIP for immutable tag v0.4.0 and rename if desired)",
+    "GALAXY-v0.4.0-Zenodo-record.pdf",
+    "GALAXY-v0.4.0-benchmark-data.csv",
+    "GALAXY-v0.4.0-Ryzen5950X-evidence.zip",
+    "GALAXY-v0.4.0-qBraid-EPYC7763-evidence.tar.gz",
+    "GALAXY-v0.4.0-zenodo-metadata.json",
+    "SHA256SUMS.txt"
+  ]
+}

@@ -93,6 +93,8 @@ def apply_unified(files):
                 if 'research/academia/index.html' in files else '')
     count = sum(r['collection'] == 'accession' for r in rows)
     accession_link = (f' · <a href="../accessions/index.html">Research accessions ({count})</a>' if count else '')
+    if 'research/recovery/index.html' in files:
+        accession_link += ' · <a href="../recovery/index.html">Recovered documents</a>'
     software = ''
     if 'research/software/projects.json' in files:
         projects = json.loads(files['research/software/projects.json'])['projects']

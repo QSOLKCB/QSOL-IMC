@@ -1,0 +1,1250 @@
+{
+  "schema": "qsol.recovered-documents.v1",
+  "archive_sha256": "8a99f92ec930e5839ac6138cb8adf3f2bed6cd1802182f0cfc89c77c33ab26d1",
+  "documents": [
+    {
+      "title": "Australian for AIs · Improvement and optimisation report",
+      "project": "AUSTRALIAN-FOR-AIS",
+      "file": "files/F001.md",
+      "bytes": 51513,
+      "sha256": "b9489e08e8b948559f93a4015438fd18a763043c5d2c712117a37545c39869f8",
+      "entries": [
+        {
+          "id": "F001",
+          "path": "docs/AUSTRALIAN-FOR-AIS/AUSTRALIAN-FOR-AIS_improvement_report.md"
+        }
+      ]
+    },
+    {
+      "title": "COSMO and Cosmovirus · Cross-reference and improvements",
+      "project": "COSMO",
+      "file": "files/F004.md",
+      "bytes": 62510,
+      "sha256": "14eff07ba2703c6ab1fb7fb26092b51087047fac5fca6e26f79a03e76ca67a81",
+      "entries": [
+        {
+          "id": "F004",
+          "path": "docs/COSMO/COSMO_Cross_Reference_and_Improvement_Report.md"
+        }
+      ]
+    },
+    {
+      "title": "COSMO · Repository audit",
+      "project": "COSMO",
+      "file": "files/F005.md",
+      "bytes": 27274,
+      "sha256": "23c918eaf6aed4af39e86bb00d2b8aa5d4a989b1d451a975c2e05382987f07a5",
+      "entries": [
+        {
+          "id": "F005",
+          "path": "docs/COSMO/COSMO_audit_report.md"
+        }
+      ]
+    },
+    {
+      "title": "Jacob Coxon’s September 2026 resignation · Evidence audit",
+      "project": "COXON",
+      "file": "files/F160.md",
+      "bytes": 108253,
+      "sha256": "f625dcfe159dee395116eaea7a43a5b839611a768e8a4f6adaf4530e4dfcb7da",
+      "entries": [
+        {
+          "id": "F160",
+          "path": "docs/COXON/22713381/coxon-evidence-audit-zenodo-22713381.md"
+        }
+      ]
+    },
+    {
+      "title": "Jacob Coxon’s September 2026 resignation · Evidence audit",
+      "project": "COXON",
+      "file": "files/F161.pdf",
+      "bytes": 231531,
+      "sha256": "0be3f952bc2fa5b4d4e73e60c9051b4ff437ce0597b61ce7416d7c798afa08ed",
+      "entries": [
+        {
+          "id": "F161",
+          "path": "docs/COXON/22713381/coxon-evidence-audit-zenodo-22713381.pdf"
+        }
+      ],
+      "pages": 49
+    },
+    {
+      "title": "CSA-003 · Frozen review prompt",
+      "project": "CSA",
+      "file": "files/F061.txt",
+      "bytes": 3612,
+      "sha256": "50e8ed42c7185a32c808b4a710d0ad37fa7d2f5088d74838bbb071c506ac6230",
+      "entries": [
+        {
+          "id": "F061",
+          "path": "docs/CSA/CSA-003/CSA-003_FROZEN_PROMPT.txt"
+        }
+      ]
+    },
+    {
+      "title": "The self-referential skills review incident",
+      "project": "CSA",
+      "file": "files/F006.md",
+      "bytes": 5996,
+      "sha256": "445f2d3c21fef5469601a910ae93c9ab7f07b0a191b09eb788523ddea8da345b",
+      "entries": [
+        {
+          "id": "F006",
+          "path": "docs/CSA/CSA-001/CSA-001_RESEARCH_NOTE.md"
+        }
+      ]
+    },
+    {
+      "title": "ZENODO DESCRIPTION",
+      "project": "CSA",
+      "file": "files/F070.md",
+      "bytes": 1788,
+      "sha256": "11bd89b0d245186bc107befc0ed3f57b70018b53c6e091beb9693033db5b3202",
+      "entries": [
+        {
+          "id": "F070",
+          "path": "docs/CSA/CSA-001/ZENODO_DESCRIPTION.md"
+        }
+      ]
+    },
+    {
+      "title": "Coupled telescopic coevolution",
+      "project": "CTC",
+      "file": "files/F089.md",
+      "bytes": 63985,
+      "sha256": "05d5b0c72045eaa9c295b994a394d6eac93b272e368c5694a4cafc42616ef0e5",
+      "entries": [
+        {
+          "id": "F089",
+          "path": "docs/CTC/ctc_final_report.md"
+        }
+      ]
+    },
+    {
+      "title": "ZENODO METADATA BUNDLE v3.0.0",
+      "project": "ETQ-303",
+      "file": "files/F156.txt",
+      "bytes": 5530,
+      "sha256": "7a6e6cf3d9bd2e27b58e7819449836f3d43e94b4f1398d1f4a8ab40e81b1100e",
+      "entries": [
+        {
+          "id": "F156",
+          "path": "docs/ETQ-303/v3.0.0/ZENODO_METADATA_BUNDLE_v3.0.0.txt"
+        }
+      ]
+    },
+    {
+      "title": "GALAXY · CPU archive test log",
+      "project": "GALAXY",
+      "file": "files/F101.txt",
+      "bytes": 13875,
+      "sha256": "f106c8d62a507afa9b504a4a1e7fa9af3f7ccac5c980f3d8de839d0b97fd3f84",
+      "entries": [
+        {
+          "id": "F101",
+          "path": "docs/GALAXY/v0.4.0/GALAXY-cpu-Ryzen5950X-20260914T172151Z-unzip-test.txt"
+        }
+      ]
+    },
+    {
+      "title": "GALAXY · CPU validation summary",
+      "project": "GALAXY",
+      "file": "files/F100.txt",
+      "bytes": 1021,
+      "sha256": "cfcb4e7ee6cd2d3004b55ae9d233530bd489343d4ded560e065c9c6b5e39f7db",
+      "entries": [
+        {
+          "id": "F100",
+          "path": "docs/GALAXY/v0.4.0/GALAXY-cpu-Ryzen5950X-20260914T172151Z-terminal-summary.txt"
+        }
+      ]
+    },
+    {
+      "title": "GALAXY-v0.4.0-zenodo-metadata",
+      "project": "GALAXY",
+      "file": "files/F109.json",
+      "bytes": 4441,
+      "sha256": "43b21576b5823154ac48e1cc982394c3391a53fabf0c9c91c26aa844c306b86e",
+      "entries": [
+        {
+          "id": "F109",
+          "path": "docs/GALAXY/v0.4.0/GALAXY-v0.4.0-zenodo-metadata.json"
+        }
+      ]
+    },
+    {
+      "title": "GALAXY-v0.4.0-Zenodo-record",
+      "project": "GALAXY",
+      "file": "files/F107.pdf",
+      "bytes": 135431,
+      "sha256": "bb59791fe1a0690d2f8716b4246faba56d5bb114620f12b7a8c1a6fff22eaa7c",
+      "entries": [
+        {
+          "id": "F107",
+          "path": "docs/GALAXY/v0.4.0/GALAXY-v0.4.0-Zenodo-record.pdf"
+        }
+      ],
+      "pages": 4
+    },
+    {
+      "title": "GALAXY-v0.5.0-Zenodo-fields",
+      "project": "GALAXY",
+      "file": "files/F110.txt",
+      "bytes": 2824,
+      "sha256": "e701debd1b65d21dcf3eab9bc73e621131cf06af235ab5ce3f193fc9878ded40",
+      "entries": [
+        {
+          "id": "F110",
+          "path": "docs/GALAXY/v0.5.0/GALAXY-v0.5.0-Zenodo-fields.txt"
+        }
+      ]
+    },
+    {
+      "title": "GALAXY-v0.5.0-Zenodo-record",
+      "project": "GALAXY",
+      "file": "files/F111.pdf",
+      "bytes": 15024,
+      "sha256": "1cce1f185be6df31fa913482240ab37f925a0020a0b43533044592220b8e4c32",
+      "entries": [
+        {
+          "id": "F111",
+          "path": "docs/GALAXY/v0.5.0/GALAXY-v0.5.0-Zenodo-record.pdf"
+        }
+      ],
+      "pages": 5
+    },
+    {
+      "title": "GALAXY-v0.6.0-Zenodo-fields",
+      "project": "GALAXY",
+      "file": "files/F113.txt",
+      "bytes": 2959,
+      "sha256": "f4324075964e6ad2124b66c599f5f2925ef20ee59068d908a0686b3da9003286",
+      "entries": [
+        {
+          "id": "F113",
+          "path": "docs/GALAXY/v0.6.0/GALAXY-v0.6.0-Zenodo-fields.txt"
+        }
+      ]
+    },
+    {
+      "title": "GALAXY-v0.6.0-Zenodo-record",
+      "project": "GALAXY",
+      "file": "files/F114.pdf",
+      "bytes": 15332,
+      "sha256": "ec21d43272fcd88bbef00a1d3c853701e398d74737fbaf63ac237bf1ce0491cb",
+      "entries": [
+        {
+          "id": "F114",
+          "path": "docs/GALAXY/v0.6.0/GALAXY-v0.6.0-Zenodo-record.pdf"
+        }
+      ],
+      "pages": 5
+    },
+    {
+      "title": "GLUBALL v1.1.0 · Formal release record",
+      "project": "GLUBALL",
+      "file": "files/F015.docx",
+      "bytes": 363803,
+      "sha256": "ce7908537bdb3ecbc9d7ed186a8f7dc6eb98b7e8ffc61f6177847d3cfccbfaab",
+      "entries": [
+        {
+          "id": "F015",
+          "path": "docs/GLUBALL/v1.1.0/GLUBALL_v1.1.0_Formal_Release_Record.docx"
+        }
+      ],
+      "preview": "previews/F015.pdf",
+      "preview_sha256": "226c58f07a19357d2babca16e0af43fbd2751baee249c00f11a05b5a45099e14",
+      "pages": 10
+    },
+    {
+      "title": "HERESY-005 · Report",
+      "project": "HERESY",
+      "file": "files/F017.json",
+      "bytes": 5131,
+      "sha256": "9e1b8a94e8809f2a9c735337d6c053e40aedd8c3f439aaf23c50bc4f317effd2",
+      "entries": [
+        {
+          "id": "F017",
+          "path": "docs/HERESY/005/HERESY-005-report.json"
+        }
+      ]
+    },
+    {
+      "title": "HERESY-GEOM · Academic specification",
+      "project": "HERESY",
+      "file": "files/F018.docx",
+      "bytes": 19396,
+      "sha256": "91cb1aa3e6b14020bba6f3b9a0899b853e94246354b7e0700d18e073c04cc340",
+      "entries": [
+        {
+          "id": "F018",
+          "path": "docs/HERESY/GEOM/HERESY_GEOM_Academic_Specification-1.docx"
+        }
+      ],
+      "preview": "previews/F018.pdf",
+      "preview_sha256": "ea3b4681b3e0212626ff46f1bd922aaeb85257ca3b05425ae3f2db8166640191",
+      "pages": 7
+    },
+    {
+      "title": "QSOL-IBAE Sentinel Zenodo metadata v1.0.0",
+      "project": "IBAE",
+      "file": "files/F133.txt",
+      "bytes": 3051,
+      "sha256": "3f95b3cb3060b64a4896b2eb5b5424ac4d5d8ba1cc6f475fdefb6e0145d6378e",
+      "entries": [
+        {
+          "id": "F133",
+          "path": "docs/IBAE/Sentinel/QSOL-IBAE_Sentinel_Zenodo_metadata_v1.0.0.txt"
+        }
+      ]
+    },
+    {
+      "title": "J90 v0.3.3 Zenodo Metadata",
+      "project": "J90",
+      "file": "files/F122.txt",
+      "bytes": 4153,
+      "sha256": "2c15a43767d6220b2fecd452d6295e8eca2f9a274366adf1639cb7da438ecd76",
+      "entries": [
+        {
+          "id": "F122",
+          "path": "docs/J90/v0.3.3/J90_v0.3.3_Zenodo_Metadata.txt"
+        }
+      ]
+    },
+    {
+      "title": "J90 v0.3.3 · Nonlinear evidence consolidation",
+      "project": "J90",
+      "file": "files/F025.pdf",
+      "bytes": 229591,
+      "sha256": "1de0b55627de622d79bb86caae916de29a6cc1ae64cd700359720059a6cb3b1b",
+      "entries": [
+        {
+          "id": "F025",
+          "path": "docs/J90/v0.3.3/J90_v0.3.3_Research_Report (1).pdf"
+        },
+        {
+          "id": "F026",
+          "path": "docs/J90/v0.3.3/J90_v0.3.3_Research_Report.pdf"
+        }
+      ],
+      "pages": 3
+    },
+    {
+      "title": "The Logvinovich claim and Sheridan audit",
+      "project": "Logvinovich-Sheridan",
+      "file": "files/F023.pdf",
+      "bytes": 135639,
+      "sha256": "4af1ba265770b88b41d70d08b93eb73c2b1ff3992b0b041431deea40f1a4ea07",
+      "entries": [
+        {
+          "id": "F023",
+          "path": "docs/Logvinovich-Sheridan/Reports/Independent Research Assessment of the Logvinovich Claim and Sheridan Audit.pdf"
+        },
+        {
+          "id": "F024",
+          "path": "docs/Logvinovich-Sheridan/Reports/Independent%20Research%20Assessment%20of%20the%20Logvinovich%20Claim%20and%20Sheridan%20Audit.pdf"
+        }
+      ],
+      "pages": 11
+    },
+    {
+      "title": "MAT SPEC 001 Zenodo Metadata v1.0.0",
+      "project": "MAT-SPEC-001",
+      "file": "files/F062.txt",
+      "bytes": 4710,
+      "sha256": "18c2d907c0c165c07027e62540e970bd4eb8526b3b8924b45cb94b80bb7ef6d9",
+      "entries": [
+        {
+          "id": "F062",
+          "path": "docs/MAT-SPEC-001/v1.0.0/MAT_SPEC_001_Zenodo_Metadata_v1.0.0.txt"
+        }
+      ]
+    },
+    {
+      "title": "MAT-SPEC-001 · Measured helium spectra",
+      "project": "MAT-SPEC-001",
+      "file": "files/F027.pdf",
+      "bytes": 229643,
+      "sha256": "5d2c3b9b4d3fc766b29f970121b75672cf87dc53a9360dffbe7d44af957f66dd",
+      "entries": [
+        {
+          "id": "F027",
+          "path": "docs/MAT-SPEC-001/v1.0.0/MAT_SPEC_001_Report_v1.0.0.pdf"
+        }
+      ],
+      "pages": 5
+    },
+    {
+      "title": "The light of consciousness meets Alibaba intelligence",
+      "project": "Musk-Ma-Dialogue",
+      "file": "files/F092.docx",
+      "bytes": 138932,
+      "sha256": "a5ac3894c1cc9e88320df134bb39ea84339da4b51bde566a97e5f85672db392d",
+      "entries": [
+        {
+          "id": "F092",
+          "path": "docs/Musk-Ma-Dialogue/manuscript.docx"
+        }
+      ],
+      "preview": "previews/F092.pdf",
+      "preview_sha256": "a2bca30500e5088d100eca5796471e71febd12d1b028243c9ec9df008640ae99",
+      "pages": 8
+    },
+    {
+      "title": "NEXUS 2.0 · Formalization and reproducibility",
+      "project": "NEXUS",
+      "file": "files/F029.pdf",
+      "bytes": 18162,
+      "sha256": "3f27eb1fc597fc8fe06e19acb70a0553989115e1174763eac157fc37f37b8d8c",
+      "entries": [
+        {
+          "id": "F029",
+          "path": "docs/NEXUS/v2.0/NEXUS-2.0-FORMALIZATION-REPORT.pdf"
+        }
+      ],
+      "pages": 6
+    },
+    {
+      "title": "NEXUS v1.0.0 · Technical report",
+      "project": "NEXUS",
+      "file": "files/F030.pdf",
+      "bytes": 106517,
+      "sha256": "13235df618d37f58ae9b1d9b470b9374f5adde8cb489219c520ce97642433d64",
+      "entries": [
+        {
+          "id": "F030",
+          "path": "docs/NEXUS/v1.0.0/NEXUS-v1.0.0-Technical-Report.pdf"
+        }
+      ],
+      "pages": 7
+    },
+    {
+      "title": "NEXUS · Performance improvement report",
+      "project": "NEXUS",
+      "file": "files/F093.pdf",
+      "bytes": 336076,
+      "sha256": "70adc4eef2c4b65409dcf0bf78e1acb0e6bd23b7f4581bda162588e1ea3dade7",
+      "entries": [
+        {
+          "id": "F093",
+          "path": "docs/NEXUS/Performance/nexus_improvement_report.pdf"
+        }
+      ],
+      "pages": 7
+    },
+    {
+      "title": "NOTBOK-001 Zenodo METADATA",
+      "project": "NOTBOK-001",
+      "file": "files/F127.txt",
+      "bytes": 4304,
+      "sha256": "538732b845fbcce3a03b0a48d3ea47222f09385a5e9f7a9300d2b92dcf1d4fc3",
+      "entries": [
+        {
+          "id": "F127",
+          "path": "docs/NOTBOK-001/NOTBOK-001_Zenodo_METADATA.txt"
+        }
+      ]
+    },
+    {
+      "title": "NOTBOK-001 · Observational transcript audit",
+      "project": "NOTBOK-001",
+      "file": "files/F031.pdf",
+      "bytes": 56692,
+      "sha256": "7809277f1c5adbbb741248fdb690be582022ad86971b96e90e90de7e4327853e",
+      "entries": [
+        {
+          "id": "F031",
+          "path": "docs/NOTBOK-001/NOTBOK-001_Report.pdf"
+        }
+      ],
+      "pages": 5
+    },
+    {
+      "title": "OPT v1.1.0 · Lean 4 formalization (20 pages)",
+      "project": "OPT",
+      "file": "files/F032.pdf",
+      "bytes": 475063,
+      "sha256": "58cb8378aefdedb9c8530921e296f7f06d572d68baf2916a955cbdf86054e6af",
+      "entries": [
+        {
+          "id": "F032",
+          "path": "docs/OPT/v1.1.0/OPT_v1.1.0_Lean4_Formalization_Archival_Report.pdf"
+        }
+      ],
+      "pages": 20
+    },
+    {
+      "title": "OPT v1.1.0 · Lean 4 formalization (26 pages)",
+      "project": "OPT",
+      "file": "files/F033.pdf",
+      "bytes": 987243,
+      "sha256": "2c0b054a74e06778f0efa10751ebdfe1c793059a7878c3cb7531684894da27e9",
+      "entries": [
+        {
+          "id": "F033",
+          "path": "docs/OPT/v1.1.0/OPT_v1.1.0_Lean_4_Formalization_Archival_Report.pdf"
+        }
+      ],
+      "pages": 26
+    },
+    {
+      "title": "OPT v1.4.0 Zenodo Upload Guide",
+      "project": "OPT",
+      "file": "files/F129.md",
+      "bytes": 4630,
+      "sha256": "58dfbcd8825e668621c0c3a9044a66803df78d27a29ffa0da7c31d9c58cae563",
+      "entries": [
+        {
+          "id": "F129",
+          "path": "docs/OPT/v1.4.0/OPT_v1.4.0_Zenodo_Upload_Guide.md"
+        }
+      ]
+    },
+    {
+      "title": "OPT v1.4.0 · Contract-driven optimization and exact stream references",
+      "project": "OPT",
+      "file": "files/F034.pdf",
+      "bytes": 283738,
+      "sha256": "2a0ca92e09907942d0fff2bd8ac008d17b5b0e94bad74fb6e8876dd22f431515",
+      "entries": [
+        {
+          "id": "F034",
+          "path": "docs/OPT/v1.4.0/OPT_v1.4.0_Archival_Report.pdf"
+        }
+      ],
+      "pages": 21
+    },
+    {
+      "title": "PROVENANCE-v1.1.1-Zenodo-Metadata",
+      "project": "PROVENANCE",
+      "file": "files/F130.txt",
+      "bytes": 4707,
+      "sha256": "ffeb8e6ebe4e229228abb87a89839e7674a3709761305b8324511e5b58005522",
+      "entries": [
+        {
+          "id": "F130",
+          "path": "docs/PROVENANCE/v1.1.1/PROVENANCE-v1.1.1-Zenodo-Metadata.txt"
+        }
+      ]
+    },
+    {
+      "title": "Belief propagation · Phase-space diagnostics and ternary topology",
+      "project": "QEC",
+      "file": "files/F003.pdf",
+      "bytes": 414107,
+      "sha256": "1989ca35a6d16d2e5b5fc609440aa2028520f50bb0f849a034287bc62c7ce3af",
+      "entries": [
+        {
+          "id": "F003",
+          "path": "docs/QEC/Decoder-research/Belief Propagation Dynamics Research Framework.pdf"
+        }
+      ],
+      "pages": 17
+    },
+    {
+      "title": "Dimension-aware scaffolding for deterministic nonbinary QEC systems",
+      "project": "QEC",
+      "file": "files/F177.pdf",
+      "bytes": 454209,
+      "sha256": "73f2b036973436bd12fb8d1e5de8c6880cd6ad0f1d2dc0adb9f2797fef1a74f4",
+      "entries": [
+        {
+          "id": "F177",
+          "path": "docs/QEC/Early-releases/v3.0.0_Deep_Research_Dimension-Aware Scaffolding for Deterministic.pdf"
+        }
+      ],
+      "pages": 22
+    },
+    {
+      "title": "Empirical phase diagrams of quantum LDPC decoding dynamics",
+      "project": "QEC",
+      "file": "files/F051.pdf",
+      "bytes": 450426,
+      "sha256": "72ab07148c93fff4391f35ffaf235b446d17b28071ef8164192aaeafe3d2e94b",
+      "entries": [
+        {
+          "id": "F051",
+          "path": "docs/QEC/Decoder-research/QLDPC Decoder Phase Diagram Research.pdf"
+        }
+      ],
+      "pages": 21
+    },
+    {
+      "title": "Geometry of BP decoder decision boundaries and pseudocodewords",
+      "project": "QEC",
+      "file": "files/F016.pdf",
+      "bytes": 372471,
+      "sha256": "a342a25ea84e6c99911346b6acb4281ad4f728506e3a61f54b9cb92ec983632e",
+      "entries": [
+        {
+          "id": "F016",
+          "path": "docs/QEC/Decoder-research/Geometry of BP Decoder Decision Boundaries and Pseudocodeword Directions.pdf"
+        }
+      ],
+      "pages": 17
+    },
+    {
+      "title": "Non-backtracking eigenvector guided mutation for QLDPC discovery",
+      "project": "QEC",
+      "file": "files/F028.pdf",
+      "bytes": 252930,
+      "sha256": "988e2f9badf60292f19fc105481adf3d89a76356ef62d31eb0dc43e86435435f",
+      "entries": [
+        {
+          "id": "F028",
+          "path": "docs/QEC/Discovery-v11-to-v14/NB_Eigenvector_Guided_Mutation_v12_3_Comprehensive_Research_Report.pdf"
+        }
+      ],
+      "pages": 19
+    },
+    {
+      "title": "QEC 01 · Deterministic runtime optimization through baseline equivalence",
+      "project": "QEC",
+      "file": "files/F037.docx",
+      "bytes": 78872,
+      "sha256": "e32cb842e90c2b46f66ddea1283df34a6fb9b2074f069710210cefecc953eb9a",
+      "entries": [
+        {
+          "id": "F037",
+          "path": "docs/QEC/Compendium-drafts/QEC-01-Baseline-Equivalence-Preprints-Draft.docx"
+        }
+      ],
+      "preview": "previews/F037.pdf",
+      "preview_sha256": "b087a4ae5da6b02aad4ef5104b651dbc1b186f46a15c12becf80609ed6a217cc",
+      "pages": 6
+    },
+    {
+      "title": "QEC 02 · Trace-indexed sign and CRC reuse",
+      "project": "QEC",
+      "file": "files/F038.docx",
+      "bytes": 66423,
+      "sha256": "7cc295dabc2c2b8fe3bb85268adbdb1327a5f745519d6d55fe54114a8f6764f4",
+      "entries": [
+        {
+          "id": "F038",
+          "path": "docs/QEC/Compendium-drafts/QEC-02-Trace-Indexed-Reuse-Preprints-Draft.docx"
+        }
+      ],
+      "preview": "previews/F038.pdf",
+      "preview_sha256": "ffec3f55dbd97aa7e3ab3685f4bda1dd9325f408db9f897bbcd9d082b00ccd5a",
+      "pages": 5
+    },
+    {
+      "title": "QEC 03 · Structural invariants in decoder transformation pipelines",
+      "project": "QEC",
+      "file": "files/F039.docx",
+      "bytes": 101764,
+      "sha256": "43f4708d2f84e17d52ec8e5a65f2761bf54209523d3baa19f4e21365c0f66121",
+      "entries": [
+        {
+          "id": "F039",
+          "path": "docs/QEC/Compendium-drafts/QEC-03-Decoder-Pipeline-Invariants-Preprints-Draft.docx"
+        }
+      ],
+      "preview": "previews/F039.pdf",
+      "preview_sha256": "16d0a1d35e10c020f4fd90e11ef1d1097a6d596197d4c4a5b6a508ba1a580ec2",
+      "pages": 5
+    },
+    {
+      "title": "QEC 04 · Dark-state observables in belief propagation traces",
+      "project": "QEC",
+      "file": "files/F040.docx",
+      "bytes": 98845,
+      "sha256": "3c45d83f374e12f64b24b56c1c6f3e74e4b25fda56e51d2bed4f1034f92498c5",
+      "entries": [
+        {
+          "id": "F040",
+          "path": "docs/QEC/Compendium-drafts/QEC-04-Dark-State-Observables-Preprints-Draft.docx"
+        }
+      ],
+      "preview": "previews/F040.pdf",
+      "preview_sha256": "9f33f97f2d476cb9f85b7d1ae470106669bfb303dc5836b526aa9762dbfbe1dc",
+      "pages": 6
+    },
+    {
+      "title": "QEC compendium · Deposit guide",
+      "project": "QEC",
+      "file": "files/F153.txt",
+      "bytes": 5072,
+      "sha256": "6455da7c7e8bc4168f1ebbf5494be84202f26985e52930ab13c8bcad1f82fef9",
+      "entries": [
+        {
+          "id": "F153",
+          "path": "docs/QEC/Compendium-drafts/ZENODO-UPLOAD.txt"
+        }
+      ]
+    },
+    {
+      "title": "QEC upgrade research · Eight articles and practical next steps",
+      "project": "QEC",
+      "file": "files/F042.md",
+      "bytes": 43800,
+      "sha256": "87e33d7a717481d002d78a9addc0b6bb0f963839629840917eaba248e4573ad7",
+      "entries": [
+        {
+          "id": "F042",
+          "path": "docs/QEC/Roadmap/QEC-UPGRADE-RESEARCH-2026-10-22.md"
+        }
+      ]
+    },
+    {
+      "title": "QEC v11.0.0 · Decoder-aware LDPC and QLDPC discovery",
+      "project": "QEC",
+      "file": "files/F046.md",
+      "bytes": 34488,
+      "sha256": "a2a05327c85df3b713eb2f41aef4e17f66c4443aa67dbcc58ca4d84824ec61b5",
+      "entries": [
+        {
+          "id": "F046",
+          "path": "docs/QEC/Discovery-v11-to-v14/QEC_v11_0_0_Decoder_Aware_LDPC_Discovery_Research_Report.md"
+        }
+      ]
+    },
+    {
+      "title": "QEC v14.0.0 · Eigenmode-guided Tanner graph evolution",
+      "project": "QEC",
+      "file": "files/F176.docx",
+      "bytes": 19382,
+      "sha256": "ceaae7f9b5ad6fba06bdd99cb78e91d5f7593a4cfc406a24fe41a3347ae9ab8e",
+      "entries": [
+        {
+          "id": "F176",
+          "path": "docs/QEC/Discovery-v11-to-v14/v14.0.0_arch.docx"
+        }
+      ],
+      "preview": "previews/F176.pdf",
+      "preview_sha256": "78c93b0da6cc35c47659d3fab6fcea2503f03f16dbecccfafce1e8ee26f1fbfd",
+      "pages": 11
+    },
+    {
+      "title": "QEC v151 · Technical research",
+      "project": "QEC",
+      "file": "files/F047.md",
+      "bytes": 49938,
+      "sha256": "8e282f839c14f0140fff4f291dae2effd41eac8ad7b8e6e65b988a3530f47304",
+      "entries": [
+        {
+          "id": "F047",
+          "path": "docs/QEC/v151/QEC_v151_Research_Report.md"
+        }
+      ]
+    },
+    {
+      "title": "QEC v155.3 · Research overview",
+      "project": "QEC",
+      "file": "files/F138.md",
+      "bytes": 31326,
+      "sha256": "077c97ebda97973326c67019758f9eff2873fdd4b92ac8df9f0adf3bb4b1862e",
+      "entries": [
+        {
+          "id": "F138",
+          "path": "docs/QEC/v155.3/README_v155_3_Zenodo.md"
+        }
+      ]
+    },
+    {
+      "title": "QEC v170.1.0 · Ququart FER battery test",
+      "project": "QEC",
+      "file": "files/F044.md",
+      "bytes": 20337,
+      "sha256": "22f9d219d88f6dfe923d0d14d8a1ef387b24c60649541fd912e408a846e20ccf",
+      "entries": [
+        {
+          "id": "F044",
+          "path": "docs/QEC/v170.1.0/QEC_FER_BATTERY_REPORT.md"
+        }
+      ]
+    },
+    {
+      "title": "QEC v2.9.0 · Refactor and adaptive scheduling",
+      "project": "QEC",
+      "file": "files/F090.md",
+      "bytes": 5043,
+      "sha256": "033cfaa2be8b77510e8b2e27a82abe85859c493431696b018ebbc34eb5153b75",
+      "entries": [
+        {
+          "id": "F090",
+          "path": "docs/QEC/Early-releases/full_report_v2.9.0.md"
+        }
+      ]
+    },
+    {
+      "title": "QEC v3.4.0 · Release report template",
+      "project": "QEC",
+      "file": "files/F178.md",
+      "bytes": 2274,
+      "sha256": "fed319adedb038077221b54adafe0c81a7130a4ae9c5c58343189964b195db46",
+      "entries": [
+        {
+          "id": "F178",
+          "path": "docs/QEC/Early-releases/v3.4.0_Release_Report_Template.md"
+        }
+      ]
+    },
+    {
+      "title": "QEC v89 · DFA-based abstraction layers",
+      "project": "QEC",
+      "file": "files/F179.md",
+      "bytes": 33476,
+      "sha256": "8ac86facf0594555846aa564fe69a29e3a4e6a085da4d3a4874d95e579695ab7",
+      "entries": [
+        {
+          "id": "F179",
+          "path": "docs/QEC/v88-v89/v89_DFA_Abstraction_Research_Report.md"
+        }
+      ]
+    },
+    {
+      "title": "QEC · Benchmark baseline, February 2026",
+      "project": "QEC",
+      "file": "files/F088.md",
+      "bytes": 4921,
+      "sha256": "47fd34e23fb12786a79bc8f11a6a69bbe09ff2351e1548850f62ab0169afc361",
+      "entries": [
+        {
+          "id": "F088",
+          "path": "docs/QEC/Early-releases/benchmark_report_feb-26-2026(1).md"
+        }
+      ]
+    },
+    {
+      "title": "QEC · Development reports v2.1.0 to v3.0.2",
+      "project": "QEC",
+      "file": "files/F094.md",
+      "bytes": 80032,
+      "sha256": "b6abec71c6bbfd865b32d390adec976af1f9e1e2e00fbfe0724955952732c218",
+      "entries": [
+        {
+          "id": "F094",
+          "path": "docs/QEC/Early-releases/qec_unified_report_v2.1.0-v3.0.2(1).md"
+        }
+      ]
+    },
+    {
+      "title": "QEC · Industry comparison harness",
+      "project": "QEC",
+      "file": "files/F091.md",
+      "bytes": 16542,
+      "sha256": "7db6464f5ff9f865993f5352e1193151a56f578b2a1c215171e69bffe680dcf0",
+      "entries": [
+        {
+          "id": "F091",
+          "path": "docs/QEC/Early-releases/industry_comparison_report_feb-26-2026(1).md"
+        }
+      ]
+    },
+    {
+      "title": "QEC · Post-v165 roadmap proposal",
+      "project": "QEC",
+      "file": "files/F057.pdf",
+      "bytes": 478785,
+      "sha256": "edbb7a96d6daa23dfc669f774b6cf234fdf6ca00e42b1da45795b225db16eb0a",
+      "entries": [
+        {
+          "id": "F057",
+          "path": "docs/QEC/Roadmap/Roadmap Upgrade Research for QSOLKCB_QEC.pdf"
+        }
+      ],
+      "pages": 34
+    },
+    {
+      "title": "QEC · State-conditioned control orchestration layer",
+      "project": "QEC",
+      "file": "files/F045.pdf",
+      "bytes": 210104,
+      "sha256": "b551ddb1decc3690e2d7a9b6a5bf06bca6958e6ce223e718a7a0089b69adb14d",
+      "entries": [
+        {
+          "id": "F045",
+          "path": "docs/QEC/SCOL/QEC_SCOL_RESEARCH_REPORT.pdf"
+        }
+      ],
+      "pages": 19
+    },
+    {
+      "title": "QEC-PROV-001 · Hashing and determinism",
+      "project": "QEC",
+      "file": "files/F041.pdf",
+      "bytes": 85170,
+      "sha256": "ed40be8c6c61855fa4d6f164d13cbdda2f3e6ec64b3401124f19321d13457738",
+      "entries": [
+        {
+          "id": "F041",
+          "path": "docs/QEC/PROV-001/QEC-PROV-001_REPORT.pdf"
+        }
+      ],
+      "pages": 6
+    },
+    {
+      "title": "QSOL IMC QEC v88 Final Research Report",
+      "project": "QEC",
+      "file": "files/F054.md",
+      "bytes": 21892,
+      "sha256": "18fd3afd3fb10b84eb50d55af5fa05c3edb2ff99c77a33780095c08ee12df8a7",
+      "entries": [
+        {
+          "id": "F054",
+          "path": "docs/QEC/v88-v89/QSOL_IMC_QEC_v88_Final_Research_Report.md"
+        }
+      ]
+    },
+    {
+      "title": "Quantum-inspired algorithms for LDPC and QLDPC discovery",
+      "project": "QEC",
+      "file": "files/F052.md",
+      "bytes": 29900,
+      "sha256": "8d0d11138f2a14336ca1fdeda9d7f6d5ac942c60f4b86bdfccad2b9c9abb66b1",
+      "entries": [
+        {
+          "id": "F052",
+          "path": "docs/QEC/Decoder-research/QLDPC_Engine_Enhancement_Report.md"
+        }
+      ]
+    },
+    {
+      "title": "Spectral optimization and sonified observability",
+      "project": "QEC",
+      "file": "files/F036.pdf",
+      "bytes": 410213,
+      "sha256": "fed288db5fb8198af24896d35ef2a1fbb785211fa7ac227d8cb3277e197f3bdf",
+      "entries": [
+        {
+          "id": "F036",
+          "path": "docs/QEC/Decoder-research/QEC Spectral Optimization Extensions Research.pdf"
+        }
+      ],
+      "pages": 20
+    },
+    {
+      "title": "TRENT SLADE ZENODO PROVENANCE",
+      "project": "SAW-1",
+      "file": "files/F147.json",
+      "bytes": 2112,
+      "sha256": "3add74912d2638447868be73760b0e313d01e27ead510e611b544e3228d39d72",
+      "entries": [
+        {
+          "id": "F147",
+          "path": "docs/SAW-1/TRENT_SLADE_ZENODO_PROVENANCE.json"
+        }
+      ]
+    },
+    {
+      "title": "ZENODO AUTHORS CREATORS TRENT SLADE(1)",
+      "project": "SAW-1",
+      "file": "files/F154.json",
+      "bytes": 324,
+      "sha256": "e839b04d0c0a8cc6457e312697becb25a951a5917fbea8738ebec4c5b8111059",
+      "entries": [
+        {
+          "id": "F154",
+          "path": "docs/SAW-1/ZENODO_AUTHORS_CREATORS_TRENT_SLADE(1).json"
+        }
+      ]
+    },
+    {
+      "title": "ZENODO CONTRIBUTORS CHATGPT GPT-5.6",
+      "project": "SAW-1",
+      "file": "files/F155.json",
+      "bytes": 229,
+      "sha256": "38792f048c1e0ccb0ff23501a6d15d1f08aa6acd63596466fac77695d2682e5d",
+      "entries": [
+        {
+          "id": "F155",
+          "path": "docs/SAW-1/ZENODO_CONTRIBUTORS_CHATGPT_GPT-5.6.json"
+        }
+      ]
+    },
+    {
+      "title": "SKY-BLACK-001 · The atmospheric gaslighting incident",
+      "project": "SKY-BLACK-001",
+      "file": "files/F058.md",
+      "bytes": 14947,
+      "sha256": "d856031bb4fb49c86ab87aec7bc19c2fa9479caf3605f56b829d1e6ea8d63593",
+      "entries": [
+        {
+          "id": "F058",
+          "path": "docs/SKY-BLACK-001/SKY-BLACK-001_report.md"
+        }
+      ]
+    },
+    {
+      "title": "SKY-BLACK-001 · The atmospheric gaslighting incident",
+      "project": "SKY-BLACK-001",
+      "file": "files/F059.pdf",
+      "bytes": 75652,
+      "sha256": "fca6c63ea38a881bd0f52ff653ed77f4da56d119a9d8557252c7abcf22fc2e8d",
+      "entries": [
+        {
+          "id": "F059",
+          "path": "docs/SKY-BLACK-001/SKY-BLACK-001_report.pdf"
+        }
+      ],
+      "pages": 5
+    },
+    {
+      "title": "SONIFICATION SPECTRA 001 Zenodo Metadata v1.0.0",
+      "project": "SONIFICATION",
+      "file": "files/F066.txt",
+      "bytes": 2736,
+      "sha256": "2d6be2002cbca7d7b0a0322054fcddc90357178a1df8d79b23c65b33e19c21c1",
+      "entries": [
+        {
+          "id": "F066",
+          "path": "docs/SONIFICATION/SPECTRA-001/SONIFICATION_SPECTRA_001_Zenodo_Metadata_v1.0.0.txt"
+        }
+      ]
+    },
+    {
+      "title": "SONIFICATION-SPECTRA-001 · Traversal modes and graph spectra",
+      "project": "SONIFICATION",
+      "file": "files/F071.pdf",
+      "bytes": 484168,
+      "sha256": "91d5527dc449d70e4bca0844454dc707332b875a9fc1f13b6652e11904caf532",
+      "entries": [
+        {
+          "id": "F071",
+          "path": "docs/SONIFICATION/SPECTRA-001/SONIFICATION_SPECTRA_001_Report_v1.0.0.pdf"
+        }
+      ],
+      "pages": 9
+    },
+    {
+      "title": "Zenodo Metadata Copy Paste",
+      "project": "SONIFICATION",
+      "file": "files/F158.txt",
+      "bytes": 7337,
+      "sha256": "4cd76cfecd002973cb4c6f33a631d1546ecab48ce0bb46df05e83434c5c653fb",
+      "entries": [
+        {
+          "id": "F158",
+          "path": "docs/SONIFICATION/Demoscene/Zenodo_Metadata_Copy_Paste.txt"
+        }
+      ]
+    },
+    {
+      "title": "SPARK-001-v1.0.0-ZENODO-METADATA",
+      "project": "SPARK",
+      "file": "files/F068.md",
+      "bytes": 4170,
+      "sha256": "6798297a65d08a6c1eb4c4f9ba43f7c23ba5c4cbb86b321b579f59e8bc7c7be6",
+      "entries": [
+        {
+          "id": "F068",
+          "path": "docs/SPARK/SPARK-001/SPARK-001-v1.0.0-ZENODO-METADATA.md"
+        }
+      ]
+    },
+    {
+      "title": "SPARK-001-ZENODO-DEPOSIT",
+      "project": "SPARK",
+      "file": "files/F067.md",
+      "bytes": 3935,
+      "sha256": "b757ef8bfcd876f43a330a692ac213b1e147916fc0173d460dfc62cabafa19c9",
+      "entries": [
+        {
+          "id": "F067",
+          "path": "docs/SPARK/SPARK-001/SPARK-001-ZENODO-DEPOSIT.md"
+        }
+      ]
+    },
+    {
+      "title": "Ternary logic · Trits, qutrits and ququarts",
+      "project": "Ternary-Logic",
+      "file": "files/F079.docx",
+      "bytes": 13940,
+      "sha256": "3e32f5be52959264f10717dfc7e2b7f097897f599f5c2a6a347c392795b3bc93",
+      "entries": [
+        {
+          "id": "F079",
+          "path": "docs/Ternary-Logic/Ternary_Logic_Guide.docx"
+        }
+      ],
+      "preview": "previews/F079.pdf",
+      "preview_sha256": "9badcd70a11616c0144fb9039f370b78af7a37807a47f0f4d4b0af9bcbeedb5d",
+      "pages": 7
+    },
+    {
+      "title": "TOMBSTONE v0.2.0 · Formal verification report",
+      "project": "TOMBSTONE",
+      "file": "files/F073.pdf",
+      "bytes": 106018,
+      "sha256": "60389b8f159bc789a5270e00e21aa8b4d1d44e4f9a29e6649b0d4530629dadb2",
+      "entries": [
+        {
+          "id": "F073",
+          "path": "docs/TOMBSTONE/v0.2.0/TOMBSTONE-v0.2.0-Formal-Verification-Report.pdf"
+        }
+      ],
+      "pages": 7
+    },
+    {
+      "title": "TOMBSTONE-v0.2.0-Zenodo-Metadata",
+      "project": "TOMBSTONE",
+      "file": "files/F146.txt",
+      "bytes": 6026,
+      "sha256": "c17a17616a2fc06937c2f78d4a09dce75d5dc5a85ae562853091141cecba9d4e",
+      "entries": [
+        {
+          "id": "F146",
+          "path": "docs/TOMBSTONE/v0.2.0/TOMBSTONE-v0.2.0-Zenodo-Metadata.txt"
+        }
+      ]
+    },
+    {
+      "title": "Trinite · Phase 5 preflight",
+      "project": "Trinite",
+      "file": "files/F035.md",
+      "bytes": 7063,
+      "sha256": "bd4ef45b118d2efce0e61398679c82f2df6766fb052c1a2553e881e870cd3137",
+      "entries": [
+        {
+          "id": "F035",
+          "path": "docs/Trinite/Research/PHASE-5-PREFLIGHT.md"
+        }
+      ]
+    },
+    {
+      "title": "Trinite · Research assessment and diagnostic route to v1.0",
+      "project": "Trinite",
+      "file": "files/F074.md",
+      "bytes": 69392,
+      "sha256": "e9bee2b92e94e3695554f2d678f67261e7e0db408acecf01e8edd102d8e9df24",
+      "entries": [
+        {
+          "id": "F074",
+          "path": "docs/Trinite/Research/TRINITE-RESEARCH-ASSESSMENT-2026-10-22.md"
+        }
+      ]
+    },
+    {
+      "title": "TT-003 · Combined research synthesis",
+      "project": "Trinite",
+      "file": "files/F075.md",
+      "bytes": 6320,
+      "sha256": "bb275f000692ce56eb61a44b7376f5821d1514555b1bef96bb5c12a513485197",
+      "entries": [
+        {
+          "id": "F075",
+          "path": "docs/Trinite/TT-003/TT-003-COMBINED-Research-Synthesis.md"
+        }
+      ]
+    },
+    {
+      "title": "TT-003 · Evidence report",
+      "project": "Trinite",
+      "file": "files/F076.md",
+      "bytes": 18620,
+      "sha256": "97274fd44ca4f65a415967c44429ad767471ae00579e58f6d095b7de61455a33",
+      "entries": [
+        {
+          "id": "F076",
+          "path": "docs/Trinite/TT-003/TT-003-EVIDENCE-001-Research-Report(1).md"
+        },
+        {
+          "id": "F077",
+          "path": "docs/Trinite/TT-003/TT-003-EVIDENCE-001-Research-Report.md"
+        }
+      ]
+    },
+    {
+      "title": "TT-003 · Logit research report",
+      "project": "Trinite",
+      "file": "files/F078.md",
+      "bytes": 24107,
+      "sha256": "9b744ce870fbd456ac1cacbbc5b89e600e6f39424f1e7e81574a1c483256a388",
+      "entries": [
+        {
+          "id": "F078",
+          "path": "docs/Trinite/TT-003/TT-003-LOGIT-001-Research-Report.md"
+        }
+      ]
+    },
+    {
+      "title": "UFF v5.0.0 Zenodo metadata",
+      "project": "UFF",
+      "file": "files/F152.json",
+      "bytes": 3068,
+      "sha256": "4b4e1d97d869a7487927da12edff1f5465e676dfe920095a9afd8a3eac8bb5a9",
+      "entries": [
+        {
+          "id": "F152",
+          "path": "docs/UFF/v5.0.0/UFF_v5.0.0_Zenodo_metadata.json"
+        }
+      ]
+    },
+    {
+      "title": "UFF v5.1.0 · Defense-in-depth technical report",
+      "project": "UFF",
+      "file": "files/F083.pdf",
+      "bytes": 19179,
+      "sha256": "70da81d11b45b5a7f85376bac147e2e1cb2ae0c5d7be198afd9c73b22f80a4b2",
+      "entries": [
+        {
+          "id": "F083",
+          "path": "docs/UFF/v5.1.0/UFF_v5.1.0_DEFENSE_IN_DEPTH_TECHNICAL_REPORT.pdf"
+        }
+      ],
+      "pages": 7
+    },
+    {
+      "title": "Unified field fidelity · Computational logic, E8 cosmology and metaphysics",
+      "project": "UFF",
+      "file": "files/F085.docx",
+      "bytes": 1910745,
+      "sha256": "dbec0433f291e6e87df6e8911588ae37d9352fb1466dd7f7e5b16ae8fc6e5b71",
+      "entries": [
+        {
+          "id": "F085",
+          "path": "docs/UFF/Manuscript/Unified_Field_Fidelity_Bridging_Computat(20260818-120543).docx"
+        },
+        {
+          "id": "F086",
+          "path": "docs/UFF/Manuscript/Unified_Field_Fidelity_Bridging_Computat(20260902-185333).docx"
+        }
+      ],
+      "preview": "previews/F085.pdf",
+      "preview_sha256": "bd0f9d8e8c0a41ec4fa55f0a1e9e1801fc72336058fd4b6d50bacc2e66cfcda4",
+      "pages": 45
+    },
+    {
+      "title": "Hostile re-audit of the UFT-ID third-pass report",
+      "project": "UFT-ID",
+      "file": "files/F020.pdf",
+      "bytes": 366964,
+      "sha256": "43a257862ade7546b97405d1794fab5d34fc4975c0ee1039df3cd904c621198a",
+      "entries": [
+        {
+          "id": "F020",
+          "path": "docs/UFT-ID/Reports/Hostile Re-Audit of the UFT-ID Third-Pass Report.pdf"
+        }
+      ],
+      "pages": 18
+    },
+    {
+      "title": "zenodo metadata template",
+      "project": "VORTEX-N",
+      "file": "files/F174.json",
+      "bytes": 1259,
+      "sha256": "028c08300a94b8ea5794795f338a17df494f80c1451c7650b44130a3450c0bd3",
+      "entries": [
+        {
+          "id": "F174",
+          "path": "docs/VORTEX-N/zenodo_metadata_template.json"
+        }
+      ]
+    },
+    {
+      "title": "ZENODO METADATA v5.0.0",
+      "project": "VORTEX-N",
+      "file": "files/F157.md",
+      "bytes": 3547,
+      "sha256": "8f1c16765bc320a76eba56bb9039a9c124d007b9eed0b18e6d81649ce08aaa48",
+      "entries": [
+        {
+          "id": "F157",
+          "path": "docs/VORTEX-N/ZENODO_METADATA_v5.0.0.md"
+        }
+      ]
+    }
+  ]
+}
