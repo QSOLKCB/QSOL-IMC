@@ -63,10 +63,10 @@ class AccessionTests(unittest.TestCase):
             self.admit()
 
     def test_unauthorized_visibility_fields_and_states(self):
-        self.approved.pop()
+        removed = self.approved.pop()
         with self.assertRaisesRegex(ValueError, 'unauthorized'):
             self.admit()
-        self.approved.append('OSF-Q3XH8')
+        self.approved.append(removed)
         for key, value in [('visibility', 'full text'), ('editorial_status', 'pending'),
                            ('classification', 'Peer-reviewed article'), ('private_note', 'hidden'),
                            ('publication_date', '2026-02-29'), ('doi', 'https://doi.org/' + FIGSHARE),
@@ -186,6 +186,33 @@ class AccessionTests(unittest.TestCase):
             self.assertIn('INV-' + number, note)
         self.assertNotRegex(note, 'INV-01[01]')
         self.assertNotIn('10.6084/m9.figshare.35275345.v1', self.stage[acc.INDEX].decode())
+
+    def test_yaml_recovery_keeps_both_historical_identities(self):
+        key = 'QSOL-ARCHIVE-010-0001'
+        doi = '10.6084/m9.figshare.35320276.v1'
+        ia = 'https://archive.org/details/international-yaml-war-crimes-tribunal-report'
+        rows, _ = search_records(self.stage)
+        by_id = {r['id']: r for r in rows}
+        self.assertEqual(by_id['qsol-r0017']['doi'], '10.5281/zenodo.22980764')
+        self.assertEqual(by_id['qsol-r0637']['doi'], '10.5281/zenodo.22980763')
+        self.assertEqual(by_id[key]['doi'], doi)
+        self.assertEqual(by_id[key]['collection'], 'accession')
+        self.assertEqual(by_id[key]['type'], 'Preservation record')
+        self.assertFalse(by_id[key]['full_text'])
+        for term in ('qsol-r0017', 'qsol-r0637', ia, 'Informal Discourse'):
+            self.assertIn(term, by_id[key]['terms'])
+        page = self.stage[acc.path_for(key)]
+        for url in ('https://doi.org/' + doi, ia,
+                    'https://doi.org/10.5281/zenodo.22980764',
+                    'https://doi.org/10.5281/zenodo.22980763'):
+            self.assertIn(('href="' + url + '"').encode(), page)
+        for path in (acc.INDEX, acc.path_for(key), 'research/catalogue.json',
+                     'research/find/index.html'):
+            data = self.stage[path]
+            for marker in (b'gs://', b'.firebasestorage.app', b'firebasestorage.googleapis.com'):
+                self.assertNotIn(marker, data)
+        self.assertNotIn(b'citation_pdf_url', page)
+        self.assertNotIn(b' download=', page)
 
     def test_synthetic_admission_escapes_data_and_preserves_unknowns(self):
         fixture = json.loads(Path(__file__).with_name('fixtures').joinpath('accession.json').read_bytes())

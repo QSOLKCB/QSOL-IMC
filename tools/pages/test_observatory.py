@@ -68,8 +68,13 @@ class ObservatoryTests(unittest.TestCase):
 
     def test_versions_citations_and_recovery_aliases(self):
         aliases = {'qsol-r0103': 'GALAXY-070-080', 'qsol-r0104': 'NEXUS-100', 'qsol-r0106': 'GALAXY-050'}
-        rows = {r['id']: r for r in search_records(self.files)[0]}
-        self.assertEqual(len(rows), 1382)
+        projected, _ = search_records(self.files)
+        rows = {r['id']: r for r in projected}
+        # The 1,374 historical identities are frozen; approved accessions are append-only.
+        self.assertEqual(len(projected), len(rows), 'duplicate search identity')
+        self.assertEqual(len(rows), 1374 + len(self.policy['accession_ids']))
+        self.assertEqual({r['id'] for r in projected if r['collection'] == 'accession'},
+                         set(self.policy['accession_ids']))
         admitted = [r for r in accessions.records(self.files) if r['classification'] == 'Software']
         self.assertEqual({r['id'] for r in admitted}, {*aliases.values(), 'GALAXY-060', 'OPT-110'})
         for key, target in aliases.items():

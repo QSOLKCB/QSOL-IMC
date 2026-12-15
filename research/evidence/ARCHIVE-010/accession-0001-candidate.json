@@ -1,0 +1,93 @@
+{
+  "status": "draft template only; editorial_status is a schema-required prospective value, not approval",
+  "record": {
+    "id": "QSOL-ARCHIVE-010-0001",
+    "title": "The International YAML War Crimes Tribunal: Recovered Archival Report, Conversational Evidence and Provenance",
+    "subtitle": null,
+    "authors": [
+      {
+        "name": "Trent Slade",
+        "orcid": "0009-0002-4515-9237",
+        "affiliation": "QSOL-IMC"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Gemini",
+        "role": "Conversational model participant (depositor-attributed)"
+      },
+      {
+        "name": "GLM 5.3",
+        "role": "Conversational model participant (depositor-attributed)"
+      },
+      {
+        "name": "ChatGPT",
+        "role": "Conversational model participant and AI-assisted archival preparation"
+      }
+    ],
+    "programme": {
+      "id": "archive-010",
+      "title": "ARCHIVE-010 — THE RESURRECTION"
+    },
+    "discipline": "Digital preservation",
+    "classification": "Preservation record",
+    "version": "v1",
+    "doi": "10.6084/m9.figshare.35320276.v1",
+    "doi_status": "assigned",
+    "identifiers": [],
+    "publication_date": null,
+    "registration_date": null,
+    "accession_date": "2026-12-15",
+    "summary": "Informal Discourse / Technical Satire. Recovered historical multi-model dialogue and archival documentation about YAML semantics and collaborative correction. Not formal research, a controlled experiment or a peer-reviewed publication. The new DOI is owner-reported and identifies the recovery deposit, not a new scientific contribution.",
+    "keywords": [
+      "YAML",
+      "Informal Discourse",
+      "Technical Satire",
+      "Digital Preservation",
+      "SHA-256"
+    ],
+    "subjects": [
+      "Conversational artifacts",
+      "Research preservation"
+    ],
+    "sources": [
+      {
+        "role": "evidence",
+        "repository": "QSOLKCB/QSOL-IMC",
+        "commit": "10cc7698086d4c235a8016421bf93195d6dbdace",
+        "paths": [
+          "research/evidence/ARCHIVE-010/accession-0001.json"
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "relation": "original publication",
+        "target": "qsol-r0017",
+        "label": "Historical Zenodo publication",
+        "verification": "source pinned"
+      },
+      {
+        "relation": "preservation copy",
+        "target": "https://archive.org/details/international-yaml-war-crimes-tribunal-report",
+        "label": "Internet Archive recovery deposit",
+        "verification": "owner-reported"
+      }
+    ],
+    "local_artifacts": "metadata only",
+    "external_full_text": null,
+    "verification": "owner-reported",
+    "evidence": [
+      "Local ZIP CRC and all five manifest entries passed; four separate supplied files were byte-identical to corresponding ZIP members. Exact transcript prefix confirmed.",
+      "Owner supplied the Figshare DOI and Internet Archive URL. Five filenames were observed in the private storage console; remote file bytes remain unchecked."
+    ],
+    "licence": null,
+    "rights": "Metadata proposal only. Original and recovery deposit licensing not independently confirmed; no local payload redistribution or private access locators.",
+    "limitations": [
+      "Registry and public archive readback unavailable; publication date and full-text availability not independently verified.",
+      "No controlled experiment, cryptographic speaker authentication, peer review or scientific validation asserted. AI-assisted metadata preparation."
+    ],
+    "editorial_status": "reviewed metadata",
+    "visibility": "metadata only"
+  }
+}

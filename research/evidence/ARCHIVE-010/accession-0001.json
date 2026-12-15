@@ -1,0 +1,107 @@
+{
+  "schema": "qsol.research.recovery-candidate.v1",
+  "accession_id": "QSOL-ARCHIVE-010-0001",
+  "status": "pending editorial admission",
+  "accession_date": "2026-12-15",
+  "title": "The International YAML War Crimes Tribunal: Recovered Archival Report, Conversational Evidence and Provenance",
+  "creator": {
+    "name": "Trent Slade",
+    "orcid": "0009-0002-4515-9237",
+    "affiliation": "QSOL-IMC",
+    "role": "creator and human orchestrator"
+  },
+  "classification": "Informal Discourse / Technical Satire / Observational Conversational Artifact",
+  "formal_research": false,
+  "controlled_experiment": false,
+  "peer_review": "not claimed",
+  "record_date": "2026-09-27",
+  "historical": {
+    "id": "qsol-r0017",
+    "doi": "10.5281/zenodo.22980764",
+    "registry_date_in_retained_record": "2026-09-26",
+    "concept_doi": "10.5281/zenodo.22980763",
+    "source": {
+      "repository": "QSOLKCB/QSOL-IMC",
+      "commit": "2870b65ae0d02b90a9c929e7f9d2d186a1b08358",
+      "path": "research/editions/grand-library/research/publications/qsol-r0017/index.html"
+    },
+    "note": "Retain historical registration and dates; the archival report's record date is a separate observation. Original remote bytes not compared."
+  },
+  "recovery": {
+    "doi": "10.6084/m9.figshare.35320276.v1",
+    "url": "https://doi.org/10.6084/m9.figshare.35320276.v1",
+    "verification": "owner-reported",
+    "publication_date": null
+  },
+  "preservation": {
+    "internet_archive": {
+      "url": "https://archive.org/details/international-yaml-war-crimes-tribunal-report",
+      "verification": "owner-reported"
+    },
+    "private_mirror": {
+      "provider": "Firebase / Google Cloud Storage",
+      "verification": "five filenames observed in owner console screenshot; remote bytes not checked",
+      "public_access": false,
+      "locator": "withheld from public metadata"
+    }
+  },
+  "local_verification": {
+    "date": "2026-12-15",
+    "method": "Python standard library zipfile and hashlib; no transcript code executed",
+    "zip_crc": "pass",
+    "manifest_matches": 5,
+    "separate_file_matches": 4,
+    "transcript_prefix": true,
+    "base_bytes": 21878,
+    "extended_bytes": 36050,
+    "appended_bytes": 14172,
+    "files": [
+      {
+        "name": "International_YAML_War_Crimes_Tribunal_Report.pdf",
+        "bytes": 220380,
+        "sha256": "bca2c0f680920b988875724b8f22c814b71ac5154c3e4451d2272990d36c099d"
+      },
+      {
+        "name": "README.md",
+        "bytes": 2769,
+        "sha256": "c26e354f2b7ece410c091cbf2acff18770d55ceaf74d5916d9a10ce8892fd6c2"
+      },
+      {
+        "name": "provenance.json",
+        "bytes": 5061,
+        "sha256": "b93be88f043bccb21176dfc41f6f918251e89892a2332c893a81b5c6933962cf"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 425,
+        "sha256": "6c4d5c4cf6351b61b30261972306b735ef17a340980f5443c754e0359557e49d"
+      },
+      {
+        "name": "zenodo_22980764_yaml_tribunal_bundle.zip",
+        "bytes": 148092,
+        "sha256": "773a197c2c2cb03c85317741b2d1497cec0afa6e4ea57a3e437189a220253139"
+      }
+    ],
+    "transcripts": [
+      {
+        "name": "bored.md",
+        "bytes": 21878,
+        "sha256": "b814dd5c41dc78e46c96dacb0ef1df45a8c5a1a01790e90990558dacf26cb456"
+      },
+      {
+        "name": "bored2.md",
+        "bytes": 36050,
+        "sha256": "afa95cbaf89c53953eed96ca4072303974a548022639f71f15d1aefb1ae6264e"
+      }
+    ]
+  },
+  "rights": {
+    "licence": null,
+    "note": "Original deposit licence and separate recovery deposit rights not independently verified. No original payloads redistributed in this proposal."
+  },
+  "limitations": [
+    "Remote Figshare DOI and Internet Archive readback attempts were inaccessible during this review; owner reports are retained without registry or remote byte verification.",
+    "Speaker attribution is depositor-provided, not signed platform metadata. The report records limited YAML verification; no controlled experiment or general scientific validation is asserted.",
+    "No new public accession or duplicate historical identity admitted. Complete catalogue identity reconciliation, metadata review, policy pins, stage qualification and exact-commit owner approval are required."
+  ]
+}
