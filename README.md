@@ -22,6 +22,12 @@ Explore GALAXY, GLUBALL, NEXUS and OPT in the [portable edition](#portable-editi
 
 [Research accession catalogue and admission procedure](research/accessions/README.md) · Metadata candidates for owner review.
 
+**Restore the 15 December 2026 research files**
+
+[Internet Archive files](https://archive.org/download/qsol-recovery-grouped-163.private/) · [Restore instructions and SHA-256 checks](research/evidence/ARCHIVE-010/restore-2026-12-15.md)
+
+Look for **QSOL-Recovery-Grouped-163.private.zip** (236 MiB) to recover the 163 files in 44 project groups. The [Figshare dataset 10.6084/m9.figshare.35324578.v1](https://doi.org/10.6084/m9.figshare.35324578.v1) provides the 179-file inventory, catalogue and offline verifier. The [OSF retrospective study](https://osf.io/kqz42/overview) documents the checks. Its DOI is unconfirmed.
+
 **New repository research deposit:** [IDENTITY-001 — The Identity Boundaries](research/evidence/IDENTITY-001/README.md) · 13 December 2026. Three source-pinned identity contracts (INV-007–009), executable references and evidence; separate editorial review and public-stage admission pending.
 
 **ALEXANDRIA-004 — ETQ-303 archival recovery:** [Figshare preprint](https://doi.org/10.6084/m9.figshare.35307301.v1) · [Original deposit on Internet Archive](https://archive.org/details/qsol-imc-etq-303-v3.0.1) · [Research record and verification fingerprints](research/evidence/ALEXANDRIA-004/README.md). The [13 December readback](evidence/archive-008/remote.json) checked the Figshare and DataCite metadata and matched seven Internet Archive originals. [Two offline computational replays](research/evidence/ALEXANDRIA-004/replay/README.md) passed. Recovery manuscript redistribution rights remain unresolved.

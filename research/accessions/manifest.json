@@ -993,6 +993,168 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "FIGSHARE-35324578-V1",
+      "title": "QSOL-IMC Institutional Research Recovery Archive — December 2026",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT",
+          "role": "Assisted with verification, data organisation, software and documentation"
+        }
+      ],
+      "programme": {
+        "id": "archive-010",
+        "title": "ARCHIVE-010 — THE RESURRECTION"
+      },
+      "discipline": "Digital preservation",
+      "classification": "Dataset",
+      "version": "v1",
+      "doi": "10.6084/m9.figshare.35324578.v1",
+      "doi_status": "assigned",
+      "identifiers": [],
+      "publication_date": "2026-12-15",
+      "registration_date": null,
+      "accession_date": "2026-12-15",
+      "summary": "Download QSOL-IMC-Recovery-Archive-v1.0.0.zip from Figshare for the 179-file inventory, offline catalogue, six evidence tables and verifier. To restore the 163 grouped files, use the larger Internet Archive ZIP. The other 16 files were handled separately.",
+      "keywords": [
+        "archive recovery",
+        "SHA-256",
+        "QSOL-Recovery-Grouped-163.private.zip",
+        "QSOL-IMC-Recovery-Archive-v1.0.0.zip",
+        "J90",
+        "GALAXY",
+        "OPT",
+        "TOMBSTONE"
+      ],
+      "subjects": [
+        "Digital preservation",
+        "Computational reproducibility"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "50bca219ddcaf27204ed8a272498a3531dfcf9a6",
+          "paths": [
+            "research/evidence/ARCHIVE-010/restore-2026-12-15.md"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "associated research",
+          "target": "OSF-KQZ42",
+          "label": "OSF retrospective verification study",
+          "verification": "owner-reported"
+        },
+        {
+          "relation": "preservation copy",
+          "target": "https://archive.org/download/qsol-recovery-grouped-163.private/",
+          "label": "Internet Archive file list — look for QSOL-Recovery-Grouped-163.private.zip",
+          "verification": "metadata checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "registry checked",
+      "evidence": [
+        "DataCite lists Trent Slade as creator of the 53,122-byte Figshare dataset, version 1. The saved dataset ZIP passed all 17 internal checks.",
+        "The grouped ZIP contains 247,627,614 bytes. Its SHA-256 is 8a99f92ec930e5839ac6138cb8adf3f2bed6cd1802182f0cfc89c77c33ab26d1.",
+        "After extraction, all 163 files under docs/ matched the inventory. Run sha256sum --check SHA256SUMS in the extracted directory to check them again."
+      ],
+      "licence": "CC BY 4.0",
+      "rights": "CC BY 4.0 applies to the Figshare dataset. Original file-specific rights apply to the grouped archive.",
+      "limitations": [
+        "Local restoration and evidence extraction were tested. Remote ZIP availability and byte equality remain unverified.",
+        "The inventory covers the defined recovery set. The original scientific experiments were not repeated."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "OSF-KQZ42",
+      "title": "Reconstructing the QSOL-IMC Research Archive — A Retrospective Verification Study",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT",
+          "role": "Assisted with verification, data organisation, software and documentation"
+        }
+      ],
+      "programme": {
+        "id": "archive-010",
+        "title": "ARCHIVE-010 — THE RESURRECTION"
+      },
+      "discipline": "Digital preservation",
+      "classification": "Preservation record",
+      "version": null,
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [
+        "https://osf.io/kqz42/overview"
+      ],
+      "publication_date": null,
+      "registration_date": null,
+      "accession_date": "2026-12-15",
+      "summary": "OSF registration kqz42 records a retrospective study of the 15 December 2026 recovery. The study compares recovered files against their original checksums and tests whether the evidence tables can be regenerated. The author reported that approval was pending.",
+      "keywords": [
+        "archive recovery",
+        "retrospective registration",
+        "kqz42",
+        "QSOL-IMC-Recovery-Verification-v1.0.0.md"
+      ],
+      "subjects": [
+        "Digital preservation",
+        "Computational reproducibility"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "50bca219ddcaf27204ed8a272498a3531dfcf9a6",
+          "paths": [
+            "research/evidence/ARCHIVE-010/restore-2026-12-15.md"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "associated research",
+          "target": "FIGSHARE-35324578-V1",
+          "label": "Figshare recovery dataset and restoration instructions",
+          "verification": "metadata checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "owner-reported",
+      "evidence": [
+        "The author supplied the registration URL and study title. The saved verification report records the SHA-256 of both recovery packages.",
+        "On 15 December 2026 the public OSF API required authentication. DataCite returned no results for kqz42."
+      ],
+      "licence": null,
+      "rights": "Registration licence unconfirmed. Catalogue metadata and external reference only.",
+      "limitations": [
+        "The registration DOI, publication date and public availability remain unconfirmed. The study records completed analyses."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }
