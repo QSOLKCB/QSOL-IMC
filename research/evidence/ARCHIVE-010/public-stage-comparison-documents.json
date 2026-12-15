@@ -11,7 +11,7 @@
   },
   "candidate": {
     "python": "Python 3.12.16",
-    "ledger_sha256": "44aed196bb391c5917389db616ec1ebaec66972322088b5435542466d671672c",
+    "ledger_sha256": "e741ae24a7991a396a458d9b035dd6c0db1fd470a50d7d6ae42744e550ec1871",
     "files": 2296,
     "internal_links_checked": 41603
   },
@@ -612,7 +612,7 @@
       },
       {
         "path": "research/recovery/filter.js",
-        "sha256": "8da2129cdbd0b754d06b3e1034a611bee75b782aa63fedccb3fc1b078953201c"
+        "sha256": "ccf2071ca3b955772f6cb20d23cc9fa4fdd368865569e47fded55084a9aa9609"
       },
       {
         "path": "research/recovery/index.html",
@@ -664,7 +664,7 @@
       },
       {
         "path": "research/recovery/recovery.css",
-        "sha256": "262893b3a20da29fb41ebe435d93870fabccad005e271b11685040665075c379"
+        "sha256": "ac62acc066a754f63b6f9d610d4c6c53bb8f4d33120ae169d2743f1af23b3735"
       }
     ]
   }

@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: MPL-2.0
+# Copyright (c) 2026 Trent Slade / QSOL-IMC
 """One-time import with Pandoc 3.1.11.1. The offline Pages build uses the checked-in result."""
 from hashlib import sha256
 from html import escape

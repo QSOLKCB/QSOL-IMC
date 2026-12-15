@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: MPL-2.0
+# Copyright (c) 2026 Trent Slade / QSOL-IMC
 from collections import Counter
 from hashlib import sha256
 from html import escape

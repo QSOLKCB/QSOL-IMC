@@ -58,7 +58,7 @@ jobs:
           # December recovery pair ledger delta in research/evidence/ARCHIVE-010/public-stage-comparison-recovery.json
           # Recovery readback ledger delta in research/evidence/ARCHIVE-010/public-stage-comparison-readbacks.json
           # Document reader ledger delta in research/evidence/ARCHIVE-010/public-stage-comparison-documents.json
-          APPROVED_STAGE_SHA256: '44aed196bb391c5917389db616ec1ebaec66972322088b5435542466d671672c'
+          APPROVED_STAGE_SHA256: 'e741ae24a7991a396a458d9b035dd6c0db1fd470a50d7d6ae42744e550ec1871'
         run: |
           set -euo pipefail
           python3 -B tools/pages/ledger.py "$RUNNER_TEMP/qsol-pages" "$RUNNER_TEMP/pages-files.sha256"
