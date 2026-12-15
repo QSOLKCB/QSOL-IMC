@@ -1,0 +1,192 @@
+{
+  "schema": "qsol.research.recovery-candidate.v1",
+  "accession_id": "QSOL-ARCHIVE-010-0002",
+  "status": "pending editorial admission",
+  "accession_date": "2026-12-15",
+  "title": "FP-HIST-001 and FP-HIST-002 \u2014 Archival Recovery Collection",
+  "creator": {
+    "name": "Trent Slade",
+    "orcid": "0009-0002-4515-9237",
+    "affiliation": "QSOL-IMC"
+  },
+  "classification": "Preservation record; documentary software history, source audit and technical commentary; metadata only",
+  "new_doi": null,
+  "institutional_citation": {
+    "doi": "10.6084/m9.figshare.35275345.v1",
+    "role": "QSOL-IMC infrastructure DOI; no replacement or reassignment of dataset DOIs"
+  },
+  "historical": {
+    "catalogue_identity": {
+      "id": "qsol-r0655",
+      "doi": "10.5281/zenodo.24020585",
+      "role": "concept",
+      "source_commit": "6d3ff466a59a32d3e05fa35cba3d6f1ccf13dffc",
+      "source_path": "research/editions/grand-library/research/publications/records.json"
+    },
+    "held_recovery_references": [
+      {
+        "id": "qsol-r0006",
+        "doi": "10.5281/zenodo.24020586"
+      },
+      {
+        "id": "qsol-r0005",
+        "doi": "10.5281/zenodo.24049474"
+      },
+      {
+        "id": "qsol-r0001",
+        "doi": "10.5281/zenodo.24298148"
+      }
+    ],
+    "held_source_path": "research/records.json",
+    "earlier_version_references": [
+      "10.5281/zenodo.24020586",
+      "10.5281/zenodo.24026140",
+      "10.5281/zenodo.24049474"
+    ],
+    "note": "Preserve historical concepts, held recovery references, publication version labels and preparation labels separately. Original DOI citations are recorded from retained package metadata; live registry status not independently verified."
+  },
+  "recovered_editions": [
+    {
+      "series": "FP-HIST-001",
+      "version": "1.3.0",
+      "original_doi": "10.5281/zenodo.24061487",
+      "original_file": "FP-HIST-001_ZENODO_v1.3.0.zip",
+      "bytes": 978961,
+      "sha256": "c401f8022f411383d88a751749c7a7b96e4ace5c0d34c3a9e67771256f3ef567"
+    },
+    {
+      "series": "FP-HIST-001",
+      "version": "1.4.0",
+      "original_doi": "10.5281/zenodo.24129672",
+      "original_file": "FP-HIST-001_ZENODO_v1.4.0(1).zip",
+      "bytes": 4102107,
+      "sha256": "fa5391aa5595e516ed9a3b923b86e583aa78d3069bf27492e9ff0435ac904bbc"
+    },
+    {
+      "series": "FP-HIST-001",
+      "version": "1.5.0",
+      "original_doi": "10.5281/zenodo.24136823",
+      "original_file": "FP-HIST-001_ZENODO_v1.5.0(1).zip",
+      "bytes": 5918468,
+      "sha256": "4accdfa92e76dea82184b6e50999ba2f0c583b0f781aacc563cf899c4e921ab5"
+    },
+    {
+      "series": "FP-HIST-002",
+      "version": "1.6.0",
+      "original_doi": "10.5281/zenodo.24298148",
+      "original_files": [
+        {
+          "name": "Data-Files.zip",
+          "bytes": 9007,
+          "sha256": "5738e454a64b4ffb52892bf2e7128a10a9ff74e43f6135b64c64c0119861dd45"
+        },
+        {
+          "name": "Data-Tables.csv",
+          "bytes": 13426,
+          "sha256": "25c3865567cf67ed698e2c1bf42fda08b6d7b834afc7a712615b309463932a6e"
+        },
+        {
+          "name": "Human-Report.pdf",
+          "bytes": 75564,
+          "sha256": "0cbd6e192c09357f978268c6d1b117b13e0536535f2409cb4652021714d057a1"
+        },
+        {
+          "name": "NotebookLM-FORK-AROUND-002-Prompt.txt",
+          "bytes": 1698,
+          "sha256": "a5317f57670dee9686e9f40af83e98c1fda85cdba57046f9e7be3ebd36bffee1"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "bytes": 443,
+          "sha256": "b09dd29d06bab39d7598d28baf95635ecbac75fbc30b715f4492e2e556b650ab"
+        },
+        {
+          "name": "Zenodo-Metadata-v1.6.0.txt",
+          "bytes": 5178,
+          "sha256": "b6f01dd2d8da67fceafa0c7e75230bc3eaa653f53de406cac2dd5afa5dcb0f9d"
+        }
+      ],
+      "note": "Six original saved files recovered from the owner Library; five checksum manifest entries matched. Supplement wrapper newly assembled."
+    },
+    {
+      "series": "FP-HIST-002",
+      "version": "1.7.0",
+      "original_doi": "10.5281/zenodo.24363016",
+      "original_file": "FP-HIST-002-v1.7.0-Zenodo-Bundle(1).zip",
+      "bytes": 121732,
+      "sha256": "40355aa7aad1c7eaaeb2525386a0c46e1d90c30f62158495bacb1a0538f50933"
+    }
+  ],
+  "preservation": {
+    "internet_archive": {
+      "url": "https://archive.org/details/qsol-fp-hist-recovery-2026-12-15",
+      "verification": "metadata checked",
+      "observed_on": "2026-12-15",
+      "observed_title": "FP-HIST-001 and FP-HIST-002 \u2014 Archival Recovery Collection",
+      "observed_creator": "Trent Slade",
+      "observed_date": "2026-12-15",
+      "metadata_response_sha256": "230d1c7ca97c4fc8e85323fd8f15ee06e976c5728840b366b943e6a5e5f6630c",
+      "observed_payloads": [],
+      "note": "Item metadata resolved; upload initiated by owner. File listings may still be processing; remote bytes not verified."
+    },
+    "private_mirror": {
+      "provider": "Firebase / Google Cloud Storage",
+      "verification": "all five expected filenames observed in owner console screenshot; authenticated remote bytes unchecked",
+      "public_access": false,
+      "locator": "withheld from public metadata"
+    }
+  },
+  "local_verification": {
+    "date": "2026-12-15",
+    "method": "Python standard library zipfile and hashlib; no research program execution",
+    "primary": {
+      "supplied_zips": 4,
+      "distinct_zip_archives": 9,
+      "member_hashes": 389,
+      "original_manifest_matches": 357
+    },
+    "supplement": {
+      "original_files": 6,
+      "original_manifest_matches": 5,
+      "nested_zip_crc": "pass",
+      "nested_zip_members": 10
+    },
+    "files": [
+      {
+        "name": "QSOL-FP-HIST-Recovery-2026-12-15.zip",
+        "bytes": 11132301,
+        "sha256": "7f21c9f4e3ef40a6415c2cfc7e0a15e8ad5a98c98eb33588c34f5e3947faac92"
+      },
+      {
+        "name": "QSOL-FP-HIST-Recovery-2026-12-15.zip.sha256",
+        "bytes": 103,
+        "sha256": "1fa01af414812d2f9005bfc324c5b1ae96676c7bbc4b071add55d43d76d1df4e"
+      },
+      {
+        "name": "QSOL-FP-HIST-002-v1.6.0-Recovery-Supplement.zip",
+        "bytes": 81319,
+        "sha256": "37e21e2313e0965040cebb98bc85ee6aa745251bfa4513dea0f073c09273c97a"
+      },
+      {
+        "name": "QSOL-FP-HIST-002-v1.6.0-Recovery-Supplement.zip.sha256",
+        "bytes": 114,
+        "sha256": "19c6a13065330781a8a51c48ddcb838be73a9bccc565e3fa2e32004e1c0fa3fa"
+      },
+      {
+        "name": "QSOL-ARCHIVE-010-0002-README.md",
+        "bytes": 5755,
+        "sha256": "0a89ed84160e6e40fe886866b4f374823ac014c814c8c59189f176b8596e0625"
+      }
+    ],
+    "offline_simulated_restore": "PASS, five locally supplied files; not authenticated remote retrieval"
+  },
+  "rights": {
+    "licence": null,
+    "note": "Mixed rights; original source-specific notices apply. No blanket licence, local payload redistribution or rights clearance asserted."
+  },
+  "limitations": [
+    "Original preparation packages are not independently downloaded Zenodo originals. Historical DOI citations and version lineage are not verified against current live registry.",
+    "No findings, proofs, ownership claims or historical executions independently validated; no causal claim about platform action. AI-assisted archival preparation.",
+    "No public payloads are copied into the repository or staged site. External ZIPs only; private mirror access restricted to authorized operators, with no public locator."
+  ]
+}
