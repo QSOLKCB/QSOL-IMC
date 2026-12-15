@@ -166,6 +166,24 @@ class AccessionTests(unittest.TestCase):
                     self.assertNotIn('2026', value)
                     self.assertNotIn('10.', value)
 
+    def test_december_recovery_links_and_separate_citations(self):
+        dataset, study = 'FIGSHARE-35324578-V1', 'OSF-KQZ42'
+        doi = '10.6084/m9.figshare.35324578.v1'
+        url = 'https://osf.io/kqz42/overview'
+        data_page, study_page = (self.stage[acc.path_for(key)] for key in (dataset, study))
+        self.assertEqual(Metadata(data_page).tags['citation_doi'], [doi])
+        self.assertNotIn('citation_doi', Metadata(study_page).tags)
+        self.assertIsNone(self.rows[study]['doi'])
+        self.assertIsNone(self.rows[study]['registration_date'])
+        self.assertIn(f'href="{url}"'.encode(), study_page)
+        self.assertIn(b'href="../osf-kqz42/index.html"', data_page)
+        self.assertIn(b'href="../figshare-35324578-v1/index.html"', study_page)
+        self.assertIn(b'href="https://archive.org/download/qsol-recovery-grouped-163.private/"', data_page)
+        self.assertIn(b'8a99f92ec930e5839ac6138cb8adf3f2bed6cd1802182f0cfc89c77c33ab26d1', data_page)
+        for term in (doi, url, 'QSOL-Recovery-Grouped-163.private.zip'):
+            self.assertIn(term.encode(), self.stage['research/find/index.html'])
+        self.assertFalse(any(path.endswith('QSOL-Recovery-Grouped-163.private.zip') for path in self.stage))
+
     def test_original_copy_and_supplement_are_distinct(self):
         page = self.stage[acc.path_for(ALEX)].decode()
         for url in ['https://doi.org/' + FIGSHARE, IA, 'https://doi.org/' + OSF,

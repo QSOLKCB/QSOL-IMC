@@ -1,0 +1,67 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "accessions": [
+    "FIGSHARE-35324578-V1",
+    "OSF-KQZ42"
+  ],
+  "baseline": {
+    "commit": "516f0b75c0b3062e1f81b9237a00862df766afd8",
+    "tree": "0d78a2ad0a2d9b7f5725865332f4e0122a233b3a",
+    "ledger_sha256": "300cb14daaf4497a672dc52e961553eb294ad69e7280f359be0a0b687b46d16c",
+    "files": 2138
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "f40be3ada3806ee8f573e9b8e34bad09b6db814f54bfd754f13dca7ca483bb0e",
+    "files": 2140,
+    "internal_links_checked": 40280,
+    "evidence_commit": "50bca219ddcaf27204ed8a272498a3531dfcf9a6"
+  },
+  "comparison": {
+    "method": "Compared every ledger entry from separate baseline and candidate builds.",
+    "unchanged": 2132,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "index.html",
+        "before": "39da8705909b8aefbaa6f6948f378f3038ca404106c10b85a080dde35e614c52",
+        "after": "a51bdd766b140b13ac0c31ad665f86c770b16cdbe561c6682a545cfad2b691ba"
+      },
+      {
+        "path": "research/accessions/index.html",
+        "before": "59448560335ab894282064a9745432b5bd853cd2619c08f24851ddf27183596d",
+        "after": "e1e5ecd43dbdec026628587054c1fbef1af76b78c0dc59fd7ce32caed8725ce0"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "2da36b494f2a5ecc05126cd4e9e6f3d7d93139b35b990eabf93839ddaccd68f8",
+        "after": "451006375f756bdbed2b61c29f5c424d5fd07b82144f5fe193d0f474bf377c13"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "189b2b97e3667c7e90a86f66a577dd5ae4e13244b827c5afed5dbb4673e8fc63",
+        "after": "c1d0edf6115c4b25eeb7605cb1d4c6f39e52fc7c154e1f58c497d2ee835c1c91"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "24d1d5c7929a013c91926478ce688076fb7af5af998c923bd56751beed6b8635",
+        "after": "bc73ca615159786485904876617ab903a39ad94aef84e5b139bc88f0e804b103"
+      },
+      {
+        "path": "sitemap.xml",
+        "before": "2172cd026733da61761510c7946f9042398e9c61ef52c33b37125cb9d6982f8c",
+        "after": "9f3436493bf4a0a09e742bac6571bb4cc423f4e2622ee104d2a3a6164b175215"
+      }
+    ],
+    "added": [
+      {
+        "path": "research/accessions/figshare-35324578-v1/index.html",
+        "sha256": "570cd917d87ceffa4cb063b251484d7962a55e456470c7ea18bb358bc6229dd4"
+      },
+      {
+        "path": "research/accessions/osf-kqz42/index.html",
+        "sha256": "15f7e5a3eecc29d4430990fe6b427ac8e9242f91c1e3cd544c0b56341e896a98"
+      }
+    ]
+  }
+}

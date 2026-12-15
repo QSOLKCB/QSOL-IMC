@@ -490,6 +490,104 @@
           "evidence": "Add separate linked correction or verification records; never overwrite existing historical or admitted records. Owner approval of exact commit and tree is separate."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "FIGSHARE-35324578-V1",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "b07dc7bcbb0579fd028fdf17007f9836dc9257153fa081fe51c48dd4ea4ed6ba",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "DataCite confirms the versioned DOI, title and 15 December 2026 dataset date."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Trent Slade and ORCID agree with the registry and saved report. Assistance recorded."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Pinned restore instructions identify both local checksums and the scope of the registry observation."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "CC BY 4.0 applies to the Figshare dataset. Original file-specific rights apply to the grouped archive."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only descriptive metadata, checksums and public links are staged. No account details or research payloads are copied."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "Local restoration and evidence extraction were tested. Remote ZIP availability and byte equality remain unverified."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Both saved ZIPs matched the verification report. Extraction matched all 163 inventory rows. The supplied verifier regenerated the six tables."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Retain the two separate identities and record any subsequent changes through a dated, reviewed revision."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "OSF-KQZ42",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "dc51dd046d74d31b7ffb3397d015a6309cd193f72c5d0cec0a0dab89b6b049ad",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "Owner-supplied OSF identifier kqz42 and study title. DOI and registration date left unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Saved report credits Trent Slade with ORCID. AI assistance disclosed."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Pinned evidence records the saved report digest and limits of public verification."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "Registration licence unconfirmed. Catalogue metadata and external reference only."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only descriptive metadata, checksums and public links are staged. No account details or research payloads are copied."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The registration DOI, publication date and public availability remain unconfirmed. The study records completed analyses."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Both saved ZIPs matched the verification report. Extraction matched all 163 inventory rows. The supplied verifier regenerated the six tables."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Retain the two separate identities and record any subsequent changes through a dated, reviewed revision."
+        }
+      ]
     }
   ]
 }
