@@ -213,10 +213,36 @@ class Links(HTMLParser):
 DOI = re.compile(r"10\.\d{4,9}/[-._;()/:a-z0-9]+", re.IGNORECASE)
 COLLECTION_VIEWS = {"index.html", "CATALOG.json"}
 
+# An append-only recovery accession can cite these three held DOI identities
+# without admitting or replacing the held bibliography entries themselves.
+# All other held markers, titles and routes remain forbidden.
+FP_HIST_ACCESSION = "QSOL-ARCHIVE-010-0002"
+FP_HIST_HELD_REFERENCES = frozenset({
+    "10.5281/zenodo.24020586", "10.5281/zenodo.24049474", "10.5281/zenodo.24298148",
+})
+
+
+def held_reference_scope(files):
+    """Permit only explicitly reviewed recovery edges, never held records."""
+    row = next((r for r in accessions.records(files) if r["id"] == FP_HIST_ACCESSION), None)
+    if row is None:
+        return {}
+    require(row["classification"] == "Preservation record" and row["visibility"] == "metadata only"
+            and row["doi"] is None and row["local_artifacts"] == "metadata only",
+            "invalid FP-HIST held-reference scope")
+    cited = {edge["target"].casefold() for edge in row["relationships"]
+             if edge["relation"] in {"prior version", "original publication"}}
+    require(FP_HIST_HELD_REFERENCES <= cited, "missing FP-HIST held-reference edge")
+    return {name: FP_HIST_HELD_REFERENCES for name in (
+        accessions.INDEX, accessions.path_for(FP_HIST_ACCESSION),
+        "research/catalogue.json", "research/find/index.html",
+    )}
+
 
 def verify_site(site, expected, held, collection_dois):
     public_dois = {r["doi"].casefold() for r in json.loads(expected["research/publications/records.json"])["records"]}
     accession_dois = accessions.doi_scope(expected)
+    held_references = held_reference_scope(expected)
     if observatory.PROJECTS in expected:
         selected = {v['id'] for p in json.loads(expected[observatory.PROJECTS])['projects']
                     for v in p['versions']}
@@ -242,7 +268,7 @@ def verify_site(site, expected, held, collection_dois):
             continue
         text = html.unescape(unquote(data.decode())).casefold()
         require("metadata/source-snapshots/" not in text, "private capture locator in "+name)
-        require(not any(term in text for term in held), "held record evidence in "+name)
+        require(not any(term in text for term in held - held_references.get(name, set())), "held record evidence in "+name)
         # Decode JSON string escapes as well as URL and HTML escapes before checking identifiers.
         searchable = data.decode()
         if name.endswith(".json"):

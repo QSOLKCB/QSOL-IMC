@@ -214,6 +214,42 @@ class AccessionTests(unittest.TestCase):
         self.assertNotIn(b'citation_pdf_url', page)
         self.assertNotIn(b' download=', page)
 
+    def test_fp_hist_recovery_is_metadata_only(self):
+        key = 'QSOL-ARCHIVE-010-0002'
+        ia = 'https://archive.org/details/qsol-fp-hist-recovery-2026-12-15'
+        dois = ['10.5281/zenodo.' + n for n in ('24020585', '24020586', '24026140',
+                '24049474', '24061487', '24129672', '24136823', '24298148', '24363016')]
+        rows, _ = search_records(self.stage)
+        by_id = {r['id']: r for r in rows}
+        self.assertEqual(by_id['qsol-r0655']['doi'], dois[0])
+        self.assertEqual(by_id[key]['doi'], '')
+        self.assertEqual(by_id[key]['type'], 'Preservation record')
+        self.assertFalse(by_id[key]['full_text'])
+        row = self.rows[key]
+        self.assertEqual(row['doi_status'], 'unassigned')
+        self.assertEqual(row['local_artifacts'], 'metadata only')
+        self.assertEqual(row['visibility'], 'metadata only')
+        self.assertIsNone(row['external_full_text'])
+        page = self.stage[acc.path_for(key)]
+        self.assertIn(('href="' + ia + '"').encode(), page)
+        for doi in dois:
+            self.assertIn(('href="https://doi.org/' + doi + '"').encode(), page)
+        self.assertNotIn(b'citation_doi', page)
+        self.assertNotIn(b'citation_pdf_url', page)
+        self.assertNotIn(b' download=', page)
+        self.assertIn(b'unzip', page)
+        for url in (acc.INDEX, acc.path_for(key), 'research/catalogue.json',
+                    'research/find/index.html'):
+            for marker in (b'gs://', b'.firebasestorage.app', b'firebasestorage.googleapis.com'):
+                self.assertNotIn(marker, self.stage[url])
+        self.assertFalse(any(path.startswith('research/evidence/ARCHIVE-010/') or
+                             'QSOL-FP-HIST' in path for path in self.stage))
+        receipt_path = ROOT / 'research/evidence/ARCHIVE-010/accession-0002.json'
+        receipt = json.loads(receipt_path.read_bytes())
+        self.assertEqual(len(receipt['recovered_editions']), 5)
+        self.assertEqual(len(receipt['local_verification']['files']), 5)
+        self.assertIsNone(receipt['new_doi'])
+
     def test_synthetic_admission_escapes_data_and_preserves_unknowns(self):
         fixture = json.loads(Path(__file__).with_name('fixtures').joinpath('accession.json').read_bytes())
         fixture['title'] = 'A "</script><b> & {test}'

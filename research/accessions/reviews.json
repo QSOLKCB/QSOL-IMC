@@ -441,6 +441,55 @@
           "evidence": "Append a new linked correction or verification record; preserve both historical IDs and all admitted record contents. Human editorial approval remains separate."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "QSOL-ARCHIVE-010-0002",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "a802d1bbcf2c0f600cdee75bef93061a9a0d2f1b02f17e239d722e0cc036f138",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "Historical FP-HIST-001 concept qsol-r0655 and the held recovery references remain intact. Five recovered edition DOI citations are distinguished from earlier references. The new recovery record has no assigned DOI; Internet Archive item title and creator metadata resolved."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The four supplied preparation packages and the recovered v1.6.0 metadata identify Trent Slade / QSOL-IMC; assistance disclosed. No authorship priority claim."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Pinned recovery evidence records original package and supplement SHA-256 and byte lengths, 357 primary and five supplement checksum entries, and a partial Internet Archive readback matching two of five files."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "Only metadata, public references and fixity evidence admitted. Original mixed rights remain applicable; no new rights grant or public repository redistribution."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "No access paths, private storage identifiers, credentials, original screenshots or payloads in the public repository or stage. Private mirror described only as custody."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "Archival metadata only. Fixity does not verify source audit claims, authorship, scientific validity or the reason for platform decisions. Complete remote replica remains unverified."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Pinned evidence gives exact hashes and sizes. Original checksum manifests and the offline verifier are contained inside the externally stored ZIPs; no historical research program execution asserted."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Add separate linked correction or verification records; never overwrite existing historical or admitted records. Owner approval of exact commit and tree is separate."
+        }
+      ]
     }
   ]
 }
