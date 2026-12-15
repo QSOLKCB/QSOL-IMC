@@ -392,6 +392,55 @@
           "evidence": "Use the institute corrections process with OPT-110 and its DOI. Preserve the original identity and review any changed binding."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "QSOL-ARCHIVE-010-0001",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "6d22f31cae16a865522b00af9e9a1177d5ebeb78f22116b9fb198135c945c8ee",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "Both historical catalogue identities pinned at 2870b65ae0d02b90a9c929e7f9d2d186a1b08358; new DOI explicitly owner-reported, publication date unknown. No registry confirmation asserted."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Creator and conversational participant roles from supplied provenance and archival report; AI assistance disclosed. No independent speaker authentication asserted."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Local ZIP CRC, five manifest hashes, four loose-file comparisons and exact prefix verified on supplied files; remote custody owner-reported."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "Metadata and public references only; no original payload or new licence grant. Original deposit rights remain unverified."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "No private storage locators, access tokens or credentials in public metadata. Private mirror mentioned only as custody."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "Informal discourse and satire, not a controlled experiment, peer review or scientific validation."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Pinned recovery evidence lists the exact file sizes and SHA-256 digests; ZIP members can be compared to the embedded manifest and prefix checked without executing transcript content."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Append a new linked correction or verification record; preserve both historical IDs and all admitted record contents. Human editorial approval remains separate."
+        }
+      ]
     }
   ]
 }
