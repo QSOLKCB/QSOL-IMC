@@ -1,0 +1,81 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "accession": "QSOL-ARCHIVE-010-0001",
+  "baseline": {
+    "commit": "2870b65ae0d02b90a9c929e7f9d2d186a1b08358",
+    "ledger": "evidence/archive-009/pages-files.sha256",
+    "sha256": "e0f72191f1cbb7810abb307ab0045b2a134e05fdc7b8873edc64d25a9aa5dc26",
+    "files": 2136
+  },
+  "candidate": {
+    "head": "450132d56dfa8f678cb2ffd3a6e41804965027f0",
+    "tested_commit": "b2be5c4feba96ca8a23c3e723fe2072d531d9e58",
+    "tested_tree": "9748ed65eb52cbdb6b224eccd030b28a329c153e",
+    "python": "3.14.4",
+    "run_id": 49426423042,
+    "artifact_id": 16827426247,
+    "ledger_sha256": "a0965958ee1890817b9719f7d9f62998c59d20e178296a24d7824f216e70822b",
+    "files": 2137
+  },
+  "comparison": {
+    "method": "Verified baseline ledger digest using repository bytes, candidate ledger digest using downloaded CI artifact; compared SHA-256 of ordered ledger groups by first path component (first two for research), then individual ledger rows within differing groups.",
+    "unchanged": 2130,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "index.html",
+        "before": "968ab4601c5855da5fe2e5ec01b2a027a529e629e7b2e236aa20bb5e6ddfe32f",
+        "after": "53e11c98f3004320de7a48ee23119d2a86382796dccdf1633c750e87ea01c9bf"
+      },
+      {
+        "path": "research/accessions/index.html",
+        "before": "8faceca6c535aab5d5764769a20fa226a5af3d6c4f25bc940b02a6e9b545c58e",
+        "after": "3c0d73e6776230da2ae8246f55e2bc36d7197a3261dc23afaae7f15214553f72"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "206c995a25a8c018427779db0ed8786955c67ead510328dc92d16b510754afef",
+        "after": "80842addd698d0a1bf3429d603971e71ec839128de33a7d245422775214e0e57"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "d480658d8c857f669769c5ce1503781d74714e20b015b775e8ca66fd792912ef",
+        "after": "5e09cf7c152f2fc99643dd6014627b61dc062cd2aa6ce72be17b71f886ae4e3e"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "eaab5d7e4bcf71d1573c114af292b454eb1ffdac8075bf05d6292fecc23af777",
+        "after": "07bc6c695b6af1511849776079d93544a59a7faffb2e7a0d27c657b31bdd5655"
+      },
+      {
+        "path": "sitemap.xml",
+        "before": "0670721f14228448c619d024ab372d70bbabc3a97661f6218f5839a6f4e321b4",
+        "after": "4c9eb5d9d02d4f3726324841d854ef87837c0378d18fe6365915b1ca2ad75618"
+      }
+    ],
+    "added": [
+      {
+        "path": "research/accessions/qsol-archive-010-0001/index.html",
+        "sha256": "69913c18d39ba4dda035a8e8f18ac50e17d90f1e755d3179113c86985c0054c1"
+      }
+    ],
+    "unchanged_groups": [
+      {
+        "path": "research/publications/",
+        "files": 1380,
+        "ledger_sha256": "4ae820060933a9ae789ddc3be9fc751c758ae240d1492b8ce030d6552b51c328"
+      },
+      {
+        "path": "research/full-text/",
+        "files": 677,
+        "ledger_sha256": "7d015bcf19ba0cb51e0b9a030845f9d1ea53d87cf2bccd667dbf66fe44df0e06"
+      }
+    ],
+    "result": "pass"
+  },
+  "limitations": [
+    "Ledger comparison only; no independent full-stage replay or browser qualification claimed.",
+    "Candidate ledger pin proposed for CI; owner approval and deployment remain separate.",
+    "Remote mirror retrieval not tested."
+  ]
+}
