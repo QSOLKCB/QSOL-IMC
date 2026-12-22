@@ -1,0 +1,111 @@
+{
+  "schema": "qsol.software.releases.v1",
+  "observed_on": "2026-12-22",
+  "releases": [
+    {
+      "id": "BLOCH-100",
+      "repository": "QSOLKCB/BLOCH",
+      "title": "BLOCH: Deterministic Manifold State-Space Laboratory",
+      "version": "1.0.0",
+      "author": "Trent Slade",
+      "contributors": [
+        {
+          "name": "罔 rō'nin (@theronin42)",
+          "role": "Proposed the sphere-to-grid map, lookup table, path recording and extrapolation"
+        }
+      ],
+      "licence": "MPL-2.0",
+      "github_release_id": 362239023,
+      "tag": "v1.0.0",
+      "release_url": "https://github.com/QSOLKCB/BLOCH/releases/tag/v1.0.0",
+      "published_at": "2026-07-30T06:58:24Z",
+      "commit": "907c7234a2d9f02b04d2058d8e01f81c7f658b99",
+      "tree": "ab7bd4ada3418585ccef021b21589ce5ad117d7c",
+      "file_sha256": {
+        "README.md": "d0c983d57d3e993192046c05dcb33c93759445b1dcf5a15617d79527a9b49eb0",
+        "LICENSE": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+        "CITATION.cff": "97e25081b4ccf349b5fd6859dffd86aba73191f3f8e7b5fb02db72a44ac79f66",
+        "NOTICE.md": "971ec3aaf2dd29c13cc954e3a3bc26701dccd89df73ea2e887693eb2c9c0b159",
+        "fixtures/ronin-zero-profile.json": "6a1ccf0ab53f0599c7926732d3b25bd6408f1682e955803de097c99f9e1d1f29",
+        "js/bloch-core.js": "39941756541900bc62f43ef51a99681c2a9d145e8df5273e56a42ed23b4fb986",
+        "tests/core.test.js": "cff04e0aa14e711a346efe5ac0ab95cf8cf3856241ef52173113faab01fc86e3",
+        "tests/static.test.js": "c0028ffcdb069b11d5fc0b6e61c176dd0034bbba13ab19aea65e34f31813ef87"
+      }
+    },
+    {
+      "id": "COIN-100",
+      "repository": "QSOLKCB/coin",
+      "title": "Coin Rotation Paradox Lab",
+      "version": "1.0.0",
+      "author": "Trent Slade",
+      "contributors": [
+        {
+          "name": "Sefray セーフ雷 (@Sefray1, IlyaSefray)",
+          "role": "Proposed the animation and the comparison of reference frames"
+        }
+      ],
+      "licence": "MPL-2.0",
+      "github_release_id": 362638288,
+      "tag": "v1.0.0",
+      "release_url": "https://github.com/QSOLKCB/coin/releases/tag/v1.0.0",
+      "published_at": "2026-07-30T18:37:33Z",
+      "commit": "10baed6dff77a90d4b76c503335861d23a0316d1",
+      "tree": "67664bf89ac3ec269b76e858d0ecb42c8fd84743",
+      "file_sha256": {
+        "README.md": "a0fbc686aa390968d28e413ed98a08a0dd0cb7db0bba036333c2362a66fb5e38",
+        "LICENSE": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+        "docs/concept-thread.md": "299449e94a2e9778c31c23544da12682bca26d2a062cc2e28e011e4b0520d3c5",
+        "SOURCES.md": "85df4bf0c88cd7e11bbf07dded5fa842256f3937e3e1ae67aca89f8e391cb481",
+        "coin-core.js": "f068174f4f6562098c83d8a15e128795158be1d307253b832c3942817d20c816",
+        "tests/smoke.mjs": "ca9326cdef95ba652e586d5a00cf9c27c4c3c0dd0693e2e1ed9f1ede13294e22"
+      },
+      "credit_source": {
+        "repository": "QSOLKCB/coin",
+        "commit": "a24594711dc0b2a3b1990728169565f18e613c8a",
+        "paths": [
+          "README.md"
+        ]
+      }
+    },
+    {
+      "id": "HERESY-SEC-030",
+      "repository": "QSOLKCB/HERESY-SEC",
+      "title": "HERESY-SEC v0.3.0: Dual-Window Geometric Evidence and Exact Replay for AI-Agent Actions",
+      "version": "0.3.0",
+      "author": "Trent Slade",
+      "contributors": [
+        {
+          "name": "Dr. John Robitaille (DeltaKingZero, 3n0ch)",
+          "role": "Supplied the HERESY-GEOM architecture and parallel Forman resolution package"
+        }
+      ],
+      "licence": "MPL-2.0",
+      "github_release_id": 362414157,
+      "tag": "v0.3.0",
+      "release_url": "https://github.com/QSOLKCB/HERESY-SEC/releases/tag/v0.3.0",
+      "published_at": "2026-07-30T12:20:28Z",
+      "commit": "facd730f38e72b7b1e51644f669358d5a4460c2a",
+      "tree": "8343f539f4610503344a3ddb363cd561449ed6ff",
+      "file_sha256": {
+        "README.md": "a9055fda3b099d00df2e046f8f243af3f144741fda8bb15f094ce9d74abcf40e",
+        "LICENSE": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+        "CITATION.cff": "45d9547b1a4c52373b862545a000a0d2e8c16e4e1fc2b5728f7290534e9b30aa",
+        "NOTICE.md": "642ae4fde89a9da15021f59448b9c18b9158b15e8de8762fa4177ebb9383cfbe",
+        "docs/SOURCE_LINEAGE.md": "bf315ed2b3db3594d12b98bf5a7d8bdc13c312938eb23c99036f506ec9f53601",
+        "heresy_sec/selftest.py": "7227f91e9de1f83d409d7819359920725675412543dfe19f102d2598df019ccd",
+        "tests/test_forman_resolve.py": "3e24476a26e97101bf32bc5aa3e89c38f210822126c29d2ef04956859b2c2b12",
+        "scripts/build_zipapp.py": "54d0510b0873810783adc8075a801c35b3d8a41f9372aa050031d6310f850711",
+        "scripts/verify_size.py": "f0cbdc4af1a209524146934c39816173eed234529c33ac476d6dd8ec7d420ea6",
+        "scripts/audit_architecture.py": "118c19f5cc528fd46aa1dbb3aaf8eea16c8f4cbc5f3e88dc16b6e5246e47ebce",
+        "scripts/audit_network.py": "d6962ecb6b81b1cb5c783cb45f164880d72655b0cd0d35369d38d884a1d68ce7"
+      },
+      "credit_source": {
+        "repository": "QSOLKCB/Trinite",
+        "commit": "c414907e07123dee540cbb446cae13fba9b1c4b2",
+        "paths": [
+          "docs/TRI-SEC-011.md"
+        ]
+      }
+    }
+  ]
+}

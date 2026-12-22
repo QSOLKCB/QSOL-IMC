@@ -80,6 +80,8 @@ function expectedRecords(files) {
       r.programme.title, ...r.contributors.map(c => c.name)].join(' '));
     rows.push({id: r.id, title, authors, doi: r.doi || '', date: r.publication_date || r.registration_date || '',
       type: r.classification, collection: 'accession', programmes: [r.programme], subjects: r.subjects,
+      releaseCredits: r.classification === 'Software' && r.verification === 'source pinned' && !asset
+        ? r.contributors : [],
       asset, full_text: asset?.media_type === 'application/pdf', files: asset ? 1 : 0,
       download: asset?.filename, deposit: r.classification === 'Repository research deposit', links: [],
       names: normalize(names.join(' ')), search, route: 'research/accessions/' + r.id.toLowerCase() + '/index.html'});
@@ -273,6 +275,9 @@ async function checkCitations(page, base, row, related) {
     await page.locator('#record-citation select[name=format]').selectOption(format);
     const source = await page.locator('#record-citation [data-citation="' + format + '"]').textContent();
     assert(source.trim(), 'empty citation export');
+    for (const c of row.releaseCredits || []) {
+      assert(source.includes(c.name) && source.includes(c.role), 'lost release credit in ' + format);
+    }
     const [download] = await Promise.all([
       page.waitForEvent('download'), page.locator('#record-citation [data-save]').click()
     ]);
@@ -449,6 +454,9 @@ async function checkSoftware(page, base, catalogue) {
     assert.deepEqual(await visible.evaluateAll(nodes => nodes.map(n => n.id)), [slug]);
     const article = page.locator('#' + slug);
     const repo = 'https://github.com/' + release.repository;
+    for (const c of release.contributors) {
+      assert((await article.innerText()).includes(c.name + ' · ' + c.role));
+    }
     const urls = await article.locator('a').evaluateAll(links => links.map(a => a.href));
     assert(urls.includes(repo + '/tree/' + release.commit));
     assert(urls.includes(repo + '/releases/tag/' + release.tag));
@@ -461,6 +469,9 @@ async function checkSoftware(page, base, catalogue) {
     await page.locator('#unified-search input').fill(release.id);
     const result = page.locator('[data-result-id="' + release.id + '"]');
     assert.match(await result.locator('.result-kind').innerText(), /GitHub release/);
+    for (const c of release.contributors) {
+      assert((await result.innerText()).includes(c.name + ' · ' + c.role));
+    }
     const shortcut = page.locator('#software-matches a:visible');
     assert.equal(await shortcut.getAttribute('href'), '../software/index.html#' + slug);
     await shortcut.click();
@@ -566,6 +577,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
               assert(files.has(destination), 'search points outside existing publication pages');
             }
             const required = {
+              'Sefray': 'COIN-100', 'theronin42': 'BLOCH-100', '3n0ch': 'HERESY-SEC-030',
               'QSOL-MAP': 'AIPAP-030', 'CULTography': 'CULTOGRAPHY-100', 'QSOL-NEXUS': 'QSOL-NEXUS-220',
               Alexandria: 'ALEXANDRIA-004', 'ALEXANDRIA-004': 'ALEXANDRIA-004', 'ETQ-303': 'ALEXANDRIA-004',
               '10.6084/m9.figshare.35307301.v1': 'ALEXANDRIA-004', 'IDENTITY-001': 'IDENTITY-001',

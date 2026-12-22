@@ -13,7 +13,9 @@ from stage import POLICY, ROOT, assemble
 from test_scholarly import Metadata
 from unified import search_records
 
-RELEASE_IDS = {'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220'}
+CREDITS = {'BLOCH-100': "罔 rō'nin (@theronin42)", 'COIN-100': 'Sefray セーフ雷 (@Sefray1, IlyaSefray)',
+           'HERESY-SEC-030': 'Dr. John Robitaille (DeltaKingZero, 3n0ch)'}
+RELEASE_IDS = {*CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220'}
 
 
 class ObservatoryTests(unittest.TestCase):
@@ -23,7 +25,7 @@ class ObservatoryTests(unittest.TestCase):
         cls.files, _ = assemble(ROOT, cls.policy)
         cls.selection = cls.policy['software_projects']
         cls.inputs = {k: json.loads((ROOT/k).read_bytes()) for k in
-                      [sw.PROJECTS, sw.REGISTRY, sw.RELEASES, 'research/records.json']}
+                      [sw.PROJECTS, sw.REGISTRY, *sw.RELEASE_BATCHES, 'research/records.json']}
         cls.data = json.loads(cls.files[sw.PROJECTS])
         cls.census = json.loads((ROOT / 'research/evidence/SOFTWARE-002/census.json').read_bytes())
 
@@ -31,7 +33,8 @@ class ObservatoryTests(unittest.TestCase):
         source = copy.deepcopy(self.inputs)
         source[sw.PROJECTS]['projects'].reverse()
         source[sw.REGISTRY]['observations'].reverse()
-        source[sw.RELEASES]['releases'].reverse()
+        for batch in sw.RELEASE_BATCHES:
+            source[batch]['releases'].reverse()
         self.assertEqual(sw.join(source, self.selection, self.files), self.data)
         for roster in ([], self.selection[:-1], self.selection + ['RSH'], self.selection * 2):
             with self.assertRaises(ValueError):
@@ -111,7 +114,8 @@ class ObservatoryTests(unittest.TestCase):
                 self.assertNotIn('2026-12-13', value)
 
     def test_source_release_identity_and_scope(self):
-        self.assertNotIn(sw.RELEASES, self.files)
+        for batch in sw.RELEASE_BATCHES:
+            self.assertNotIn(batch, self.files)
         releases = self.data['source_releases']
         self.assertEqual({r['id'] for r in releases}, RELEASE_IDS)
         admitted = {r['id']: r for r in accessions.records(self.files)}
@@ -119,25 +123,33 @@ class ObservatoryTests(unittest.TestCase):
         projected = {r['id']: r for r in records}
         references = {'AIPAP-030': {'ALEXANDRIA-004', 'qsol-r0034'}, 'CULTOGRAPHY-100': set(),
                       'QSOL-NEXUS-220': {'qsol-r0619', 'qsol-r1124'}}
-        proof = ROOT / 'research/evidence/SOFTWARE-004'
-        results = {x['id']: x for x in json.loads((proof / 'results.json').read_bytes())}
-        drafts = json.loads((proof.parent / 'SOFTWARE-003/drafts.json').read_bytes())['records']
+        evidence = ROOT / 'research/evidence'
+        results = {x['id']: x for batch in sw.RELEASE_BATCHES
+                   for x in json.loads((ROOT / batch).with_name('results.json').read_bytes())}
+        drafts = json.loads((evidence / 'SOFTWARE-003/drafts.json').read_bytes())['records']
+        census = {r['name']: r for r in json.loads((evidence / 'SOFTWARE-003/census.json').read_bytes())['repositories']}
         for p in releases:
             key, path = p['id'], p['path']
             row = admitted[key]
-            draft = next(d for d in drafts if d['repository'] == p['repository'])
-            self.assertEqual(p['commit'], draft['commit'])
+            source = census[p['name']]['release']
+            self.assertEqual(p['commit'], source['commit'])
             self.assertEqual(p['commit'], results[key]['commit'])
-            self.assertEqual(row['title'], draft['title'])
-            self.assertEqual(row['publication_date'], draft['github_published_at'][:10])
-            self.assertEqual(row['version'], draft['version'])
+            self.assertEqual(row['publication_date'], source['published_at'][:10])
+            self.assertEqual('v' + row['version'], source['tag'])
+            if key not in CREDITS:
+                draft = next(d for d in drafts if d['repository'] == p['repository'])
+                self.assertEqual(p['commit'], draft['commit'])
+                self.assertEqual(row['title'], draft['title'])
+                self.assertEqual(row['publication_date'], draft['github_published_at'][:10])
+                self.assertEqual(row['version'], draft['version'])
+                self.assertIn(draft['release_url'].encode(), self.files[sw.INDEX])
             self.assertEqual(row['authors'][0]['orcid'], '0009-0002-4515-9237')
             self.assertEqual(row['authors'][0]['name'], 'Trent Slade')
             self.assertEqual(row['visibility'], 'metadata only')
             self.assertFalse(projected[key].get('download') or projected[key]['full_text'])
             self.assertEqual(projected[key]['date'], p['issued'])
             self.assertEqual({e['target'] for e in row['relationships']
-                              if e['relation'] == 'associated research'}, references[key])
+                              if e['relation'] == 'associated research'}, references.get(key, set()))
             head = Metadata(self.files[path])
             self.assertNotIn('citation_doi', head.tags)
             self.assertEqual(head.jsonld['@type'], 'SoftwareSourceCode')
@@ -147,8 +159,39 @@ class ObservatoryTests(unittest.TestCase):
             self.assertNotIn('sameAs', head.jsonld)
             self.assertIn(('software/index.html#' + p['name'].lower()).encode(), self.files[path])
             self.assertIn(('../accessions/' + key.lower() + '/index.html').encode(), self.files[sw.INDEX])
-            self.assertIn(draft['release_url'].encode(), self.files[sw.INDEX])
+            release_url = f"https://github.com/{p['repository']}/releases/tag/{p['tag']}"
+            self.assertIn(release_url.encode(), self.files[sw.INDEX])
             self.assertIn(path.removesuffix('index.html').encode(), self.files['sitemap.xml'])
+
+    def test_release_credits_survive_projection_and_all_citations(self):
+        admitted = {r['id']: r for r in accessions.records(self.files)}
+        projected = {r['id']: r for r in search_records(self.files)[0]}
+        profiles = {r['id']: r for r in self.data['source_releases']}
+        for key, name in CREDITS.items():
+            row = admitted[key]
+            credit, = row['contributors']
+            self.assertEqual(credit['name'], name)
+            self.assertEqual(projected[key]['credits'], [credit])
+            self.assertEqual(profiles[key]['contributors'], [credit])
+            head = Metadata(self.files[profiles[key]['path']])
+            self.assertEqual(head.tags['citation_author'], ['Trent Slade'])
+            self.assertEqual(head.jsonld['contributor'], [{'@type': 'Person', 'name': name}])
+            self.assertIn(credit['role'], head.jsonld['creditText'])
+            exports = citations(row, 'https://qsol-imc.com/' + profiles[key]['path'])
+            for value in exports.values():
+                self.assertIn(name, value)
+                self.assertIn(credit['role'], value)
+            self.assertEqual([x for x in exports['ris'].splitlines() if x.startswith('AU  - ')],
+                             ['AU  - Trent Slade'])
+            self.assertIn('author = {{Trent Slade}}', exports['bib'])
+
+    def test_reject_lost_credit_or_replaced_attribution_source(self):
+        for field in ('contributors', 'credit_source'):
+            inputs = copy.deepcopy(self.inputs)
+            coin = next(r for r in inputs[sw.RELEASE_BATCHES[1]]['releases'] if r['id'] == 'COIN-100')
+            coin.pop(field)
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                sw.join(inputs, self.selection, self.files)
 
     def test_reject_unbound_source_releases(self):
         for field, value in [('tag', 'v9.0.0'), ('id', 'NEXUS-100'), ('commit', '1' * 40),
@@ -157,7 +200,7 @@ class ObservatoryTests(unittest.TestCase):
                              ('release_url', 'https://github.com/QSOLKCB/NEXUS'), ('file_sha256', {})]:
             with self.subTest(field=field), self.assertRaises(ValueError):
                 inputs = copy.deepcopy(self.inputs)
-                inputs[sw.RELEASES]['releases'][0][field] = value
+                inputs[sw.RELEASE_BATCHES[0]]['releases'][0][field] = value
                 sw.join(inputs, self.selection, self.files)
 
     def test_local_join_and_backlinks(self):

@@ -1,0 +1,89 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "review": "SOFTWARE-005",
+  "baseline": {
+    "commit": "0a3f3e6f495e699d26b193558dd437ed21bd92bf",
+    "tree": "0c9c3b4f5220bee0fdb6ad24b1241c3fa9c35585",
+    "ledger_sha256": "29eafecb4480f3a02d592d752cda7fff032d68251f12210c550263c3ff302bdf",
+    "files": 2306
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "042197d2ea1d56fb31f397b7d913eec2f5a9a5dba467b962110e0d0a2bc76db5",
+    "files": 2309,
+    "internal_links_checked": 41841
+  },
+  "comparison": {
+    "method": "Compared every path and file hash against the verified SOFTWARE-004 stage for the identical merged tree. A separate portable rebuild and fresh restore reproduced the candidate ledger. The 18 previous accession records, reviews and reader pages are unchanged.",
+    "unchanged": 2297,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "index.html",
+        "before": "4ac6e907784407675d4afa21abe256dac6c065e169fdd5841f7ae2cc06ecd985",
+        "after": "bfef7168659082e94963539d61a1927a7d4cfadd087412bfbd64b787f556e8ff"
+      },
+      {
+        "path": "research/accessions/index.html",
+        "before": "8f9fd1fb31b7e283006e569669bd33e47b28b0def6134cbdd107a4a70ef46616",
+        "after": "2df71fac620cdf2b3fc214c8a3de791e808b21a83ef91b187c42b362f36803fa"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "ee30f68470f2cdbfd540d05c428c59399f34f861c5413856195f03e288c0fe35",
+        "after": "5954990792eadee52703ac91bb79e0bbeb0a46f4c59bc290e4786b00439a1990"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "52590dce82b244144b2f4aaeb8a6b14526c54fbcef9ebb35ec1d65ccaf8a7116",
+        "after": "423d8798b5c3fa5bf09fac53fbb551f13b870ace1cd1d54f5411db49263b3f30"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "bd123c2b694127d100f41a7edbcdb4ab65e30fd45639af665aa2411ec7db60b7",
+        "after": "fb3ae87d1abe36f4ff06eec37808178287c015af318b4c30a11f24ad5d2cf813"
+      },
+      {
+        "path": "research/find/search.js",
+        "before": "81a6880d8e58302336dae7d7447ae7066b41e8e8f755aacc62b6bd5c9124155c",
+        "after": "db9eca2c2cef1a5b12aad2735452962d1389849bc3b2a78770c9de9813cda138"
+      },
+      {
+        "path": "research/software/index.html",
+        "before": "5156016aa8c95a8b934e16e8942265b5c9170ea4688b339f56822a0ff1f2d7f7",
+        "after": "f823abbc1c0471108fe1e91a71e6dd7f97f1f54c927a35f4a8531a2a138cf51a"
+      },
+      {
+        "path": "research/software/projects.json",
+        "before": "a639b74cb2fbbe594c01cdd71798045f6b2f6f9aa1ee0ba8c3143e433c99a315",
+        "after": "39f842c2d7690a39fdb39b991588dd1f5e84c9354f639492a307294491b1b2bb"
+      },
+      {
+        "path": "sitemap.xml",
+        "before": "30205ec1af8e117eed948542f5a88d6f4bbf352dabbb7e32a85b166223348b8d",
+        "after": "5718d53f1f4df3e2c3b9dfff3aad112acfd8f63ae9c6b5a9479f129922f6bf4c"
+      }
+    ],
+    "added": [
+      {
+        "path": "research/accessions/bloch-100/index.html",
+        "after": "7bc237bb225acb2bffb316908116cf19eb1164dc8c2b3eb3c32ee822bcd83302"
+      },
+      {
+        "path": "research/accessions/coin-100/index.html",
+        "after": "e0425c5e32f318006dfe7a9bedb260554f938d93e10d3542ec15bfeaebf4cfe4"
+      },
+      {
+        "path": "research/accessions/heresy-sec-030/index.html",
+        "after": "6140ef796e24a4cfc49d51dd04ff7c90bf6f3911649975beb45214fc9d87f1f7"
+      }
+    ]
+  },
+  "portable": {
+    "members": 2309,
+    "internal_links_checked": 41841,
+    "bytes": 114038817,
+    "sha256": "fd4c74cb93a297bad4298706db7a712acaea53d8b7c659c29d682dc752175596",
+    "fresh_restoration": "PASS"
+  }
+}

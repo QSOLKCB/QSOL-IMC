@@ -1,0 +1,41 @@
+[
+  {
+    "commit": "907c7234a2d9f02b04d2058d8e01f81c7f658b99",
+    "core_tests": 23,
+    "frames": 776,
+    "id": "BLOCH-100",
+    "recording_sha256": "804a1308413e2a6cf11bcca8bfb82b9d2c89dca8155b37faef517151493bf9ca",
+    "replay_head_sha256": "b818604f90deb5da3ebe8b2cd6602189bbecfb6e34bfc4bc22d8d4552dd44a78",
+    "static_contract": "PASS",
+    "syntax_checks": 5
+  },
+  {
+    "commit": "10baed6dff77a90d4b76c503335861d23a0316d1",
+    "id": "COIN-100",
+    "labTurns": 2,
+    "radialTurns": 1,
+    "samples": 15,
+    "smoke": "PASS",
+    "tolerance": "1e-10"
+  },
+  {
+    "commit": "facd730f38e72b7b1e51644f669358d5a4460c2a",
+    "id": "HERESY-SEC-030",
+    "selftest": {
+      "check_count": 7,
+      "checks": [
+        "float-rejection",
+        "deterministic-decision",
+        "network-denial",
+        "manifest-verification",
+        "exact-replay",
+        "geometry-holonomy-denial",
+        "geometry-exact-replay"
+      ],
+      "status": "PASS"
+    },
+    "tests": 61,
+    "zipapp_bytes": 179551,
+    "zipapp_sha256": "8bbafcc5d2371d24736944c7126b60dbe8c0ee8b861bb410b1b274574e668b75"
+  }
+]
