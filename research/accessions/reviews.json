@@ -588,6 +588,55 @@
           "evidence": "Retain the two separate identities and record any subsequent changes through a dated, reviewed revision."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "DE-001",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "4e7abd8dd9f297aa88fe06388f7aaf64cb95161913bfd14d643794835ba4f18a",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "The report, package and release receipt identify DE-001 v1.0.0. The DOI is unassigned. Preparation and accession dates are distinct from publication."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Trent Slade, QSOL-IMC and the ORCID match the report and package. The contributor credit describes AI assistance."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The pinned receipt identifies the two release files by name, byte count and SHA-256. The Firebase copy is owner-reported."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The package licence specifies CC BY 4.0 for original contributions and excludes third-party material and embedded fonts."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Pages receives metadata and public links only. Neither the deposit kit nor raw comments, account details or private storage locations are linked."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The exploratory findings describe two ranked comment samples per video. They make no population, historical priority or private motive claim."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Both files passed the original release manifest. The offline verifier reproduced the marker counts and checked the glossary, sources and file hashes. The embedded PDF matches the separate report."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Retain DE-001 for dated metadata corrections. Accession any independently citable revision separately and link the versions."
+        }
+      ]
     }
   ]
 }

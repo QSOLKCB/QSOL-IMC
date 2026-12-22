@@ -166,6 +166,46 @@ class AccessionTests(unittest.TestCase):
                     self.assertNotIn('2026', value)
                     self.assertNotIn('10.', value)
 
+    def test_de_001_cites_local_identity_and_links_verified_release(self):
+        key = 'DE-001'
+        row = self.rows[key]
+        page = self.stage[acc.path_for(key)]
+        self.assertEqual((row['doi'], row['doi_status']), (None, 'unassigned'))
+        self.assertNotIn('citation_doi', Metadata(page).tags)
+        url = SITE + 'research/accessions/de-001/'
+        entries = citations(row, url)
+        for entry in entries.values():
+            self.assertIn(url, entry)
+            self.assertNotIn('doi.org/', entry)
+        csl, = json.loads(entries['json'])
+        self.assertNotIn('DOI', csl)
+        self.assertEqual((csl['id'], csl['version']), (key, '1.0.0'))
+        rows, _ = search_records(self.stage)
+        result, = [item for item in rows if item['id'] == key]
+        self.assertEqual(result['type'], 'Research report')
+        self.assertIn('xQc', result['terms'])
+        self.assertIn('digital ethnography', result['terms'])
+
+        source, = row['sources']
+        receipt, = source['paths']
+        release = json.loads((ROOT / receipt).read_bytes())
+        self.assertEqual((release['record_id'], release['version']), (key, row['version']))
+        self.assertEqual([item['name'] for item in release['files']],
+                         ['DE-001-SWARM-IT-v1.0.0.pdf', 'DE-001-SWARM-IT-v1.0.0.zip'])
+        targets = []
+        for item in release['files']:
+            path = Path(receipt).parent / item['name']
+            data = (ROOT / path).read_bytes()
+            self.assertEqual((len(data), hashlib.sha256(data).hexdigest()),
+                             (item['bytes'], item['sha256']))
+            target = f"https://raw.githubusercontent.com/{source['repository']}/{source['commit']}/{path.as_posix()}"
+            self.assertIn(f'href="{target}"'.encode(), page)
+            self.assertNotIn(path.as_posix(), self.stage)
+            targets.append(target)
+        self.assertEqual(row['external_full_text'], targets[0])
+        self.assertEqual([edge['target'] for edge in row['relationships']
+                          if edge['relation'] == 'preservation copy'], targets)
+
     def test_december_recovery_links_and_separate_citations(self):
         dataset, study = 'FIGSHARE-35324578-V1', 'OSF-KQZ42'
         doi = '10.6084/m9.figshare.35324578.v1'
