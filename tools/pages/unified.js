@@ -40,7 +40,8 @@
       preprint: ['Preprint','posted-content'].includes(row.type), deposit: row.deposit})[fields.collection];
     return programmeMatch && yearMatch && collectionMatch && terms.every(t => row.searchKey.includes(t))
       && (!fields.type || row.type === fields.type)
-      && (!fields.access || (fields.access === 'full' ? row.full_text : !row.full_text));
+      && (!fields.access || ({full: row.full_text, software: row.type === 'Software' && !!row.download,
+        metadata: !row.full_text && !row.download})[fields.access]);
   }
   function score(row, query, terms) {
     if (!query) return 0;
@@ -73,8 +74,17 @@
       if (row.authors.length) article.append(element('p',row.authors.join(' · ')));
       if (row.status) article.append(element('p', 'Reviewed metadata · ' + row.status));
       article.append(element('p', [row.id, row.doi, row.date ? (row.date_label || 'Published') + ' ' + row.date : 'Date unrecorded'].filter(Boolean).join(' · '), 'result-identity'));
-      const availability = element('p', row.full_text ? 'Downloadable full text' : 'Full text unavailable locally');
-      if (row.files) {
+      const availability = element('p', row.download ? 'Hosted by QSOL-IMC'
+        : row.full_text ? 'Downloadable full text' : 'Full text unavailable locally');
+      if (row.download) {
+        const file = element('a', row.full_text ? 'Read PDF' : 'Download software (ZIP)');
+        file.href = row.path.replace(/index\.html$/, 'files/' + row.download);
+        if (!row.full_text) {
+          if (location.protocol === 'file:') file.href = row.path + '#research-artifacts';
+          else file.download = row.download;
+        }
+        availability.append(document.createTextNode(' · '), file);
+      } else if (row.files) {
         const downloads = element('a', 'View ' + row.files + ' research ' + (row.files === 1 ? 'file' : 'files'));
         downloads.href = row.path + '#research-artifacts';
         availability.append(document.createTextNode(' · '),downloads);

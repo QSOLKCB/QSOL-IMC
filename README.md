@@ -46,12 +46,12 @@ Cite the institutional record using **DE-001** and its canonical URL. No DOI has
 
 ## RES=RAG and the Coherent State Network Protocol
 
-Cite the preprint for the framework, the software for the CSNP-RP receipt verifiers and tests, or both when you use both. Each Figshare record covers [project version 1.1.0](https://github.com/QSOLKCB/res-rag/tree/v1.1.0).
+Both outputs were published on 22 December 2026. Cite the preprint for the framework, the software for the CSNP-RP receipt verifiers and tests, or both when you use both. Each Figshare record covers [project version 1.1.0](https://github.com/QSOLKCB/res-rag/tree/v1.1.0).
 
-| QSOL-IMC record | Figshare | Version DOI |
-| --- | --- | --- |
-| [RES=RAG preprint](https://qsol-imc.com/research/accessions/res-rag-preprint/) | [Read the preprint](https://figshare.com/articles/preprint/Untitled_Item/35459704/1) | [10.6084/m9.figshare.35459704.v1](https://doi.org/10.6084/m9.figshare.35459704.v1) |
-| [CSNP-RP software](https://qsol-imc.com/research/accessions/res-rag-software/) | [Get the verifiers and test suite](https://figshare.com/articles/software/Untitled_Item/35459848/1) | [10.6084/m9.figshare.35459848.v1](https://doi.org/10.6084/m9.figshare.35459848.v1) |
+| QSOL-IMC record | Local file | Figshare | Version DOI |
+| --- | --- | --- | --- |
+| [RES=RAG preprint](https://qsol-imc.com/research/accessions/res-rag-preprint/) | [Read PDF](https://qsol-imc.com/research/accessions/res-rag-preprint/files/RES-RAG-CSNP-v1.1.0.pdf) | [Read the preprint](https://figshare.com/articles/preprint/Untitled_Item/35459704/1) | [10.6084/m9.figshare.35459704.v1](https://doi.org/10.6084/m9.figshare.35459704.v1) |
+| [CSNP-RP software](https://qsol-imc.com/research/accessions/res-rag-software/) | [Download ZIP](https://qsol-imc.com/research/accessions/res-rag-software/files/CSNP-RP-Verifiers-v1.1.0.zip) | [Get the verifiers and test suite](https://figshare.com/articles/software/Untitled_Item/35459848/1) | [10.6084/m9.figshare.35459848.v1](https://doi.org/10.6084/m9.figshare.35459848.v1) |
 
 ## Research library
 

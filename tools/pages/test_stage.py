@@ -8,6 +8,7 @@ import shutil
 import tempfile
 import unittest
 
+import accessions
 from stage import POLICY, ROOT, STUDY, Links, assemble, stage, verify_site
 
 
@@ -21,6 +22,8 @@ class PagesTests(unittest.TestCase):
         self.policy=json.loads(POLICY.read_bytes())
         # Test input contains only known requirements, independently of unrelated worktree files.
         required=set(self.policy["copy"])|set(self.policy["input_only"])
+        required.update(accessions.download_path(row) for row in json.loads((ROOT/accessions.INDEX).read_bytes())['records']
+                        if row['id'] in self.policy.get('accession_downloads', {}))
         for opt in ["CITATION.cff","preservation/mirrors.json"]:
             if (ROOT/opt).is_file(): required.add(opt)
         for name in required:

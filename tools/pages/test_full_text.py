@@ -13,6 +13,7 @@ import zipfile
 
 from full_text import ADMISSION, ARCHIVE_PERMISSION, BASE, CATALOGUE, LICENCES, NOTICE, POLICY_KEY, STATUS, TYPES
 from full_text import apply_full_text, digest, verify_depositor_checksums, zip_members
+import accessions
 from stage import POLICY, ROOT, stage
 
 
@@ -242,6 +243,8 @@ class FullTextTests(unittest.TestCase):
         policy.pop("academia_manifest_sha256", None)  # Exercise the preceding edition in isolation.
         required=set(policy['copy'])|set(policy['input_only'])|{'tools/distribution/grand-library-allowlist.json'}
         required.update(n for n in ('preservation/mirrors.json','CITATION.cff') if (ROOT/n).is_file())
+        required.update(accessions.download_path(row) for row in json.loads((ROOT/accessions.INDEX).read_bytes())['records']
+                        if row['id'] in policy.get('accession_downloads', {}))
         for name in required:
             self.write(name,(ROOT/name).read_bytes())
         edition='research/editions/grand-library'

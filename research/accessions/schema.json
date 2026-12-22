@@ -330,9 +330,43 @@
           "uniqueItems": true
         },
         "local_artifacts": {
-          "enum": [
-            "metadata only",
-            "repository snapshot"
+          "anyOf": [
+            {
+              "enum": [
+                "metadata only",
+                "repository snapshot"
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "filename": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*(?:[.][A-Za-z0-9_-]+)*[.](pdf|zip)$"
+                },
+                "media_type": {
+                  "enum": [
+                    "application/pdf",
+                    "application/zip"
+                  ]
+                },
+                "bytes": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "required": [
+                "filename",
+                "media_type",
+                "bytes",
+                "sha256"
+              ]
+            }
           ]
         },
         "external_full_text": {
@@ -393,7 +427,8 @@
         },
         "visibility": {
           "enum": [
-            "metadata only"
+            "metadata only",
+            "metadata and download"
           ]
         }
       },

@@ -261,6 +261,7 @@ def verify_site(site, expected, held, collection_dois):
     pages = {}
     edition = HOLDINGS if HOLDINGS in expected else ADMISSION
     originals = {row["public_destination"] for row in json.loads(expected[edition])["artifacts"]} if ADMISSION in expected else set()
+    originals.update(accessions.checked_downloads(expected))
     if recovery.MANIFEST in expected:
         originals.update(recovery.checked_files(expected))
         # Restrict historical references to the reading page of the exact source that cites them.
@@ -400,6 +401,7 @@ def assemble(root, policy):
         if "accession_ids" in policy:
             require(accessions.INDEX not in files, "accession manifest collision")
             files[accessions.INDEX] = accessions.admit(inputs, policy["accession_ids"], files)
+            accessions.add_downloads(root, files, policy.get("accession_downloads", {}))
             if recovery.MANIFEST in files:
                 recovery.apply_recovery(files, inputs[recovery.MARKDOWN])
             apply_accessions(files, policy["canonical_site"])

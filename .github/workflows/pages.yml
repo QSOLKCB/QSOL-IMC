@@ -60,7 +60,8 @@ jobs:
           # Document reader ledger delta in research/evidence/ARCHIVE-010/public-stage-comparison-documents.json
           # DE-001 ledger delta in research/evidence/DE-001/public-stage-comparison.json
           # RES=RAG ledger delta in research/evidence/RES-RAG/public-stage-comparison.json
-          APPROVED_STAGE_SHA256: '1efd724e5e5f1d21c55d3ec9c02f38ea37be8234b74bdd1ee563691405f1214c'
+          # RES=RAG local downloads in research/evidence/RES-RAG/local-stage-comparison.json
+          APPROVED_STAGE_SHA256: 'a9a4228e29a825151d31eb2bd9b564ff26fd5c3bf614977d2f214da8d7ba7fe4'
         run: |
           set -euo pipefail
           python3 -B tools/pages/ledger.py "$RUNNER_TEMP/qsol-pages" "$RUNNER_TEMP/pages-files.sha256"

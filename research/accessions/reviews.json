@@ -642,13 +642,13 @@
       "schema": "qsol.academic-review.v1",
       "policy_version": "1.0.0",
       "record_id": "RES-RAG-PREPRINT",
-      "scope": "ARCHIVE-008 Pages metadata only",
-      "record_sha256": "d70de25e68c833947456bd2f1f19deba35a69e3ab4de68cdc588e574f50a83b7",
+      "scope": "Pages metadata and exact download",
+      "record_sha256": "e43bbbc03fd6daee4fb93311753834c07879fe61f5fbefd74b7e50e1cc043073",
       "checks": [
         {
           "id": "identity",
           "state": "pass",
-          "evidence": "The merged citation file identifies the preprint as 10.6084/m9.figshare.35459704.v1. The source release and the reported Figshare publication are dated separately. The unconfirmed publication date stays out of exports."
+          "evidence": "The merged citation file identifies the preprint as 10.6084/m9.figshare.35459704.v1. Trent Slade confirmed publication on 22 December 2026, distinct from the 13 August source release."
         },
         {
           "id": "attribution",
@@ -658,17 +658,17 @@
         {
           "id": "provenance",
           "state": "pass",
-          "evidence": "Pinned the version 1.1.0 source and the merged citation record separately. Figshare item 35459704 is linked as reported by the depositor. No remote file comparison is claimed."
+          "evidence": "RES-RAG-CSNP-v1.1.0.pdf matches the SHA-256 recorded for the author’s original deposit file. The local download is 120027 bytes. No comparison with a remote Figshare download is claimed."
         },
         {
           "id": "rights",
           "state": "pass",
-          "evidence": "The pinned LICENSE and citation file specify CC BY 4.0. Only public metadata and links enter Pages."
+          "evidence": "The pinned licence is CC BY 4.0. The author requested local hosting of RES-RAG-CSNP-v1.1.0.pdf. The file is unchanged and the page includes the byline, source and licence."
         },
         {
           "id": "privacy",
           "state": "pass",
-          "evidence": "Author names, affiliations and public ORCIDs come from the project. No correspondence, private account links or deposit files enter Pages."
+          "evidence": "The reviewed 14-page preprint contains public research and attribution. The staging policy excludes deposit instructions and private correspondence."
         },
         {
           "id": "claims",
@@ -691,13 +691,13 @@
       "schema": "qsol.academic-review.v1",
       "policy_version": "1.0.0",
       "record_id": "RES-RAG-SOFTWARE",
-      "scope": "ARCHIVE-008 Pages metadata only",
-      "record_sha256": "4e4a926b23339c3afb781bd2df16dff1d88a7c795cef7e5b17570d7a52a29a19",
+      "scope": "Pages metadata and exact download",
+      "record_sha256": "b7db2adee8c0f88cd38a5f0599bbf74a3312a2ec36b0af0767e5561550b9bf93",
       "checks": [
         {
           "id": "identity",
           "state": "pass",
-          "evidence": "The merged citation file identifies the software as 10.6084/m9.figshare.35459848.v1. The source release and the reported Figshare publication are dated separately. The unconfirmed publication date stays out of exports."
+          "evidence": "The merged citation file identifies the software as 10.6084/m9.figshare.35459848.v1. Trent Slade confirmed publication on 22 December 2026, distinct from the 13 August source release."
         },
         {
           "id": "attribution",
@@ -707,17 +707,17 @@
         {
           "id": "provenance",
           "state": "pass",
-          "evidence": "Pinned the version 1.1.0 source and the merged citation record separately. Figshare item 35459848 is linked as reported by the depositor. No remote file comparison is claimed."
+          "evidence": "CSNP-RP-Verifiers-v1.1.0.zip matches the SHA-256 recorded for the author’s original deposit file. The local download is 39092 bytes. No comparison with a remote Figshare download is claimed."
         },
         {
           "id": "rights",
           "state": "pass",
-          "evidence": "The pinned LICENSE and citation file specify CC BY 4.0. Only public metadata and links enter Pages."
+          "evidence": "The pinned licence is CC BY 4.0. The author requested local hosting of CSNP-RP-Verifiers-v1.1.0.zip. The file is unchanged and the page includes the byline, source and licence."
         },
         {
           "id": "privacy",
           "state": "pass",
-          "evidence": "Author names, affiliations and public ORCIDs come from the project. No correspondence, private account links or deposit files enter Pages."
+          "evidence": "The reviewed 18-member software package contains public research and attribution. The staging policy excludes deposit instructions and private correspondence."
         },
         {
           "id": "claims",

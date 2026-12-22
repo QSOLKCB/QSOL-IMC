@@ -123,8 +123,16 @@ class OpenLibraryTests(unittest.TestCase):
         self.assertEqual(len(supplement), 48)
         for path, digest in supplement.items():
             self.assertEqual(hashlib.sha256(self.files[path]).hexdigest(), digest)
+        originals = {
+            'research/accessions/res-rag-preprint/files/RES-RAG-CSNP-v1.1.0.pdf':
+                'c71227c0840fd8b01fc188b860a6895b487204485d0ce633dbd5897c2dcb2c73',
+            'research/accessions/res-rag-software/files/CSNP-RP-Verifiers-v1.1.0.zip':
+                '4e908b162d5eca31db8807ec7fded4e7d599e4b92af9d294b50861692e2aaacf',
+        }
+        for path, digest in originals.items():
+            self.assertEqual(hashlib.sha256(self.files[path]).hexdigest(), digest)
         self.assertEqual({name for name in self.files if name.lower().endswith(formats)},
-                         {r["public_destination"] for r in binary_rows} | supplement.keys())
+                         {r["public_destination"] for r in binary_rows} | supplement.keys() | originals.keys())
         self.assertEqual({a for a in view.links if a.lower().endswith(formats)},
                          {"../" + r["public_destination"] for r in binary_rows if zenodo.intersection(r["publication_ids"])})
         for row in binary_rows:

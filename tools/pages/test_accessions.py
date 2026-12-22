@@ -256,6 +256,21 @@ class AccessionTests(unittest.TestCase):
             landing = f'https://figshare.com/articles/{kind.lower()}/Untitled_Item/{item}/1'
             self.assertEqual((row['classification'], row['version']), (kind, '1.1.0'))
             self.assertEqual(head.tags['citation_author'], authors)
+            self.assertEqual(head.tags['citation_publication_date'], ['2026/12/22'])
+            self.assertEqual(head.jsonld['datePublished'], '2026-12-22')
+            self.assertEqual(json.loads(citations(row, url)['json'])[0]['issued']['date-parts'], [[2026, 12, 22]])
+            asset = row['local_artifacts']
+            filename = asset['filename']
+            local = acc.download_path(row)
+            self.assertEqual(self.stage[local], (ROOT / local).read_bytes())
+            self.assertEqual(hashlib.sha256(self.stage[local]).hexdigest(), asset['sha256'])
+            self.assertEqual(len(self.stage[local]), asset['bytes'])
+            self.assertEqual(head.jsonld['encoding']['contentUrl'], SITE + local)
+            self.assertEqual(head.tags.get('citation_pdf_url', []), [SITE + local] if kind == 'Preprint' else [])
+            self.assertIn(f'href="files/{filename}" download'.encode(), page)
+            self.assertIn(b'data-verify-hashes=', page)
+            self.assertIn(b'data-offline-downloads=', page)
+            self.assertNotIn(b'metadata only', page)
             self.assertEqual(head.tags['citation_doi'], [doi])
             self.assertEqual(head.jsonld['sameAs'], 'https://doi.org/' + doi)
             self.assertIn(f'href="{landing}"'.encode(), page)
@@ -266,6 +281,30 @@ class AccessionTests(unittest.TestCase):
             for entry in citations(row, url).values():
                 self.assertIn(doi, entry)
                 self.assertNotIn(items[other], entry)
+
+    def test_exact_accession_download_admission(self):
+        pins = self.policy['accession_downloads']
+        key = 'RES-RAG-PREPRINT'
+        files = {acc.INDEX: self.stage[acc.INDEX]}
+        for wrong in ({}, dict(pins, EXTRA='0' * 64), dict(pins, **{key: '0' * 64})):
+            with self.assertRaises(ValueError):
+                acc.add_downloads(ROOT, files.copy(), wrong)
+        acc.add_downloads(ROOT, files, pins)
+        target = acc.download_path(self.rows[key])
+        files[target] = b'x' + files[target][1:]
+        with self.assertRaisesRegex(ValueError, 'download differs'):
+            acc.checked_downloads(files)
+        index = next(i for i, row in enumerate(self.records) if row['id'] == key)
+        self.reviews[index]['scope'] = acc.SCOPE
+        with self.assertRaisesRegex(ValueError, 'out-of-scope'):
+            self.admit()
+        for name in ['../extra.pdf', 'program.zip', 'extra.pdf.html']:
+            row = self.records[index]
+            row['local_artifacts']['filename'] = name
+            self.bind(index)
+            with self.assertRaises(ValueError):
+                acc.validate_shape(self.inputs[acc.INDEX], self.inputs[acc.SCHEMA])
+                acc.validate_record(row)
 
     def test_december_recovery_links_and_separate_citations(self):
         dataset, study = 'FIGSHARE-35324578-V1', 'OSF-KQZ42'
@@ -412,6 +451,8 @@ class AccessionTests(unittest.TestCase):
             dict(check, evidence='Synthetic review fixture') for check in self.reviews[0]['checks']]))
         self.bind(-1)
         files = self.files
+        for path in acc.checked_downloads(self.stage):
+            files[path] = self.stage[path]
         files[acc.INDEX] = self.admit()
         apply_accessions(files, SITE)
         apply_unified(files)

@@ -1,13 +1,13 @@
 # SPDX-License-Identifier: MPL-2.0
 # Copyright (c) 2026 Trent Slade / QSOL-IMC
-"""Admit only pinned, scoped accession metadata. No evidence-directory discovery."""
+"""Admit only pinned accession metadata and separately reviewed downloads. No evidence-directory discovery."""
 from datetime import date
 from hashlib import sha256
 import json
 import re
 from urllib.parse import urlsplit
 
-from full_text import CATALOGUE, require
+from full_text import CATALOGUE, digest, require, source_bytes, zip_members
 from institute import RELEASE_DOI
 from legacy import MANIFEST
 
@@ -46,7 +46,7 @@ def validate_shape(data, schema):
             require(any(type(v) is type(value) and value == v for v in rule['enum']), 'unsupported ' + path)
             return
         kind = rule['type']
-        expected = {'object': dict, 'string': str, 'null': type(None), 'array': list}
+        expected = {'object': dict, 'string': str, 'null': type(None), 'array': list, 'integer': int}
         require(type(value) is expected[kind], 'wrong type at ' + path)
         if kind == 'object':
             require(value.keys() == set(rule['required']) == rule['properties'].keys(), 'fields at ' + path)
@@ -57,6 +57,8 @@ def validate_shape(data, schema):
             require(len({fingerprint(v) for v in value}) == len(value), 'duplicate at ' + path)
             for i, v in enumerate(value):
                 check(v, rule['items'], f'{path}[{i}]')
+        elif kind == 'integer':
+            require(value >= rule['minimum'], 'invalid ' + path)
         elif kind == 'string':
             require(value.strip() == value and re.fullmatch(rule['pattern'], value)
                     and len(value) >= rule.get('minLength', 1), 'invalid ' + path)
@@ -64,10 +66,11 @@ def validate_shape(data, schema):
 
 
 def check_review(row, receipt, policy):
+    scope = 'Pages metadata and exact download' if download(row) else SCOPE
     require(isinstance(receipt, dict) and receipt.keys() == {
         'schema', 'policy_version', 'scope', 'record_id', 'record_sha256', 'checks'}
         and receipt['schema'] == 'qsol.academic-review.v1' and receipt['policy_version'] == policy['version']
-        and receipt['scope'] == SCOPE and receipt['record_id'] == row['id']
+        and receipt['scope'] == scope and receipt['record_id'] == row['id']
         and receipt['record_sha256'] == fingerprint(row), 'missing, stale or out-of-scope review')
     checks = receipt['checks']
     require(isinstance(checks, list) and len(checks) == len(policy['checks']), 'review checklist differs')
@@ -94,7 +97,51 @@ def check_doi(doi):
     require(all(part and part not in {'.', '..'} for part in doi.split('/')), 'unsafe DOI path')
 
 
+def download(row):
+    asset = row['local_artifacts']
+    return asset if isinstance(asset, dict) else None
+
+
+def download_path(row):
+    return ROOT + row['id'].lower() + '/files/' + download(row)['filename']
+
+
+def add_downloads(root, files, pins):
+    # Metadata approval alone never authorizes a binary file.
+    selected = {r['id']: r for r in records(files) if download(r)}
+    require(isinstance(pins, dict) and pins.keys() == selected.keys(), 'download roster differs')
+    for key, row in selected.items():
+        asset = download(row)
+        path = download_path(row)
+        require(path not in files and pins[key] == asset['sha256'], 'unexpected accession download')
+        data = source_bytes(root, path, pins[key], asset['bytes'], prefix=('research', 'accessions'))
+        if asset['media_type'] == 'application/pdf':
+            require(data.startswith(b'%PDF-'), 'invalid preprint header')
+        else:
+            zip_members(data, None)  # Inspect paths, expansion bounds and CRCs without extracting.
+        files[path] = data
+
+
+def checked_downloads(files):
+    paths = set()
+    for row in records(files):
+        asset = download(row)
+        if asset:
+            path = download_path(row)
+            require(path in files and len(files[path]) == asset['bytes']
+                    and digest(files[path]) == asset['sha256'], 'accession download differs')
+            paths.add(path)
+    return paths
+
+
 def validate_record(row):
+    asset = download(row)
+    require((row['visibility'] == 'metadata and download') == bool(asset), 'download visibility mismatch')
+    if asset:
+        allowed = {'Preprint': ('application/pdf', 'pdf'), 'Software': ('application/zip', 'zip')}
+        require(allowed.get(row['classification']) == (asset['media_type'], asset['filename'].rsplit('.', 1)[-1])
+                and row['licence'] == 'CC BY 4.0' and row['authors'] and row['publication_date']
+                and row['doi'], 'invalid accession download metadata')
     require(len(row['id']) <= 80 and row['programme']['id'] not in {'unknown', 'pending-classification'},
             'invalid accession or programme')
     for field in ('publication_date', 'registration_date', 'accession_date'):

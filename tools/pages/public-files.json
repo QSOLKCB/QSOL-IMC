@@ -204,9 +204,9 @@
     "research/artifacts/manifest.json": "47e8613ceeff741f6a2ef9a59b447b7e498db50caec6a462d359fac9a2bc47a8",
     "research/evidence/ZENODO-001/observations.json": "4bfb9ca57a98cde87588469befbe9604f266aa18f86a475ec55d5d17ee4b768f",
     "tools/pages/repository-bundles.json": "e40a4167168e35b39427f41cf53dd2ac7eb8e80a89c9e03d6f0921ef04418ca9",
-    "research/accessions/manifest.json": "93c4c7a56f5a75f5f4010d7a6fe5cd26271fb3505d036bc366b09e4e2663356a",
-    "research/accessions/schema.json": "2aaaff41368b5807be5d7890334086e67da30a4d5a01ba33ae7955c9ae8ae006",
-    "research/accessions/reviews.json": "d21e96fa7bfb03086ebf88f178ff47dafd0cbdb65644239fdef6d48957707111",
+    "research/accessions/manifest.json": "bb8be5d137ea6cfa85802e9af1e9bb7c6c6aac1fa87830719a1ae242b523494b",
+    "research/accessions/schema.json": "5783d4c0072e6d2509c571ae3ff0129c842e8c1889ed70d1bc23dbcb4e1a88e6",
+    "research/accessions/reviews.json": "49fb5d883ac4dd3dcb0087a0516bb91189a1f6a9a998eada0c71d01bd7943672",
     "research/evidence/SOFTWARE-002/registry.json": "4241729814185b33c0b7df7063427e40cbad20647c5c775b46b56857f858263e",
     "research/software/projects.json": "3a2d9199302030ca0588cc83888fcacee43526c1baeec41a7487d6f578cf5a46",
     "tools/pages/recovery-markdown.json": "7ca38f21dbe9a424ebbccbf01549f38778997783f9c25cf0841f13ba11f1eec2"
@@ -262,5 +262,9 @@
     "GLUBALL",
     "NEXUS",
     "OPT"
-  ]
+  ],
+  "accession_downloads": {
+    "RES-RAG-PREPRINT": "c71227c0840fd8b01fc188b860a6895b487204485d0ce633dbd5897c2dcb2c73",
+    "RES-RAG-SOFTWARE": "4e908b162d5eca31db8807ec7fded4e7d599e4b92af9d294b50861692e2aaacf"
+  }
 }

@@ -1,12 +1,13 @@
 # SPDX-License-Identifier: MPL-2.0
 # Copyright (c) 2026 Trent Slade / QSOL-IMC
-"""Portable accession readers with no implicit publication or redistribution claims."""
+"""Portable accession readers with explicit file admission."""
 from html import escape
 import json
 import posixpath
 
 import accessions as catalog
 import recovery
+from full_text_discovery import offline_download_map, verification_control
 from reader_scholar import bib_value, citation_section, ris_entry
 from scholarly import canonical, meta, structured
 
@@ -66,7 +67,9 @@ def reader(row, local, base, documents=False):
     data = {'@type': 'CreativeWork', '@id': url, 'url': url, 'name': title, 'identifier': key,
             'genre': row['classification'], 'description': row['summary'], 'keywords': row['keywords']}
     head = meta('citation_title', title) + meta('citation_public_url', url)
-    head += '<script defer src="../../publications/discovery.js"></script>'
+    asset = catalog.download(row)
+    offline = f' data-offline-downloads="../accessions/{key.lower()}/offline-downloads.js"' if asset else ''
+    head += f'<script defer src="../../publications/discovery.js"{offline}></script>'
     byline = []
     for person in row['authors'] or []:
         name = person['name']
@@ -116,6 +119,28 @@ def reader(row, local, base, documents=False):
     access = (anchor(external, 'External full text') if external else
               'External full text unavailable' if external is False else 'External full text unconfirmed')
     availability = 'Institutional edition · metadata only. ' + access + '.'
+    panel = ''
+    if asset:
+        filename = escape(asset['filename'])
+        pdf = asset['media_type'] == 'application/pdf'
+        content_url = canonical(base, catalog.download_path(row))
+        data['@type'] = 'ScholarlyArticle' if pdf else 'SoftwareSourceCode'
+        data['encoding'] = {'@type': 'MediaObject', 'contentUrl': content_url,
+                            'encodingFormat': asset['media_type'], 'contentSize': f"{asset['bytes']} bytes"}
+        data['license'] = 'https://creativecommons.org/licenses/by/4.0/'
+        if pdf:
+            head += meta('citation_pdf_url', content_url)
+        label = 'Download preprint (PDF)' if pdf else 'Download verifiers and tests (ZIP)'
+        href = 'files/' + filename
+        read = anchor(href, 'Read PDF') + ' · ' if pdf else ''
+        panel = (f'<section id="research-artifacts"><h2>Local download</h2>'
+                 f'<p>{read}<a class="terminal-button primary" href="{href}" download>{label}</a></p>'
+                 f'<p><code>{filename}</code> · {asset["bytes"]:,} bytes</p>'
+                 f'<p>SHA-256 <code>{asset["sha256"]}</code></p>'
+                 + verification_control({asset['sha256']: asset['bytes']}) + '</section>')
+        availability = 'Original deposit file hosted by QSOL-IMC. ' + anchor(data['license'], 'CC BY 4.0 licence')
+        if external:
+            availability += ' · ' + anchor(external, 'View source on GitHub')
     if documents:
         copies.insert(0, '<a class="terminal-button primary" href="../../recovery/index.html">'
                          'Read recovered documents</a>')
@@ -132,7 +157,7 @@ def reader(row, local, base, documents=False):
 <p class="eyebrow">{key} · {escape(row['programme']['title'])}</p>
 <h1>{escape(title)}</h1><p>{names}</p>
 <p>{escape(row['classification'])} · Version {escape(row['version'] or 'unrecorded')} · {when} · Accession {row['accession_date']}</p>
-<p><strong>{doi}</strong></p>{listing([anchor(x, x) for x in row['identifiers']])}{listing(copies)}
+<p><strong>{doi}</strong></p>{listing([anchor(x, x) for x in row['identifiers']])}{listing(copies)}{panel}
 <p>{escape(row['summary'])}</p>
 <p class="archive-note">{subjects}</p>
 <h2>Access and attribution</h2>
@@ -160,9 +185,17 @@ def apply_accessions(files, base):
         key = row['id']
         files[catalog.path_for(key)] = reader(
             row, local, base, key == recovery.ACCESSION and recovery.INDEX in files)
+        asset = catalog.download(row)
+        link = ''
+        if asset:
+            files[catalog.ROOT + key.lower() + '/offline-downloads.js'] = offline_download_map(
+                files, [{'public_destination': catalog.download_path(row)}])
+            pdf = asset['media_type'] == 'application/pdf'
+            route = 'files/' + asset['filename'] if pdf else 'index.html#research-artifacts'
+            link = ' · ' + anchor(key.lower() + '/' + route, 'Read PDF' if pdf else 'Download ZIP')
         cards.append(f'<article><p class="eyebrow">{key} · {escape(row["programme"]["title"])}</p>'
                      f'<h2>{anchor(key.lower() + "/index.html", catalog.title(row))}</h2>'
-                     f'<p>{escape(row["classification"])} · {escape(row["verification"])}</p></article>')
+                     f'<p>{escape(row["classification"])} · {escape(row["verification"])}{link}</p></article>')
     files[catalog.ROOT + 'index.html'] = page('Research accessions',
         '<section class="index panel"><nav><a href="../find/index.html">Search all research</a>'
         '<a href="manifest.json">Accession metadata</a></nav><h1>Research accessions</h1>'

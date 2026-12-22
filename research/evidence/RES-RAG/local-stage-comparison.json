@@ -1,0 +1,79 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "accessions": [
+    "RES-RAG-PREPRINT",
+    "RES-RAG-SOFTWARE"
+  ],
+  "baseline": {
+    "commit": "d75ead95b572048f41a4f368d3c17cb5a7787776",
+    "tree": "5ee4e037d5146979b16fc1e11e50b6b22fc197ec",
+    "ledger_sha256": "1efd724e5e5f1d21c55d3ec9c02f38ea37be8234b74bdd1ee563691405f1214c",
+    "files": 2299
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "a9a4228e29a825151d31eb2bd9b564ff26fd5c3bf614977d2f214da8d7ba7fe4",
+    "files": 2303,
+    "internal_links_checked": 41675
+  },
+  "comparison": {
+    "method": "Compared paths and SHA-256 digests against the pinned baseline. A separate build and fresh restoration reproduced the candidate ledger.",
+    "unchanged": 2292,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "research/accessions/index.html",
+        "before": "1cce85ce5944eb9db2c84974d5d4e37ca719d14c9b5c404db3b548ac0b8c30cf",
+        "after": "fa6596e0e1cd2a01043683b8279b56ce53d27f23e6d2611f5a0a24d87421c9db"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "a81d7c24d1f5d6ddf2e0455cd7746878e20c2801a4f04d9e30b7653dfd60ba02",
+        "after": "cef18e694ed0d041b6175df5c39ec2369e23991533ee93bf8a8409a901074c63"
+      },
+      {
+        "path": "research/accessions/res-rag-preprint/index.html",
+        "before": "5e85c35b5f788233df445788aea77acf4c45b1dbbdf592a4ff038749d718a433",
+        "after": "9ba64998aa4f73897e8c2eb4c81a4fe1578907b6c1b0d3e7d4bedecf30bda67c"
+      },
+      {
+        "path": "research/accessions/res-rag-software/index.html",
+        "before": "c6ed3f30f5345f3bd742e009c237e02366ad25064eb8de43405597608cafbc03",
+        "after": "ad48f3c65cd1721f619bcb1956ef0054b3f59824a6749a4224384e37a66286b5"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "a3c3a498eff1c393cd23004fb600a7bea065376b5f6682db0b14d330baa687b8",
+        "after": "33e0460168f6557e6284b73dcef1e540835f2822534939909907a9e65f24394d"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "181376e4ba361cade272f19b56fb247fc8f96e36cb22f4d0ad75b9ccfefe88d3",
+        "after": "ed366cfcc3b92c2713d3886b8f022ac9c0612bc2188570313e4824d6cb5c46d4"
+      },
+      {
+        "path": "research/find/search.js",
+        "before": "719fa2a67b1827a99ea09b3b5b3e4df1cde67cb02a9dd273c4c567065d98efe3",
+        "after": "d59d7191b2a2991c65d1c0ed10e465681260765cc60153168808d4dd25f0d168"
+      }
+    ],
+    "added": [
+      {
+        "path": "research/accessions/res-rag-preprint/files/RES-RAG-CSNP-v1.1.0.pdf",
+        "after": "c71227c0840fd8b01fc188b860a6895b487204485d0ce633dbd5897c2dcb2c73"
+      },
+      {
+        "path": "research/accessions/res-rag-preprint/offline-downloads.js",
+        "after": "71947d2eefe669aeca47f7fab834ea79d853450f6fcfb54cf680c4bcc0c0d535"
+      },
+      {
+        "path": "research/accessions/res-rag-software/files/CSNP-RP-Verifiers-v1.1.0.zip",
+        "after": "4e908b162d5eca31db8807ec7fded4e7d599e4b92af9d294b50861692e2aaacf"
+      },
+      {
+        "path": "research/accessions/res-rag-software/offline-downloads.js",
+        "after": "a635440f638ce2a12f5bafeea1003430f2ab1fb56f555bf931e9f481fefc9230"
+      }
+    ]
+  }
+}

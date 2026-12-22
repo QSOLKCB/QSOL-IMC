@@ -43,7 +43,10 @@ class UnifiedSearchTests(unittest.TestCase):
         full = {key for a in holdings if a['media_type'] in {
             'application/pdf', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', 'text/plain'}
             and a['artifact_type'].lower() in {'original pdf','original docx','original manuscript'} for key in a['publication_ids']}
-        self.assertEqual({r['id'] for r in self.rows if r['full_text']}, full)
+        self.assertEqual({r['id'] for r in self.rows if r['full_text']}, full | {'RES-RAG-PREPRINT'})
+        hosted = {r['id']: r['download'] for r in self.rows if r.get('download')}
+        self.assertEqual(hosted, {'RES-RAG-PREPRINT': 'RES-RAG-CSNP-v1.1.0.pdf',
+                                  'RES-RAG-SOFTWARE': 'CSNP-RP-Verifiers-v1.1.0.zip'})
         self.assertIn('qsol-r0034', {r['id'] for r in self.rows if r['deposit']})
 
     def test_search_has_offline_data_and_crawlable_fallback(self):
