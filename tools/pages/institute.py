@@ -110,6 +110,11 @@ def home_hero(stats):
 
 
 def polish_home(text, stats):
+    # The source hero is replaced below. Keep its reviewed, static directory count.
+    total = re.search(r'<strong id="total-nodes">(\d+)</strong>', text)
+    if not total:
+        raise ValueError("Missing source project count")
+    projects = total[1]
     text, count = re.subn(r'<header class="hero panel">.*?</header>', home_hero(stats), text, count=1, flags=re.S)
     if count != 1:
         raise ValueError("Institute homepage hero changed")
@@ -120,8 +125,8 @@ def polish_home(text, stats):
     text = re.sub(r'<footer class="footer panel">.*?</footer>', '', text, count=1, flags=re.S)
     # app.js owns these controls and counters. Keep them with their project directory.
     controls = (
-        '<div class="project-tools"><span><strong id="visible-nodes">99</strong> of '
-        '<strong id="total-nodes">99</strong> projects</span>'
+        f'<div class="project-tools"><span><strong id="visible-nodes">{projects}</strong> of '
+        f'<strong id="total-nodes">{projects}</strong> projects</span>'
         '<button id="random-node" type="button">Explore a project</button>'
         '<button id="copy-link" type="button">Copy page link</button>'
         '<a id="back-top" href="#top">Back to top</a></div>'

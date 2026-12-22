@@ -14,7 +14,7 @@ const { repos, groups, ordered, categories } = JSON.parse(vm.runInContext(
   context
 ));
 const names = repos.map(repo => repo.name);
-assert.equal(repos.length, 99, "Update the reviewed catalog count when adding/removing projects");
+assert.equal(repos.length, 98, "Update the reviewed catalog count when adding/removing projects");
 assert.equal(new Set(names).size, repos.length, "Repository names must be unique");
 for (const repo of repos) {
   assert.match(repo.name, /^[A-Za-z0-9_.-]+$/);
@@ -31,6 +31,18 @@ const html = fs.readFileSync("index.html", "utf8");
 for (const group of groups) assert.ok(html.includes(`href="#group-${group.id}"`), `Missing directory shortcut: ${group.id}`);
 assert.ok(html.includes(`${repos.length} PROJECT NODES`), "Hero count is stale");
 assert.ok(html.includes(`${repos.length} curated project nodes`), "Social preview count is stale");
+for (const id of ["total-nodes", "visible-nodes"]) {
+  assert.ok(html.includes(`id="${id}">${repos.length}</strong>`), "Static directory count is stale");
+}
+assert.ok(!names.includes("ghostit") && !names.includes("QSOL-MAP"));
+assert.ok(!/github\.com\/QSOLKCB\/ghostit\b/i.test(html), "Deleted fork linked from homepage");
+assert.ok(html.includes("Dr. John Robitaille (Dr. J) created ghostit."));
+assert.ok(repos.find(r => r.name === "AIPAP").description.includes("QSOL-MAP"));
+for (const [name, credit] of [["coin", "Sefray セーフ雷"], ["BLOCH", "罔 rō'nin"]]) {
+  const description = repos.find(r => r.name === name).description;
+  assert.ok(description.includes(credit) && description.includes("Visualisation by Trent Slade."));
+  assert.ok(html.includes(`>${name}</a> — demonstration proposed by ${credit}, visualisation by Trent Slade`));
+}
 console.log(`Validated ${repos.length} described projects in ${groups.length} exhaustive priority groups.`);
 
 const archive = JSON.parse(fs.readFileSync("CATALOG.json", "utf8"));

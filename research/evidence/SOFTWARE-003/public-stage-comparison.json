@@ -1,0 +1,41 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "review": "SOFTWARE-003",
+  "baseline": {
+    "commit": "e8e88eca73226643c229aeb5f380c54d367e426b",
+    "tree": "4b549896dba633eac50a94986e9c3b6d779f6d59",
+    "ledger_sha256": "a9a4228e29a825151d31eb2bd9b564ff26fd5c3bf614977d2f214da8d7ba7fe4",
+    "files": 2303
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "4d69a65a7399019ca147850c886518ace8c60236a5b2c028542ccfe7839b0a01",
+    "files": 2303,
+    "internal_links_checked": 41675
+  },
+  "comparison": {
+    "method": "Rebuilt the baseline, checked its ledger against the existing workflow pin and compared all paths and SHA-256 values. A separate portable build and fresh restore reproduced the entire candidate ledger.",
+    "unchanged": 2301,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "app.js",
+        "before": "c135450f8683a81eb296936e640003277078b760e5c61d85dcfd10a022da58ef",
+        "after": "fe45e235b5385a782a7cc7d54174d5c1cf0f69166d9660b99ce93afceea6ed46"
+      },
+      {
+        "path": "index.html",
+        "before": "ec195a0eb4b9ed99a858c4460cbe34b1707d21597a51041a4570ee6d97a4f484",
+        "after": "891e0f18cb6594b6ccc163e6ae8dd0380fa012d4f54bec7408ce9d54f0a0b75e"
+      }
+    ],
+    "added": []
+  },
+  "portable": {
+    "members": 2303,
+    "internal_links_checked": 41675,
+    "bytes": 114000567,
+    "sha256": "2e522e065ca32e29c2c5164fe5c13d17301fc6a285e056253b3d7a944f1d4c78",
+    "fresh_restoration": "PASS"
+  }
+}

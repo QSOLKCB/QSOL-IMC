@@ -21,7 +21,7 @@ const REPOS = Object.freeze([
   { name: "QSOL-MORPH", category: "Research", description: "Research into deterministic code translation and optimisation." },
   { name: "CTC", category: "Research", description: "Models of mutually accelerating human–AI cognitive coevolution." },
   { name: "GALAXY", category: "Physics", description: "Deterministic galaxy dynamics on browser, CPU and GPU." },
-  { name: "QSOL-MAP", category: "Audio", description: "Converts audio into deterministic, machine-readable acoustic observations." },
+  { name: "AIPAP", category: "Audio", description: "The AI Perception Audio Protocol (formerly QSOL-MAP) turns audio into reproducible measurements." },
   { name: "GAMES", category: "Games", description: "A collection of deterministic, offline browser games." },
   { name: "HERESY-API", category: "Games", description: "Software-art satire about APIs, abstraction and token-heavy ceremony." },
   { name: "QSOL-FED", category: "Security", description: "Federation protocols for independent computational worlds and AI councils." },
@@ -81,12 +81,11 @@ const REPOS = Object.freeze([
   { name: "res-rag-viz", category: "Audio", description: "A visual and sound laboratory for the RES=RAG framework." },
   { name: "synergetics", category: "Physics", description: "A software laboratory for experimental Synergetics." },
   { name: "synergetics-viz", category: "Physics", description: "Browser-based teaching tools for Synergetics demonstrations." },
-  { name: "BLOCH", category: "Physics", description: "An offline Bloch-sphere trajectory and state-space laboratory." },
+  { name: "BLOCH", category: "Physics", description: "Bloch-sphere trajectory concept by 罔 rō'nin (@theronin42). Visualisation by Trent Slade." },
   { name: "TAS", category: "Physics", description: "Simulates acoustic fields and audits Topological Acoustic Stylus claims." },
   { name: "SDMT-TATE-LAB", category: "Audio", description: "A sonification laboratory for the Tate project." },
-  { name: "coin", category: "Physics", description: "An interactive laboratory for the coin rotation paradox." },
+  { name: "coin", category: "Physics", description: "Coin rotation paradox lab idea by Sefray セーフ雷 (@Sefray1, IlyaSefray). Visualisation by Trent Slade." },
   { name: "C64", category: "Games", description: "A Commodore 64 emulator experience for Linux." },
-  { name: "ghostit", category: "AI", description: "An Android experiment lab for offline personas, speech and compute." },
   { name: "NS", category: "Physics", description: "A reproducible Navier–Stokes research workbench with numerical labs and bounded hypothesis testing." },
   { name: "NS-SIM", category: "Physics", description: "Reproducible Navier–Stokes simulations with validation, visualisation and sonification." },
   { name: "NS-LLM", category: "AI", description: "A proposed Navier–Stokes reasoning architecture separating memory, simulation and verification." },
@@ -132,12 +131,12 @@ const PROJECT_GROUPS = Object.freeze([
   {
     id: "systems", title: "Systems & tools", code: "03",
     note: "AI systems, security work and supporting tools from the constellation.",
-    names: ["QSOL-BLUE-FORGE", "QSOL-SUBSTRATE", "AI-CONTEXT", "QSOL-CONTROL", "QSOL-ORACLE", "QSOL-IBAE", "QSOL-MACH", "PROVENANCE", "WORKBENCH", "RIVET", "RUNE", "ROADRUNNER", "QSOL-FED", "LATTICE", "QSOL-ARK", "QSOL-INT", "QSOL-IMPORT", "QSOL-THOTH", "HERESY-SEC", "QSOLAI", "ChatGPT", "ghostit", "cbt", "sabine-gpt"]
+    names: ["QSOL-BLUE-FORGE", "QSOL-SUBSTRATE", "AI-CONTEXT", "QSOL-CONTROL", "QSOL-ORACLE", "QSOL-IBAE", "QSOL-MACH", "PROVENANCE", "WORKBENCH", "RIVET", "RUNE", "ROADRUNNER", "QSOL-FED", "LATTICE", "QSOL-ARK", "QSOL-INT", "QSOL-IMPORT", "QSOL-THOTH", "HERESY-SEC", "QSOLAI", "ChatGPT", "cbt", "sabine-gpt"]
   },
   {
     id: "experiments", title: "Sound, play & experiments", code: "04",
     note: "Explore the rest: sonification, games, visualisation and assorted computational heresy.",
-    names: ["SPECTRAL", "SONIFICATION", "QSOL-MAP", "res-rag-viz", "TONELAB", "SAW-1", "GAMES", "ARCADE", "QwakeTF", "CorpoWars", "BLOAT-OPS", "LOWBLOWLEGENDS", "QUICKSCOPER", "TrustMeBro", "ZERO-DAY-DREAD", "486", "RANDO", "QNTOY", "C64", "deepseekc64", "syn-son", "jitterbug", "SDMT-TATE-LAB", "VIZ", "GREEN_PR", "HERESY-API", "HERESY", "LCOS", "DORK", "WHOAMI-18437", "BRAINROTLLM"]
+    names: ["SPECTRAL", "SONIFICATION", "AIPAP", "res-rag-viz", "TONELAB", "SAW-1", "GAMES", "ARCADE", "QwakeTF", "CorpoWars", "BLOAT-OPS", "LOWBLOWLEGENDS", "QUICKSCOPER", "TrustMeBro", "ZERO-DAY-DREAD", "486", "RANDO", "QNTOY", "C64", "deepseekc64", "syn-son", "jitterbug", "SDMT-TATE-LAB", "VIZ", "GREEN_PR", "HERESY-API", "HERESY", "LCOS", "DORK", "WHOAMI-18437", "BRAINROTLLM"]
   }
 ]);
 const PRIORITY_NAMES = PROJECT_GROUPS.flatMap((group) => group.names);

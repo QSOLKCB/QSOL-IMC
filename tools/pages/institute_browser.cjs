@@ -367,6 +367,27 @@ async function checkRecoveredDocuments(page, base) {
   return {documents: 90, preview: 'F040', alias: 'F077'};
 }
 
+async function checkDirectory(page) {
+  const cards = page.locator('#repo-grid .repo-card');
+  const search = page.locator('#repo-search');
+  assert.equal(await cards.count(), 98);
+  const terms = {Sefray1: 'coin', IlyaSefray: 'coin', theronin42: 'BLOCH', 'QSOL-MAP': 'AIPAP'};
+  for (const [query, repo] of Object.entries(terms)) {
+    await search.fill(query);
+    assert.equal(await cards.count(), 1);
+    assert.equal(await cards.locator('a').getAttribute('href'), 'https://github.com/QSOLKCB/' + repo);
+  }
+  await search.fill('ghostit');
+  assert.equal(await cards.count(), 0);
+  await search.fill('');
+  assert.equal(await cards.count(), 98);
+  await page.locator('#project-credits summary').click();
+  const notes = await page.locator('#project-credits').innerText();
+  for (const credit of ['Dr. John Robitaille', 'Sefray セーフ雷', "罔 rō'nin"]) assert(notes.includes(credit));
+  assert.equal(notes.split('Trent Slade (QSOL-IMC) implemented the visualisation.').length - 1, 2);
+  return {projects: 98, terms, removed: 'ghostit'};
+}
+
 async function checkSoftware(page, base, catalogue) {
   const target = new URL('research/software/index.html', base).href;
   const search = new URL('research/find/index.html', base).href;
@@ -498,6 +519,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
                 await page.screenshot({path: path.join(screenshotDir, filename), animations: 'disabled', fullPage: name in accessionPages || name === 'accessions'});
                 metrics.screenshot = filename;
               }
+              if (name === 'home') checks.directory = await checkDirectory(page);
             }
             checks.recovery = await checkRecoveredDocuments(page, host.base);
             checks.software = await checkSoftware(page, host.base, JSON.parse(files.get('research/software/projects.json')));
