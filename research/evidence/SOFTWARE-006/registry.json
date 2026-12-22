@@ -1,0 +1,629 @@
+{
+  "schema": "qsol.software.registry.v1",
+  "observed_on": "2026-12-22",
+  "observations": [
+    {
+      "project": "RSH",
+      "id": "qsol-r0624",
+      "doi": "10.5281/zenodo.21959296",
+      "role": "concept",
+      "recovery_id": null,
+      "datacite": {
+        "doi": "10.5281/zenodo.21959296",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.21959296/activities",
+        "events_sha256": "023f7bcacf0753f44ea39954be7545c6e46b1bed62f7af80fb1cf4cb37b029f0",
+        "history": [
+          {
+            "id": "7f650045-3c77-4903-92c5-397021a2c983",
+            "time": "2026-08-15T22:28:07Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "4.1.0",
+            "has_version": [
+              "10.5281/zenodo.21959297"
+            ]
+          },
+          {
+            "id": "6a93e145-2d47-429a-9ade-e8e029588b86",
+            "time": "2026-12-01T09:13:03Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "4.1.0",
+            "has_version": [
+              "10.5281/zenodo.21959297"
+            ]
+          },
+          {
+            "id": "337cd0f3-0514-4ff1-a16e-a333cfbe5b66",
+            "time": "2026-12-01T09:13:06Z",
+            "revision": 3,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "findable",
+            "version": "4.1.0",
+            "has_version": [
+              "10.5281/zenodo.21959297"
+            ]
+          }
+        ],
+        "title": "RSH v4.1.0: Additive GLUBALL Lean 4 Formalization for the Robitaille–Slade Helix Evidence Framework",
+        "type": "Software",
+        "issued": "2026-08-15",
+        "version": "4.1.0",
+        "creators": [
+          {
+            "name": "Robitaille, Dr. J.",
+            "nameType": "Personal",
+            "givenName": "Dr. J.",
+            "familyName": "Robitaille",
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "affiliation": [
+              {
+                "name": "qsol-imc"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 5.6 Sol Thinking",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 5.6 Sol Thinking",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Mozilla Public License 2.0",
+            "rightsUri": "http://www.mozilla.org/MPL/2.0/",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "mpl-2.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC. Copyright (c) 2026 Dr. J. Robitaille",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.21959297",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": [
+          "10.5281/zenodo.21959297"
+        ]
+      },
+      "projection_sha256": "f5ecd9d9c5675e143ccb779ed115e216b756d5af4828d55ee58f3eac72376bc8"
+    },
+    {
+      "project": "RSH",
+      "id": "RSH-410",
+      "doi": "10.5281/zenodo.21959297",
+      "role": "version",
+      "recovery_id": null,
+      "datacite": {
+        "doi": "10.5281/zenodo.21959297",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.21959297/activities",
+        "events_sha256": "9a6fb5ce210ce0ba226c1fc8989d945cfb19bc12d823570864b105912978ba22",
+        "history": [
+          {
+            "id": "69ebe01c-e4f3-4bd4-a4a4-40a47638bce7",
+            "time": "2026-08-15T22:28:07Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "4.1.0",
+            "has_version": []
+          },
+          {
+            "id": "e1454b26-f875-45f3-9a0b-44445e2c31a0",
+            "time": "2026-12-01T09:13:03Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "4.1.0",
+            "has_version": []
+          }
+        ],
+        "title": "RSH v4.1.0: Additive GLUBALL Lean 4 Formalization for the Robitaille–Slade Helix Evidence Framework",
+        "type": "Software",
+        "issued": "2026-08-15",
+        "version": "4.1.0",
+        "creators": [
+          {
+            "name": "Robitaille, Dr. J.",
+            "nameType": "Personal",
+            "givenName": "Dr. J.",
+            "familyName": "Robitaille",
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "affiliation": [
+              {
+                "name": "qsol-imc"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 5.6 Sol Thinking",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 5.6 Sol Thinking",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Mozilla Public License 2.0",
+            "rightsUri": "http://www.mozilla.org/MPL/2.0/",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "mpl-2.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC. Copyright (c) 2026 Dr. J. Robitaille",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.21959296",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": []
+      },
+      "projection_sha256": "731d338a70ff3745468c065c2852747fa15cbfc14821c828b17e9bf3657b883e",
+      "source_releases": [
+        {
+          "tag": "v4.1.0",
+          "commit": "4a05bedb9f10bb5d331006e37373f41aa805582b",
+          "tree": "e9c2195ef8206ed85a0dadcd26d3933e823bff1f",
+          "github_release_id": 371169834,
+          "published_at": "2026-08-15T22:11:34Z",
+          "binding": "Tagged CITATION.cff names this version DOI."
+        }
+      ],
+      "zenodo": {
+        "url": "https://zenodo.org/records/21959297",
+        "status": "removed",
+        "removed": "2026-12-01",
+        "citation_title_and_version_match": true
+      }
+    },
+    {
+      "project": "PROVENANCE",
+      "id": "qsol-r0639",
+      "doi": "10.5281/zenodo.23043859",
+      "role": "concept",
+      "recovery_id": null,
+      "datacite": {
+        "doi": "10.5281/zenodo.23043859",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.23043859/activities",
+        "events_sha256": "29279ffafe80dd6d7d317bd0bb81479b182936c3684a92e3e82a82283c26cb24",
+        "history": [
+          {
+            "id": "5590616d-b43d-4c6c-b33e-466ebb9dcb9a",
+            "time": "2026-09-29T20:41:16Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "v1.1.1",
+            "has_version": [
+              "10.5281/zenodo.23043860"
+            ]
+          },
+          {
+            "id": "5b421851-8530-4475-a625-eefc922de1fa",
+            "time": "2026-10-07T11:51:46Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "contributors",
+              "dates",
+              "descriptions",
+              "related_identifiers",
+              "subjects",
+              "titles",
+              "version_info"
+            ],
+            "state": "findable",
+            "version": "v1.2.0",
+            "has_version": [
+              "10.5281/zenodo.23043860",
+              "10.5281/zenodo.23207011"
+            ]
+          },
+          {
+            "id": "8a590f7e-d15e-4281-80c8-52b2d0894826",
+            "time": "2026-12-01T09:13:41Z",
+            "revision": 3,
+            "action": "update",
+            "fields": [
+              "related_identifiers"
+            ],
+            "state": "findable",
+            "version": "v1.2.0",
+            "has_version": [
+              "10.5281/zenodo.23207011"
+            ]
+          },
+          {
+            "id": "830b1ac2-8361-4d5c-bd5e-b41248313fe1",
+            "time": "2026-12-01T09:13:50Z",
+            "revision": 4,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "v1.2.0",
+            "has_version": [
+              "10.5281/zenodo.23207011"
+            ]
+          },
+          {
+            "id": "77cd8421-1011-4043-bf9d-1c4b3390e067",
+            "time": "2026-12-01T09:13:53Z",
+            "revision": 5,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "findable",
+            "version": "v1.2.0",
+            "has_version": [
+              "10.5281/zenodo.23207011"
+            ]
+          }
+        ],
+        "title": "PROVENANCE v1.2.0: External Research Provenance, Formal Architecture, and Archival Evidence for Cryptographic Chain of Custody",
+        "type": "Software",
+        "issued": "2026-10-07",
+        "version": "v1.2.0",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "affiliation": [
+              {
+                "name": "QSOL-IMC"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 6.1 Sol",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 6.1 Sol",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.23207011",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": [
+          "10.5281/zenodo.23043860",
+          "10.5281/zenodo.23207011"
+        ]
+      },
+      "projection_sha256": "160625e5b0ee60152fad529072c64d36ae768d8e048cdd7ca793e5ff348d2461"
+    },
+    {
+      "project": "PROVENANCE",
+      "id": "PROVENANCE-111",
+      "doi": "10.5281/zenodo.23043860",
+      "role": "version",
+      "recovery_id": "qsol-r0095",
+      "datacite": {
+        "doi": "10.5281/zenodo.23043860",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.23043860/activities",
+        "events_sha256": "d6c9a7a872841411d386f9a71a3b7d8e043835660fafcd0d65748767ac67acb3",
+        "history": [
+          {
+            "id": "f13f8b07-1b04-420e-9620-52131663ad5a",
+            "time": "2026-09-29T20:41:16Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "v1.1.1",
+            "has_version": []
+          },
+          {
+            "id": "4d882e1a-874a-4e3f-b545-0295d865f8b8",
+            "time": "2026-12-01T09:13:39Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "v1.1.1",
+            "has_version": []
+          }
+        ],
+        "title": "PROVENANCE v1.1.1: Formal Verification and Archival Release of a Cryptographic Chain-of-Custody System for LLMs, Software, Agents, Tools, and Automated Systems",
+        "type": "Software",
+        "issued": "2026-09-29",
+        "version": "v1.1.1",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "affiliation": [
+              {
+                "name": "QSOL-IMC"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 5.6 Sol",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 5.6 Sol",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.23043859",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": []
+      },
+      "projection_sha256": "32dbddd51d4150e69a8760d64e6071d9aa7b79d2b9b3135270d28be358f105f0",
+      "source_releases": [
+        {
+          "tag": "v1.1.1",
+          "commit": "c24a7c14f162b19df9ad0b674f5d28ae0cf4029f",
+          "tree": "d8ad8e3b06effa8fe9e9272fbb5128980467850e",
+          "github_release_id": 399467794,
+          "published_at": "2026-09-29T19:37:14Z",
+          "binding": "Tagged CITATION.cff names this version DOI."
+        }
+      ],
+      "zenodo": {
+        "url": "https://zenodo.org/records/23043860",
+        "status": "removed",
+        "removed": "2026-12-01",
+        "citation_title_and_version_match": true
+      }
+    },
+    {
+      "project": "PROVENANCE",
+      "id": "PROVENANCE-120",
+      "doi": "10.5281/zenodo.23207011",
+      "role": "version",
+      "recovery_id": "qsol-r0094",
+      "datacite": {
+        "doi": "10.5281/zenodo.23207011",
+        "activities": "https://api.datacite.org/dois/10.5281/zenodo.23207011/activities",
+        "events_sha256": "ac46fce2c6e29cd0586d714aec09034b5560957fffdecca621052b322fce0ce4",
+        "history": [
+          {
+            "id": "cddec4aa-19a0-4fea-83ee-d9d3ec2a5b89",
+            "time": "2026-10-07T11:51:46Z",
+            "revision": 1,
+            "action": "create",
+            "fields": [
+              "create"
+            ],
+            "state": "findable",
+            "version": "v1.2.0",
+            "has_version": []
+          },
+          {
+            "id": "337580d6-5435-4c15-a268-91ebb28cf623",
+            "time": "2026-12-01T09:13:50Z",
+            "revision": 2,
+            "action": "update",
+            "fields": [
+              "aasm_state"
+            ],
+            "state": "registered",
+            "version": "v1.2.0",
+            "has_version": []
+          }
+        ],
+        "title": "PROVENANCE v1.2.0: External Research Provenance, Formal Architecture, and Archival Evidence for Cryptographic Chain of Custody",
+        "type": "Software",
+        "issued": "2026-10-07",
+        "version": "v1.2.0",
+        "creators": [
+          {
+            "name": "Slade, Trent",
+            "nameType": "Personal",
+            "givenName": "Trent",
+            "familyName": "Slade",
+            "affiliation": [
+              {
+                "name": "QSOL-IMC"
+              }
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0009-0002-4515-9237",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "contributors": [
+          {
+            "name": "ChatGPT 6.1 Sol",
+            "nameType": "Personal",
+            "familyName": "ChatGPT 6.1 Sol",
+            "affiliation": [
+              {
+                "name": "openai"
+              }
+            ],
+            "contributorType": "Other",
+            "nameIdentifiers": []
+          }
+        ],
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          },
+          {
+            "rights": "Copyright (c) 2026 Trent Slade / QSOL-IMC.",
+            "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+          }
+        ],
+        "relations": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.23043859",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "historical_versions": []
+      },
+      "projection_sha256": "46ceb575a2ce686a7b27cbfc4f728e6227f9a1d3be792a3aa31bf63ad8f2b879",
+      "source_releases": [
+        {
+          "tag": "v1.2.0",
+          "commit": "41451bf690597a75f461299dfcbbee559c83e924",
+          "tree": "8e1764e5b805405b89d484becefdfb7eb84a59bb",
+          "github_release_id": 405684877,
+          "published_at": "2026-10-07T11:24:54Z",
+          "binding": "Tagged CITATION.cff names this version DOI."
+        }
+      ],
+      "zenodo": {
+        "url": "https://zenodo.org/records/23207011",
+        "status": "removed",
+        "removed": "2026-12-01",
+        "citation_title_and_version_match": true
+      }
+    }
+  ]
+}

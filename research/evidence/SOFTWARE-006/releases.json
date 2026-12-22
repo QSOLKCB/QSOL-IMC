@@ -1,0 +1,41 @@
+{
+  "schema": "qsol.software.releases.v1",
+  "observed_on": "2026-12-22",
+  "releases": [
+    {
+      "id": "HERESY-700",
+      "repository": "QSOLKCB/HERESY",
+      "github_release_id": 371232018,
+      "tag": "v7.0.0",
+      "release_url": "https://github.com/QSOLKCB/HERESY/releases/tag/v7.0.0",
+      "published_at": "2026-08-16T04:37:25Z",
+      "commit": "c301f08ef79bcb30c3f401afc16b835a340dc565",
+      "tree": "e1920c39d9628e1723f9fec15ca0d1c9ae8b5b5b",
+      "file_sha256": {
+        "CITATION.cff": "72f4d79bf23601a412bfa37cac111a02f2bd24148077fffe75f2652f15927888",
+        "README.md": "ac4c3f2b12cbe451ef3879a1b98f6a069a4311b095d3da3df986fd1c3e1c2aff",
+        "LICENSE": "31beb925ff2dcca9d09f4c7bd538f09467a7365b99932bda432981266e073140",
+        "Makefile": "fa39acf675ea65356e6645cd96f55b80c20bad5a034a964e778bcad3536777c9",
+        "src/v7/heresy_kernel.adb": "b0d8980cea686e4aeaed7af20fa2af7fb90d1a7a3100f6a80295e4c882936cf6",
+        "src/v7/heresy_runtime.f90": "633914104027305d1ae347d67f6ea3a470a9931611788518ead958c8b6a68a48",
+        "src/v7/heresy_app.cob": "f9642c3d3f41dab8e3b330dc218baa3cff75eb3b047901d3eb5fa7e4552c6e99",
+        "src/v7/heresy360.sh": "ad9e37370070b5d0228257be4bffd4a76a67f4effb8f398625e5e52503f46baf",
+        "tests/test_v7.sh": "8a74536bd59117f4aa0dddb8c5b9eaf58ee5522289a058470c69827ade9c952b",
+        "editions/v6-ai1440/original/SOURCE_COMMIT.md": "a0edd80d96db5efb3348170d0c54895667de7dfabf19f09585b7b0f9e309b603",
+        "tests/test_ai1440.py": "a819f127250638dd45945f6f1ee2ede825a7ffc9a755cf80f3ba88ca3a998ef7"
+      },
+      "title": "HERESY v7.0.0 — HERESY/360: The Ada, Fortran and COBOL Automated Due-Process Stack",
+      "version": "7.0.0",
+      "author": "Trent Slade",
+      "licence": "MIT",
+      "development_source": {
+        "repository": "QSOLKCB/HERESY",
+        "commit": "e611d4d453769ae92325338308b21b2e90284c28",
+        "paths": [
+          "CITATION.cff",
+          "README.md"
+        ]
+      }
+    }
+  ]
+}
