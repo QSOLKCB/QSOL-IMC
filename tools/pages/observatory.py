@@ -15,8 +15,10 @@ ROOT = 'research/software/'
 INDEX = ROOT + 'index.html'
 PROJECTS = ROOT + 'projects.json'
 REGISTRY = 'research/evidence/SOFTWARE-002/registry.json'
+EDITIONS = 'research/evidence/SOFTWARE-006/registry.json'
 RELEASE_BATCHES = ('research/evidence/SOFTWARE-004/releases.json',
-                   'research/evidence/SOFTWARE-005/releases.json')
+                   'research/evidence/SOFTWARE-005/releases.json',
+                   'research/evidence/SOFTWARE-006/releases.json')
 HERE = Path(__file__).parent
 
 
@@ -47,9 +49,10 @@ def source_releases(evidence, admitted, names):
                 and [p['name'] for p in row['authors'] or []] == [release['author']]
                 and row['contributors'] == release.get('contributors', []),
                 'release metadata differs from accession')
-        credits = [dict(role='evidence', **release['credit_source'])] if 'credit_source' in release else []
-        require([s for s in row['sources'] if s['role'] == 'evidence'] == credits,
-                'credit source differs from accession')
+        supplements = [dict(role='evidence', **release[field])
+                       for field in ('credit_source', 'development_source') if field in release]
+        require([s for s in row['sources'] if s['role'] == 'evidence'] == supplements,
+                'supplementary source differs from accession')
         implementation = [s for s in row['sources'] if s['role'] == 'software implementation']
         links = [e['target'] for e in row['relationships'] if e['relation'] == 'software implementation']
         require(len(implementation) == 1 and implementation[0]['repository'] == repo
@@ -66,6 +69,13 @@ def source_releases(evidence, admitted, names):
     return profiles
 
 
+def byline(person):
+    orcids = [i['nameIdentifier'] for i in person['nameIdentifiers']
+              if i['nameIdentifierScheme'] == 'ORCID']
+    require(len(orcids) <= 1, 'ambiguous creator identity')
+    return person['name'], orcids[0] if orcids else None
+
+
 def join(inputs, roster, files):
     selection, evidence = inputs[PROJECTS], inputs[REGISTRY]
     require(selection['schema'] == 'qsol.research.software.v1'
@@ -75,8 +85,14 @@ def join(inputs, roster, files):
     require(roster and len(roster) == len(set(roster))
             and sorted(p['name'] for p in projects) == sorted(roster),
             'unauthorized software selection')
-    observations = {o['id']: o for o in evidence['observations']}
-    require(len(observations) == len(evidence['observations']), 'duplicate observation')
+    observations, dates = {}, {}
+    for batch in (evidence, inputs[EDITIONS]):
+        require(batch['schema'] == 'qsol.software.registry.v1', 'unexpected registry evidence')
+        for obs in batch['observations']:
+            key = obs['id']
+            require(key not in observations, 'duplicate observation')
+            observations[key] = obs
+            dates[key] = batch['observed_on']
     local = accessions.targets(files)
     rows = {r['id']: r for r in json.loads(files[CATALOGUE])['records'] + accessions.records(files)}
     recovered = {r['id']: r['doi'] for r in inputs['research/records.json']['records']}
@@ -113,6 +129,9 @@ def join(inputs, roster, files):
                     and re.fullmatch('[a-f0-9]{40}', doc['blob']), 'invalid document')
         if p['related']:
             require(p['related']['id'] in rows, 'unknown related work')
+        observed = p.get('observed_on', selection['observed_on'])
+        require(all(dates.get(k) == observed for k in [p['concept'], *p['versions']]),
+                'software observation date mismatch')
         concept = identity(p['concept'], name, 'concept')
         family = observations[p['concept']]['datacite']['historical_versions']
         versions = []
@@ -122,8 +141,9 @@ def join(inputs, roster, files):
             data = obs['datacite']
             require(v['doi'] in family and [r['relatedIdentifier'] for r in data['relations']
                     if r['relationType'] == 'IsVersionOf'] == [concept['doi']], 'wrong version family')
+            licence = 'mpl-2.0' if key == 'RSH-410' else 'cc-by-4.0'
             require(obs['zenodo']['status'] == 'removed' and obs['zenodo']['removed'] == '2026-12-01'
-                    and data['rights'][0]['rightsIdentifier'] == 'cc-by-4.0',
+                    and data['rights'][0]['rightsIdentifier'] == licence,
                     'unreviewed availability or rights change')
             releases = obs['source_releases']
             require([r['tag'] for r in releases] == ['v' + s.removeprefix('v')
@@ -131,6 +151,8 @@ def join(inputs, roster, files):
             for release in releases:
                 check_revision(release)
             if 'sources' in row:
+                expected_licence = 'MPL-2.0' if licence == 'mpl-2.0' else 'CC BY 4.0 (DataCite deposit statement)'
+                require(row['licence'] == expected_licence, 'accession differs from deposit licence')
                 require([e['target'] for e in row['relationships'] if e['relation'] == 'software implementation']
                         == ['https://github.com/' + p['repository'] + '/releases/tag/' + r['tag'] for r in releases],
                         'wrong release location')
@@ -147,18 +169,18 @@ def join(inputs, roster, files):
                 require([e['target'] for e in row['relationships'] if e['relation'] == 'concept DOI']
                         == [concept['id']], 'wrong concept link')
                 require([(a['name'], a['orcid']) for a in row['authors']] ==
-                        [(a['name'], a['nameIdentifiers'][0]['nameIdentifier']) for a in data['creators']]
+                        [byline(a) for a in data['creators']]
                         and row['contributors'] == [{'name': c['name'], 'role': c['contributorType']}
                                                     for c in data['contributors']], 'wrong attribution')
             versions.append(dict(v, releases=releases, availability=obs['zenodo']['status'],
                                  removed=obs['zenodo']['removed']))
         require(versions and {v['doi'] for v in versions} == set(family), 'incomplete software family')
-        result.append(dict(p, versions=versions, concept=concept))
+        result.append(dict(p, versions=versions, concept=concept, observed_on=observed))
     require(used == set(observations), 'unselected software identity')
     admitted = {r['id']: r for r in accessions.records(files)}
     names = {name.lower() for name in roster}
     releases = [r for batch in RELEASE_BATCHES for r in source_releases(inputs[batch], admitted, names)]
-    return dict(selection, projects=result, source_releases=releases,
+    return dict(selection, projects=result, source_releases=releases, observed_on=max(dates.values()),
                 releases_observed_on=max(inputs[batch]['observed_on'] for batch in RELEASE_BATCHES))
 
 
@@ -200,7 +222,7 @@ def project_html(p, local):
 <div class="sw-columns"><section><h3>Archived citations</h3>
 <p class="sw-family">Concept DOI · {local_link(concept, concept['id'])}<br>
 {anchor('https://doi.org/' + concept['doi'], concept['doi'])}</p>
-<p class="sw-note">Use the concept for the family and a version for a specific result.
+<p class="sw-note">Registry checked {p['observed_on']}. Use the concept for the family and a version for a specific result.
 Zenodo retains citations after removal on 1 December 2026. Local records contain metadata only.</p>
 <ol>{''.join(versions)}</ol></section>
 <section><h3>Development</h3>
@@ -216,6 +238,8 @@ Zenodo retains citations after removal on 1 December 2026. Local records contain
 def mark(name):
     # Decorative paths only. No timing, simulation or measured data.
     paths = {
+        'RSH': '<path d="M5 10C20 10 28 38 43 38M5 38C20 38 28 10 43 10M9 11V37M17 16V32M31 16V32M39 11V37"/>',
+        'PROVENANCE': '<path d="M12 5H30L38 13V43H12ZM30 5V14H38M18 21H32M18 27H32M18 33L22 37L30 30"/>',
         'GALAXY': '<ellipse cx="24" cy="24" rx="22" ry="9" transform="rotate(-35 24 24)"/>'
                   '<ellipse cx="24" cy="24" rx="16" ry="6" transform="rotate(-60 24 24)"/>'
                   '<circle cx="24" cy="24" r="3" fill="currentColor"/>',
@@ -277,7 +301,7 @@ def apply_software(files, inputs, roster):
 <nav class="sw-grid sw-releases" aria-label="Tagged software releases">{''.join(release_links_html)}</nav>
 <nav class="sw-grid" aria-label="Archived software families">{''.join(links)}</nav>
 <p class="sw-note">Citations work offline. Source links and demos need a connection.
-The GitHub releases use local citation records. The archived DOI families were checked on {data['observed_on']}.</p>
+The GitHub releases use local citation records. Each DOI family lists its registry review date.</p>
 {''.join(articles)}<p><a href="../find/index.html">Search all research</a></p></section>'''
     files[INDEX] = page('Software observatory', body,
                         '<link rel="stylesheet" href="software.css"><script defer src="software.js"></script>')

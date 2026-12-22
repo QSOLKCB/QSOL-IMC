@@ -15,7 +15,7 @@ from unified import search_records
 
 CREDITS = {'BLOCH-100': "罔 rō'nin (@theronin42)", 'COIN-100': 'Sefray セーフ雷 (@Sefray1, IlyaSefray)',
            'HERESY-SEC-030': 'Dr. John Robitaille (DeltaKingZero, 3n0ch)'}
-RELEASE_IDS = {*CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220'}
+RELEASE_IDS = {*CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220', 'HERESY-700'}
 
 
 class ObservatoryTests(unittest.TestCase):
@@ -25,7 +25,7 @@ class ObservatoryTests(unittest.TestCase):
         cls.files, _ = assemble(ROOT, cls.policy)
         cls.selection = cls.policy['software_projects']
         cls.inputs = {k: json.loads((ROOT/k).read_bytes()) for k in
-                      [sw.PROJECTS, sw.REGISTRY, *sw.RELEASE_BATCHES, 'research/records.json']}
+                      [sw.PROJECTS, sw.REGISTRY, sw.EDITIONS, *sw.RELEASE_BATCHES, 'research/records.json']}
         cls.data = json.loads(cls.files[sw.PROJECTS])
         cls.census = json.loads((ROOT / 'research/evidence/SOFTWARE-002/census.json').read_bytes())
 
@@ -33,15 +33,17 @@ class ObservatoryTests(unittest.TestCase):
         source = copy.deepcopy(self.inputs)
         source[sw.PROJECTS]['projects'].reverse()
         source[sw.REGISTRY]['observations'].reverse()
+        source[sw.EDITIONS]['observations'].reverse()
         for batch in sw.RELEASE_BATCHES:
             source[batch]['releases'].reverse()
         self.assertEqual(sw.join(source, self.selection, self.files), self.data)
-        for roster in ([], self.selection[:-1], self.selection + ['RSH'], self.selection * 2):
+        for roster in ([], self.selection[:-1], self.selection + ['UNLISTED'], self.selection * 2):
             with self.assertRaises(ValueError):
                 sw.join(source, roster, self.files)
         self.assertNotIn(sw.REGISTRY, self.files)
+        self.assertNotIn(sw.EDITIONS, self.files)
         self.assertNotIn('research/evidence/SOFTWARE-002/census.json', self.files)
-        self.assertEqual({p['name'] for p in self.data['projects']}, {'GLUBALL', 'NEXUS', 'OPT', 'GALAXY'})
+        self.assertEqual({p['name'] for p in self.data['projects']}, {'GLUBALL', 'NEXUS', 'OPT', 'GALAXY', 'RSH', 'PROVENANCE'})
 
     def test_reject_changed_release_family_identity_or_role(self):
         for field in ['doi', 'creator', 'contributor', 'tag', 'commit', 'concept', 'proof', 'recovery',
@@ -74,7 +76,8 @@ class ObservatoryTests(unittest.TestCase):
                     sw.join(inputs, self.selection, self.files)
 
     def test_versions_citations_and_recovery_aliases(self):
-        aliases = {'qsol-r0103': 'GALAXY-070-080', 'qsol-r0104': 'NEXUS-100', 'qsol-r0106': 'GALAXY-050'}
+        aliases = {'qsol-r0103': 'GALAXY-070-080', 'qsol-r0104': 'NEXUS-100', 'qsol-r0106': 'GALAXY-050',
+                   'qsol-r0094': 'PROVENANCE-120', 'qsol-r0095': 'PROVENANCE-111'}
         projected, _ = search_records(self.files)
         rows = {r['id']: r for r in projected}
         # The 1,374 historical identities are frozen; approved accessions are append-only.
@@ -83,7 +86,7 @@ class ObservatoryTests(unittest.TestCase):
         self.assertEqual({r['id'] for r in projected if r['collection'] == 'accession'},
                          set(self.policy['accession_ids']))
         admitted = [r for r in accessions.records(self.files) if r['classification'] == 'Software']
-        zenodo = {*aliases.values(), 'GALAXY-060', 'OPT-110'}
+        zenodo = {*aliases.values(), 'GALAXY-060', 'OPT-110', 'RSH-410'}
         self.assertEqual({r['id'] for r in admitted}, zenodo | {'RES-RAG-SOFTWARE'} | RELEASE_IDS)
         for key, target in aliases.items():
             self.assertNotIn(key, rows)
@@ -92,7 +95,7 @@ class ObservatoryTests(unittest.TestCase):
             entry = citations(r, 'https://qsol-imc.com/' + accessions.path_for(r['id']))
             csl, = json.loads(entry['json'])
             self.assertEqual((csl['type'], csl['version'], csl.get('DOI')), ('software', r['version'], r['doi']))
-            self.assertEqual(len(r['authors']), 9 if r['id'] == 'RES-RAG-SOFTWARE' else 1)
+            self.assertEqual(len(r['authors']), {'RES-RAG-SOFTWARE': 9, 'RSH-410': 2}.get(r['id'], 1))
             self.assertEqual(csl['author'], [{'literal': person['name']} for person in r['authors']])
             self.assertIn('TY  - COMP', entry['ris'])
             if r['id'] in RELEASE_IDS:
@@ -136,7 +139,7 @@ class ObservatoryTests(unittest.TestCase):
             self.assertEqual(p['commit'], results[key]['commit'])
             self.assertEqual(row['publication_date'], source['published_at'][:10])
             self.assertEqual('v' + row['version'], source['tag'])
-            if key not in CREDITS:
+            if key in references:
                 draft = next(d for d in drafts if d['repository'] == p['repository'])
                 self.assertEqual(p['commit'], draft['commit'])
                 self.assertEqual(row['title'], draft['title'])
@@ -148,8 +151,10 @@ class ObservatoryTests(unittest.TestCase):
             self.assertEqual(row['visibility'], 'metadata only')
             self.assertFalse(projected[key].get('download') or projected[key]['full_text'])
             self.assertEqual(projected[key]['date'], p['issued'])
+            expected = references.get(key, {'https://github.com/QSOLKCB/HERESY/actions/runs/31927066652'}
+                                      if key == 'HERESY-700' else set())
             self.assertEqual({e['target'] for e in row['relationships']
-                              if e['relation'] == 'associated research'}, references.get(key, set()))
+                              if e['relation'] == 'associated research'}, expected)
             head = Metadata(self.files[path])
             self.assertNotIn('citation_doi', head.tags)
             self.assertEqual(head.jsonld['@type'], 'SoftwareSourceCode')
@@ -193,6 +198,42 @@ class ObservatoryTests(unittest.TestCase):
             with self.subTest(field=field), self.assertRaises(ValueError):
                 sw.join(inputs, self.selection, self.files)
 
+    def test_version_history_and_distinct_byline(self):
+        profiles = {p['name']: p for p in self.data['projects']}
+        records = {r['id']: r for r in accessions.records(self.files)}
+        rsh = records['RSH-410']
+        self.assertEqual(profiles['RSH']['concept']['id'], 'qsol-r0624')
+        self.assertEqual([(a['name'], a['orcid']) for a in rsh['authors']],
+                         [('Robitaille, Dr. J.', None), ('Slade, Trent', '0009-0002-4515-9237')])
+        self.assertEqual(rsh['licence'], 'MPL-2.0')
+        self.assertEqual(profiles['PROVENANCE']['concept']['id'], 'qsol-r0639')
+        self.assertEqual([(v['id'], v['recovery_id']) for v in profiles['PROVENANCE']['versions']],
+                         [('PROVENANCE-120', 'qsol-r0094'), ('PROVENANCE-111', 'qsol-r0095')])
+        for key, name in [('PROVENANCE-111', 'ChatGPT 5.6 Sol'), ('PROVENANCE-120', 'ChatGPT 6.1 Sol')]:
+            self.assertEqual(records[key]['contributors'], [{'name': name, 'role': 'Other'}])
+            self.assertIn('CC BY 4.0', records[key]['licence'])
+        heresy = records['HERESY-700']
+        self.assertIn('HERESY/360', heresy['title'])
+        self.assertEqual(heresy['version'], '7.0.0')
+        self.assertNotEqual(heresy['sources'][0]['commit'], heresy['sources'][-1]['commit'])
+        self.assertEqual(records['HERESY-SEC-030']['version'], '0.3.0')
+
+    def test_reject_loss_of_historical_versions_and_creator_order(self):
+        for case in ('last revision only', 'swapped authors', 'deposit licence', 'duplicate'):
+            inputs = copy.deepcopy(self.inputs)
+            history = inputs[sw.EDITIONS]['observations']
+            data = {o['id']: o['datacite'] for o in history}
+            if case == 'last revision only':
+                data['qsol-r0639']['historical_versions'] = ['10.5281/zenodo.23207011']
+            elif case == 'swapped authors':
+                data['RSH-410']['creators'].reverse()
+            elif case == 'deposit licence':
+                data['RSH-410']['rights'][0]['rightsIdentifier'] = 'cc-by-4.0'
+            else:
+                history.append(inputs[sw.REGISTRY]['observations'][0])
+            with self.subTest(case=case), self.assertRaises(ValueError):
+                sw.join(inputs, self.selection, self.files)
+
     def test_reject_unbound_source_releases(self):
         for field, value in [('tag', 'v9.0.0'), ('id', 'NEXUS-100'), ('commit', '1' * 40),
                              ('author', 'Someone else'), ('published_at', '2026-12-22T00:00:00Z'),
@@ -217,7 +258,7 @@ class ObservatoryTests(unittest.TestCase):
                 self.assertIn(('software/index.html#' + slug).encode(), self.files[r['path']])
                 self.assertIn(('href="https://doi.org/' + r['doi'] + '"').encode(), self.files[sw.INDEX])
         self.assertEqual(len(keys), len(set(keys)))
-        self.assertEqual(len(keys), 12)
+        self.assertEqual(len(keys), 17)
         combined = json.loads(self.files[CATALOGUE])['records'] + accessions.records(self.files)
         dois = [r['doi'].casefold() for r in combined if r['doi']]
         self.assertEqual(len(dois), len(set(dois)))
@@ -232,8 +273,9 @@ class ObservatoryTests(unittest.TestCase):
         self.assertTrue(all(set(r['references']) <= by_doi.keys() for r in repositories))
         self.assertTrue(all(set(r['concepts']) <= by_doi.keys() for r in leads))
         admitted = accessions.targets(self.files)
+        later = {o['doi']: o['id'] for o in self.inputs[sw.EDITIONS]['observations']}
         for lead in leads:
-            key = lead['proposed_id'] or lead['existing_id']
+            key = lead['proposed_id'] or lead['existing_id'] or later.get(lead['doi'])
             if key:
                 self.assertEqual(admitted[key][1].lower(), lead['doi'])
             else:

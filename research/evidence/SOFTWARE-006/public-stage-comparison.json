@@ -1,0 +1,103 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "review": "SOFTWARE-006",
+  "baseline": {
+    "commit": "afe1fdee917975a76c0b0d2cee1fee1d8b17bb6b",
+    "tree": "52c3bdb95a520f017c613129fcaa186e83fd5052",
+    "ledger_sha256": "042197d2ea1d56fb31f397b7d913eec2f5a9a5dba467b962110e0d0a2bc76db5",
+    "files": 2309
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "f1cb4a3c9a1ee9edc4678e25db8c9a3954e1f580058a4b2220deb276db814754",
+    "files": 2313,
+    "internal_links_checked": 41956
+  },
+  "comparison": {
+    "method": "Compared every path and file hash against the verified SOFTWARE-005 stage for the identical merged tree. A separate portable rebuild and fresh restore reproduced the candidate ledger. The 21 previous accession records, reviews and reader pages are unchanged. The two existing family readers gained only Observatory links.",
+    "unchanged": 2298,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "index.html",
+        "before": "bfef7168659082e94963539d61a1927a7d4cfadd087412bfbd64b787f556e8ff",
+        "after": "80cab9ab6499189ff7b65434d546677b9813741855fd2a7f7f531fc4067dca6e"
+      },
+      {
+        "path": "research/accessions/index.html",
+        "before": "2df71fac620cdf2b3fc214c8a3de791e808b21a83ef91b187c42b362f36803fa",
+        "after": "c1aa8e442f80703e48cbff176479cbeaf3b749df505518902feedfe8df8c2690"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "5954990792eadee52703ac91bb79e0bbeb0a46f4c59bc290e4786b00439a1990",
+        "after": "426c7fece9fe5c841b12ff0ea3414a4b41c133ae84735a0d10fb42ebcc42be3f"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "423d8798b5c3fa5bf09fac53fbb551f13b870ace1cd1d54f5411db49263b3f30",
+        "after": "a78d25cc45019854fcb73973795ddf8f8d6889600af6831d5279ad40d640e0b8"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "fb3ae87d1abe36f4ff06eec37808178287c015af318b4c30a11f24ad5d2cf813",
+        "after": "490d7b9a69080a302d0e6b766d33782a45b2fe8288bba0c65400f6ef11615c31"
+      },
+      {
+        "path": "research/publications/qsol-r0624/index.html",
+        "before": "5f73d33628d203622eaeaa624f6b4fdd894b961acb5ffdeb32e903c786474d7f",
+        "after": "59ded4c11b6e7616d0bab54a6e162f42595415a2580d04879c489b62eeaeb6c7"
+      },
+      {
+        "path": "research/publications/qsol-r0639/index.html",
+        "before": "ad87d849dc7a824983e4d88743c81fc7de1ae666150aeb0cb51acbf6f87760f3",
+        "after": "ea89e161fee6136682323d0bfbe5dd492176651bc05da7c4c464f57c97eb20e3"
+      },
+      {
+        "path": "research/software/index.html",
+        "before": "f823abbc1c0471108fe1e91a71e6dd7f97f1f54c927a35f4a8531a2a138cf51a",
+        "after": "ef912e6858740760fbc6e7b68bfd07aeda837f1a271fab189a0d47eeb0808509"
+      },
+      {
+        "path": "research/software/projects.json",
+        "before": "39f842c2d7690a39fdb39b991588dd1f5e84c9354f639492a307294491b1b2bb",
+        "after": "bb256d7bf2d68998ef93b8dc07f9d0e00345a16da620ed94e137ffde8e11f40a"
+      },
+      {
+        "path": "research/software/software.css",
+        "before": "9f2d7cf69b37ffaec8916485b8db87e60a472557fa8d4f41f63a57f891f0ddca",
+        "after": "39a8cb2d0cbf33a3274455c64c5d64cd1639ddcbc4453b1ab273fd14b66e2f4c"
+      },
+      {
+        "path": "sitemap.xml",
+        "before": "5718d53f1f4df3e2c3b9dfff3aad112acfd8f63ae9c6b5a9479f129922f6bf4c",
+        "after": "8dfb228f34ba838efe0c82514bf513199ca915448a0a8132b4fdde83584c61c5"
+      }
+    ],
+    "added": [
+      {
+        "path": "research/accessions/heresy-700/index.html",
+        "after": "4b6d39e4d7503596aa41f65cbb1101984ff4e48f747d2b417859886fee7e86c8"
+      },
+      {
+        "path": "research/accessions/provenance-111/index.html",
+        "after": "f7be72b6b5625369e1de33fc124ede2f62dc068c8c70a5c7af9a51c93b2d5d5d"
+      },
+      {
+        "path": "research/accessions/provenance-120/index.html",
+        "after": "86f0827def797bcb6473f721d6801c81c49b7e06d7899ed960d5662b247eba55"
+      },
+      {
+        "path": "research/accessions/rsh-410/index.html",
+        "after": "9423eb1331cc550efd5916d7445be05a7e53e257dc43509798adc27d55c56c5c"
+      }
+    ]
+  },
+  "portable": {
+    "members": 2313,
+    "internal_links_checked": 41956,
+    "bytes": 114064823,
+    "sha256": "8a764fef051583055b204490c1a19d2d552b8edb123ca16e0ec333e8ab42902b",
+    "fresh_restoration": "PASS"
+  }
+}

@@ -64,7 +64,8 @@ jobs:
           # Project directory credit corrections in research/evidence/SOFTWARE-003/public-stage-comparison.json
           # Tagged software release accessions in research/evidence/SOFTWARE-004/public-stage-comparison.json
           # Software attribution and release accessions in research/evidence/SOFTWARE-005/public-stage-comparison.json
-          APPROVED_STAGE_SHA256: '042197d2ea1d56fb31f397b7d913eec2f5a9a5dba467b962110e0d0a2bc76db5'
+          # Historical software editions in research/evidence/SOFTWARE-006/public-stage-comparison.json
+          APPROVED_STAGE_SHA256: 'f1cb4a3c9a1ee9edc4678e25db8c9a3954e1f580058a4b2220deb276db814754'
         run: |
           set -euo pipefail
           python3 -B tools/pages/ledger.py "$RUNNER_TEMP/qsol-pages" "$RUNNER_TEMP/pages-files.sha256"

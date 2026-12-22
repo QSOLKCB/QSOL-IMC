@@ -4,9 +4,11 @@
 .sw { --tint: var(--accent); }
 .sw h1 { margin-bottom: .5rem; }
 .sw .sw-lede { color: #c8d6e6; max-width: 68ch; font-size: 1.14rem; }
-.sw .sw-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .85rem; margin: 1.25rem 0 1rem; }
-.sw .sw-releases { grid-template-columns: repeat(3,minmax(0,1fr)); --tint: #89dfb2; }
+.sw .sw-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .85rem; margin: 1.25rem 0 1rem; }
+.sw .sw-releases { --tint: #89dfb2; }
 .sw .sw-grid:not(:has(a:not([hidden]))) { display: none; }
+.sw-rsh, #rsh { --tint: #88d8ff; }
+.sw-provenance, #provenance { --tint: #ffc994; }
 .sw-gluball, #gluball { --tint: #c7adff; }
 .sw-nexus, #nexus { --tint: #f3c582; }
 .sw-opt, #opt { --tint: #89dfb2; }
