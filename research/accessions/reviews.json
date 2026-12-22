@@ -594,12 +594,12 @@
       "policy_version": "1.0.0",
       "record_id": "DE-001",
       "scope": "ARCHIVE-008 Pages metadata only",
-      "record_sha256": "e7c0e9f04407375ab4ab583c1bc90a898bc3fc83eb9a5aceea85617029a5823b",
+      "record_sha256": "522c676765b8fb14d3da2456528fd22e479d8fa6e0f5c4b21d3f8dbc0ba4e17e",
       "checks": [
         {
           "id": "identity",
           "state": "pass",
-          "evidence": "The report, package and release receipt identify DE-001 v1.0.0. The DOI is unassigned. Preparation and accession dates are distinct from publication."
+          "evidence": "The report and release manifest identify DE-001 v1.0.0. The Internet Archive item date and public release timestamp both support 22 December 2026. The DOI remains unassigned."
         },
         {
           "id": "attribution",
@@ -609,7 +609,7 @@
         {
           "id": "provenance",
           "state": "pass",
-          "evidence": "The pinned receipt identifies the two release files by name, byte count and SHA-256. Authenticated downloads from Firebase matched both public files byte for byte."
+          "evidence": "The pinned receipt identifies the two release files by name, byte count and SHA-256. Authenticated downloads from Firebase matched both public files byte for byte. All 11 Internet Archive downloads matched the ZIP members. The Perma.cc replay confirms the item page only."
         },
         {
           "id": "rights",
@@ -629,7 +629,7 @@
         {
           "id": "reproducibility",
           "state": "pass",
-          "evidence": "Both files passed the original release manifest. The offline verifier reproduced the marker counts and checked the glossary, sources and file hashes. The embedded PDF matches the separate report."
+          "evidence": "Both files passed the original release manifest. The offline verifier reproduced the marker counts and checked the glossary, sources and file hashes. The embedded PDF matches the separate report. The verifier also passed on the 11 files downloaded separately from Internet Archive."
         },
         {
           "id": "corrections",

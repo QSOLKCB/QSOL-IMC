@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 import unittest
+import zipfile
 
 import accessions as acc
 from accession_reader import apply_accessions, citations
@@ -180,13 +181,14 @@ class AccessionTests(unittest.TestCase):
         csl, = json.loads(entries['json'])
         self.assertNotIn('DOI', csl)
         self.assertEqual((csl['id'], csl['version']), (key, '1.0.0'))
+        self.assertEqual(csl['issued'], {'date-parts': [[2026, 12, 22]]})
         rows, _ = search_records(self.stage)
         result, = [item for item in rows if item['id'] == key]
         self.assertEqual(result['type'], 'Research report')
         self.assertIn('xQc', result['terms'])
         self.assertIn('digital ethnography', result['terms'])
 
-        source, readback = row['sources']
+        source, readback, _ = row['sources']
         receipt, = source['paths']
         proof, = readback['paths']
         verified = json.loads((ROOT / proof).read_bytes())
@@ -208,8 +210,33 @@ class AccessionTests(unittest.TestCase):
             self.assertNotIn(path.as_posix(), self.stage)
             targets.append(target)
         self.assertEqual(row['external_full_text'], targets[0])
-        self.assertEqual([edge['target'] for edge in row['relationships']
-                          if edge['relation'] == 'preservation copy'], targets)
+        self.assertEqual([edge['target'] for edge in row['relationships'][:2]], targets)
+
+    def test_de_001_archive_files_and_perma_page_have_distinct_checks(self):
+        row = self.rows['DE-001']
+        page = self.stage[acc.path_for(row['id'])]
+        item = 'https://archive.org/details/de-001-swarm-it-v-1.0.0'
+        capture = 'https://perma.cc/6TKS-HMU7'
+        proof, = row['sources'][2]['paths']
+        receipt = json.loads((ROOT / proof).read_bytes())
+        self.assertEqual((receipt['item'], receipt['perma']['source']), (item, item))
+        self.assertEqual(receipt['perma']['url'], capture)
+        self.assertEqual(receipt['publication_date'], row['publication_date'])
+        copies = {edge['target']: edge['verification'] for edge in row['relationships']
+                  if edge['relation'] == 'preservation copy'}
+        self.assertEqual(len(copies), 4)
+        for target, check in [(item, 'bytes checked'), (capture, 'metadata checked')]:
+            self.assertEqual(copies[target], check)
+            self.assertIn(f'href="{target}"'.encode(), page)
+
+        package = (ROOT / proof).with_name('DE-001-SWARM-IT-v1.0.0.zip')
+        self.assertEqual(hashlib.sha256(package.read_bytes()).hexdigest(), receipt['zip_sha256'])
+        with zipfile.ZipFile(package) as archive:
+            members = sorted(archive.namelist())
+            self.assertEqual(len(members), 11)
+            expected = [{'name': Path(name).name, 'bytes': archive.getinfo(name).file_size,
+                         'sha256': hashlib.sha256(archive.read(name)).hexdigest()} for name in members]
+            self.assertEqual(receipt['files'], expected)
 
     def test_december_recovery_links_and_separate_citations(self):
         dataset, study = 'FIGSHARE-35324578-V1', 'OSF-KQZ42'
