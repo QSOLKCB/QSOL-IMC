@@ -1218,6 +1218,14 @@
           "paths": [
             "research/evidence/DE-001/release.json"
           ]
+        },
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "3793dc900f740bc2073cebfe222563f81370d80e",
+          "paths": [
+            "research/evidence/DE-001/firebase-readback.json"
+          ]
         }
       ],
       "relationships": [
@@ -1241,7 +1249,7 @@
         "Trent Slade framed the research question, selected the two principal videos and supplied comparison material. He prepared the field note on 22 December 2026. It has not undergone independent peer review.",
         "Each video contributed 15 observations from Top and 15 from Newest. All four “swarm” observations came from Top on the coding video. The Tetris video accounted for all three “feel bad” observations, one from Top and two from Newest.",
         "The offline verifier checked 10 file hashes, 20 source records, three scholarly references, 45 glossary entries and 60 observation codes. The standalone report matches the PDF in the ZIP byte for byte.",
-        "The author reports a separate preservation copy on Firebase. The release manifest supplies the checksums for the linked files."
+        "On 22 December 2026, both files downloaded from Firebase matched the original release and the public copies byte for byte. The linked verification records include SHA-256 checksums."
       ],
       "licence": "CC BY 4.0",
       "rights": "© 2026 Trent Slade (QSOL-IMC). Original contributions are licensed under CC BY 4.0. Third-party material and embedded typefaces retain their respective rights and licences.",

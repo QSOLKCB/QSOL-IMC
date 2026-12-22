@@ -11,7 +11,7 @@
   },
   "candidate": {
     "python": "Python 3.12.16",
-    "ledger_sha256": "5f706b94cd4a523edcb7d9de42e25331558a27400ec08710af3413a7ffbe5841",
+    "ledger_sha256": "6ba35b8e78d3d88377720a109746f69d855ca1c98c1f74ac9dfa0b656ff58368",
     "files": 2297,
     "internal_links_checked": 41624
   },
@@ -33,17 +33,17 @@
       {
         "path": "research/accessions/manifest.json",
         "before": "17230879cfd6d02b1ee325c19ba8a5b92272ad86e8844e7d1140e67c53759864",
-        "after": "214531c3c0b9da3238fa97f3ec3a6bf575323a61a95ba335ea527f2d37d41733"
+        "after": "ea8a2ce2b50a0d3f49ef96837ab83d4000f2315f33bc556e49c1a87592a41aea"
       },
       {
         "path": "research/catalogue.json",
         "before": "b57f6981b91c9e2ac88578056a5b21a545e4282f5f2de15a453a8a96bdebdf13",
-        "after": "ea9784402eb51ef93609506fe558b1c7f7444de6b2353307f24ccf93c41e31ed"
+        "after": "fa9134f15edc08dae56d6702f3a36c55b3ecc2bd952c294270c144fbc5236cd7"
       },
       {
         "path": "research/find/index.html",
         "before": "3dfe7d227bdd3b002297e7e37521950d7623bcc1b0b525a7e1c2d26cb61b1280",
-        "after": "b1fc63c2b4a40bc0bedc2e4b688270f91c8653a41915c9707badfe51803b3aaf"
+        "after": "3ec31cc3ee74d6aaeaf592b2c4fd6a352814b23fa362444c6d2b32f6fd3bdda9"
       },
       {
         "path": "sitemap.xml",
@@ -54,7 +54,7 @@
     "added": [
       {
         "path": "research/accessions/de-001/index.html",
-        "after": "e043450c03afa5f9ae2b94a90224a56a649f88c944be778bb40c07bca2710d7b"
+        "after": "42494c5af881978006e7ea27529c5580684965baa62c424628922a30fc347c68"
       }
     ]
   }

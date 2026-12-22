@@ -594,7 +594,7 @@
       "policy_version": "1.0.0",
       "record_id": "DE-001",
       "scope": "ARCHIVE-008 Pages metadata only",
-      "record_sha256": "4e7abd8dd9f297aa88fe06388f7aaf64cb95161913bfd14d643794835ba4f18a",
+      "record_sha256": "e7c0e9f04407375ab4ab583c1bc90a898bc3fc83eb9a5aceea85617029a5823b",
       "checks": [
         {
           "id": "identity",
@@ -609,7 +609,7 @@
         {
           "id": "provenance",
           "state": "pass",
-          "evidence": "The pinned receipt identifies the two release files by name, byte count and SHA-256. The Firebase copy is owner-reported."
+          "evidence": "The pinned receipt identifies the two release files by name, byte count and SHA-256. Authenticated downloads from Firebase matched both public files byte for byte."
         },
         {
           "id": "rights",

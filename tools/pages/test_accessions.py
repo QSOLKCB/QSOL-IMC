@@ -186,12 +186,17 @@ class AccessionTests(unittest.TestCase):
         self.assertIn('xQc', result['terms'])
         self.assertIn('digital ethnography', result['terms'])
 
-        source, = row['sources']
+        source, readback = row['sources']
         receipt, = source['paths']
+        proof, = readback['paths']
+        verified = json.loads((ROOT / proof).read_bytes())
+        self.assertEqual(verified['public_commit'], source['commit'])
         release = json.loads((ROOT / receipt).read_bytes())
         self.assertEqual((release['record_id'], release['version']), (key, row['version']))
         self.assertEqual([item['name'] for item in release['files']],
                          ['DE-001-SWARM-IT-v1.0.0.pdf', 'DE-001-SWARM-IT-v1.0.0.zip'])
+        self.assertEqual(verified['files'], [dict(item, release_match=True, public_download_match=True)
+                                              for item in release['files']])
         targets = []
         for item in release['files']:
             path = Path(receipt).parent / item['name']
