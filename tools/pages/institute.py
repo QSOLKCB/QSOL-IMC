@@ -80,6 +80,10 @@ def home_hero(stats):
     accessions = (f'<p class="institute-browse"><a href="research/accessions/index.html">'
                   f'{stats["research_accessions"]} research accessions</a> · Reviewed metadata and source evidence</p>'
                   if 'research_accessions' in stats else '')
+    if stats.get('res_rag'):
+        accessions += ('<p class="institute-browse">RES=RAG v1.1.0 · '
+                       '<a href="research/accessions/res-rag-preprint/index.html">Read the preprint</a> · '
+                       '<a href="research/accessions/res-rag-software/index.html">Get the CSNP-RP software</a></p>')
     if stats.get('recovered_documents'):
         accessions += ('<p class="institute-browse"><a href="research/recovery/index.html">'
                        'Read recovered documents</a> · Reports, drafts and original files from 15 December 2026</p>')
@@ -174,6 +178,7 @@ def apply_institute(files):
     if 'research/accessions/manifest.json' in files:
         records = json.loads(files['research/accessions/manifest.json'])['records']
         stats['research_accessions'] = len(records)
+        stats['res_rag'] = {'RES-RAG-PREPRINT', 'RES-RAG-SOFTWARE'} <= {r['id'] for r in records}
         # The homepage retains its original protocol fragment and DOI.
         for row in records:
             if (row['doi'] or '').casefold() == '10.17605/osf.io/q3xh8':

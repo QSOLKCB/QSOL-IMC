@@ -238,6 +238,35 @@ class AccessionTests(unittest.TestCase):
                          'sha256': hashlib.sha256(archive.read(name)).hexdigest()} for name in members]
             self.assertEqual(receipt['files'], expected)
 
+    def test_res_rag_links_both_outputs_but_cites_each_separately(self):
+        authors = ['Jean-Charles J. C. Tassan', 'Trent Slade', 'Mohamad Al-Zawahreh',
+                   'Bertrand D. J.-F. Thébault', 'Manuel Martín Morales Plaza',
+                   'Wilson John Sterking Lauret', 'Dominique Colin', 'Fatiha (Nisrine) Bouzid',
+                   'Timothy Sullivan']
+        items = {'Preprint': '35459704', 'Software': '35459848'}
+        for kind, item in items.items():
+            key = 'RES-RAG-' + kind.upper()
+            other, = (k for k in items if k != kind)
+            row = self.rows[key]
+            path = acc.path_for(key)
+            url = SITE + path.removesuffix('index.html')
+            page = self.stage[path]
+            head = Metadata(page)
+            doi = f'10.6084/m9.figshare.{item}.v1'
+            landing = f'https://figshare.com/articles/{kind.lower()}/Untitled_Item/{item}/1'
+            self.assertEqual((row['classification'], row['version']), (kind, '1.1.0'))
+            self.assertEqual(head.tags['citation_author'], authors)
+            self.assertEqual(head.tags['citation_doi'], [doi])
+            self.assertEqual(head.jsonld['sameAs'], 'https://doi.org/' + doi)
+            self.assertIn(f'href="{landing}"'.encode(), page)
+            self.assertIn(f'href="../res-rag-{other.lower()}/index.html"'.encode(), page)
+            self.assertIn(f'href="{path}"'.encode(), self.stage['index.html'])
+            self.assertIn(url.encode(), self.stage['sitemap.xml'])
+            self.assertIn(doi.encode(), self.stage['research/find/index.html'])
+            for entry in citations(row, url).values():
+                self.assertIn(doi, entry)
+                self.assertNotIn(items[other], entry)
+
     def test_december_recovery_links_and_separate_citations(self):
         dataset, study = 'FIGSHARE-35324578-V1', 'OSF-KQZ42'
         doi = '10.6084/m9.figshare.35324578.v1'
