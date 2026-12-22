@@ -1,56 +1,71 @@
 # ![QSOL-IMC — Sovereign Research Archive](assets/qsol-archive-banner.svg)
 
-[![Release](https://img.shields.io/badge/release-v2.0.0-blue)](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.0.0)
+[![Release v2.5.0 — THE RESURRECTION](https://img.shields.io/badge/release-v2.5.0-blue)](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)
 [![Pages verification and deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apush+branch%3Amain)
-[![DOI](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35275345.v1-blue)](https://doi.org/10.6084/m9.figshare.35275345.v1)
-[![OSF Registration DOI](https://img.shields.io/badge/OSF_DOI-10.17605%2FOSF.IO%2FQ3XH8-blue)](https://doi.org/10.17605/OSF.IO/Q3XH8)
+[![Search 1,387 research records](https://img.shields.io/badge/Research-1%2C387_records-087f8c)](https://qsol-imc.com/research/find/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
 
-**[QSOL-IMC.COM](https://qsol-imc.com/) · [Search the research](https://qsol-imc.com/research/find/) · [Software release](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.0.0)**
+**[Visit QSOL-IMC](https://qsol-imc.com/) · [Search the archive](https://qsol-imc.com/research/find/) · [Read recovered documents](https://qsol-imc.com/research/recovery/) · [v2.5.0 release notes](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)**
 
 QSOL-IMC is an independent multidisciplinary research institute founded by [Trent Slade](https://orcid.org/0009-0002-4515-9237) in Adelaide, Australia. The Sovereign Research Archive provides public access to original manuscripts, mathematical and computational research, software, creative works and their bibliographic histories.
 
-**Research Sovereignty by Design.** The library is built to remain accessible, inspectable and independently restorable, online or offline.
+## v2.5.0 — THE RESURRECTION
+
+The [recovered document library](https://qsol-imc.com/research/recovery/) brings **94 documents from 29 projects** back online. You can read a single paper, download its original file or restore the full 163-file collection. This release also opens the Digital Ethnography programme with [DE-001 · SWARM IT!](https://qsol-imc.com/research/accessions/de-001/).
+
+### ARCHIVE-010 · Read or restore the collection
+
+| Goal | Where to start |
+| --- | --- |
+| Read a document | [Browse 94 originals](https://qsol-imc.com/research/recovery/) by title, project, format, filename, inventory ID or SHA-256 digest. |
+| Restore the collection | [Download the 163-file ZIP (236 MiB)](https://archive.org/download/qsol-recovery-grouped-163.private/QSOL-Recovery-Grouped-163.private.zip) and follow the [restore and checksum guide](research/evidence/ARCHIVE-010/restore-2026-12-15.md). |
+| Audit the recovery | Compare the [Figshare inventory and verifier](https://doi.org/10.6084/m9.figshare.35324578.v1), [Internet Archive files](https://archive.org/download/qsol-recovery-grouped-163.private/) and [OSF retrospective study](https://osf.io/kqz42/overview). |
+
+The reader opens 30 PDFs, offers labelled PDF previews for 11 Word documents and displays 31 Markdown, 15 plain-text and 7 JSON files. All 94 original downloads matched the corresponding files in the recovery ZIP byte for byte. The full list and downloads work with JavaScript disabled.
+
+The ZIP restores **44 project groups across 82 folders**. All 163 paths and SHA-256 digests matched across the [Internet Archive download](research/evidence/ARCHIVE-010/internet-archive-163-readback.json), [Firebase verification summary](research/evidence/ARCHIVE-010/firebase-163-readback-summary.json) and grouped inventory. The broader inventory covers 179 files, including 16 handled separately.
+
+Four new catalogue entries document the recovery. Earlier identifiers remain intact.
+
+- [The International YAML War Crimes Tribunal](https://qsol-imc.com/research/accessions/qsol-archive-010-0001/) preserves the recovered dialogue, report and provenance as technical satire.
+- The [FP-HIST-001 and FP-HIST-002 collection](https://qsol-imc.com/research/accessions/qsol-archive-010-0002/) preserves five documentary editions on fixed-point arithmetic and software history.
+- [December 2026 recovery dataset](https://qsol-imc.com/research/accessions/figshare-35324578-v1/) provides the inventory and reproducibility materials.
+- [Retrospective verification study](https://qsol-imc.com/research/accessions/osf-kqz42/) documents the recovery checks under its own citation.
+
+### Digital Ethnography · DE-001
+
+**[SWARM IT! How xQc made AI prompting a spectator sport](https://qsol-imc.com/research/accessions/de-001/)**
+
+Trent Slade · 22 December 2026 · DE-001 v1.0.0 · CC BY 4.0 for original contributions
+
+How does a command to software become a joke that an audience can join? This exploratory field note follows xQc building games and coaching an AI player. It pairs 60 coded YouTube comment observations with a timestamped glossary of 45 expressions across six edited videos. The sample documents audience participation in these clips. It cannot establish a broader shift in public attitudes.
+
+[Read the 13-page report](research/evidence/DE-001/DE-001-SWARM-IT-v1.0.0.pdf) · [Research ZIP](research/evidence/DE-001/DE-001-SWARM-IT-v1.0.0.zip) · [11 files on Internet Archive](https://archive.org/details/de-001-swarm-it-v-1.0.0) · [Perma.cc page capture](https://perma.cc/6TKS-HMU7) · [File verification](research/evidence/DE-001/internet-archive-readback.json)
+
+Cite the institutional record using **DE-001** and its canonical URL. No DOI has been assigned.
 
 ## Research library
 
-**Software Observatory · v2.4.0 candidate**
+| Searchable collection | Records |
+| --- | ---: |
+| [Historical bibliography](https://qsol-imc.com/research/publications/) | 1,077 |
+| [Academia manuscript editions](https://qsol-imc.com/research/academia/) | 297 |
+| [Research accessions](https://qsol-imc.com/research/accessions/) | 13 |
+| **[Unified search](https://qsol-imc.com/research/find/)** | **1,387** |
 
-Explore GALAXY, GLUBALL, NEXUS and OPT in the [portable edition](#portable-edition). Open `research/software/index.html` to find archived citations, compare them with the latest observed releases and inspect the evidence behind each project. Search also accepts earlier recovery IDs such as `qsol-r0104`.
+Several records can describe different editions of the same work. The [original holdings inventory](https://qsol-imc.com/research/publications/statistics.json) counts 337 distinct files by SHA-256. The recovery reader lists original filenames separately, including four pairs with identical contents.
+
+### Software Observatory
+
+Explore [GALAXY, GLUBALL, NEXUS and OPT](https://qsol-imc.com/research/software/) to compare archived citations with observed software releases. In the [portable edition](#portable-edition), open `research/software/index.html`. Search also accepts earlier identifiers such as `qsol-r0104`.
 
 [Project profiles](research/software/projects.json) · [Software census and DOI history](research/evidence/SOFTWARE-002/README.md) · [Screenshots and qualification](evidence/archive-009/README.md)
 
-[Research accession catalogue and admission procedure](research/accessions/README.md) · Metadata candidates for owner review.
+### Research records and evidence
 
-**Restore the 15 December 2026 research files**
-
-[Read recovered documents](https://qsol-imc.com/research/recovery/) · [Download the 163 research files (ZIP, 236 MiB)](https://archive.org/download/qsol-recovery-grouped-163.private/QSOL-Recovery-Grouped-163.private.zip) · [Internet Archive files](https://archive.org/download/qsol-recovery-grouped-163.private/) · [Restore instructions and SHA-256 checks](research/evidence/ARCHIVE-010/restore-2026-12-15.md)
-
-The ZIP restores 44 project groups across 82 folders. On 15 December, all 163 paths and SHA-256 hashes matched across the Internet Archive download, the [Firebase readback](research/evidence/ARCHIVE-010/firebase-163-readback-summary.json) and the grouped inventory.
-
-The other 16 files were handled separately. The [Figshare dataset 10.6084/m9.figshare.35324578.v1](https://doi.org/10.6084/m9.figshare.35324578.v1) provides the 179-file inventory, catalogue and offline verifier. The [OSF retrospective study](https://osf.io/kqz42/overview) documents the checks. Its DOI is unconfirmed.
-
-**New repository research deposit:** [IDENTITY-001 — The Identity Boundaries](research/evidence/IDENTITY-001/README.md) · 13 December 2026. Three source-pinned identity contracts (INV-007–009), executable references and evidence; separate editorial review and public-stage admission pending.
-
-**ALEXANDRIA-004 — ETQ-303 archival recovery:** [Figshare preprint](https://doi.org/10.6084/m9.figshare.35307301.v1) · [Original deposit on Internet Archive](https://archive.org/details/qsol-imc-etq-303-v3.0.1) · [Research record and verification fingerprints](research/evidence/ALEXANDRIA-004/README.md). The [13 December readback](evidence/archive-008/remote.json) checked the Figshare and DataCite metadata and matched seven Internet Archive originals. [Two offline computational replays](research/evidence/ALEXANDRIA-004/replay/README.md) passed. Recovery manuscript redistribution rights remain unresolved.
-
-The v2.0.0 edition — **The Sovereign Institute** — brings together the following collections:
-
-| Collection | Holdings |
-| --- | ---: |
-| DOI bibliography records | 1,077 |
-| Academia manuscript editions | 297 |
-| Searchable catalogue identities | **1,374** |
-| Restored Authorea preprints | 26 |
-| Distinct original research files | **337** |
-| Original PDFs | 296 |
-| DOCX manuscripts | 33 |
-| Text works | 1 |
-| Original research packages | 2 |
-| Supplementary files | 5 |
-| Total original research bytes | 54,612,433 |
-
-Bibliographic records and manuscript editions may describe the same work. Research files are counted once by SHA-256; catalogue identities are not a count of unique scientific works.
+- [IDENTITY-001 — The Identity Boundaries](https://qsol-imc.com/research/accessions/identity-001/) documents INV-007 through INV-009. [Executable references and evidence](research/evidence/IDENTITY-001/README.md)
+- [ALEXANDRIA-004 — ETQ-303 archival recovery](https://qsol-imc.com/research/accessions/alexandria-004/) links the [Figshare preprint](https://doi.org/10.6084/m9.figshare.35307301.v1), [original deposit](https://archive.org/details/qsol-imc-etq-303-v3.0.1) and [verification fingerprints](research/evidence/ALEXANDRIA-004/README.md). The [readback](evidence/archive-008/remote.json) matched seven originals and [two offline replays](research/evidence/ALEXANDRIA-004/replay/README.md) passed. Recovery manuscript redistribution rights remain unresolved.
+- [Accession procedure](research/accessions/README.md) describes how evidence, rights and editorial review determine what enters the catalogue.
 
 ## Explore the institute
 
@@ -74,14 +89,14 @@ Search by title, author, DOI, local identifier or recorded research programme. F
 - Deterministic public staging and portable archive generation using Python standard-library tooling.
 - Content-addressed research files, SHA-256 verification and persistent catalogue identifiers.
 - Responsive, keyboard-accessible interfaces and offline search.
-- Automated verification and GitHub Pages deployment from main.
+- Automated verification and GitHub Pages deployment from `main`.
 
 ## Run locally
 
-Requires Git, Python 3.11 or later and a web browser. These examples use [uv](https://docs.astral.sh/uv/); system Python can run the same scripts directly.
+Use Git, Python 3.11 or later and a web browser. These examples use [uv](https://docs.astral.sh/uv/) and the GNU `sha256sum` utility. System Python can run the same scripts directly.
 
 ```bash
-git clone https://github.com/QSOLKCB/QSOL-IMC.git
+git clone --branch v2.5.0 --depth 1 https://github.com/QSOLKCB/QSOL-IMC.git
 cd QSOL-IMC
 
 archive_run=$(mktemp -d "${TMPDIR:-/tmp}/qsol-institute.XXXXXX")
@@ -90,11 +105,11 @@ uv run --no-project python -m http.server 8000 \
   --bind 127.0.0.1 --directory "$archive_run/site"
 ```
 
-Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/). Serve the generated public stage, not the source checkout.
+Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/). The server exposes only the generated public site.
 
 ### Portable edition
 
-After stopping the server with Ctrl+C, use the same shell:
+After stopping the server with Ctrl+C, build and restore the ZIP in the same shell.
 
 ```bash
 uv run --no-project python -B tools/pages/portable_full_text.py \
@@ -104,40 +119,51 @@ sha256sum "$archive_run/QSOL-IMC-portable.zip"
 
 Open `restored/index.html` directly in a browser. Search, citation exports and local research downloads work without an internet connection.
 
-For reproducibility, use the [v2.0.0 tag](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.0.0) in place of the moving main branch. See [Getting started](GETTING_STARTED.md) for verification commands and restoration procedures.
+The [v2.5.0 tag](https://github.com/QSOLKCB/QSOL-IMC/tree/v2.5.0) fixes the source version for these commands. The portable ZIP contains the staged website. Use the [recovery ZIP](research/evidence/ARCHIVE-010/restore-2026-12-15.md) for the complete 163-file collection. External links require a network connection.
 
 ## Preservation and verification
 
-The archive preserves original research bytes, creator attribution, edition-specific licences and provenance. Independent preservation copies are available through the Alexandria initiative:
+The [v2.5.0 release checks](https://github.com/QSOLKCB/QSOL-IMC/actions/runs/50935350687) covered 73 Pages regression tests, 2,297 staged files and 41,624 internal links. The independent build and offline restoration produced identical [file ledgers](research/evidence/DE-001/public-stage-comparison.json).
+
+To verify the restored website, run these commands in the same shell.
+
+```bash
+uv run --no-project python -B tools/pages/ledger.py "$archive_run/restored" "$archive_run/pages.sha256"
+printf '%s  %s\n' 949e307e4b8463754dc25642aa84971de08778baf5284425569563e99ca9d74a "$archive_run/pages.sha256" | sha256sum --check
+```
+
+### Alexandria preservation copies
 
 - [ALEXANDRIA-001 — Infrastructure source](https://archive.org/details/qsol-imc-v0-3-0-infrastructure-source)
 - [ALEXANDRIA-002 — Public research selection](https://archive.org/details/qsol-imc-archive-002-public-selection-1)
 
 ALEXANDRIA-003, the Legacy Collection edition, has been prepared and restoration-tested. Its frozen source and verification receipts are maintained separately from the current institute.
 
-The v2.0.0 qualification covered 46 tests, 39,927 internal links, nine browser configurations and all 337 original research payload hashes.
-
-[Release notes](RELEASE_NOTES_v2.0.0.md) · [Qualification evidence](evidence/archive-007/) · [Preservation guide](PRESERVATION.md) · [Roadmap](ROADMAP.md)
+[Getting started](GETTING_STARTED.md) · [Preservation guide](PRESERVATION.md) · [Roadmap](ROADMAP.md) · [v2.0.0 historical release notes](RELEASE_NOTES_v2.0.0.md) · [v2.0.0 qualification](evidence/archive-007/)
 
 ## Cite QSOL-IMC
 
-Slade, T. (2026). *QSOL-IMC v2.0.0 — The Sovereign Institute: An Offline-First Research Preservation and Discovery Platform*. figshare. Software metadata record.
+**Current software release**
 
-**DOI:** [10.6084/m9.figshare.35275345.v1](https://doi.org/10.6084/m9.figshare.35275345.v1)
+QSOL-IMC (2026). *[QSOL-IMC v2.5.0 — THE RESURRECTION](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)*. GitHub. [Source commit](https://github.com/QSOLKCB/QSOL-IMC/commit/b8bd80cd99e941b074353c299899ae91a66ba972)
 
-### Institutional research protocol (OSF registration)
+For individual works, cite the creators, version and identifier on the research record.
 
-Slade, T. (2026, December 10). *QSOL-IMC — Research Sovereignty by Design: A Protocol for Evaluating Independent Scholarly Preservation, Reproducibility and Infrastructure Resilience*. [https://doi.org/10.17605/OSF.IO/Q3XH8](https://doi.org/10.17605/OSF.IO/Q3XH8)
+### Historical software deposit · v2.0.0
 
-**Registration DOI:** [10.17605/OSF.IO/Q3XH8](https://doi.org/10.17605/OSF.IO/Q3XH8). The [DataCite observation](evidence/archive-008/remote.json) corroborates the owner’s registration citation. This identifies the preservation protocol, not the v2.0.0 software release or the IDENTITY-001 research note.
+[![v2.0.0 software DOI](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35275345.v1-blue)](https://doi.org/10.6084/m9.figshare.35275345.v1)
 
-**ORCID:** [0009-0002-4515-9237](https://orcid.org/0009-0002-4515-9237)
+Slade, T. (2026). *QSOL-IMC v2.0.0 — The Sovereign Institute: An Offline-First Research Preservation and Discovery Platform*. Figshare. This DOI identifies the v2.0.0 software metadata record.
 
-For individual research works, cite their credited creators and edition-specific identifiers rather than the institute software DOI.
+### Institutional research protocol
+
+[![OSF Registration DOI](https://img.shields.io/badge/OSF_DOI-10.17605%2FOSF.IO%2FQ3XH8-blue)](https://doi.org/10.17605/OSF.IO/Q3XH8)
+
+Slade, T. (2026, December 10). *[QSOL-IMC — Research Sovereignty by Design: A Protocol for Evaluating Independent Scholarly Preservation, Reproducibility and Infrastructure Resilience](https://doi.org/10.17605/OSF.IO/Q3XH8)*. OSF. [DataCite observation](evidence/archive-008/remote.json) · [Author ORCID](https://orcid.org/0009-0002-4515-9237)
 
 ## Licence
 
-The original archive infrastructure is distributed under the [Mozilla Public License 2.0](LICENSE). Research artifacts retain their own licences and attribution; inclusion does not imply peer review or independent scientific validation. See [Licensing and attribution policy](LICENSING.md) and [Academic standards](ACADEMIC_STANDARDS.md).
+The archive infrastructure uses the [Mozilla Public License 2.0](LICENSE). Research materials retain their own licences and attribution. Inclusion does not imply peer review or independent scientific validation. See the [licensing and attribution policy](LICENSING.md) and [academic standards](ACADEMIC_STANDARDS.md).
 
 ---
 
