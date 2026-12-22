@@ -204,12 +204,13 @@
     "research/artifacts/manifest.json": "47e8613ceeff741f6a2ef9a59b447b7e498db50caec6a462d359fac9a2bc47a8",
     "research/evidence/ZENODO-001/observations.json": "4bfb9ca57a98cde87588469befbe9604f266aa18f86a475ec55d5d17ee4b768f",
     "tools/pages/repository-bundles.json": "e40a4167168e35b39427f41cf53dd2ac7eb8e80a89c9e03d6f0921ef04418ca9",
-    "research/accessions/manifest.json": "bb8be5d137ea6cfa85802e9af1e9bb7c6c6aac1fa87830719a1ae242b523494b",
+    "research/accessions/manifest.json": "4aa5e8dc3e2b8ad83308626a01d4c6fa0e4e39fab0251f24b4cb9186d8291355",
     "research/accessions/schema.json": "5783d4c0072e6d2509c571ae3ff0129c842e8c1889ed70d1bc23dbcb4e1a88e6",
-    "research/accessions/reviews.json": "49fb5d883ac4dd3dcb0087a0516bb91189a1f6a9a998eada0c71d01bd7943672",
+    "research/accessions/reviews.json": "e6903ca8c51b9122d9598bd7eb4066a7c0f456f3479b86c6e8297bef662ca85b",
     "research/evidence/SOFTWARE-002/registry.json": "4241729814185b33c0b7df7063427e40cbad20647c5c775b46b56857f858263e",
     "research/software/projects.json": "3a2d9199302030ca0588cc83888fcacee43526c1baeec41a7487d6f578cf5a46",
-    "tools/pages/recovery-markdown.json": "7ca38f21dbe9a424ebbccbf01549f38778997783f9c25cf0841f13ba11f1eec2"
+    "tools/pages/recovery-markdown.json": "7ca38f21dbe9a424ebbccbf01549f38778997783f9c25cf0841f13ba11f1eec2",
+    "research/evidence/SOFTWARE-004/releases.json": "509472a18c8f681f7d37fa2b58488c4ee325ff35011404bfcf945754a38639dc"
   },
   "optional_citation": "e632bd26e3bcb34caad213272d961cafa60ed927339c6548fd4b569e311853b8",
   "optional_mirrors": {
@@ -255,7 +256,10 @@
     "QSOL-ARCHIVE-010-0001",
     "QSOL-ARCHIVE-010-0002",
     "RES-RAG-PREPRINT",
-    "RES-RAG-SOFTWARE"
+    "RES-RAG-SOFTWARE",
+    "AIPAP-030",
+    "CULTOGRAPHY-100",
+    "QSOL-NEXUS-220"
   ],
   "software_projects": [
     "GALAXY",

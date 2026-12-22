@@ -10,7 +10,10 @@ import observatory as sw
 from accession_reader import citations
 from full_text import CATALOGUE
 from stage import POLICY, ROOT, assemble
+from test_scholarly import Metadata
 from unified import search_records
+
+RELEASE_IDS = {'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220'}
 
 
 class ObservatoryTests(unittest.TestCase):
@@ -20,7 +23,7 @@ class ObservatoryTests(unittest.TestCase):
         cls.files, _ = assemble(ROOT, cls.policy)
         cls.selection = cls.policy['software_projects']
         cls.inputs = {k: json.loads((ROOT/k).read_bytes()) for k in
-                      [sw.PROJECTS, sw.REGISTRY, 'research/records.json']}
+                      [sw.PROJECTS, sw.REGISTRY, sw.RELEASES, 'research/records.json']}
         cls.data = json.loads(cls.files[sw.PROJECTS])
         cls.census = json.loads((ROOT / 'research/evidence/SOFTWARE-002/census.json').read_bytes())
 
@@ -28,6 +31,7 @@ class ObservatoryTests(unittest.TestCase):
         source = copy.deepcopy(self.inputs)
         source[sw.PROJECTS]['projects'].reverse()
         source[sw.REGISTRY]['observations'].reverse()
+        source[sw.RELEASES]['releases'].reverse()
         self.assertEqual(sw.join(source, self.selection, self.files), self.data)
         for roster in ([], self.selection[:-1], self.selection + ['RSH'], self.selection * 2):
             with self.assertRaises(ValueError):
@@ -77,23 +81,84 @@ class ObservatoryTests(unittest.TestCase):
                          set(self.policy['accession_ids']))
         admitted = [r for r in accessions.records(self.files) if r['classification'] == 'Software']
         zenodo = {*aliases.values(), 'GALAXY-060', 'OPT-110'}
-        self.assertEqual({r['id'] for r in admitted}, zenodo | {'RES-RAG-SOFTWARE'})
+        self.assertEqual({r['id'] for r in admitted}, zenodo | {'RES-RAG-SOFTWARE'} | RELEASE_IDS)
         for key, target in aliases.items():
             self.assertNotIn(key, rows)
             self.assertIn(key, rows[target]['terms'])
         for r in admitted:
             entry = citations(r, 'https://qsol-imc.com/' + accessions.path_for(r['id']))
             csl, = json.loads(entry['json'])
-            self.assertEqual((csl['type'], csl['version'], csl['DOI']), ('software', r['version'], r['doi']))
-            self.assertEqual(len(r['authors']), 1 if r['id'] in zenodo else 9)
+            self.assertEqual((csl['type'], csl['version'], csl.get('DOI')), ('software', r['version'], r['doi']))
+            self.assertEqual(len(r['authors']), 9 if r['id'] == 'RES-RAG-SOFTWARE' else 1)
             self.assertEqual(csl['author'], [{'literal': person['name']} for person in r['authors']])
             self.assertIn('TY  - COMP', entry['ris'])
+            if r['id'] in RELEASE_IDS:
+                self.assertIsNone(r['doi'])
+                self.assertEqual(r['doi_status'], 'unknown')
+                self.assertNotIn('DOI', csl)
+                self.assertNotIn('DO  - ', entry['ris'])
+                for text in entry.values():
+                    self.assertNotIn('10.5281/', text)
+                    self.assertNotIn('10.6084/', text)
+                    self.assertNotIn(r['accession_date'], text)
+                    self.assertIn(r['version'], text)
+                continue
             self.assertIn('DO  - ' + r['doi'], entry['ris'])
             for value in entry.values():
                 self.assertEqual(value.count(r['doi']), 1)
                 self.assertEqual(value.count('10.5281/'), int(r['id'] in zenodo))
                 self.assertNotIn('ChatGPT', value)
                 self.assertNotIn('2026-12-13', value)
+
+    def test_source_release_identity_and_scope(self):
+        self.assertNotIn(sw.RELEASES, self.files)
+        releases = self.data['source_releases']
+        self.assertEqual({r['id'] for r in releases}, RELEASE_IDS)
+        admitted = {r['id']: r for r in accessions.records(self.files)}
+        records, _ = search_records(self.files)
+        projected = {r['id']: r for r in records}
+        references = {'AIPAP-030': {'ALEXANDRIA-004', 'qsol-r0034'}, 'CULTOGRAPHY-100': set(),
+                      'QSOL-NEXUS-220': {'qsol-r0619', 'qsol-r1124'}}
+        proof = ROOT / 'research/evidence/SOFTWARE-004'
+        results = {x['id']: x for x in json.loads((proof / 'results.json').read_bytes())}
+        drafts = json.loads((proof.parent / 'SOFTWARE-003/drafts.json').read_bytes())['records']
+        for p in releases:
+            key, path = p['id'], p['path']
+            row = admitted[key]
+            draft = next(d for d in drafts if d['repository'] == p['repository'])
+            self.assertEqual(p['commit'], draft['commit'])
+            self.assertEqual(p['commit'], results[key]['commit'])
+            self.assertEqual(row['title'], draft['title'])
+            self.assertEqual(row['publication_date'], draft['github_published_at'][:10])
+            self.assertEqual(row['version'], draft['version'])
+            self.assertEqual(row['authors'][0]['orcid'], '0009-0002-4515-9237')
+            self.assertEqual(row['authors'][0]['name'], 'Trent Slade')
+            self.assertEqual(row['visibility'], 'metadata only')
+            self.assertFalse(projected[key].get('download') or projected[key]['full_text'])
+            self.assertEqual(projected[key]['date'], p['issued'])
+            self.assertEqual({e['target'] for e in row['relationships']
+                              if e['relation'] == 'associated research'}, references[key])
+            head = Metadata(self.files[path])
+            self.assertNotIn('citation_doi', head.tags)
+            self.assertEqual(head.jsonld['@type'], 'SoftwareSourceCode')
+            self.assertEqual(head.jsonld['codeRepository'],
+                             f"https://github.com/{p['repository']}/tree/{p['commit']}")
+            self.assertEqual(head.jsonld['datePublished'], p['issued'])
+            self.assertNotIn('sameAs', head.jsonld)
+            self.assertIn(('software/index.html#' + p['name'].lower()).encode(), self.files[path])
+            self.assertIn(('../accessions/' + key.lower() + '/index.html').encode(), self.files[sw.INDEX])
+            self.assertIn(draft['release_url'].encode(), self.files[sw.INDEX])
+            self.assertIn(path.removesuffix('index.html').encode(), self.files['sitemap.xml'])
+
+    def test_reject_unbound_source_releases(self):
+        for field, value in [('tag', 'v9.0.0'), ('id', 'NEXUS-100'), ('commit', '1' * 40),
+                             ('author', 'Someone else'), ('published_at', '2026-12-22T00:00:00Z'),
+                             ('licence', 'CC BY 4.0'), ('repository', 'QSOLKCB/NEXUS'),
+                             ('release_url', 'https://github.com/QSOLKCB/NEXUS'), ('file_sha256', {})]:
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                inputs = copy.deepcopy(self.inputs)
+                inputs[sw.RELEASES]['releases'][0][field] = value
+                sw.join(inputs, self.selection, self.files)
 
     def test_local_join_and_backlinks(self):
         self.assertIn(b'research/software/', self.files['sitemap.xml'])

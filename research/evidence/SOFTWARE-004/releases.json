@@ -1,0 +1,80 @@
+{
+  "schema": "qsol.software.releases.v1",
+  "observed_on": "2026-12-22",
+  "releases": [
+    {
+      "id": "AIPAP-030",
+      "repository": "QSOLKCB/AIPAP",
+      "title": "AIPAP: AI Perception Audio Protocol",
+      "version": "0.3.0",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 480257075,
+      "tag": "v0.3.0",
+      "release_url": "https://github.com/QSOLKCB/AIPAP/releases/tag/v0.3.0",
+      "published_at": "2026-12-13T09:25:32Z",
+      "commit": "916d72eb3058af3d5e29f114d99a2e3f31737432",
+      "tree": "58b4e4b10fb44baac761504666b805ae9ddabbde",
+      "file_sha256": {
+        "README.md": "b7d804c155995d67ccd1322038bbe915b73621c3e2dc8071c9ad6310738a0c16",
+        "CITATION.cff": "5558965178db4784d87009a83c6ab7423592bf6adee0b31c68469a6f8ccb2a5b",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "research/musical_invariants/README.md": "e3c72af29965d1640b663c1647ce36cb3dcfcad49f4f689f130b6235ca5918c6",
+        "aipap/__main__.py": "799771d487604bb809407f4c99f03a1dc628d7a91d5370864f2e3442d2c4d938",
+        "tests/test_multiresolution.py": "b458ac60867ef7405c8934e0565bd9dc93632b832630e23f85dd3b92ff7c90d5",
+        "docs/CLAIM_BOUNDARIES.md": "12a853bc15e186e324b17aaae55508cefc94075cba99debddc5be7bd77912eb0"
+      }
+    },
+    {
+      "id": "CULTOGRAPHY-100",
+      "repository": "QSOLKCB/CULTography",
+      "title": "CULTography: Computational Cultography — An Experimental Laboratory for Belief Dynamics",
+      "version": "1.0.0",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 465897212,
+      "tag": "v1.0.0",
+      "release_url": "https://github.com/QSOLKCB/CULTography/releases/tag/v1.0.0",
+      "published_at": "2026-12-02T06:24:14Z",
+      "commit": "a089581197eeb7c7177e78f46b78d764b8a8abee",
+      "tree": "a7f6d3de333ea42e1310dad916fe231a2cef96f1",
+      "file_sha256": {
+        "README.md": "80ad9867461b28bfc64dc1194a4f2839c30dd5a6fd757e62864f36761073d4b7",
+        "CITATION.cff": "c8d1d84c3158383b3b2eb6dd6bcb071e67cd1031c9f2fe28368ce9f7b9f8f093",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "RESEARCH-ARCHIVE.md": "136152e378a0f9e3971bae19f78021652902663dfa0ada59f0bd0daeeea73438",
+        "scripts/research_archive.py": "4f666cb58625d659ea3b6d624f69b904b9242863c33c607ae908217fb8e6581d",
+        "cultography/receipt.py": "ae83e03cb2d58d14f7dc487cbbc19fad25e7e1e281a4ffcaba96c77afaa813fe",
+        "EXPERIMENTS.md": "e7cc0aef0342bae3973fae44dc89c3a9f40ec4f315318ce28b9de8a0847e5cbe"
+      }
+    },
+    {
+      "id": "QSOL-NEXUS-220",
+      "repository": "QSOLKCB/QSOL-NEXUS",
+      "title": "QSOL NEXUS: Model-Independent Cognitive Substrate, AI Council, and Persistent Shared World",
+      "version": "2.2.0",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 483326240,
+      "tag": "v2.2.0",
+      "release_url": "https://github.com/QSOLKCB/QSOL-NEXUS/releases/tag/v2.2.0",
+      "published_at": "2026-12-15T14:05:53Z",
+      "commit": "71fc87fc176ee82a9c6591fa05cb5d69f11722a6",
+      "tree": "c0c4dea04521c78db305e8b26e58202837dafb34",
+      "file_sha256": {
+        "README.md": "a8f8a545cc656b41ccc3da3bd575489590157ae9a01a7f7a622e15f63eb613da",
+        "CITATION.cff": "2945fe043f95c778a4660e1f6813b8732ac18b71c3ebe118266449eec2145740",
+        "LICENSE": "1b50305de8d9ae6d1315f181d2f58faa18ef4b8432cadb1c0fd24bf8f2de0337",
+        "CLAIMS.md": "bb20c383258bba81c7a01238132d1bff12615f3792e2a0d06e413292ea57b6d9",
+        "THIRD_PARTY.md": "8c93595525e59bee67e376119f1fc0674ebc15cebdf10277061230b738bf1f6b",
+        "NOTICE": "cbc5ae04ab8b0867ee9cb5652ab828278d213dab8313eb308ebec5da5db3adfe",
+        "docs/SQLITE_PROJECTION.md": "63e77654ff6f807e00c6dcea4bd33f9ad0ae3f85ac853abc1c3668f8a81e804d",
+        "src/nexus_runtime/sqlite_index.py": "43cf9cb13aae5385bb46cc987ab7079dd8cfaedbe5c844a7d522f5543d32c00b",
+        "tests/test_world_continuity.py": "e0dca05e014ed2e89ab1065214a99ccca5cb85e2934549348ccf78edc1fe2eaa",
+        "tests/test_world_lattice.py": "88b51fe08e1d1a9131c9c1e8c694a00b50e20e7a354c92fd2686198c4ef9aee3",
+        "web_tests/test_public_web.py": "2cd4379b6bd912064e5fce23e1c5599dc036eb76bce0f2b90f536ca4366781db",
+        "web_tests/test_research_dashboard.py": "60287c6df116e30ed2f7d6af55ba209673ec8239f75584133336811cfd8a802d"
+      }
+    }
+  ]
+}

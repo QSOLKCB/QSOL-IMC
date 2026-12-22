@@ -85,6 +85,12 @@ def reader(row, local, base, documents=False):
         data.setdefault('author', []).append(author)
     if row['version']:
         data['version'] = row['version']
+    if row['classification'] == 'Software' and row['verification'] == 'source pinned' and not asset:
+        sources = [s for s in row['sources'] if s['role'] == 'software implementation']
+        if len(sources) == 1:
+            source = sources[0]
+            data['@type'] = 'SoftwareSourceCode'
+            data['codeRepository'] = f'https://github.com/{source["repository"]}/tree/{source["commit"]}'
     if row['publication_date']:
         data['datePublished'] = row['publication_date']
         head += meta('citation_publication_date', row['publication_date'].replace('-', '/'))

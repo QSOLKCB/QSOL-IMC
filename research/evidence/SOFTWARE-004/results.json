@@ -1,0 +1,35 @@
+[
+  {
+    "commit": "916d72eb3058af3d5e29f114d99a2e3f31737432",
+    "id": "AIPAP-030",
+    "percept_sha256": "c167694d60661ceac1d01d6504cbd8b5db77286ce09b28a342629b03046735d7",
+    "profile": "qsol-map-multiresolution-v0.2",
+    "tests": 205
+  },
+  {
+    "archive_bytes": 671728,
+    "archive_sha256": "3ce64d79e84029235c250e97c316c4f6ccdeaa7d8580d5ec35e8ec27c8dd28bc",
+    "commands": {
+      "audit": 7,
+      "discourse": 6,
+      "echo": 10,
+      "emerge": 9,
+      "masks": 7,
+      "propagate": 5,
+      "run": 5
+    },
+    "commit": "a089581197eeb7c7177e78f46b78d764b8a8abee",
+    "id": "CULTOGRAPHY-100",
+    "inputs": 44,
+    "receipts": 49,
+    "tests": 109
+  },
+  {
+    "commit": "71fc87fc176ee82a9c6591fa05cb5d69f11722a6",
+    "id": "QSOL-NEXUS-220",
+    "lattice_tests": 9,
+    "public_web_tests": 11,
+    "readme_contract": "README contract OK: mode=contract schema=1 policy=README.md_change_requires_README4AI.md_change_same_pull_request",
+    "sqlite_tests": 3
+  }
+]

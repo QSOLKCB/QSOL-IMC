@@ -14,9 +14,9 @@
   const software = document.getElementById('software-matches');
   const projects = new Map();
   for (const link of software?.children || []) {
-    const name = link.hash.slice(1).toUpperCase();
+    const name = link.dataset.release || link.hash.slice(1).toUpperCase();
     for (const [index, id] of link.dataset.records.split(' ').entries()) {
-      projects.set(id, {name, link, role: index ? 'Version' : 'Concept'});
+      projects.set(id, {name, link, role: link.dataset.release ? 'GitHub release' : (index ? 'Version DOI' : 'Concept DOI')});
     }
   }
   const output = document.getElementById('unified-results');
@@ -64,7 +64,7 @@
       const article = element('article','');
       article.dataset.resultId = row.id;
       const project = projects.get(row.id);
-      const kind = project ? project.role + ' DOI · ' + row.kind : row.kind;
+      const kind = project ? project.role + ' · ' + row.kind : row.kind;
       article.append(element('p', kind + ' · ' + row.type, 'result-kind'));
       const heading = element('h2','');
       const link = element('a',row.title);

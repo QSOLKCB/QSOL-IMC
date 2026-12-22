@@ -735,6 +735,153 @@
           "evidence": "Keep RES-RAG-SOFTWARE for dated metadata corrections. Add a linked record for a separately citable revision and preserve the companion DOI."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "AIPAP-030",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "GitHub release 480257075 on 2026-12-13 matches AIPAP v0.3.0 and its versioned CITATION.cff. No DOI established for this edition."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "CITATION.cff names Trent Slade. The profile name preserves QSOL-MAP lineage. No authorship of the separate music inputs or archive is inferred. The ORCID and institute affiliation were cross-checked against the QSOL-IMC citation."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Tag and checkout agree on 916d72eb3058af3d5e29f114d99a2e3f31737432. SOFTWARE-004 records the tree, source hashes and GitHub release timestamp."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "This record describes the released source. Recordings, musical works and the ETQ-303 archive retain their own terms."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only a generated PCM signal was used for the reference check. No source recordings, audio sidecars or listener data are hosted."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "A matching digest establishes reproducibility for this fixture. It says nothing about perceived sound, artistic similarity or subjective experience."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "All 205 reference tests passed. The documented 1,408-sample mono signal at 96 kHz reproduced the published percept SHA-256 recorded in the replay results. Reproduced with SOFTWARE-004/replay.py."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "File corrections under AIPAP-030 with the release, disputed field and source. Preserve the tag and review a new software edition separately."
+        }
+      ],
+      "record_sha256": "f3b59f954928699791e4e2f224185618f162f1f6c458c7d373fd0f513a505dd2"
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "CULTOGRAPHY-100",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "GitHub release 465897212 on 2026-12-02 matches CULTography v1.0.0 and its versioned CITATION.cff. No DOI established for this edition."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "CITATION.cff and the proposed deposit metadata agree on Trent Slade. Preserve Hansen and Ghrist as prior work and Urner and Buchanan as discussion credits. The ORCID and institute affiliation were cross-checked against the QSOL-IMC citation."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Tag and checkout agree on a089581197eeb7c7177e78f46b78d764b8a8abee. SOFTWARE-004 records the tree, source hashes and GitHub release timestamp."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The cited software uses Apache-2.0. This entry hosts metadata only. It does not redistribute the rebuilt research archive or the literature it cites."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "All 44 inputs are synthetic. The entry contains no individual belief data or correspondence."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "These finite examples do not classify people or provide empirical evidence about communities. The analysis of Theorem 5.15 remains subject to independent mathematical review."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "The tagged suite passed 109 tests. Rebuilding and verifying the research archive reproduced 49 receipts from 44 synthetic inputs. Five fixtures run through both inference and propagation. Reproduced with SOFTWARE-004/replay.py."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "File corrections under CULTOGRAPHY-100 with the release, disputed field and source. Preserve the tag and review a new software edition separately."
+        }
+      ],
+      "record_sha256": "b280d4a19f0b904f95d63790dffa917ee0e9e5dbc2983580b1cf71e2ad9b422d"
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "QSOL-NEXUS-220",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "GitHub release 483326240 on 2026-12-15 matches QSOL-NEXUS v2.2.0 and its versioned CITATION.cff. No DOI established for this edition."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The citation names Trent Slade and supplies his ORCID. The record preserves the NOTICE credits for Craig, de Bono and the QSOL predecessors without inferring coauthorship. The ORCID and institute affiliation were cross-checked against the QSOL-IMC citation."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Tag and checkout agree on 71fc87fc176ee82a9c6591fa05cb5d69f11722a6. SOFTWARE-004 records the tree, source hashes and GitHub release timestamp."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "Apache-2.0 covers the original software subject to its NOTICE and file-specific terms. Archived material, third-party components, model weights and services retain separate terms."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Selected tests ran on temporary local fixtures. No operator records, private Arks, database contents or model files enter the catalogue."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "A council vote records a judgement. The index can be rebuilt from the World Ark and confers no authority on its contents."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "The README contract passed, along with 11 public web checks, 9 LATTICE checks and 3 selected SQLite checks covering reconstruction, ordered results and preservation of the source. Reproduced with SOFTWARE-004/replay.py."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "File corrections under QSOL-NEXUS-220 with the release, disputed field and source. Preserve the tag and review a new software edition separately."
+        }
+      ],
+      "record_sha256": "d99883a00f526601ccd60b98f9a9769f8daaceb2bac1ea883ab5124b40ba3879"
     }
   ]
 }

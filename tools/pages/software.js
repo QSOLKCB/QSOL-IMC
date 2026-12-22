@@ -11,9 +11,11 @@
   }));
   function filter(value) {
     const words = value.trim().toLowerCase().replace(/^https?:\/\/doi\.org\//, '').split(/\s+/);
+    // NEXUS is the geometry project. QSOL-NEXUS has its own software record.
+    const exact = words.length === 1 && projects.find(p => p.article.id === words[0]);
     let count = 0;
     for (const {article, tile, terms} of projects) {
-      const show = words.every(word => terms.includes(word));
+      const show = exact ? article === exact.article : words.every(word => terms.includes(word));
       article.hidden = tile.hidden = !show;
       if (show) count++;
     }

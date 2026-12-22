@@ -15,6 +15,7 @@ ROOT = 'research/software/'
 INDEX = ROOT + 'index.html'
 PROJECTS = ROOT + 'projects.json'
 REGISTRY = 'research/evidence/SOFTWARE-002/registry.json'
+RELEASES = 'research/evidence/SOFTWARE-004/releases.json'
 HERE = Path(__file__).parent
 
 
@@ -23,6 +24,40 @@ def check_revision(revision):
         require(re.fullmatch('[a-f0-9]{40}', revision[key]), 'invalid source revision')
     if 'tag' in revision:
         require(re.fullmatch(r'v\d+\.\d+\.\d+', revision['tag']), 'invalid tag')
+
+
+def source_releases(evidence, admitted, names):
+    """Bind tagged source editions to reviewed accessions without creating DOI families."""
+    require(evidence['schema'] == 'qsol.software.releases.v1', 'unexpected release evidence')
+    profiles = []
+    for release in sorted(evidence['releases'], key=lambda r: r['id']):
+        key, repo = release['id'], release['repository']
+        row = admitted.get(key)
+        check_revision(release)
+        name = repo.removeprefix('QSOLKCB/')
+        require(re.fullmatch(r'[a-zA-Z0-9_-]+', name) and name.lower() not in names
+                and repo == 'QSOLKCB/' + name, 'invalid or duplicate release project')
+        names.add(name.lower())
+        require(row and row['classification'] == 'Software' and row['verification'] == 'source pinned'
+                and row['doi'] is None and row['doi_status'] == 'unknown' and not accessions.download(row)
+                and row['title'] == release['title'] and row['licence'] == release['licence']
+                and row['publication_date'] == release['published_at'][:10]
+                and row['version'] == release['version'] and release['tag'] == 'v' + row['version']
+                and [p['name'] for p in row['authors'] or []] == [release['author']],
+                'release metadata differs from accession')
+        implementation = [s for s in row['sources'] if s['role'] == 'software implementation']
+        links = [e['target'] for e in row['relationships'] if e['relation'] == 'software implementation']
+        require(len(implementation) == 1 and implementation[0]['repository'] == repo
+                and implementation[0]['commit'] == release['commit']
+                and set(implementation[0]['paths']) == release['file_sha256'].keys()
+                and links == [release['release_url']]
+                and links[0] == f'https://github.com/{repo}/releases/tag/{release["tag"]}',
+                'source release or tag differs from accession')
+        profiles.append(dict(id=key, name=name, path=accessions.path_for(key), repository=repo,
+                             tag=release['tag'], commit=release['commit'], issued=row['publication_date'],
+                             discipline=row['discipline'], summary=row['summary'], licence=row['licence'],
+                             author=release['author'], verification=row['evidence'][0]))
+    return profiles
 
 
 def join(inputs, roster, files):
@@ -114,7 +149,10 @@ def join(inputs, roster, files):
         require(versions and {v['doi'] for v in versions} == set(family), 'incomplete software family')
         result.append(dict(p, versions=versions, concept=concept))
     require(used == set(observations), 'unselected software identity')
-    return dict(selection, projects=result)
+    releases = source_releases(inputs[RELEASES], {r['id']: r for r in accessions.records(files)},
+                               {name.lower() for name in roster})
+    return dict(selection, projects=result, source_releases=releases,
+                releases_observed_on=inputs[RELEASES]['observed_on'])
 
 
 def release_links(repo, release):
@@ -185,32 +223,52 @@ def mark(name):
             'stroke-width="1.5" aria-hidden="true">' + paths.get(name, '') + '</svg>')
 
 
+def release_html(r):
+    repo = 'https://github.com/' + r['repository']
+    return f'''<article class="sw-project" id="{r['name'].lower()}" tabindex="-1">
+<header><div><p class="eyebrow">{escape(r['discipline'])} / GitHub release</p>
+<h2>{r['name']}</h2></div><nav>{local_link(r, 'Cite record')}<a href="#collection">All projects ↑</a></nav></header>
+<p class="sw-lede">{escape(r['summary'])}</p>
+<p>{escape(r['author'])} · <time>{r['issued']}</time> · {escape(r['licence'])} · {r['id']}</p>
+<p class="sw-source">Source {release_links(repo, r)} · {local_link(r, 'Evidence and limits')}</p>
+<p class="sw-note">{escape(r['verification'])}</p></article>'''
+
+
 def apply_software(files, inputs, roster):
     require(not any(k.startswith(ROOT) for k in files), 'software output collision')
     data = join(inputs, roster, files)
     local = accessions.targets(files)
     files[PROJECTS] = (json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode()
-    links, articles = [], []
+    release_links_html, links, articles = [], [], []
+    for r in data['source_releases']:
+        slug = r['name'].lower()
+        release_links_html.append(f'''<a href="#{slug}" class="sw-tile"><strong>{r['name']}</strong>
+<span>{escape(r['discipline'])}</span><small>{r['tag']} · {r['issued']} →</small></a>''')
+        articles.append(release_html(r))
     for p in data['projects']:
         slug = p['name'].lower()
         count = len(p['versions'])
         links.append(f'''<a href="#{slug}" class="sw-tile sw-{slug}"><strong>{p['name']}{mark(p['name'])}</strong>
 <span>{escape(p['programme'])}</span><small>{count} version{'s' if count != 1 else ''} →</small></a>''')
         articles.append(project_html(p, local))
-        for record in [p['concept'], *p['versions']]:
+    for p in [*data['source_releases'], *data['projects']]:
+        records = [p['concept'], *p['versions']] if 'concept' in p else [p]
+        for record in records:
             path = record['path']
-            back = anchor('../../software/index.html#' + slug, p['name'] + ' · Software observatory')
+            back = anchor('../../software/index.html#' + p['name'].lower(), p['name'] + ' · Software observatory')
             require(files[path].count(b'</main>') == 1, 'ambiguous software reader')
             files[path] = files[path].replace(b'</main>', ('<nav>' + back + '</nav></main>').encode())
-    body = f'''<section class="sw" id="collection"><p class="eyebrow">Research software / {data['observed_on']}</p>
+    body = f'''<section class="sw" id="collection"><p class="eyebrow">Research software / {data['releases_observed_on']}</p>
 <h1>Software observatory</h1>
 <p class="sw-lede">Find a citable release, inspect its source and see what the evidence supports.</p>
 <div class="sw-tools"><form hidden role="search"><label for="sw-query">Filter projects</label>
 <input id="sw-query" type="search" placeholder="Project, language, version or DOI">
 <button type="reset">Clear</button><span role="status"></span></form>
 <a href="projects.json">Project data (JSON)</a></div>
-<nav class="sw-grid" aria-label="Software projects">{''.join(links)}</nav>
-<p class="sw-note">Citations work offline. Source links and demos need a connection. DataCite lists CC BY 4.0 for the deposits. Code licences vary.</p>
+<nav class="sw-grid sw-releases" aria-label="Tagged software releases">{''.join(release_links_html)}</nav>
+<nav class="sw-grid" aria-label="Archived software families">{''.join(links)}</nav>
+<p class="sw-note">Citations work offline. Source links and demos need a connection.
+The GitHub releases use local citation records. The archived DOI families were checked on {data['observed_on']}.</p>
 {''.join(articles)}<p><a href="../find/index.html">Search all research</a></p></section>'''
     files[INDEX] = page('Software observatory', body,
                         '<link rel="stylesheet" href="software.css"><script defer src="software.js"></script>')
