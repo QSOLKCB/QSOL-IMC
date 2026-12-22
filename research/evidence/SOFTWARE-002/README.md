@@ -30,6 +30,8 @@ All eight version records identify the same creator with ORCID 0009-0002-4515-92
 
 ## Reading the census
 
+> **Correction · 22 December 2026.** Dr. John Robitaille (Dr. J) created **ghostit**. Trent Slade confirmed that QSOLKCB’s copy was a fork and was deleted. The [historical census](census.json#L789-L801) preserves the observed GitHub flag. See the [correction and current review](../SOFTWARE-003/README.md#credits-and-corrections) for the attribution and the updated roster.
+
 The baseline is PR #32, commit `85a4028c368bd0719d3f325625a628811c96ae95`. A paginated public organisation search included forks. The 159 repositories have distinct numeric GitHub IDs. Each row pins the default-branch commit and tree. Repository metadata provided descriptions, language, licence hints and fork status. The review covered 42 CITATION.cff files across 29 repositories and 1,296 public release entries, including paginated QEC results. Release notes and GitHub metadata are mutable. A release ID and tag locate each recorded release hit.
 
 The scan used case-insensitive Git text search across README files, Markdown, CFF, text, reStructuredText, BibTeX, HTML, TOML, YAML, JSON, JavaScript, Python, TeX, CSV and SVG. The institute itself used its README, CITATION.cff, source catalogue, accession list, released bibliography and recovery records instead of counting generated reader copies. The DOI extraction focuses on Zenodo references with eight-digit identifiers, Figshare and OSF, with URL decoding and case folding. Known numeric test placeholders and held records were excluded. External literature citations were outside the software selection. Screenshots, binaries, old branch contents, private work, deleted releases and arbitrary registries were outside the scan.

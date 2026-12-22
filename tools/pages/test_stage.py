@@ -70,6 +70,17 @@ class PagesTests(unittest.TestCase):
         self.assertEqual([c["records"] for c in catalog],
                          [[r for r in c["records"] if r["doi"] in allowed] for c in sources])
         home = (self.out/"index.html").read_text()
+        for counter in ("total-nodes", "visible-nodes"):
+            self.assertEqual(home.count(f'id="{counter}">98</strong>'), 1)
+        self.assertIn('id="project-credits"', home)
+        self.assertIn("Dr. John Robitaille (Dr. J) created ghostit.", home)
+        self.assertNotIn("github.com/QSOLKCB/ghostit", home)
+        for name, credit in (("coin", "Sefray セーフ雷"), ("BLOCH", "罔 rō'nin")):
+            self.assertIn(f">{name}</a> — demonstration proposed by {credit}, visualisation by Trent Slade", home)
+        self.assertIn('href="https://github.com/QSOLKCB/res-rag-viz"', home)
+        self.assertIn('href="https://github.com/QSOLKCB/res-rag"', home)
+        self.assertIn("No separate DOI is proposed for the visualisation.", home)
+        self.assertNotIn("ghostit", (self.out/"app.js").read_text())
         self.assertIn("8 HISTORICAL DOI REFERENCES", home)
         doi = "10.6084/m9.figshare.35275345.v1"
         self.assertEqual(home.count(f'href="https://doi.org/{doi}"'), 1)

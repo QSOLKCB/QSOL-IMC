@@ -1,0 +1,191 @@
+{
+  "schema": "qsol.software.working-notes.v1",
+  "status": "Metadata proposals only. No accession IDs, permission to distribute, editorial approval or independent replay.",
+  "records": [
+    {
+      "repository": "QSOLKCB/AIPAP",
+      "classification": "Software",
+      "title": "AIPAP: AI Perception Audio Protocol",
+      "version": "0.3.0",
+      "authors": [
+        {
+          "name": "Trent Slade"
+        }
+      ],
+      "credit_notes": [
+        "The earlier QSOL-MAP name survives in profile identifiers.",
+        "Credit the individual recordings separately if the studies are discussed."
+      ],
+      "discipline": "Audio analysis",
+      "summary": "AIPAP measures properties of PCM audio with deterministic observation profiles. This release includes three exploratory music comparisons and an ETQ-303 archive checker.",
+      "release_url": "https://github.com/QSOLKCB/AIPAP/releases/tag/v0.3.0",
+      "github_published_at": "2026-12-13T09:25:32Z",
+      "commit": "916d72eb3058af3d5e29f114d99a2e3f31737432",
+      "paths": [
+        "README.md",
+        "CITATION.cff",
+        "LICENSE",
+        "research/musical_invariants/README.md"
+      ],
+      "doi": null,
+      "doi_status": "unknown",
+      "source_licence": "Apache-2.0",
+      "limitations": [
+        "ALEXANDRIA-004 used this revision as verification software. Its ETQ-303 identifier belongs to the underlying archive.",
+        "The later Musical Invariant II working manuscript and the six recordings are outside this software record."
+      ],
+      "observed_github_runs": [
+        {
+          "id": 49092372539,
+          "event": "push",
+          "name": "test",
+          "status": "success",
+          "attempt": 1
+        }
+      ],
+      "next_review": "Confirm the software identifier and distinguish the distribution from any manuscript. Recheck a generated signal using the release instructions."
+    },
+    {
+      "repository": "QSOLKCB/CULTography",
+      "classification": "Software",
+      "title": "CULTography: Computational Cultography — An Experimental Laboratory for Belief Dynamics",
+      "version": "1.0.0",
+      "authors": [
+        {
+          "name": "Trent Slade"
+        }
+      ],
+      "credit_notes": [
+        "The release acknowledges work by Jakob Hansen and Robert Ghrist and discussions with Kirby Urner and Ryan Buchanan. These are source and discussion credits."
+      ],
+      "discipline": "Computational social science",
+      "summary": "Seven computational experiments examine how local beliefs, public expression and inference interact in synthetic systems. The software preserves test cases and reproducible experiment records.",
+      "release_url": "https://github.com/QSOLKCB/CULTography/releases/tag/v1.0.0",
+      "github_published_at": "2026-12-02T06:24:14Z",
+      "commit": "a089581197eeb7c7177e78f46b78d764b8a8abee",
+      "paths": [
+        "README.md",
+        "CITATION.cff",
+        "LICENSE",
+        "RESEARCH-ARCHIVE.md"
+      ],
+      "doi": null,
+      "doi_status": "unknown",
+      "source_licence": "Apache-2.0",
+      "limitations": [
+        "The synthetic fixtures support bounded mathematical examples. They provide no evidence about identified people or communities.",
+        "The Theorem 5.15 discussion warrants separate mathematical review."
+      ],
+      "observed_github_runs": [
+        {
+          "id": 46823924480,
+          "event": "push",
+          "name": "Exact inference CI",
+          "status": "success",
+          "attempt": 1
+        },
+        {
+          "id": 46823924412,
+          "event": "push",
+          "name": "Laboratory Pages",
+          "status": "success",
+          "attempt": 1
+        }
+      ],
+      "next_review": "Confirm the software identifier and release scope. For an evidence deposit, check the 44 inputs and 49 expected receipts against the release archive procedure."
+    },
+    {
+      "repository": "QSOLKCB/QSOL-NEXUS",
+      "classification": "Software",
+      "title": "QSOL NEXUS: Model-Independent Cognitive Substrate, AI Council, and Persistent Shared World",
+      "version": "2.2.0",
+      "authors": [
+        {
+          "name": "Trent Slade"
+        }
+      ],
+      "credit_notes": [
+        "The project credits Euan R. A. Craig (DigitalEuan) for conceptual inspiration from GLM and Edward de Bono for parallel thinking. Retain the QSOL predecessor notices."
+      ],
+      "discipline": "Multi-agent systems",
+      "summary": "Version 2.2.0 provides a shared computational world, a council protocol and a public observatory. A local index supports historical lookups.",
+      "release_url": "https://github.com/QSOLKCB/QSOL-NEXUS/releases/tag/v2.2.0",
+      "github_published_at": "2026-12-15T14:05:53Z",
+      "commit": "71fc87fc176ee82a9c6591fa05cb5d69f11722a6",
+      "paths": [
+        "README.md",
+        "CITATION.cff",
+        "LICENSE",
+        "CLAIMS.md",
+        "THIRD_PARTY.md",
+        "NOTICE"
+      ],
+      "doi": null,
+      "doi_status": "unknown",
+      "source_licence": "Apache-2.0",
+      "limitations": [
+        "The geometry project NEXUS-100 is distinct. The QSOL NEXUS 2.0 formalisation has earlier records qsol-r0619 and qsol-r1124.",
+        "The scope excludes operator history, model files and any inference about live federation."
+      ],
+      "observed_github_runs": [
+        {
+          "id": 49554969593,
+          "event": "push",
+          "name": "README dual-surface contract",
+          "status": "success",
+          "attempt": 1
+        },
+        {
+          "id": 49554969897,
+          "event": "push",
+          "name": "Public QSOL observatory smoke tests",
+          "status": "success",
+          "attempt": 1
+        },
+        {
+          "id": 49554967881,
+          "event": "dynamic",
+          "name": "pages build and deployment",
+          "status": "success",
+          "attempt": 1
+        },
+        {
+          "id": 49554969756,
+          "event": "push",
+          "name": "NEXUS 2.1 extension hardening",
+          "status": "success",
+          "attempt": 1
+        },
+        {
+          "id": 49554970034,
+          "event": "push",
+          "name": "Python mock runtime tests",
+          "status": "success",
+          "attempt": 1
+        },
+        {
+          "id": 49554969766,
+          "event": "push",
+          "name": "NEXUS 2.0 release candidate",
+          "status": "success",
+          "attempt": 1
+        },
+        {
+          "id": 49554969704,
+          "event": "push",
+          "name": "NEXUS security regression",
+          "status": "success",
+          "attempt": 1
+        },
+        {
+          "id": 49554969651,
+          "event": "push",
+          "name": "Rust IRC TUI tests",
+          "status": "success",
+          "attempt": 2
+        }
+      ],
+      "next_review": "Reconcile this edition with the earlier 2.0 records, verify the identifier and select only public example data if a later software deposit is proposed."
+    }
+  ]
+}

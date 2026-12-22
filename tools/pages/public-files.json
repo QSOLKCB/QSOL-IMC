@@ -7,11 +7,11 @@
     "LICENSE": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
     "LICENSING.md": "48536f39797d319a83a032a6f791d1c2855929bf7aeb1c5299f01e74cb2c409f",
     "PRESERVATION.md": "9c9d7ce9a1c81946286bbfe138b3650707128899fe6590494f55d2f8d4097816",
-    "app.js": "c135450f8683a81eb296936e640003277078b760e5c61d85dcfd10a022da58ef",
+    "app.js": "83e1ad3240952465445b037632cfb4ee017a4e0c45c6f3f89a78f19acc712960",
     "assets/qsol-archive-banner.svg": "b9a472682e205ce0b1a33e02e4c02426213a137c93cb111b658653320d4c7b2a",
     "assets/qsol-constellation.svg": "9f91a9b7aa2ddc746252d5c39ea55553404efa7cd86778af8333abe4ceb6dc42",
     "effects.css": "ef6e1fd314106b9d172e47d4509d1a109519560ef2545900c26bdbc024d4ddc3",
-    "index.html": "dc63c52ecb1368654b0e8bedc8a10fa4c00c696190948de8ccc977dcf419f6ec",
+    "index.html": "075f16114390b6fbd1c3ced66601aeb4a1536914572da1ecee45f08795fa5d45",
     "research/artifacts/SONIFICATION/2ca65c6540d7051a77ed571b83f5a9df453094ec/LICENSE": "32ee9dbf6196874fc9d406c54a888a6c4cbb9aa4a7f35b46befeaff43a78fe85",
     "research/artifacts/SPECTRAL/9287041aebf93b7d33a5bea0a138c7f79024c596/LICENSE": "a6b756449377a6d3b14d4038d18a0c6d2be954095ae10c137983c97ec034cd6d",
     "research/artifacts/UFF/596cd732df61587aa1a9801cad1ec13483b1347f/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
@@ -213,7 +213,7 @@
   },
   "optional_citation": "e632bd26e3bcb34caad213272d961cafa60ed927339c6548fd4b569e311853b8",
   "optional_mirrors": {
-    "index.html": "dc63c52ecb1368654b0e8bedc8a10fa4c00c696190948de8ccc977dcf419f6ec",
+    "index.html": "075f16114390b6fbd1c3ced66601aeb4a1536914572da1ecee45f08795fa5d45",
     "preservation/mirrors.json": "dfe889d45a3c861f5deb11d0ef3ea76dfcce0ccb38e57cb9b5f0b69c57ba6077",
     "PRESERVATION.md": "9c9d7ce9a1c81946286bbfe138b3650707128899fe6590494f55d2f8d4097816"
   },
