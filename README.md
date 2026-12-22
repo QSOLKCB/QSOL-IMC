@@ -5,7 +5,7 @@
 [![Search 1,387 research records](https://img.shields.io/badge/Research-1%2C387_records-087f8c)](https://qsol-imc.com/research/find/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
 
-**[Visit QSOL-IMC](https://qsol-imc.com/) · [Search the archive](https://qsol-imc.com/research/find/) · [Read recovered documents](https://qsol-imc.com/research/recovery/) · [v2.5.0 release notes](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)**
+**[QSOL-IMC.COM](https://qsol-imc.com/) · [Search the research](https://qsol-imc.com/research/find/) · [Software release](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)**
 
 QSOL-IMC is an independent multidisciplinary research institute founded by [Trent Slade](https://orcid.org/0009-0002-4515-9237) in Adelaide, Australia. The Sovereign Research Archive provides public access to original manuscripts, mathematical and computational research, software, creative works and their bibliographic histories.
 
