@@ -18,6 +18,18 @@ The [Software Observatory review](../evidence/SOFTWARE-002/README.md) proposes f
 
 The four project profiles reuse seven bibliography entries. No project receives a new publication ID of its own. The [qualification record](../../evidence/archive-009/README.md) describes the five proposals, the original holdings and the proposed stage fingerprint. Owner review remains pending.
 
+## SOFTWARE-004 · Tagged software releases
+
+The [release review](../evidence/SOFTWARE-004/README.md) follows the [December census](../evidence/SOFTWARE-003/README.md). These metadata records have no established release DOI. Their publication dates come from GitHub’s release timestamps in UTC. Each record links to a pinned source and the exact verification supplement.
+
+| Identity | Published | Citation scope |
+| --- | --- | --- |
+| AIPAP-030 | 13 December 2026 | AIPAP v0.3.0. ALEXANDRIA-004 documents a use of the checker. The original ETQ-303 record remains qsol-r0034. |
+| CULTOGRAPHY-100 | 2 December 2026 | CULTography v1.0.0. The research ZIP was rebuilt locally for verification. No download is admitted. |
+| QSOL-NEXUS-220 | 15 December 2026 | QSOL-NEXUS v2.2.0. The 2.0 formalisation records qsol-r0619 and qsol-r1124 remain associated research. NEXUS-100 describes separate geometry software. |
+
+[Release identities](../evidence/SOFTWARE-004/releases.json) supply the Software Observatory’s source release section. The four previously reviewed DOI families retain their existing metadata and review process. The three entries add no hosted source archives. The [stage comparison](../evidence/SOFTWARE-004/public-stage-comparison.json) records the public changes.
+
 ## Local downloads
 
 On 22 December 2026 the depositor confirmed the publication date and requested local hosting for the [RES=RAG preprint](res-rag-preprint/files/RES-RAG-CSNP-v1.1.0.pdf) and [CSNP-RP software](res-rag-software/files/CSNP-RP-Verifiers-v1.1.0.zip). Both files match the checksums recorded before local admission. The [stage comparison](../evidence/RES-RAG/local-stage-comparison.json) covers the new downloads, offline copies and updated pages. The original bibliography and historical full-text holdings remain frozen.

@@ -100,9 +100,12 @@ def apply_unified(files):
         accession_link += ' · <a href="../recovery/index.html">Recovered documents</a>'
     software = ''
     if 'research/software/projects.json' in files:
-        projects = json.loads(files['research/software/projects.json'])['projects']
+        catalogue = json.loads(files['research/software/projects.json'])
         links = []
-        for p in projects:
+        for p in catalogue['source_releases']:
+            links.append(f'<a hidden data-records="{p["id"]}" data-release="{p["name"]}" '
+                         f'href="../software/index.html#{p["name"].lower()}">{p["name"]} · release and evidence →</a>')
+        for p in catalogue['projects']:
             ids = ' '.join(r['id'] for r in [p['concept'], *p['versions']])
             links.append(f'<a hidden data-records="{ids}" href="../software/index.html#{p["name"].lower()}">'
                          f'{p["name"]} · releases and evidence →</a>')

@@ -2,7 +2,7 @@
 
 [![Release v2.5.0 — THE RESURRECTION](https://img.shields.io/badge/release-v2.5.0-blue)](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)
 [![Pages verification and deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apush+branch%3Amain)
-[![Search 1,389 research records](https://img.shields.io/badge/Research-1%2C389_records-087f8c)](https://qsol-imc.com/research/find/)
+[![Search 1,392 research records](https://img.shields.io/badge/Research-1%2C392_records-087f8c)](https://qsol-imc.com/research/find/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
 
 **[QSOL-IMC.COM](https://qsol-imc.com/) · [Search the research](https://qsol-imc.com/research/find/) · [Software release](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)**
@@ -61,18 +61,28 @@ Both outputs were published on 22 December 2026. Cite the preprint for the frame
 | --- | ---: |
 | [Historical bibliography](https://qsol-imc.com/research/publications/) | 1,077 |
 | [Academia manuscript editions](https://qsol-imc.com/research/academia/) | 297 |
-| [Research accessions](https://qsol-imc.com/research/accessions/) | 15 |
-| **[Unified search](https://qsol-imc.com/research/find/)** | **1,389** |
+| [Research accessions](https://qsol-imc.com/research/accessions/) | 18 |
+| **[Unified search](https://qsol-imc.com/research/find/)** | **1,392** |
 
 Several records can describe different editions of the same work. The [original holdings inventory](https://qsol-imc.com/research/publications/statistics.json) counts 337 distinct files by SHA-256. The recovery reader lists original filenames separately, including four pairs with identical contents.
 
 ### Software Observatory
 
-Explore [GALAXY, GLUBALL, NEXUS and OPT](https://qsol-imc.com/research/software/) to compare archived citations with observed software releases. In the [portable edition](#portable-edition), open `research/software/index.html`. Search also accepts earlier identifiers such as `qsol-r0104`.
+The [Software Observatory](https://qsol-imc.com/research/software/) links each tagged release to its citation, exact source revision and local test results. The three records below use institutional identifiers. Cite the version you used.
+
+| Software | Record | What the release checks cover |
+| --- | --- | --- |
+| [AIPAP v0.3.0](https://qsol-imc.com/research/accessions/aipap-030/) | AIPAP-030 | 205 tests and a reproducible audio measurement from a generated signal |
+| [CULTography v1.0.0](https://qsol-imc.com/research/accessions/cultography-100/) | CULTOGRAPHY-100 | 109 tests and 49 replayed receipts from 44 synthetic inputs |
+| [QSOL-NEXUS v2.2.0](https://qsol-imc.com/research/accessions/qsol-nexus-220/) | QSOL-NEXUS-220 | 23 selected tests of the public dashboard, LATTICE and SQLite, plus the README contract |
+
+[Release evidence and offline replay](research/evidence/SOFTWARE-004/README.md) · [Site comparison](research/evidence/SOFTWARE-004/public-stage-comparison.json)
+
+The Observatory also compares archived DOI families for GALAXY, GLUBALL, NEXUS and OPT. Search **QSOL-NEXUS** for the shared world and **NEXUS** for the geometry project. In the [portable edition](#portable-edition), open `research/software/index.html`. Search also accepts earlier identifiers such as `qsol-r0104`.
 
 [Project profiles](research/software/projects.json) · [Software census and DOI history](research/evidence/SOFTWARE-002/README.md) · [Screenshots and qualification](evidence/archive-009/README.md)
 
-The [22 December repository review](research/evidence/SOFTWARE-003/README.md) covers [165 public repositories](research/evidence/SOFTWARE-003/repositories.md) and proposes three software records for review. It also corrects the record for the deleted QSOLKCB fork of Dr. John Robitaille’s **ghostit** and distinguishes the concepts behind **coin** and **BLOCH** from Trent Slade’s visualisations.
+The [22 December repository review](research/evidence/SOFTWARE-003/README.md) covers [165 public repositories](research/evidence/SOFTWARE-003/repositories.md) and identified the three software releases above. It also corrects the record for the deleted QSOLKCB fork of Dr. John Robitaille’s **ghostit** and distinguishes the concepts behind **coin** and **BLOCH** from Trent Slade’s visualisations.
 
 ### Research records and evidence
 

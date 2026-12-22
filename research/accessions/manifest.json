@@ -1570,6 +1570,315 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata and download"
+    },
+    {
+      "id": "AIPAP-030",
+      "title": "AIPAP: AI Perception Audio Protocol",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-aipap",
+        "title": "AIPAP — Reproducible audio analysis"
+      },
+      "discipline": "Audio analysis",
+      "classification": "Software",
+      "version": "0.3.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-13",
+      "registration_date": null,
+      "accession_date": "2026-12-22",
+      "summary": "AIPAP converts PCM audio into a record of measured signal properties. This release includes a checker for the recovered ETQ-303 archive and three exploratory comparisons between source audio and finished songs.",
+      "keywords": [
+        "AIPAP",
+        "QSOL-MAP",
+        "PCM16",
+        "spectral analysis",
+        "audio measurement",
+        "qsol-map-multiresolution-v0.2",
+        "v0.3.0"
+      ],
+      "subjects": [
+        "Digital signal processing",
+        "Computational musicology"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/AIPAP",
+          "commit": "916d72eb3058af3d5e29f114d99a2e3f31737432",
+          "paths": [
+            "README.md",
+            "CITATION.cff",
+            "LICENSE",
+            "research/musical_invariants/README.md",
+            "aipap/__main__.py",
+            "tests/test_multiresolution.py",
+            "docs/CLAIM_BOUNDARIES.md"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "765c5352dd269eb5c06490efe99b01b5a15b6dea",
+          "paths": [
+            "research/evidence/SOFTWARE-004/README.md",
+            "research/evidence/SOFTWARE-004/releases.json",
+            "research/evidence/SOFTWARE-004/results.json",
+            "research/evidence/SOFTWARE-004/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/AIPAP/releases/tag/v0.3.0",
+          "label": "AIPAP v0.3.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "associated research",
+          "target": "ALEXANDRIA-004",
+          "label": "ETQ-303 recovery study using this revision",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "associated research",
+          "target": "qsol-r0034",
+          "label": "Original ETQ-303 event protocol",
+          "verification": "metadata checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "source pinned",
+      "evidence": [
+        "All 205 reference tests passed. The documented 1,408-sample mono signal at 96 kHz reproduced the published percept SHA-256 recorded in the replay results.",
+        "The v0.3.0 software runs the qsol-map-multiresolution-v0.2 measurement profile. The older QSOL-MAP name remains in its profile identifiers."
+      ],
+      "licence": "Apache-2.0",
+      "rights": "This record describes the released source. Recordings, musical works and the ETQ-303 archive retain their own terms.",
+      "limitations": [
+        "A matching digest establishes reproducibility for this fixture. It says nothing about perceived sound, artistic similarity or subjective experience.",
+        "The six recordings were outside this replay. The later Musical Invariant II manuscript and the ETQ-303 citations are separate works.",
+        "AI assisted with metadata preparation and local checks. These automated results do not establish independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "CULTOGRAPHY-100",
+      "title": "CULTography: Computational Cultography — An Experimental Laboratory for Belief Dynamics",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-cultography",
+        "title": "CULTography — Computational belief dynamics"
+      },
+      "discipline": "Computational social science",
+      "classification": "Software",
+      "version": "1.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-02",
+      "registration_date": null,
+      "accession_date": "2026-12-22",
+      "summary": "Seven computational experiments explore how local beliefs, network structure and public expression interact. The software tests whether locally compatible observations admit a global explanation and how repeated evidence affects inference.",
+      "keywords": [
+        "CULTography",
+        "belief propagation",
+        "cellular sheaves",
+        "marginal extension",
+        "holonomy",
+        "synthetic populations",
+        "Jakob Hansen",
+        "Robert Ghrist",
+        "Kirby Urner",
+        "Ryan Buchanan",
+        "v1.0.0"
+      ],
+      "subjects": [
+        "Computational social science",
+        "Exact inference"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/CULTography",
+          "commit": "a089581197eeb7c7177e78f46b78d764b8a8abee",
+          "paths": [
+            "README.md",
+            "CITATION.cff",
+            "LICENSE",
+            "RESEARCH-ARCHIVE.md",
+            "scripts/research_archive.py",
+            "cultography/receipt.py",
+            "EXPERIMENTS.md"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "765c5352dd269eb5c06490efe99b01b5a15b6dea",
+          "paths": [
+            "research/evidence/SOFTWARE-004/README.md",
+            "research/evidence/SOFTWARE-004/releases.json",
+            "research/evidence/SOFTWARE-004/results.json",
+            "research/evidence/SOFTWARE-004/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/CULTography/releases/tag/v1.0.0",
+          "label": "CULTography v1.0.0 on GitHub",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "source pinned",
+      "evidence": [
+        "The tagged suite passed 109 tests. Rebuilding and verifying the research archive reproduced 49 receipts from 44 synthetic inputs. Five fixtures run through both inference and propagation.",
+        "The release credits Jakob Hansen and Robert Ghrist for prior work on discourse sheaves and acknowledges discussions with Kirby Urner and Ryan Buchanan."
+      ],
+      "licence": "Apache-2.0",
+      "rights": "The cited software uses Apache-2.0. This entry hosts metadata only. It does not redistribute the rebuilt research archive or the literature it cites.",
+      "limitations": [
+        "These finite examples do not classify people or provide empirical evidence about communities. The analysis of Theorem 5.15 remains subject to independent mathematical review.",
+        "The locally rebuilt ZIP is a verification result. The repository’s proposed deposit metadata does not establish a publication identifier.",
+        "AI assisted with metadata preparation and local checks. These automated results do not establish independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "QSOL-NEXUS-220",
+      "title": "QSOL NEXUS: Model-Independent Cognitive Substrate, AI Council, and Persistent Shared World",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-qsol-nexus",
+        "title": "QSOL-NEXUS — Shared computational worlds"
+      },
+      "discipline": "Multi-agent systems",
+      "classification": "Software",
+      "version": "2.2.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-15",
+      "registration_date": null,
+      "accession_date": "2026-12-22",
+      "summary": "QSOL NEXUS combines a shared computational world, an AI council protocol and a public research dashboard. Version 2.2.0 adds a local SQLite index for searching metadata and historical LATTICE addresses in a verified World Ark.",
+      "keywords": [
+        "QSOL-NEXUS",
+        "Persistent Observatory",
+        "AI council",
+        "World Ark",
+        "LATTICE",
+        "SQLite",
+        "DigitalEuan",
+        "Euan R. A. Craig",
+        "Edward de Bono",
+        "v2.2.0"
+      ],
+      "subjects": [
+        "Multi-agent systems",
+        "Computational provenance"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/QSOL-NEXUS",
+          "commit": "71fc87fc176ee82a9c6591fa05cb5d69f11722a6",
+          "paths": [
+            "README.md",
+            "CITATION.cff",
+            "LICENSE",
+            "CLAIMS.md",
+            "THIRD_PARTY.md",
+            "NOTICE",
+            "docs/SQLITE_PROJECTION.md",
+            "src/nexus_runtime/sqlite_index.py",
+            "tests/test_world_continuity.py",
+            "tests/test_world_lattice.py",
+            "web_tests/test_public_web.py",
+            "web_tests/test_research_dashboard.py"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "765c5352dd269eb5c06490efe99b01b5a15b6dea",
+          "paths": [
+            "research/evidence/SOFTWARE-004/README.md",
+            "research/evidence/SOFTWARE-004/releases.json",
+            "research/evidence/SOFTWARE-004/results.json",
+            "research/evidence/SOFTWARE-004/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/QSOL-NEXUS/releases/tag/v2.2.0",
+          "label": "QSOL-NEXUS v2.2.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "associated research",
+          "target": "qsol-r0619",
+          "label": "QSOL NEXUS 2.0 formalisation and reproducibility package",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "associated research",
+          "target": "qsol-r1124",
+          "label": "Additional record for the 2.0 formalisation",
+          "verification": "metadata checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "source pinned",
+      "evidence": [
+        "The README contract passed, along with 11 public web checks, 9 LATTICE checks and 3 selected SQLite checks covering reconstruction, ordered results and preservation of the source.",
+        "The release notice credits Euan R. A. Craig (DigitalEuan) for GLM and Edward de Bono for parallel thinking. It also documents the QEC, SPECTRAL, SONIFICATION and NEXUS 1.0 lineage."
+      ],
+      "licence": "Apache-2.0",
+      "rights": "Apache-2.0 covers the original software subject to its NOTICE and file-specific terms. Archived material, third-party components, model weights and services retain separate terms.",
+      "limitations": [
+        "A council vote records a judgement. The index can be rebuilt from the World Ark and confers no authority on its contents.",
+        "Tests used synthetic local fixtures. Live providers, operator sessions and federation were outside this replay. The earlier Lean package and the NEXUS-100 geometry project are separate works.",
+        "AI assisted with metadata preparation and local checks. These automated results do not establish independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

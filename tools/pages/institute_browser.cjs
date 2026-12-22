@@ -443,10 +443,34 @@ async function checkSoftware(page, base, catalogue) {
     await page.waitForURL(target + '#' + slug);
     checks.push({name, destinations: new Set(expected).size, identities: project.versions.length + 1});
   }
+  for (const release of catalogue.source_releases) {
+    const slug = release.name.toLowerCase();
+    await input.fill(release.name);
+    assert.deepEqual(await visible.evaluateAll(nodes => nodes.map(n => n.id)), [slug]);
+    const article = page.locator('#' + slug);
+    const repo = 'https://github.com/' + release.repository;
+    const urls = await article.locator('a').evaluateAll(links => links.map(a => a.href));
+    assert(urls.includes(repo + '/tree/' + release.commit));
+    assert(urls.includes(repo + '/releases/tag/' + release.tag));
+    await article.getByRole('link', {name: 'Cite record', exact: true}).click();
+    assert.equal(page.url(), new URL(release.path, base).href);
+    assert.equal(await page.locator('meta[name="citation_doi"]').count(), 0);
+    await page.getByRole('link', {name: release.name + ' · Software observatory', exact: true}).click();
+    await page.waitForURL(target + '#' + slug);
+    await page.goto(search);
+    await page.locator('#unified-search input').fill(release.id);
+    const result = page.locator('[data-result-id="' + release.id + '"]');
+    assert.match(await result.locator('.result-kind').innerText(), /GitHub release/);
+    const shortcut = page.locator('#software-matches a:visible');
+    assert.equal(await shortcut.getAttribute('href'), '../software/index.html#' + slug);
+    await shortcut.click();
+    await page.waitForURL(target + '#' + slug);
+    checks.push({name: release.name, identities: 1, commit: release.commit});
+  }
   await input.fill('no-such-software-009');
   assert.equal(await visible.count(), 0);
   await page.locator('.sw-tools button').click();
-  assert.equal(await visible.count(), catalogue.projects.length);
+  assert.equal(await visible.count(), catalogue.projects.length + catalogue.source_releases.length);
   assert(await input.evaluate(node => node === document.activeElement));
   return checks;
 }
@@ -542,6 +566,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
               assert(files.has(destination), 'search points outside existing publication pages');
             }
             const required = {
+              'QSOL-MAP': 'AIPAP-030', 'CULTography': 'CULTOGRAPHY-100', 'QSOL-NEXUS': 'QSOL-NEXUS-220',
               Alexandria: 'ALEXANDRIA-004', 'ALEXANDRIA-004': 'ALEXANDRIA-004', 'ETQ-303': 'ALEXANDRIA-004',
               '10.6084/m9.figshare.35307301.v1': 'ALEXANDRIA-004', 'IDENTITY-001': 'IDENTITY-001',
               'Review Freshness': 'IDENTITY-001', 'Research Sovereignty': 'OSF-Q3XH8',
