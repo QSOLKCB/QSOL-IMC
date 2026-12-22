@@ -1349,7 +1349,7 @@
       "doi": "10.6084/m9.figshare.35459704.v1",
       "doi_status": "assigned",
       "identifiers": [],
-      "publication_date": null,
+      "publication_date": "2026-12-22",
       "registration_date": null,
       "accession_date": "2026-12-22",
       "summary": "How closely should a system’s responses track the context it receives? RES=RAG proposes that stable interaction requires a small but non-zero distance between receptive and generative activity. The authors use Wasserstein distance to describe a range that must be calibrated for each setting. The Coherent State Network Protocol (CSNP) records whether generation leads or lags reception. The paper sets out a four-stage semantic cycle and thirteen hypotheses with tests that could refute them. Cite this preprint for the framework and the companion software for receipt verification.",
@@ -1403,22 +1403,27 @@
           "verification": "source pinned"
         }
       ],
-      "local_artifacts": "metadata only",
+      "local_artifacts": {
+        "filename": "RES-RAG-CSNP-v1.1.0.pdf",
+        "media_type": "application/pdf",
+        "bytes": 120027,
+        "sha256": "c71227c0840fd8b01fc188b860a6895b487204485d0ce633dbd5897c2dcb2c73"
+      },
       "external_full_text": "https://github.com/QSOLKCB/res-rag/blob/053bf73d7493ec745f31806a99e522e9818c0f27/paper/RES_RAG_CSNP_Formalization_v1.1.0.md",
       "verification": "source pinned",
       "evidence": [
-        "The authors released version 1.1.0 on 13 August 2026. Trent Slade reported publication on Figshare on 22 December 2026. The DOI identifies version 1 of the Figshare deposit.",
+        "Trent Slade confirmed the Figshare publication date of 22 December 2026. The DOI identifies the first Figshare edition of the work released on 13 August 2026 as version 1.1.0.",
         "The repository citation file lists both outputs and preserves the same nine authors in order. The contribution record credits Jean-Charles J. C. Tassan with the original theory and Trent Slade with computational formalisation and reference implementation.",
         "The manuscript source includes the proposed interventions, hypotheses and falsifiers. The companion software checks protocol receipts."
       ],
       "licence": "CC BY 4.0",
-      "rights": "The authors provide the version 1.1.0 source under CC BY 4.0. Credit the citation team and identify any changes.",
+      "rights": "The authors license this work under CC BY 4.0. Credit the citation team and identify any changes. Third-party material retains its original terms.",
       "limitations": [
         "The framework and proposed interventions await empirical validation. A valid receipt cannot establish a claim about consciousness.",
-        "The exact Figshare publication date and the files served by Figshare have not been independently verified."
+        "The local copy matches the original deposit file supplied by the author. Its checksum has not been compared with a download from Figshare."
       ],
       "editorial_status": "reviewed metadata",
-      "visibility": "metadata only"
+      "visibility": "metadata and download"
     },
     {
       "id": "RES-RAG-SOFTWARE",
@@ -1487,7 +1492,7 @@
       "doi": "10.6084/m9.figshare.35459848.v1",
       "doi_status": "assigned",
       "identifiers": [],
-      "publication_date": null,
+      "publication_date": "2026-12-22",
       "registration_date": null,
       "accession_date": "2026-12-22",
       "summary": "How can a reader check a Coherent State Network Protocol receipt offline? These JavaScript tools verify state and receipt hashes for CSNP-RP 1.0.0 and 1.1.0. They also check that a receipt labelled governable meets the required conditions. The package includes specifications, JSON schemas, example receipts and tests. Cite this software for the verifiers and test suite. Cite the companion preprint as well if you use its framework.",
@@ -1544,22 +1549,27 @@
           "verification": "source pinned"
         }
       ],
-      "local_artifacts": "metadata only",
+      "local_artifacts": {
+        "filename": "CSNP-RP-Verifiers-v1.1.0.zip",
+        "media_type": "application/zip",
+        "bytes": 39092,
+        "sha256": "4e908b162d5eca31db8807ec7fded4e7d599e4b92af9d294b50861692e2aaacf"
+      },
       "external_full_text": "https://github.com/QSOLKCB/res-rag/tree/053bf73d7493ec745f31806a99e522e9818c0f27/protocol",
       "verification": "source pinned",
       "evidence": [
-        "The authors released version 1.1.0 on 13 August 2026. Trent Slade reported publication on Figshare on 22 December 2026. The DOI identifies version 1 of the Figshare deposit.",
+        "Trent Slade confirmed the Figshare publication date of 22 December 2026. The DOI identifies the first Figshare edition of the work released on 13 August 2026 as version 1.1.0.",
         "The repository citation file lists both outputs and preserves the same nine authors in order. The contribution record credits Jean-Charles J. C. Tassan with the original theory and Trent Slade with computational formalisation and reference implementation.",
         "Both example receipts verified locally and all 23 tests passed under Node.js 24.24.0. All 17 files listed in the local package checksum manifest matched."
       ],
       "licence": "CC BY 4.0",
-      "rights": "The authors provide the version 1.1.0 source under CC BY 4.0. Credit the citation team and identify any changes.",
+      "rights": "The authors license this work under CC BY 4.0. Credit the citation team and identify any changes. Third-party material retains its original terms.",
       "limitations": [
         "The checks do not establish the truth of the inputs or derive every classification from measurements.",
-        "The exact Figshare publication date and the files served by Figshare have not been independently verified."
+        "The local copy matches the original deposit file supplied by the author. Its checksum has not been compared with a download from Figshare."
       ],
       "editorial_status": "reviewed metadata",
-      "visibility": "metadata only"
+      "visibility": "metadata and download"
     }
   ]
 }

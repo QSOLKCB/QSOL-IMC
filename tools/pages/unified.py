@@ -66,6 +66,7 @@ def search_records(files):
                 target = edge['target']
                 related.extend([target, edge['label'], local_targets.get(target, (None, None))[1] or ''])
             registration = record['registration_date']
+            asset = accessions.download(record)
             rows.append({
                 'id': record['id'], 'collection': 'accession', 'kind': 'Research accession',
                 'title': accessions.title(record), 'type': record['classification'],
@@ -76,7 +77,9 @@ def search_records(files):
                 'programmes': [programme], 'subjects': record['subjects'],
                 'terms': [record['discipline'], programme['id'], *record['keywords'], *record['identifiers'],
                           *related, *(s['repository'] for s in record['sources'])],
-                'status': record['verification'], 'full_text': False, 'files': 0,
+                'status': record['verification'], 'files': int(bool(asset)),
+                'full_text': bool(asset and asset['media_type'] == 'application/pdf'),
+                **({'download': asset['filename']} if asset else {}),
                 'deposit': record['classification'] == 'Repository research deposit', 'links': [],
             })
     return rows, programmes
@@ -112,8 +115,8 @@ def apply_unified(files):
         ('year', 'Publication or registration year', [('','All years'),
             *((s,s) for s in sorted({r['date'][:4] for r in rows if r['date']}, reverse=True)),
             ('unknown','Date unrecorded')]),
-        ('access', 'Full text', [('','Any availability'),('full','Downloadable full text'),
-            ('metadata','Full text unavailable locally')]),
+        ('access', 'Availability', [('','Any availability'),('full','Downloadable full text'),
+            ('software','Downloadable software'),('metadata','No local full text or software')]),
         ('collection', 'Collection', [('','All collections'),('registry','DOI bibliography'),
             ('manuscript','Academia manuscripts'),('accession','Research accessions'),
             ('preprint','Preprints'),('deposit','Research deposits')]),

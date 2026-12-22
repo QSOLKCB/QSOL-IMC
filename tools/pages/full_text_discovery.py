@@ -275,6 +275,13 @@ def homepage_stats(stats):
             '<a href="research/publications/statistics.json">Download statistics</a></p></section>')
 
 
+def verification_control(sizes):
+    expected = escape(json.dumps(sizes, sort_keys=True, separators=(",", ":")), quote=True)
+    return (f'<details class="index panel" data-verify-hashes="{expected}"><summary>Verify SHA-256</summary>'
+            '<label>Choose a downloaded file to check on this device '
+            '<input type="file"></label><p role="status" aria-live="polite"></p></details>')
+
+
 def apply_discovery(files, records, admitted_rows, local=None):
     """Extend a complete Pages or portable member map in place, then return its statistics.
 
@@ -361,10 +368,7 @@ def apply_discovery(files, records, admitted_rows, local=None):
             addition = '<section class="index panel"><h2>Local availability</h2><p>Metadata only. Full text unavailable locally.</p></section>'
         if key in holdings:
             sizes = {digest: item["bytes"] for digest, item in holdings[key].items()}
-            expected = escape(json.dumps(sizes, sort_keys=True, separators=(",", ":")), quote=True)
-            addition = (f'<details class="index panel" data-verify-hashes="{expected}"><summary>Verify SHA-256</summary>'
-                        '<label>Choose a downloaded file to check on this device '
-                        '<input type="file"></label><p role="status" aria-live="polite"></p></details>')
+            addition = verification_control(sizes)
         if key in local:
             source = local[key]
             cite = (", ".join(source["ordered_creators"]) + ". " + source["title"] + ". QSOL-IMC, " + key + ".")

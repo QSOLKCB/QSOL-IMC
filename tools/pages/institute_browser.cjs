@@ -73,13 +73,15 @@ function expectedRecords(files) {
     const title = [r.title, r.subtitle].filter(Boolean).join(': ');
     const authors = (r.authors || []).map(p => p.name);
     const names = authors.flatMap(name => [name, name.split(', ').reverse().join(' ')]);
+    const asset = r.visibility === 'metadata and download' ? r.local_artifacts : null;
     const related = r.relationships.flatMap(e => [e.target, e.label, identities.get(e.target)]);
     const search = normalize([r.id, r.doi, title, ...names, ...r.subjects, ...r.keywords, r.discipline,
       ...r.identifiers, ...related, ...r.sources.map(s => s.repository), r.programme.id,
       r.programme.title, ...r.contributors.map(c => c.name)].join(' '));
     rows.push({id: r.id, title, authors, doi: r.doi || '', date: r.publication_date || r.registration_date || '',
       type: r.classification, collection: 'accession', programmes: [r.programme], subjects: r.subjects,
-      full_text: false, files: 0, deposit: r.classification === 'Repository research deposit', links: [],
+      asset, full_text: asset?.media_type === 'application/pdf', files: asset ? 1 : 0,
+      download: asset?.filename, deposit: r.classification === 'Repository research deposit', links: [],
       names: normalize(names.join(' ')), search, route: 'research/accessions/' + r.id.toLowerCase() + '/index.html'});
   }
   assert.equal(new Set(rows.map(row => row.id)).size, rows.length, 'duplicate catalogue identities');
@@ -98,7 +100,8 @@ function selectExpected(rows, fields) {
     if (fields.programme && fields.programme !== 'unknown'
         && !row.programmes.some(programme => programme.id === fields.programme)) return false;
     if (fields.access === 'full' && !row.full_text) return false;
-    if (fields.access === 'metadata' && row.full_text) return false;
+    if (fields.access === 'metadata' && (row.full_text || row.asset)) return false;
+    if (fields.access === 'software' && row.asset?.media_type !== 'application/zip') return false;
     if (['registry','manuscript','accession'].includes(fields.collection) && row.collection !== fields.collection) return false;
     if (fields.collection === 'preprint' && !['Preprint', 'posted-content'].includes(row.type)) return false;
     if (fields.collection === 'deposit' && !row.deposit) return false;
@@ -301,7 +304,28 @@ async function checkCitations(page, base, row, related) {
   }
   assert(await page.locator('#record-provenance').count(), 'missing edition provenance');
   if (row.route) {
-    assert.equal(await page.locator('#research-artifacts, a[download]').count(), 0);
+    if (row.asset) {
+      const link = page.locator('#research-artifacts a[download]');
+      assert.equal(await link.count(), 1);
+      if (base.startsWith('file:')) {
+        await page.locator('#research-artifacts a[download][href^="data:"]').waitFor();
+      } else {
+        assert.equal(await link.getAttribute('href'), 'files/' + row.asset.filename);
+      }
+      const [file] = await Promise.all([page.waitForEvent('download'), link.click()]);
+      const content = fs.readFileSync(await file.path());
+      assert.equal(file.suggestedFilename(), row.asset.filename);
+      assert.equal(content.length, row.asset.bytes);
+      assert.equal(digest(content), row.asset.sha256);
+      await page.locator('[data-verify-hashes] summary').click();
+      await page.locator('[data-verify-hashes] input').setInputFiles({
+        name: row.asset.filename, mimeType: row.asset.media_type, buffer: content
+      });
+      await page.getByText('SHA-256 verified. This file matches an approved download.').waitFor();
+      result.download = digest(content);
+    } else {
+      assert.equal(await page.locator('#research-artifacts, a[download]').count(), 0);
+    }
     if (row.id === 'ALEXANDRIA-004') {
       result.outbound = [];
       for (const target of ['https://doi.org/10.6084/m9.figshare.35307301.v1',
@@ -485,7 +509,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
             for (const row of rows) {
               const actual = data.find(item => item.id === row.id);
               assert(actual, 'search omitted an existing identity');
-              for (const field of ['collection','title','authors','doi','date','type','subjects','full_text','files','deposit','links']) {
+              for (const field of ['collection','title','authors','doi','date','type','subjects','full_text','files','download','deposit','links']) {
                 assert.deepEqual(actual[field], row[field], 'search changed source field ' + field + ' for ' + row.id);
               }
               assert.deepEqual(actual.programmes, row.programmes.map(programme => ({id: programme.id, title: programme.title})),
@@ -519,6 +543,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
             const sampleProgramme = rows.find(row => row.programmes.length && row.date && row.full_text);
             const queryCases = terms.map(q => ({q}));
             queryCases.push({collection: 'accession'}, {collection: 'accession', access: 'full'},
+              {collection: 'accession', access: 'software'}, {programme: 'res-rag', year: '2026'},
               {collection: 'accession', programme: 'alexandria'}, {q: '10.5281/zenodo.21494678'},
               {q: 'Research Preservation'}, {q: 'AIPAP'}, {collection: 'registry'}, {collection: 'manuscript'},
               {q: doiSample.title}, {q: 'Trent Slade'}, {q: doiSample.doi},
