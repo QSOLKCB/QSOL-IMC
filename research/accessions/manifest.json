@@ -2196,6 +2196,481 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "RSH-410",
+      "title": "RSH v4.1.0: Additive GLUBALL Lean 4 Formalization for the Robitaille–Slade Helix Evidence Framework",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Robitaille, Dr. J.",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Slade, Trent",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "qsol-imc"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT 5.6 Sol Thinking",
+          "role": "Other"
+        }
+      ],
+      "programme": {
+        "id": "software-rsh",
+        "title": "RSH — Robitaille–Slade Helix"
+      },
+      "discipline": "Computational geometry",
+      "classification": "Software",
+      "version": "4.1.0",
+      "doi": "10.5281/zenodo.21959297",
+      "doi_status": "assigned",
+      "identifiers": [],
+      "publication_date": "2026-08-15",
+      "registration_date": null,
+      "accession_date": "2026-12-22",
+      "summary": "RSH v4.1.0 adds Lean definitions and theorems for GLUBALL geometry to the Robitaille–Slade Helix evidence framework. The original helix and added GLUBALL results have separate scopes.",
+      "keywords": [
+        "RSH",
+        "Robitaille–Slade Helix",
+        "Dr. John Robitaille",
+        "DeltaKingZero",
+        "RSH-GLUBALL-FORMAL-V1",
+        "Lean 4",
+        "curvature",
+        "torsion"
+      ],
+      "subjects": [
+        "Differential geometry",
+        "Formal methods"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/RSH",
+          "commit": "4a05bedb9f10bb5d331006e37373f41aa805582b",
+          "paths": [
+            "CITATION.cff",
+            "README.md",
+            "LICENSE",
+            "NOTICE.md",
+            "RELEASE_NOTES_v4.1.0.md",
+            "FORMALIZATION.md",
+            "formal/lean/lean-toolchain",
+            "formal/lean/lakefile.toml",
+            "formal/lean/RSH.lean",
+            "tests/test_geometry.py",
+            "tests/test_evidence.py",
+            "tests/test_governance.py",
+            "tests/test_release_v4_1_0.py",
+            "tests/test_v4_release_contract.py"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "f0e89d2bb2a42a05939738f0a6d12616c3109e77",
+          "paths": [
+            "research/evidence/SOFTWARE-006/README.md",
+            "research/evidence/SOFTWARE-006/sources.json",
+            "research/evidence/SOFTWARE-006/results.json",
+            "research/evidence/SOFTWARE-006/replay.py"
+          ]
+        },
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "f0e89d2bb2a42a05939738f0a6d12616c3109e77",
+          "paths": [
+            "research/evidence/SOFTWARE-006/registry.json",
+            "research/evidence/SOFTWARE-002/project_activity.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "concept DOI",
+          "target": "qsol-r0624",
+          "label": "RSH version family",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/RSH/releases/tag/v4.1.0",
+          "label": "RSH v4.1.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "associated research",
+          "target": "qsol-r0097",
+          "label": "Separate GLUBALL v1.1.0 release",
+          "verification": "metadata checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "registry checked",
+      "evidence": [
+        "J. Robitaille (DeltaKingZero) supplied the geometric invariants, bounded curvature and torsion construction, and original runner concept. Trent Slade developed the repository, packaging, verification, integration and presentation with ChatGPT.",
+        "DataCite creation event 69ebe01c-e4f3-4bd4-a4a4-40a47638bce7 records the issued version. The version and family histories link both ways.",
+        "Zenodo retains the citation after removal on 1 December 2026. No files were recovered from the deposit.",
+        "36 selected tests passed across geometry, evidence, governance and release metadata. The release pins GLUBALL v1.0.0 and Lean 4.32.1."
+      ],
+      "licence": "MPL-2.0",
+      "rights": "DataCite and the source identify MPL-2.0. The registry names Trent Slade / QSOL-IMC and Dr. J. Robitaille in the copyright statement. This record distributes no deposit files.",
+      "limitations": [
+        "The formal statements concern the declared geometric model. The later GLUBALL v1.1.0 citation covers a separate release. No Lean build or physical experiment was repeated here.",
+        "AI assisted with metadata preparation and local checks. These automated results do not establish independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "PROVENANCE-111",
+      "title": "PROVENANCE v1.1.1: Formal Verification and Archival Release of a Cryptographic Chain-of-Custody System for LLMs, Software, Agents, Tools, and Automated Systems",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Slade, Trent",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT 5.6 Sol",
+          "role": "Other"
+        }
+      ],
+      "programme": {
+        "id": "software-provenance",
+        "title": "PROVENANCE — Chain of custody"
+      },
+      "discipline": "Software verification",
+      "classification": "Software",
+      "version": "v1.1.1",
+      "doi": "10.5281/zenodo.23043860",
+      "doi_status": "assigned",
+      "identifiers": [],
+      "publication_date": "2026-09-29",
+      "registration_date": null,
+      "accession_date": "2026-12-22",
+      "summary": "The v1.1.1 archive records formal verification work for PROVENANCE. Its Lean model targets the earlier v1.0.0 implementation. This record identifies the archive edition separately from that implementation.",
+      "keywords": [
+        "PROVENANCE",
+        "Phase 18",
+        "Lean 4",
+        "chain of custody",
+        "v1.0.0",
+        "qsol-r0095"
+      ],
+      "subjects": [
+        "Computational provenance",
+        "Formal methods"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/PROVENANCE",
+          "commit": "c24a7c14f162b19df9ad0b674f5d28ae0cf4029f",
+          "paths": [
+            "CITATION.cff",
+            "README.md",
+            "LICENSE",
+            "docs/ARCHIVAL_RELEASE.md",
+            "provenance_custody/ledger.py",
+            "tests/test_core.py",
+            "tests/test_custody.py",
+            "tests/test_verify.py"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "f0e89d2bb2a42a05939738f0a6d12616c3109e77",
+          "paths": [
+            "research/evidence/SOFTWARE-006/README.md",
+            "research/evidence/SOFTWARE-006/sources.json",
+            "research/evidence/SOFTWARE-006/results.json",
+            "research/evidence/SOFTWARE-006/replay.py"
+          ]
+        },
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "f0e89d2bb2a42a05939738f0a6d12616c3109e77",
+          "paths": [
+            "research/evidence/SOFTWARE-006/registry.json",
+            "research/evidence/SOFTWARE-002/project_activity.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "concept DOI",
+          "target": "qsol-r0639",
+          "label": "PROVENANCE version family",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/PROVENANCE/releases/tag/v1.1.1",
+          "label": "PROVENANCE v1.1.1 on GitHub",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "registry checked",
+      "evidence": [
+        "The version history names Trent Slade as creator and ChatGPT 5.6 Sol as Other. The historical recovery reference is qsol-r0095.",
+        "DataCite creation event f13f8b07-1b04-420e-9620-52131663ad5a records the issued version. The version and family histories link both ways.",
+        "Zenodo retains the citation after removal on 1 December 2026. No files were recovered from the deposit.",
+        "77 selected core, custody and verification tests passed. Comparing the top-level provenance_* packages with v1.0.0 identified a change to provenance_custody/ledger.py."
+      ],
+      "licence": "CC BY 4.0 (DataCite deposit statement)",
+      "rights": "DataCite lists CC BY 4.0 and copyright Trent Slade / QSOL-IMC for the deposit. The tagged source code uses MPL-2.0. No deposit files are redistributed.",
+      "limitations": [
+        "The Lean target is commit 0b1a2eea6c3c2b40a7f2a390fcd3410c75fab742. The custody change is outside that frozen target. This review did not rebuild the Lean proofs.",
+        "AI assisted with metadata preparation and local checks. These automated results do not establish independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "PROVENANCE-120",
+      "title": "PROVENANCE v1.2.0: External Research Provenance, Formal Architecture, and Archival Evidence for Cryptographic Chain of Custody",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Slade, Trent",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT 6.1 Sol",
+          "role": "Other"
+        }
+      ],
+      "programme": {
+        "id": "software-provenance",
+        "title": "PROVENANCE — Chain of custody"
+      },
+      "discipline": "Software verification",
+      "classification": "Software",
+      "version": "v1.2.0",
+      "doi": "10.5281/zenodo.23207011",
+      "doi_status": "assigned",
+      "identifiers": [],
+      "publication_date": "2026-10-07",
+      "registration_date": null,
+      "accession_date": "2026-12-22",
+      "summary": "Version 1.2.0 adds a research manifest that records an external revision, artifact identities, citation details and how a work was reused. It distinguishes information supplied by a researcher from checks on artifact bytes.",
+      "keywords": [
+        "PROVENANCE",
+        "research manifest",
+        "chain of custody",
+        "artifact verification",
+        "qsol-r0094"
+      ],
+      "subjects": [
+        "Computational provenance",
+        "Reproducible research"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/PROVENANCE",
+          "commit": "41451bf690597a75f461299dfcbbee559c83e924",
+          "paths": [
+            "CITATION.cff",
+            "README.md",
+            "LICENSE",
+            "docs/RESEARCH.md",
+            "docs/RELEASE_V1_2_0.md",
+            "provenance_research/manifest.py",
+            "provenance_custody/ledger.py",
+            "tests/test_core.py",
+            "tests/test_custody.py",
+            "tests/test_verify.py",
+            "tests/test_research.py"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "f0e89d2bb2a42a05939738f0a6d12616c3109e77",
+          "paths": [
+            "research/evidence/SOFTWARE-006/README.md",
+            "research/evidence/SOFTWARE-006/sources.json",
+            "research/evidence/SOFTWARE-006/results.json",
+            "research/evidence/SOFTWARE-006/replay.py"
+          ]
+        },
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "f0e89d2bb2a42a05939738f0a6d12616c3109e77",
+          "paths": [
+            "research/evidence/SOFTWARE-006/registry.json",
+            "research/evidence/SOFTWARE-002/project_activity.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "concept DOI",
+          "target": "qsol-r0639",
+          "label": "PROVENANCE version family",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/PROVENANCE/releases/tag/v1.2.0",
+          "label": "PROVENANCE v1.2.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "associated research",
+          "target": "PROVENANCE-111",
+          "label": "Earlier formal and archival release",
+          "verification": "metadata checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "registry checked",
+      "evidence": [
+        "The version history names Trent Slade as creator and ChatGPT 6.1 Sol as Other. The historical recovery reference is qsol-r0094.",
+        "DataCite creation event cddec4aa-19a0-4fea-83ee-d9d3ec2a5b89 records the issued version. The version and family histories link both ways.",
+        "Zenodo retains the citation after removal on 1 December 2026. No files were recovered from the deposit.",
+        "93 selected tests passed, including the research manifest suite. Within the top-level provenance_* packages the change from v1.1.1 consists of two new files under provenance_research."
+      ],
+      "licence": "CC BY 4.0 (DataCite deposit statement)",
+      "rights": "DataCite lists CC BY 4.0 and copyright Trent Slade / QSOL-IMC for the deposit. The tagged source code uses MPL-2.0. No deposit files are redistributed.",
+      "limitations": [
+        "A byte match cannot establish where an artifact originated or whether a cited theorem is true. The earlier v1.0.0 Lean target excludes the new module.",
+        "AI assisted with metadata preparation and local checks. These automated results do not establish independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "HERESY-700",
+      "title": "HERESY v7.0.0 — HERESY/360: The Ada, Fortran and COBOL Automated Due-Process Stack",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-heresy",
+        "title": "HERESY — Software art"
+      },
+      "discipline": "Software art",
+      "classification": "Software",
+      "version": "7.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-08-16",
+      "registration_date": null,
+      "accession_date": "2026-12-22",
+      "summary": "HERESY/360 stages a fictional account decision. Ada admits a case, Fortran checks the stated rule and evidence, and COBOL prints the decision and the next step. The simulation runs as a hosted application.",
+      "keywords": [
+        "HERESY",
+        "HERESY/360",
+        "v7.0.0",
+        "Ada",
+        "Fortran",
+        "COBOL",
+        "due process",
+        "fictional account decisions"
+      ],
+      "subjects": [
+        "Software art",
+        "Human–computer interaction"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/HERESY",
+          "commit": "c301f08ef79bcb30c3f401afc16b835a340dc565",
+          "paths": [
+            "CITATION.cff",
+            "README.md",
+            "LICENSE",
+            "Makefile",
+            "src/v7/heresy_kernel.adb",
+            "src/v7/heresy_runtime.f90",
+            "src/v7/heresy_app.cob",
+            "src/v7/heresy360.sh",
+            "tests/test_v7.sh",
+            "editions/v6-ai1440/original/SOURCE_COMMIT.md",
+            "tests/test_ai1440.py"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "f0e89d2bb2a42a05939738f0a6d12616c3109e77",
+          "paths": [
+            "research/evidence/SOFTWARE-006/README.md",
+            "research/evidence/SOFTWARE-006/sources.json",
+            "research/evidence/SOFTWARE-006/results.json",
+            "research/evidence/SOFTWARE-006/replay.py"
+          ]
+        },
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/HERESY",
+          "commit": "e611d4d453769ae92325338308b21b2e90284c28",
+          "paths": [
+            "CITATION.cff",
+            "README.md"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/HERESY/releases/tag/v7.0.0",
+          "label": "HERESY v7.0.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "associated research",
+          "target": "https://github.com/QSOLKCB/HERESY/actions/runs/31927066652",
+          "label": "GitHub verification for the tagged native build",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "source pinned",
+      "evidence": [
+        "The GitHub workflow for v7.0.0 passed. Local checks covered shell syntax in two files and 22 compatibility tests for the preserved AI/1440 component.",
+        "The tagged citation names Trent Slade. AI/1440 and WHOAMI-18437 appear as references. The earlier editions keep their own citations.",
+        "The GitHub release date and version agree with the tagged CITATION.cff. The later development citation describes v7.2.0. No version DOI established.",
+        "HERESY-SEC is a separate project. The v7.0.0 release predates the public-relations simulator on the development branch."
+      ],
+      "licence": "MIT",
+      "rights": "The v7.0.0 root software uses MIT. The earlier editions retain their own notices. No binaries or nested works are redistributed.",
+      "limitations": [
+        "The native Ada, Fortran and COBOL stack was not rebuilt locally. This software simulates fictional decisions. It neither operates a platform account nor evaluates real cases.",
+        "AI assisted with metadata preparation and local checks. These automated results do not establish independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

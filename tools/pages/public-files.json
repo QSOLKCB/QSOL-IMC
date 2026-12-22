@@ -204,14 +204,16 @@
     "research/artifacts/manifest.json": "47e8613ceeff741f6a2ef9a59b447b7e498db50caec6a462d359fac9a2bc47a8",
     "research/evidence/ZENODO-001/observations.json": "4bfb9ca57a98cde87588469befbe9604f266aa18f86a475ec55d5d17ee4b768f",
     "tools/pages/repository-bundles.json": "e40a4167168e35b39427f41cf53dd2ac7eb8e80a89c9e03d6f0921ef04418ca9",
-    "research/accessions/manifest.json": "1d6e5fc4892a38fc0b035b6c9c3db11b14e1bca64dd7b89807942dfcced9ab4b",
+    "research/accessions/manifest.json": "5c06a8213c9c5c0ec118b34ad18e40fcd8bc221b37c75ce38eea4333fd68d60b",
     "research/accessions/schema.json": "5783d4c0072e6d2509c571ae3ff0129c842e8c1889ed70d1bc23dbcb4e1a88e6",
-    "research/accessions/reviews.json": "14ed421c1dd3a33661131d10c8a33a1dae6ae0ea5bf5abb3cf89e10beb8fd480",
+    "research/accessions/reviews.json": "45f54166da4c71e86f364c6765a4d437c3652c42f0ddf41925e7ca74493ddcd2",
     "research/evidence/SOFTWARE-002/registry.json": "4241729814185b33c0b7df7063427e40cbad20647c5c775b46b56857f858263e",
-    "research/software/projects.json": "3a2d9199302030ca0588cc83888fcacee43526c1baeec41a7487d6f578cf5a46",
+    "research/software/projects.json": "eee995b268ac22767875615120bca934a0091b5cb97283d275f445f99193d7ad",
     "tools/pages/recovery-markdown.json": "7ca38f21dbe9a424ebbccbf01549f38778997783f9c25cf0841f13ba11f1eec2",
     "research/evidence/SOFTWARE-004/releases.json": "509472a18c8f681f7d37fa2b58488c4ee325ff35011404bfcf945754a38639dc",
-    "research/evidence/SOFTWARE-005/releases.json": "c4003fddfc263ddfd4c3d0f211c8ff4d16373aec5c720f8e766c10d4f7b721ac"
+    "research/evidence/SOFTWARE-005/releases.json": "c4003fddfc263ddfd4c3d0f211c8ff4d16373aec5c720f8e766c10d4f7b721ac",
+    "research/evidence/SOFTWARE-006/releases.json": "5525cacffdc33eeb229894d2637d0a15d38dd3893ccf3362f5550bd5dc154967",
+    "research/evidence/SOFTWARE-006/registry.json": "81bc826d64e1e07b4bffcf19fce326592dd2158ddb00c7b9fba579968d3e2c17"
   },
   "optional_citation": "e632bd26e3bcb34caad213272d961cafa60ed927339c6548fd4b569e311853b8",
   "optional_mirrors": {
@@ -263,13 +265,19 @@
     "QSOL-NEXUS-220",
     "BLOCH-100",
     "COIN-100",
-    "HERESY-SEC-030"
+    "HERESY-SEC-030",
+    "RSH-410",
+    "PROVENANCE-111",
+    "PROVENANCE-120",
+    "HERESY-700"
   ],
   "software_projects": [
     "GALAXY",
     "GLUBALL",
     "NEXUS",
-    "OPT"
+    "OPT",
+    "RSH",
+    "PROVENANCE"
   ],
   "accession_downloads": {
     "RES-RAG-PREPRINT": "c71227c0840fd8b01fc188b860a6895b487204485d0ce633dbd5897c2dcb2c73",

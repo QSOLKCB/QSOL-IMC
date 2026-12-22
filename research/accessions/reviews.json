@@ -1029,6 +1029,202 @@
         }
       ],
       "record_sha256": "509500fc0cde5dd025e9a2a1409dc0864941538cd3b38870f00ff8780e028ff7"
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "RSH-410",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "DataCite creation event 69ebe01c-e4f3-4bd4-a4a4-40a47638bce7 records the issued version. The version and family histories link both ways."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "J. Robitaille (DeltaKingZero) supplied the geometric invariants, bounded curvature and torsion construction, and original runner concept. Trent Slade developed the repository, packaging, verification, integration and presentation with ChatGPT. The registry byline is preserved in order. Only Slade has a recorded ORCID."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "GitHub release 371169834 resolves to 4a05bedb9f10bb5d331006e37373f41aa805582b. SOFTWARE-006 binds the selected files and Git tree to this edition."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "DataCite and the source identify MPL-2.0. The registry names Trent Slade / QSOL-IMC and Dr. J. Robitaille in the copyright statement. This record distributes no deposit files."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "The record uses public metadata and local test fixtures. No personal case data, account information or release files are admitted."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The formal statements concern the declared geometric model. The later GLUBALL v1.1.0 citation covers a separate release. No Lean build or physical experiment was repeated here."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "36 selected tests passed across geometry, evidence, governance and release metadata. The release pins GLUBALL v1.0.0 and Lean 4.32.1. Local outputs are recorded in SOFTWARE-006/results.json."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections against RSH-410 with the disputed field, exact edition and source. Preserve previous registry observations."
+        }
+      ],
+      "record_sha256": "e94ce278e7afa2f9d42024e2082327500940c46202cad0d316bac0783f702a73"
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "PROVENANCE-111",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "DataCite creation event f13f8b07-1b04-420e-9620-52131663ad5a records the issued version. The version and family histories link both ways."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The version history names Trent Slade as creator and ChatGPT 5.6 Sol as Other. The historical recovery reference is qsol-r0095. The registry byline is preserved in order. Only Slade has a recorded ORCID."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "GitHub release 399467794 resolves to c24a7c14f162b19df9ad0b674f5d28ae0cf4029f. SOFTWARE-006 binds the selected files and Git tree to this edition."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "DataCite lists CC BY 4.0 and copyright Trent Slade / QSOL-IMC for the deposit. The tagged source code uses MPL-2.0. No deposit files are redistributed."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "The record uses public metadata and local test fixtures. No personal case data, account information or release files are admitted."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The Lean target is commit 0b1a2eea6c3c2b40a7f2a390fcd3410c75fab742. The custody change is outside that frozen target. This review did not rebuild the Lean proofs."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "77 selected core, custody and verification tests passed. Comparing the top-level provenance_* packages with v1.0.0 identified a change to provenance_custody/ledger.py. Local outputs are recorded in SOFTWARE-006/results.json."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections against PROVENANCE-111 with the disputed field, exact edition and source. Preserve previous registry observations."
+        }
+      ],
+      "record_sha256": "7e440f6f9255e798732dd7ba653db88d590a9cbd5d8f8c7adfcd0f9b80ef688d"
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "PROVENANCE-120",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "DataCite creation event cddec4aa-19a0-4fea-83ee-d9d3ec2a5b89 records the issued version. The version and family histories link both ways."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The version history names Trent Slade as creator and ChatGPT 6.1 Sol as Other. The historical recovery reference is qsol-r0094. The registry byline is preserved in order. Only Slade has a recorded ORCID."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "GitHub release 405684877 resolves to 41451bf690597a75f461299dfcbbee559c83e924. SOFTWARE-006 binds the selected files and Git tree to this edition."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "DataCite lists CC BY 4.0 and copyright Trent Slade / QSOL-IMC for the deposit. The tagged source code uses MPL-2.0. No deposit files are redistributed."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "The record uses public metadata and local test fixtures. No personal case data, account information or release files are admitted."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "A byte match cannot establish where an artifact originated or whether a cited theorem is true. The earlier v1.0.0 Lean target excludes the new module."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "93 selected tests passed, including the research manifest suite. Within the top-level provenance_* packages the change from v1.1.1 consists of two new files under provenance_research. Local outputs are recorded in SOFTWARE-006/results.json."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections against PROVENANCE-120 with the disputed field, exact edition and source. Preserve previous registry observations."
+        }
+      ],
+      "record_sha256": "ac587585df3d0556d0dbea4a51cbe5227584014084654bde02da1d016e86534b"
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "HERESY-700",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "The GitHub release date and version agree with the tagged CITATION.cff. The later development citation describes v7.2.0. No version DOI established."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The tagged citation names Trent Slade. AI/1440 and WHOAMI-18437 appear as references. The earlier editions keep their own citations. Slade’s ORCID matches the institutional citation."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "GitHub release 371232018 resolves to c301f08ef79bcb30c3f401afc16b835a340dc565. SOFTWARE-006 binds the selected files and Git tree to this edition."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The v7.0.0 root software uses MIT. The earlier editions retain their own notices. No binaries or nested works are redistributed."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "The record uses public metadata and local test fixtures. No personal case data, account information or release files are admitted."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The native Ada, Fortran and COBOL stack was not rebuilt locally. This software simulates fictional decisions. It neither operates a platform account nor evaluates real cases."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "The GitHub workflow for v7.0.0 passed. Local checks covered shell syntax in two files and 22 compatibility tests for the preserved AI/1440 component. Local outputs are recorded in SOFTWARE-006/results.json."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections against HERESY-700 with the disputed field, exact edition and source. Preserve previous registry observations."
+        }
+      ],
+      "record_sha256": "710eff4edfac4c8179d6d57d164272a0546259c659cce17cf98d5f52f2af1a95"
     }
   ]
 }

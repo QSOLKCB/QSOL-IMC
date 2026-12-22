@@ -577,6 +577,8 @@ async function qualify(site, receipt, chrome, baselinePath) {
               assert(files.has(destination), 'search points outside existing publication pages');
             }
             const required = {
+              'qsol-r0095': 'PROVENANCE-111', 'qsol-r0094': 'PROVENANCE-120',
+              '10.5281/zenodo.21959297': 'RSH-410', 'HERESY/360': 'HERESY-700',
               'Sefray': 'COIN-100', 'theronin42': 'BLOCH-100', '3n0ch': 'HERESY-SEC-030',
               'QSOL-MAP': 'AIPAP-030', 'CULTography': 'CULTOGRAPHY-100', 'QSOL-NEXUS': 'QSOL-NEXUS-220',
               Alexandria: 'ALEXANDRIA-004', 'ALEXANDRIA-004': 'ALEXANDRIA-004', 'ETQ-303': 'ALEXANDRIA-004',

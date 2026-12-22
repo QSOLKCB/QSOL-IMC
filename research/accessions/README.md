@@ -42,6 +42,19 @@ Three [release records](../evidence/SOFTWARE-005/releases.json) preserve contrib
 
 The [review and offline replay](../evidence/SOFTWARE-005/README.md) distinguish tagged evidence from two later acknowledgements. The coin title and version come from the tagged README and engine. The other two tags provide CITATION.cff files. Contributor roles travel with the plain text, BibTeX, RIS and CSL-JSON exports. The [site comparison](../evidence/SOFTWARE-005/public-stage-comparison.json) covers the three metadata pages. No download is added.
 
+## SOFTWARE-006 · Historical software editions
+
+[Edition review](../evidence/SOFTWARE-006/README.md) · [DataCite history](../evidence/SOFTWARE-006/registry.json) · [Source identities](../evidence/SOFTWARE-006/sources.json) · [Site comparison](../evidence/SOFTWARE-006/public-stage-comparison.json)
+
+| Version record | Family | Recovery alias | Citation boundary |
+| --- | --- | --- | --- |
+| RSH-410 | qsol-r0624 | None | Robitaille, Dr. J. then Slade, Trent. The GLUBALL v1.0.0 formalisation belongs to the RSH v4.1.0 release. |
+| PROVENANCE-111 | qsol-r0639 | qsol-r0095 | Formal archive of work targeting v1.0.0. The registry credits ChatGPT 5.6 Sol as Other. |
+| PROVENANCE-120 | qsol-r0639 | qsol-r0094 | External research provenance edition. The registry credits ChatGPT 6.1 Sol as Other. |
+| HERESY-700 | None established | None | Tagged v7.0.0 with its own software byline. The nested works and HERESY-SEC retain separate identities. |
+
+The first three citations preserve assigned version DOIs and the registered issue dates. Each Zenodo page retains a citation after removal. The two recovery aliases remain searchable without adding duplicate public identities. HERESY uses the release date and has unknown DOI status. All four entries are metadata only.
+
 ## Local downloads
 
 On 22 December 2026 the depositor confirmed the publication date and requested local hosting for the [RES=RAG preprint](res-rag-preprint/files/RES-RAG-CSNP-v1.1.0.pdf) and [CSNP-RP software](res-rag-software/files/CSNP-RP-Verifiers-v1.1.0.zip). Both files match the checksums recorded before local admission. The [stage comparison](../evidence/RES-RAG/local-stage-comparison.json) covers the new downloads, offline copies and updated pages. The original bibliography and historical full-text holdings remain frozen.

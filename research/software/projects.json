@@ -238,6 +238,129 @@
         "qsol-r0016",
         "OPT-110"
       ]
+    },
+    {
+      "name": "RSH",
+      "repository": "QSOLKCB/RSH",
+      "observed_on": "2026-12-22",
+      "development": {
+        "commit": "4a05bedb9f10bb5d331006e37373f41aa805582b",
+        "tree": "e9c2195ef8206ed85a0dadcd26d3933e823bff1f"
+      },
+      "latest_release": {
+        "tag": "v4.1.0",
+        "commit": "4a05bedb9f10bb5d331006e37373f41aa805582b",
+        "tree": "e9c2195ef8206ed85a0dadcd26d3933e823bff1f",
+        "github_release_id": 371169834,
+        "published_at": "2026-08-15T22:11:34Z"
+      },
+      "discipline": "Computational geometry",
+      "programme": "Helix geometry",
+      "languages": [
+        "Python",
+        "Rust",
+        "Lean 4"
+      ],
+      "code_licence": "MPL-2.0",
+      "demo": "https://qsolkcb.github.io/RSH/",
+      "description": "Dr. J. Robitaille devised the geometric construction and original evidence runner. Trent Slade developed the repository, verification tools and browser lab. Their v4.1.0 release adds formal results for GLUBALL.",
+      "limitations": "The registered deposit and code both specify MPL-2.0. Tests covered the Python reference and release metadata. The formalisation makes no physical claim.",
+      "formal_scope": "RSH v4.1.0 adds the GLUBALL v1.0.0 model to the original helix results. The separate GLUBALL v1.1.0 software has its own citation.",
+      "documents": [
+        {
+          "label": "Overview",
+          "path": "README.md",
+          "blob": "d0a6251ab8d774cb16438b48a8fc06664f90abda"
+        },
+        {
+          "label": "Software citation",
+          "path": "CITATION.cff",
+          "blob": "09339fe09ed906254f611b1e765231e9d5b8c8b8"
+        },
+        {
+          "label": "Source licence",
+          "path": "LICENSE",
+          "blob": "d0a1fa1482eea82e19510e7920cbe3a03e41f691"
+        },
+        {
+          "label": "Robitaille and Slade credits",
+          "path": "NOTICE.md",
+          "blob": "ff9cc87e319e207ed57692a5e6da5dda3274fe7d"
+        },
+        {
+          "label": "Formal scope",
+          "path": "FORMALIZATION.md",
+          "blob": "b5159ab9d8a9d2ad71d679ee2a20d39224d51ff3"
+        }
+      ],
+      "related": {
+        "id": "qsol-r0097",
+        "label": "GLUBALL v1.1.0 software"
+      },
+      "concept": "qsol-r0624",
+      "versions": [
+        "RSH-410"
+      ]
+    },
+    {
+      "name": "PROVENANCE",
+      "repository": "QSOLKCB/PROVENANCE",
+      "observed_on": "2026-12-22",
+      "development": {
+        "commit": "2db834540e2f585ceda3be7ff7e46286c15d8b6c",
+        "tree": "e215de6013a14b062740640435033be3cfcdde8b"
+      },
+      "latest_release": {
+        "tag": "v1.2.0",
+        "commit": "41451bf690597a75f461299dfcbbee559c83e924",
+        "tree": "8e1764e5b805405b89d484becefdfb7eb84a59bb",
+        "github_release_id": 405684877,
+        "published_at": "2026-10-07T11:24:54Z"
+      },
+      "discipline": "Software verification",
+      "programme": "Chain of custody",
+      "languages": [
+        "Python",
+        "Lean 4"
+      ],
+      "code_licence": "MPL-2.0",
+      "demo": null,
+      "description": "Trace how an artifact was recorded, transferred and checked. The two registered editions document different stages of the project. Use v1.1.1 for the formal archive and v1.2.0 for the external research manifest.",
+      "limitations": "Both deposits list CC BY 4.0. Source code uses MPL-2.0. A verified file digest cannot establish the truth of the recorded claims.",
+      "formal_scope": "The Lean model targets v1.0.0. The v1.1.1 custody ledger differs from that baseline. Version 1.2.0 adds a research module. No proof was replayed for this review.",
+      "documents": [
+        {
+          "label": "Overview",
+          "path": "README.md",
+          "blob": "31639ba9d665275d233d9626c45ca4950e20a5f5"
+        },
+        {
+          "label": "Software citation",
+          "path": "CITATION.cff",
+          "blob": "c4abab9153bd7674b46e70f18571dc0b9c375471"
+        },
+        {
+          "label": "Source licence",
+          "path": "LICENSE",
+          "blob": "d0a1fa1482eea82e19510e7920cbe3a03e41f691"
+        },
+        {
+          "label": "Frozen implementation target",
+          "path": "docs/ARCHIVAL_RELEASE.md",
+          "blob": "ba21da070b4c89c084420ab7f09e34f75f4f0f30"
+        },
+        {
+          "label": "Research manifest",
+          "path": "docs/RESEARCH.md",
+          "blob": "85c8d2f432132a21b084184cf25b01d32afc4a5d"
+        }
+      ],
+      "related": null,
+      "concept": "qsol-r0639",
+      "versions": [
+        "PROVENANCE-120",
+        "PROVENANCE-111"
+      ]
     }
   ]
 }

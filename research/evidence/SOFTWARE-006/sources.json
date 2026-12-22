@@ -1,0 +1,154 @@
+{
+  "schema": "qsol.software.editions.v1",
+  "observed_on": "2026-12-22",
+  "sources": [
+    {
+      "id": "RSH-410",
+      "repository": "QSOLKCB/RSH",
+      "github_release_id": 371169834,
+      "tag": "v4.1.0",
+      "release_url": "https://github.com/QSOLKCB/RSH/releases/tag/v4.1.0",
+      "published_at": "2026-08-15T22:11:34Z",
+      "commit": "4a05bedb9f10bb5d331006e37373f41aa805582b",
+      "tree": "e9c2195ef8206ed85a0dadcd26d3933e823bff1f",
+      "file_sha256": {
+        "CITATION.cff": "d039e7f655d98b447cfdf4314173c90435dab44be9c0288c9392cdb240a955ef",
+        "README.md": "5f67e3d9e5c6cdf9ecfc65da37cb688dcf9abcd816d7b7059901f3ff530bf748",
+        "LICENSE": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+        "NOTICE.md": "14db36875df89d3d3428a0a73878e07b5e5b5ddfb4b6ad2768c419128455b373",
+        "RELEASE_NOTES_v4.1.0.md": "9497bc3d606a0124f923abdf76608745179136953685ff0c35bc8c83693ce0e8",
+        "FORMALIZATION.md": "04c542eeb32c374bb744b3271ae184e11c043d7de3f72e843df5bc0efdd1b03a",
+        "formal/lean/lean-toolchain": "8e3538e0ab5f81a3ee04927d8838c8c674e0e112838b4b3ce87ec218143276af",
+        "formal/lean/lakefile.toml": "fea037582fb56d48259074f77acd2d8ad9ad91547925eac315e4df083816f88d",
+        "formal/lean/RSH.lean": "3ec4926100f89584ce2946ce7c75b2032e1584cb1d13b32f826166d008a5078e",
+        "tests/test_geometry.py": "0f4f3255f8884fb0c9ba75cef897fdadbd49882b6710fb714db9844b851baea9",
+        "tests/test_evidence.py": "60bae886fdd0180dd312c093b4e2051f8ab3bf09429154008c3e0a0f0cc9b33e",
+        "tests/test_governance.py": "8fcea4df44d9938eb2f4a3dc8c718c9e3829081837ac64b72b333982d1001b89",
+        "tests/test_release_v4_1_0.py": "3f8efb0f3e3f78eafac48b8a7776972849a42434811bf20ba231b29509a14282",
+        "tests/test_v4_release_contract.py": "bb7c16be7c2a469dbec1a4a15d228345febeedbb3cfd927c479ead72bebf0159"
+      },
+      "doi": "10.5281/zenodo.21959297",
+      "test_modules": [
+        "test_geometry",
+        "test_evidence",
+        "test_governance",
+        "test_release_v4_1_0",
+        "test_v4_release_contract"
+      ]
+    },
+    {
+      "id": "PROVENANCE-111",
+      "repository": "QSOLKCB/PROVENANCE",
+      "github_release_id": 399467794,
+      "tag": "v1.1.1",
+      "release_url": "https://github.com/QSOLKCB/PROVENANCE/releases/tag/v1.1.1",
+      "published_at": "2026-09-29T19:37:14Z",
+      "commit": "c24a7c14f162b19df9ad0b674f5d28ae0cf4029f",
+      "tree": "d8ad8e3b06effa8fe9e9272fbb5128980467850e",
+      "file_sha256": {
+        "CITATION.cff": "50633f2f0cf4fb2bb3518874cfe58e0827a12eb95fea3f76f2b24ccc75e16dcc",
+        "README.md": "e081dca6d027cf4fbf7f7d49d31519acae6ed3581aaf4d49011729e8e4d7b70a",
+        "LICENSE": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+        "docs/ARCHIVAL_RELEASE.md": "9847719848a7f1ea46bee1c27e3b74f69fd11d6c60ba813d9d38d66717aed3ee",
+        "provenance_custody/ledger.py": "199a2a36434b6318dc8e73b90b7630e9bf018f8ab050ae81ad2de3f238c1794b",
+        "tests/test_core.py": "090b137c33ee9623ffeea5e37f6a0031abe3862d59391f3de46bdb3a379ee9f1",
+        "tests/test_custody.py": "b5fc63b09b0a875dc54f22fac47dcb721e8e54f15ad2727f3034227a418f5bec",
+        "tests/test_verify.py": "853fd6b7bdcafab864834ee433b1229ad9b4c156057a96b508e2e690a2f27eb0"
+      },
+      "doi": "10.5281/zenodo.23043860",
+      "test_modules": [
+        "test_core",
+        "test_custody",
+        "test_verify"
+      ]
+    },
+    {
+      "id": "PROVENANCE-120",
+      "repository": "QSOLKCB/PROVENANCE",
+      "github_release_id": 405684877,
+      "tag": "v1.2.0",
+      "release_url": "https://github.com/QSOLKCB/PROVENANCE/releases/tag/v1.2.0",
+      "published_at": "2026-10-07T11:24:54Z",
+      "commit": "41451bf690597a75f461299dfcbbee559c83e924",
+      "tree": "8e1764e5b805405b89d484becefdfb7eb84a59bb",
+      "file_sha256": {
+        "CITATION.cff": "14b2ce2e848c837eb5f4159596442aed0dca6ca9da2b2dd5fe5bdb4883cc3139",
+        "README.md": "0e0b615cea24ecbf17ff5fae59925b34d0d68eb767e2e1210369075448203802",
+        "LICENSE": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+        "docs/RESEARCH.md": "e61f72f404e27df23c0a4a08a8cb98e8e5175f38eaa8887c75779bbc0275b7bd",
+        "docs/RELEASE_V1_2_0.md": "7e7a5b7cc0fa8b930218e033dd290783caffa83dcc854dd8e39b7b91910f3e62",
+        "provenance_research/manifest.py": "2bf928b2a30499757bf6abdf85c9d157c7eb514d33e997da75867e1e8ca9d5fb",
+        "provenance_custody/ledger.py": "199a2a36434b6318dc8e73b90b7630e9bf018f8ab050ae81ad2de3f238c1794b",
+        "tests/test_core.py": "090b137c33ee9623ffeea5e37f6a0031abe3862d59391f3de46bdb3a379ee9f1",
+        "tests/test_custody.py": "b5fc63b09b0a875dc54f22fac47dcb721e8e54f15ad2727f3034227a418f5bec",
+        "tests/test_verify.py": "853fd6b7bdcafab864834ee433b1229ad9b4c156057a96b508e2e690a2f27eb0",
+        "tests/test_research.py": "8bf527cfe7d9c7ef5a6675f677426e96c9e24dc8d547ffe78a8945e15438ca6f"
+      },
+      "doi": "10.5281/zenodo.23207011",
+      "test_modules": [
+        "test_core",
+        "test_custody",
+        "test_verify",
+        "test_research"
+      ]
+    },
+    {
+      "id": "HERESY-700",
+      "repository": "QSOLKCB/HERESY",
+      "github_release_id": 371232018,
+      "tag": "v7.0.0",
+      "release_url": "https://github.com/QSOLKCB/HERESY/releases/tag/v7.0.0",
+      "published_at": "2026-08-16T04:37:25Z",
+      "commit": "c301f08ef79bcb30c3f401afc16b835a340dc565",
+      "tree": "e1920c39d9628e1723f9fec15ca0d1c9ae8b5b5b",
+      "file_sha256": {
+        "CITATION.cff": "72f4d79bf23601a412bfa37cac111a02f2bd24148077fffe75f2652f15927888",
+        "README.md": "ac4c3f2b12cbe451ef3879a1b98f6a069a4311b095d3da3df986fd1c3e1c2aff",
+        "LICENSE": "31beb925ff2dcca9d09f4c7bd538f09467a7365b99932bda432981266e073140",
+        "Makefile": "fa39acf675ea65356e6645cd96f55b80c20bad5a034a964e778bcad3536777c9",
+        "src/v7/heresy_kernel.adb": "b0d8980cea686e4aeaed7af20fa2af7fb90d1a7a3100f6a80295e4c882936cf6",
+        "src/v7/heresy_runtime.f90": "633914104027305d1ae347d67f6ea3a470a9931611788518ead958c8b6a68a48",
+        "src/v7/heresy_app.cob": "f9642c3d3f41dab8e3b330dc218baa3cff75eb3b047901d3eb5fa7e4552c6e99",
+        "src/v7/heresy360.sh": "ad9e37370070b5d0228257be4bffd4a76a67f4effb8f398625e5e52503f46baf",
+        "tests/test_v7.sh": "8a74536bd59117f4aa0dddb8c5b9eaf58ee5522289a058470c69827ade9c952b",
+        "editions/v6-ai1440/original/SOURCE_COMMIT.md": "a0edd80d96db5efb3348170d0c54895667de7dfabf19f09585b7b0f9e309b603",
+        "tests/test_ai1440.py": "a819f127250638dd45945f6f1ee2ede825a7ffc9a755cf80f3ba88ca3a998ef7"
+      },
+      "tag_workflow": {
+        "url": "https://github.com/QSOLKCB/HERESY/actions/runs/31927066652",
+        "job": 95116187648,
+        "conclusion": "success",
+        "workflow_blob": "530fa4f03e332c92b8e8b908cdae1c2b90b7cd10"
+      },
+      "test_modules": [
+        "test_ai1440"
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "repository": "QSOLKCB/PROVENANCE",
+      "ref": "v1.0.0",
+      "commit": "0b1a2eea6c3c2b40a7f2a390fcd3410c75fab742",
+      "tree": "50e74ef6794a5135a44f48531abed981919da2ba"
+    },
+    {
+      "repository": "QSOLKCB/RSH",
+      "ref": "v4.0.0",
+      "commit": "79b8481639fb4187c41035de4e707545db93f59a",
+      "tree": "cfd4bbf7b025e9966101a8e5c009f971f83e7951"
+    },
+    {
+      "repository": "QSOLKCB/GLUBALL",
+      "ref": "v1.0.0",
+      "commit": "80941183d14531093117e122da0fc32c13d2464b",
+      "tree": "88ae6cb29fc9c6f8053e471df129e3fcdce8b2d5"
+    },
+    {
+      "repository": "QSOLKCB/HERESY",
+      "ref": "43c9b50dbd7964095337c2c662e7fb90bd88b8f8",
+      "commit": "43c9b50dbd7964095337c2c662e7fb90bd88b8f8",
+      "tree": "ce684946a31e0ba1d7d6a428fb5b699cd377c179"
+    }
+  ]
+}

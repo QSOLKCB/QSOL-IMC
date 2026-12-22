@@ -2,7 +2,7 @@
 
 [![Release v2.5.0 — THE RESURRECTION](https://img.shields.io/badge/release-v2.5.0-blue)](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)
 [![Pages verification and deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apush+branch%3Amain)
-[![Search 1,395 research records](https://img.shields.io/badge/Research-1%2C395_records-087f8c)](https://qsol-imc.com/research/find/)
+[![Search 1,399 research records](https://img.shields.io/badge/Research-1%2C399_records-087f8c)](https://qsol-imc.com/research/find/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
 
 **[QSOL-IMC.COM](https://qsol-imc.com/) · [Search the research](https://qsol-imc.com/research/find/) · [Software release](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)**
@@ -61,14 +61,25 @@ Both outputs were published on 22 December 2026. Cite the preprint for the frame
 | --- | ---: |
 | [Historical bibliography](https://qsol-imc.com/research/publications/) | 1,077 |
 | [Academia manuscript editions](https://qsol-imc.com/research/academia/) | 297 |
-| [Research accessions](https://qsol-imc.com/research/accessions/) | 21 |
-| **[Unified search](https://qsol-imc.com/research/find/)** | **1,395** |
+| [Research accessions](https://qsol-imc.com/research/accessions/) | 25 |
+| **[Unified search](https://qsol-imc.com/research/find/)** | **1,399** |
 
 Several records can describe different editions of the same work. The [original holdings inventory](https://qsol-imc.com/research/publications/statistics.json) counts 337 distinct files by SHA-256. The recovery reader lists original filenames separately, including four pairs with identical contents.
 
 ### Software Observatory
 
-The [Software Observatory](https://qsol-imc.com/research/software/) links each tagged release to its citation, exact source revision and local test results. The six records below use institutional identifiers. Cite the version you used.
+The [Software Observatory](https://qsol-imc.com/research/software/) links each tagged release to its citation, exact source revision and local test results. Cite the version you used. For RSH and PROVENANCE, the family DOI groups editions. Zenodo retains the three version citations after removal on 1 December 2026. The institute provides metadata and links to the tagged software.
+
+| Edition | Version record | What to cite |
+| --- | --- | --- |
+| [RSH v4.1.0](https://qsol-imc.com/research/accessions/rsh-410/) | RSH-410 · [21959297](https://zenodo.org/records/21959297) | Dr. J. Robitaille and Trent Slade, in that order. The additional Lean formalisation concerns GLUBALL v1.0.0. |
+| [PROVENANCE v1.1.1](https://qsol-imc.com/research/accessions/provenance-111/) | PROVENANCE-111 · [23043860](https://zenodo.org/records/23043860) | Formal and archival edition. The Lean model targets the earlier v1.0.0 implementation. |
+| [PROVENANCE v1.2.0](https://qsol-imc.com/research/accessions/provenance-120/) | PROVENANCE-120 · [23207011](https://zenodo.org/records/23207011) | External research manifest and reuse evidence. |
+| [HERESY v7.0.0](https://qsol-imc.com/research/accessions/heresy-700/) | HERESY-700 · Institutional citation | HERESY/360 due-process simulation. The later v7.2.0 branch describes a different scenario. |
+
+[SOFTWARE-006 edition history and checks](research/evidence/SOFTWARE-006/README.md) · [Site comparison](research/evidence/SOFTWARE-006/public-stage-comparison.json)
+
+The following releases also have institutional citations.
 
 | Software | Record | What the release checks cover |
 | --- | --- | --- |
@@ -83,11 +94,11 @@ The [Software Observatory](https://qsol-imc.com/research/software/) links each t
 
 [SOFTWARE-004 replay](research/evidence/SOFTWARE-004/README.md) · [Site comparison](research/evidence/SOFTWARE-004/public-stage-comparison.json) · [SOFTWARE-005 credits and replay](research/evidence/SOFTWARE-005/README.md) · [Site comparison](research/evidence/SOFTWARE-005/public-stage-comparison.json)
 
-The Observatory also compares archived DOI families for GALAXY, GLUBALL, NEXUS and OPT. Search **QSOL-NEXUS** for the shared world and **NEXUS** for the geometry project. In the [portable edition](#portable-edition), open `research/software/index.html`. Search also accepts earlier identifiers such as `qsol-r0104`.
+The Observatory also compares archived DOI families for GALAXY, GLUBALL, NEXUS, OPT, RSH and PROVENANCE. Search **QSOL-NEXUS** for the shared world and **NEXUS** for the geometry project. In the [portable edition](#portable-edition), open `research/software/index.html`. Search also accepts earlier identifiers such as `qsol-r0104`.
 
 [Project profiles](research/software/projects.json) · [Software census and DOI history](research/evidence/SOFTWARE-002/README.md) · [Screenshots and qualification](evidence/archive-009/README.md)
 
-The [22 December repository review](research/evidence/SOFTWARE-003/README.md) covers [165 public repositories](research/evidence/SOFTWARE-003/repositories.md) and proposed the first three software records. It also corrects the record for the deleted QSOLKCB fork of Dr. John Robitaille’s **ghostit** and distinguishes the concepts behind **coin** and **BLOCH** from Trent Slade’s visualisations.
+The [22 December repository review](research/evidence/SOFTWARE-003/README.md) covers [165 public repositories](research/evidence/SOFTWARE-003/repositories.md) and proposed AIPAP, CULTography and QSOL-NEXUS for initial review. It also corrects the record for the deleted QSOLKCB fork of Dr. John Robitaille’s **ghostit** and distinguishes the concepts behind **coin** and **BLOCH** from Trent Slade’s visualisations.
 
 ### Research records and evidence
 
