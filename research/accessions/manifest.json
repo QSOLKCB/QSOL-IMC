@@ -1281,6 +1281,285 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "RES-RAG-PREPRINT",
+      "title": "RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Jean-Charles J. C. Tassan",
+          "orcid": "0009-0000-8566-0486",
+          "affiliation": "Independent Researcher"
+        },
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        },
+        {
+          "name": "Mohamad Al-Zawahreh",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Bertrand D. J.-F. Thébault",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Manuel Martín Morales Plaza",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Wilson John Sterking Lauret",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Dominique Colin",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Fatiha (Nisrine) Bouzid",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Timothy Sullivan",
+          "orcid": null,
+          "affiliation": null
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT",
+          "role": "Assisted with deposit preparation and catalogue metadata"
+        }
+      ],
+      "programme": {
+        "id": "res-rag",
+        "title": "RES=RAG — Relational Equilibrium between Substrate and Generation"
+      },
+      "discipline": "Computer science",
+      "classification": "Preprint",
+      "version": "1.1.0",
+      "doi": "10.6084/m9.figshare.35459704.v1",
+      "doi_status": "assigned",
+      "identifiers": [],
+      "publication_date": null,
+      "registration_date": null,
+      "accession_date": "2026-12-22",
+      "summary": "How closely should a system’s responses track the context it receives? RES=RAG proposes that stable interaction requires a small but non-zero distance between receptive and generative activity. The authors use Wasserstein distance to describe a range that must be calibrated for each setting. The Coherent State Network Protocol (CSNP) records whether generation leads or lags reception. The paper sets out a four-stage semantic cycle and thirteen hypotheses with tests that could refute them. Cite this preprint for the framework and the companion software for receipt verification.",
+      "keywords": [
+        "RES=RAG",
+        "CSNP",
+        "CSNP-RP",
+        "Figshare",
+        "Wasserstein distance",
+        "optimal transport",
+        "temporal alignment",
+        "semantic control"
+      ],
+      "subjects": [
+        "Human-computer interaction",
+        "Artificial intelligence"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/res-rag",
+          "commit": "5eb1b1980f1de964857db35c427be3061dd4b9e7",
+          "paths": [
+            "CITATION.cff",
+            "AUTHORS.md",
+            "paper/CONTRIBUTIONS.md"
+          ]
+        },
+        {
+          "role": "source snapshot",
+          "repository": "QSOLKCB/res-rag",
+          "commit": "053bf73d7493ec745f31806a99e522e9818c0f27",
+          "paths": [
+            "paper/RES_RAG_CSNP_Formalization_v1.1.0.md",
+            "paper/references.bib",
+            "LICENSE"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "original publication",
+          "target": "https://figshare.com/articles/preprint/Untitled_Item/35459704/1",
+          "label": "Open the preprint on Figshare",
+          "verification": "owner-reported"
+        },
+        {
+          "relation": "software implementation",
+          "target": "RES-RAG-SOFTWARE",
+          "label": "Explore the CSNP-RP verifiers and tests",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/res-rag/blob/053bf73d7493ec745f31806a99e522e9818c0f27/paper/RES_RAG_CSNP_Formalization_v1.1.0.md",
+      "verification": "source pinned",
+      "evidence": [
+        "The authors released version 1.1.0 on 13 August 2026. Trent Slade reported publication on Figshare on 22 December 2026. The DOI identifies version 1 of the Figshare deposit.",
+        "The repository citation file lists both outputs and preserves the same nine authors in order. The contribution record credits Jean-Charles J. C. Tassan with the original theory and Trent Slade with computational formalisation and reference implementation.",
+        "The manuscript source includes the proposed interventions, hypotheses and falsifiers. The companion software checks protocol receipts."
+      ],
+      "licence": "CC BY 4.0",
+      "rights": "The authors provide the version 1.1.0 source under CC BY 4.0. Credit the citation team and identify any changes.",
+      "limitations": [
+        "The framework and proposed interventions await empirical validation. A valid receipt cannot establish a claim about consciousness.",
+        "The exact Figshare publication date and the files served by Figshare have not been independently verified."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "RES-RAG-SOFTWARE",
+      "title": "RES=RAG / CSNP-RP 1.1.0 — Reference Receipt Verifiers and Test Suite",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Jean-Charles J. C. Tassan",
+          "orcid": "0009-0000-8566-0486",
+          "affiliation": "Independent Researcher"
+        },
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        },
+        {
+          "name": "Mohamad Al-Zawahreh",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Bertrand D. J.-F. Thébault",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Manuel Martín Morales Plaza",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Wilson John Sterking Lauret",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Dominique Colin",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Fatiha (Nisrine) Bouzid",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Timothy Sullivan",
+          "orcid": null,
+          "affiliation": null
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT",
+          "role": "Assisted with deposit preparation and catalogue metadata"
+        }
+      ],
+      "programme": {
+        "id": "res-rag",
+        "title": "RES=RAG — Relational Equilibrium between Substrate and Generation"
+      },
+      "discipline": "Computer science",
+      "classification": "Software",
+      "version": "1.1.0",
+      "doi": "10.6084/m9.figshare.35459848.v1",
+      "doi_status": "assigned",
+      "identifiers": [],
+      "publication_date": null,
+      "registration_date": null,
+      "accession_date": "2026-12-22",
+      "summary": "How can a reader check a Coherent State Network Protocol receipt offline? These JavaScript tools verify state and receipt hashes for CSNP-RP 1.0.0 and 1.1.0. They also check that a receipt labelled governable meets the required conditions. The package includes specifications, JSON schemas, example receipts and tests. Cite this software for the verifiers and test suite. Cite the companion preprint as well if you use its framework.",
+      "keywords": [
+        "RES=RAG",
+        "CSNP",
+        "CSNP-RP",
+        "Figshare",
+        "receipt verification",
+        "JavaScript",
+        "SHA-256",
+        "reproducibility"
+      ],
+      "subjects": [
+        "Software verification",
+        "Research software"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/res-rag",
+          "commit": "5eb1b1980f1de964857db35c427be3061dd4b9e7",
+          "paths": [
+            "CITATION.cff",
+            "AUTHORS.md",
+            "paper/CONTRIBUTIONS.md"
+          ]
+        },
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/res-rag",
+          "commit": "053bf73d7493ec745f31806a99e522e9818c0f27",
+          "paths": [
+            "protocol/CSNP-RP_v1.1.0.md",
+            "protocol/tools/verify_receipt.mjs",
+            "protocol/tools/verify_receipt_v1_1.mjs",
+            "protocol/tests/verify_receipt.test.mjs",
+            "protocol/tests/verify_receipt_v1_1.test.mjs",
+            "LICENSE"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "original publication",
+          "target": "https://figshare.com/articles/software/Untitled_Item/35459848/1",
+          "label": "Open the software on Figshare",
+          "verification": "owner-reported"
+        },
+        {
+          "relation": "associated research",
+          "target": "RES-RAG-PREPRINT",
+          "label": "Read the RES=RAG preprint",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/res-rag/tree/053bf73d7493ec745f31806a99e522e9818c0f27/protocol",
+      "verification": "source pinned",
+      "evidence": [
+        "The authors released version 1.1.0 on 13 August 2026. Trent Slade reported publication on Figshare on 22 December 2026. The DOI identifies version 1 of the Figshare deposit.",
+        "The repository citation file lists both outputs and preserves the same nine authors in order. The contribution record credits Jean-Charles J. C. Tassan with the original theory and Trent Slade with computational formalisation and reference implementation.",
+        "Both example receipts verified locally and all 23 tests passed under Node.js 24.24.0. All 17 files listed in the local package checksum manifest matched."
+      ],
+      "licence": "CC BY 4.0",
+      "rights": "The authors provide the version 1.1.0 source under CC BY 4.0. Credit the citation team and identify any changes.",
+      "limitations": [
+        "The checks do not establish the truth of the inputs or derive every classification from measurements.",
+        "The exact Figshare publication date and the files served by Figshare have not been independently verified."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

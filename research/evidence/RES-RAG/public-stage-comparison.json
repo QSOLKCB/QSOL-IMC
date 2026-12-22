@@ -1,0 +1,66 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "accessions": [
+    "RES-RAG-PREPRINT",
+    "RES-RAG-SOFTWARE"
+  ],
+  "baseline": {
+    "commit": "a29e4edda7746825233ae6e7ff1f3acbce18dff9",
+    "tree": "eb204ea16e6353f3e225ea997360868deb40d2ab",
+    "ledger_sha256": "949e307e4b8463754dc25642aa84971de08778baf5284425569563e99ca9d74a",
+    "files": 2297
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "1efd724e5e5f1d21c55d3ec9c02f38ea37be8234b74bdd1ee563691405f1214c",
+    "files": 2299,
+    "internal_links_checked": 41670
+  },
+  "comparison": {
+    "method": "Compared paths and SHA-256 digests against the pinned baseline. A separate build and fresh restoration reproduced the candidate ledger.",
+    "unchanged": 2291,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "index.html",
+        "before": "92603e0fc859511e33c1bc80ab765de0efca2962409b1b650337b768c022446f",
+        "after": "ec195a0eb4b9ed99a858c4460cbe34b1707d21597a51041a4570ee6d97a4f484"
+      },
+      {
+        "path": "research/accessions/index.html",
+        "before": "8db17c0978abcc8cbea591a23681e81ef565cf81854e60badf1f8c8cb2ca5232",
+        "after": "1cce85ce5944eb9db2c84974d5d4e37ca719d14c9b5c404db3b548ac0b8c30cf"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "95ba17cb53271eca18d3119cec670ff34ea4f830ddfcef91fbfeb792596541f4",
+        "after": "a81d7c24d1f5d6ddf2e0455cd7746878e20c2801a4f04d9e30b7653dfd60ba02"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "9e989ab0d480e0ad93270e7ffd520ff40e8af070a0c97d6a588a479264c2e1c7",
+        "after": "a3c3a498eff1c393cd23004fb600a7bea065376b5f6682db0b14d330baa687b8"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "5074fff3501c457adcab8f5c0866b747541921d292d04cdf1910192fe3805f51",
+        "after": "181376e4ba361cade272f19b56fb247fc8f96e36cb22f4d0ad75b9ccfefe88d3"
+      },
+      {
+        "path": "sitemap.xml",
+        "before": "49534a357a35b14e5c10bf277a1d443cd25fef01892fd3729c38e3d1a086f007",
+        "after": "f5f3c080e68ee9fd43db3886e1e6b636e474a43f1a808b627605ef3003509a61"
+      }
+    ],
+    "added": [
+      {
+        "path": "research/accessions/res-rag-preprint/index.html",
+        "after": "5e85c35b5f788233df445788aea77acf4c45b1dbbdf592a4ff038749d718a433"
+      },
+      {
+        "path": "research/accessions/res-rag-software/index.html",
+        "after": "c6ed3f30f5345f3bd742e009c237e02366ad25064eb8de43405597608cafbc03"
+      }
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 
 [![Release v2.5.0 — THE RESURRECTION](https://img.shields.io/badge/release-v2.5.0-blue)](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)
 [![Pages verification and deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apush+branch%3Amain)
-[![Search 1,387 research records](https://img.shields.io/badge/Research-1%2C387_records-087f8c)](https://qsol-imc.com/research/find/)
+[![Search 1,389 research records](https://img.shields.io/badge/Research-1%2C389_records-087f8c)](https://qsol-imc.com/research/find/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
 
 **[QSOL-IMC.COM](https://qsol-imc.com/) · [Search the research](https://qsol-imc.com/research/find/) · [Software release](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)**
@@ -44,14 +44,23 @@ How does a command to software become a joke that an audience can join? This exp
 
 Cite the institutional record using **DE-001** and its canonical URL. No DOI has been assigned.
 
+## RES=RAG and the Coherent State Network Protocol
+
+Cite the preprint for the framework, the software for the CSNP-RP receipt verifiers and tests, or both when you use both. Each Figshare record covers [project version 1.1.0](https://github.com/QSOLKCB/res-rag/tree/v1.1.0).
+
+| QSOL-IMC record | Figshare | Version DOI |
+| --- | --- | --- |
+| [RES=RAG preprint](https://qsol-imc.com/research/accessions/res-rag-preprint/) | [Read the preprint](https://figshare.com/articles/preprint/Untitled_Item/35459704/1) | [10.6084/m9.figshare.35459704.v1](https://doi.org/10.6084/m9.figshare.35459704.v1) |
+| [CSNP-RP software](https://qsol-imc.com/research/accessions/res-rag-software/) | [Get the verifiers and test suite](https://figshare.com/articles/software/Untitled_Item/35459848/1) | [10.6084/m9.figshare.35459848.v1](https://doi.org/10.6084/m9.figshare.35459848.v1) |
+
 ## Research library
 
 | Searchable collection | Records |
 | --- | ---: |
 | [Historical bibliography](https://qsol-imc.com/research/publications/) | 1,077 |
 | [Academia manuscript editions](https://qsol-imc.com/research/academia/) | 297 |
-| [Research accessions](https://qsol-imc.com/research/accessions/) | 13 |
-| **[Unified search](https://qsol-imc.com/research/find/)** | **1,387** |
+| [Research accessions](https://qsol-imc.com/research/accessions/) | 15 |
+| **[Unified search](https://qsol-imc.com/research/find/)** | **1,389** |
 
 Several records can describe different editions of the same work. The [original holdings inventory](https://qsol-imc.com/research/publications/statistics.json) counts 337 distinct files by SHA-256. The recovery reader lists original filenames separately, including four pairs with identical contents.
 

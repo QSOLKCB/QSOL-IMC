@@ -76,7 +76,8 @@ class ObservatoryTests(unittest.TestCase):
         self.assertEqual({r['id'] for r in projected if r['collection'] == 'accession'},
                          set(self.policy['accession_ids']))
         admitted = [r for r in accessions.records(self.files) if r['classification'] == 'Software']
-        self.assertEqual({r['id'] for r in admitted}, {*aliases.values(), 'GALAXY-060', 'OPT-110'})
+        zenodo = {*aliases.values(), 'GALAXY-060', 'OPT-110'}
+        self.assertEqual({r['id'] for r in admitted}, zenodo | {'RES-RAG-SOFTWARE'})
         for key, target in aliases.items():
             self.assertNotIn(key, rows)
             self.assertIn(key, rows[target]['terms'])
@@ -84,11 +85,13 @@ class ObservatoryTests(unittest.TestCase):
             entry = citations(r, 'https://qsol-imc.com/' + accessions.path_for(r['id']))
             csl, = json.loads(entry['json'])
             self.assertEqual((csl['type'], csl['version'], csl['DOI']), ('software', r['version'], r['doi']))
-            self.assertEqual(csl['author'], [{'literal': r['authors'][0]['name']}])
+            self.assertEqual(len(r['authors']), 1 if r['id'] in zenodo else 9)
+            self.assertEqual(csl['author'], [{'literal': person['name']} for person in r['authors']])
             self.assertIn('TY  - COMP', entry['ris'])
             self.assertIn('DO  - ' + r['doi'], entry['ris'])
             for value in entry.values():
-                self.assertEqual(value.count('10.5281/'), 1)
+                self.assertEqual(value.count(r['doi']), 1)
+                self.assertEqual(value.count('10.5281/'), int(r['id'] in zenodo))
                 self.assertNotIn('ChatGPT', value)
                 self.assertNotIn('2026-12-13', value)
 

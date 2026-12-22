@@ -637,6 +637,104 @@
           "evidence": "Retain DE-001 for dated metadata corrections. Accession any independently citable revision separately and link the versions."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "RES-RAG-PREPRINT",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "d70de25e68c833947456bd2f1f19deba35a69e3ab4de68cdc588e574f50a83b7",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "The merged citation file identifies the preprint as 10.6084/m9.figshare.35459704.v1. The source release and the reported Figshare publication are dated separately. The unconfirmed publication date stays out of exports."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The byline follows all nine names in CITATION.cff and the contribution record. The two supplied ORCIDs match the source. Deposit assistance is credited separately."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Pinned the version 1.1.0 source and the merged citation record separately. Figshare item 35459704 is linked as reported by the depositor. No remote file comparison is claimed."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The pinned LICENSE and citation file specify CC BY 4.0. Only public metadata and links enter Pages."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Author names, affiliations and public ORCIDs come from the project. No correspondence, private account links or deposit files enter Pages."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The summary attributes the model to the authors and presents the hypotheses as proposals awaiting empirical tests."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "The tagged manuscript and bibliography identify the source for the local 14-page PDF with SHA-256 c71227c0840fd8b01fc188b860a6895b487204485d0ce633dbd5897c2dcb2c73. This check covers document provenance only."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Keep RES-RAG-PREPRINT for dated metadata corrections. Add a linked record for a separately citable revision and preserve the companion DOI."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "RES-RAG-SOFTWARE",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "4e4a926b23339c3afb781bd2df16dff1d88a7c795cef7e5b17570d7a52a29a19",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "The merged citation file identifies the software as 10.6084/m9.figshare.35459848.v1. The source release and the reported Figshare publication are dated separately. The unconfirmed publication date stays out of exports."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The byline follows all nine names in CITATION.cff and the contribution record. The two supplied ORCIDs match the source. Deposit assistance is credited separately."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Pinned the version 1.1.0 source and the merged citation record separately. Figshare item 35459848 is linked as reported by the depositor. No remote file comparison is claimed."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The pinned LICENSE and citation file specify CC BY 4.0. Only public metadata and links enter Pages."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Author names, affiliations and public ORCIDs come from the project. No correspondence, private account links or deposit files enter Pages."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The checks cover receipt consistency and necessary conditions for the governable label only."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "Local CSNP-RP-Verifiers-v1.1.0.zip SHA-256 4e908b162d5eca31db8807ec7fded4e7d599e4b92af9d294b50861692e2aaacf. Verified all 17 checksums and both examples. Node.js 24.24.0 passed all 23 tests in protocol/tests."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Keep RES-RAG-SOFTWARE for dated metadata corrections. Add a linked record for a separately citable revision and preserve the companion DOI."
+        }
+      ]
     }
   ]
 }
