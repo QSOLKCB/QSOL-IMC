@@ -1164,6 +1164,123 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "DE-001",
+      "title": "SWARM IT! How xQc made AI prompting a spectator sport",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT",
+          "role": "Assisted with retrieval, coding, interpretation, writing, editing and file verification"
+        }
+      ],
+      "programme": {
+        "id": "digital-ethnography",
+        "title": "Digital Ethnography"
+      },
+      "discipline": "Media and cultural studies",
+      "classification": "Research report",
+      "version": "1.0.0",
+      "doi": null,
+      "doi_status": "unassigned",
+      "identifiers": [],
+      "publication_date": "2026-12-22",
+      "registration_date": null,
+      "accession_date": "2026-12-22",
+      "summary": "How does a command to software become a joke that an audience can join? This exploratory field note examines two December 2026 YouTube edits featuring xQc, one about building games and the other about coaching an AI player. In a snapshot of 60 top-level comments, four repeated the word “swarm” and three used the phrase “feel bad”. The distribution differed across clips and comment orders. A comparison with Hasan Piker’s public remarks separates recognition of technical capability from endorsement. The accompanying 45-entry glossary traces prompting, coaching and workplace humour across six edited videos. The sample documents participation in a shared joke. It cannot establish a wider change in public opinion or adoption of AI.",
+      "keywords": [
+        "xQc",
+        "vibe coding",
+        "livestreaming",
+        "AI agents",
+        "humour",
+        "audience participation",
+        "digital ethnography",
+        "human-computer interaction"
+      ],
+      "subjects": [
+        "Digital culture",
+        "Human-computer interaction"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "d022d25dd143fc4e3995e02a093155c9a81dc0c4",
+          "paths": [
+            "research/evidence/DE-001/release.json"
+          ]
+        },
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "3793dc900f740bc2073cebfe222563f81370d80e",
+          "paths": [
+            "research/evidence/DE-001/firebase-readback.json"
+          ]
+        },
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "78053cb6cb59a0a4034df62abd63992414c00dd3",
+          "paths": [
+            "research/evidence/DE-001/internet-archive-readback.json"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "preservation copy",
+          "target": "https://raw.githubusercontent.com/QSOLKCB/QSOL-IMC/d022d25dd143fc4e3995e02a093155c9a81dc0c4/research/evidence/DE-001/DE-001-SWARM-IT-v1.0.0.pdf",
+          "label": "Download the field note (PDF, 13 pages)",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "preservation copy",
+          "target": "https://raw.githubusercontent.com/QSOLKCB/QSOL-IMC/d022d25dd143fc4e3995e02a093155c9a81dc0c4/research/evidence/DE-001/DE-001-SWARM-IT-v1.0.0.zip",
+          "label": "Download the report, glossary, coded observations and verifier (ZIP)",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "preservation copy",
+          "target": "https://archive.org/details/de-001-swarm-it-v-1.0.0",
+          "label": "Browse all 11 research files on Internet Archive",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "preservation copy",
+          "target": "https://perma.cc/6TKS-HMU7",
+          "label": "View the Internet Archive item page captured by Perma.cc",
+          "verification": "metadata checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://raw.githubusercontent.com/QSOLKCB/QSOL-IMC/d022d25dd143fc4e3995e02a093155c9a81dc0c4/research/evidence/DE-001/DE-001-SWARM-IT-v1.0.0.pdf",
+      "verification": "source pinned",
+      "evidence": [
+        "Trent Slade framed the research question, selected the two principal videos and supplied comparison material. He prepared the field note on 22 December 2026. It has not undergone independent peer review.",
+        "Each video contributed 15 observations from Top and 15 from Newest. All four “swarm” observations came from Top on the coding video. The Tetris video accounted for all three “feel bad” observations, one from Top and two from Newest.",
+        "The offline verifier checked 10 file hashes, 20 source records, three scholarly references, 45 glossary entries and 60 observation codes. The standalone report matches the PDF in the ZIP byte for byte.",
+        "On 22 December 2026, both files downloaded from Firebase matched the original release and the public copies byte for byte. The linked verification records include SHA-256 checksums.",
+        "Internet Archive published the 11 individual files on 22 December 2026. Each download matched its counterpart in the ZIP byte for byte. The Perma.cc capture shows the item title and description."
+      ],
+      "licence": "CC BY 4.0",
+      "rights": "© 2026 Trent Slade (QSOL-IMC). Original contributions are licensed under CC BY 4.0. Third-party material and embedded typefaces retain their respective rights and licences.",
+      "limitations": [
+        "Edited clips and automatic captions can obscure context and speaker attribution. The comparison addresses public statements only.",
+        "The sample is small and non-random. The markers were selected after inspection. The counts establish neither historical priority nor a general change in attitudes towards AI.",
+        "The package omits raw comments and commenter identities. Readers can recalculate counts from the codes. They cannot independently recode the comments or reconstruct the original rankings."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

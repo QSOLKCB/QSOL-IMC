@@ -1,0 +1,61 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "accessions": [
+    "DE-001"
+  ],
+  "baseline": {
+    "commit": "c0c32bbc134d2986a1af1f8c6a984bd96d366913",
+    "tree": "779ae2a00ad86cc57b73104c475a3bd6c7e88532",
+    "ledger_sha256": "e741ae24a7991a396a458d9b035dd6c0db1fd470a50d7d6ae42744e550ec1871",
+    "files": 2296
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "949e307e4b8463754dc25642aa84971de08778baf5284425569563e99ca9d74a",
+    "files": 2297,
+    "internal_links_checked": 41624
+  },
+  "comparison": {
+    "method": "Compared the pinned baseline and candidate ledgers by path and SHA-256. A separate build and fresh restoration reproduced the candidate ledger.",
+    "unchanged": 2290,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "index.html",
+        "before": "cb324e5c06fed8b5b7187327513a349b140e2679f69a8ab71323210f225658a1",
+        "after": "92603e0fc859511e33c1bc80ab765de0efca2962409b1b650337b768c022446f"
+      },
+      {
+        "path": "research/accessions/index.html",
+        "before": "e1e5ecd43dbdec026628587054c1fbef1af76b78c0dc59fd7ce32caed8725ce0",
+        "after": "8db17c0978abcc8cbea591a23681e81ef565cf81854e60badf1f8c8cb2ca5232"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "17230879cfd6d02b1ee325c19ba8a5b92272ad86e8844e7d1140e67c53759864",
+        "after": "95ba17cb53271eca18d3119cec670ff34ea4f830ddfcef91fbfeb792596541f4"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "b57f6981b91c9e2ac88578056a5b21a545e4282f5f2de15a453a8a96bdebdf13",
+        "after": "9e989ab0d480e0ad93270e7ffd520ff40e8af070a0c97d6a588a479264c2e1c7"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "3dfe7d227bdd3b002297e7e37521950d7623bcc1b0b525a7e1c2d26cb61b1280",
+        "after": "5074fff3501c457adcab8f5c0866b747541921d292d04cdf1910192fe3805f51"
+      },
+      {
+        "path": "sitemap.xml",
+        "before": "11dc118fefe868c4776c5efe76b9296e2a8e2c819f90128bce009594d2112294",
+        "after": "49534a357a35b14e5c10bf277a1d443cd25fef01892fd3729c38e3d1a086f007"
+      }
+    ],
+    "added": [
+      {
+        "path": "research/accessions/de-001/index.html",
+        "after": "b539efb19db42c5d2a024e9f9ae9a0b382febfe63fcf8eb958e09bfc61574829"
+      }
+    ]
+  }
+}

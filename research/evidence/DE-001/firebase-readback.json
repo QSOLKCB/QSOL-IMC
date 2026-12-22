@@ -1,0 +1,23 @@
+{
+  "record_id": "DE-001",
+  "version": "1.0.0",
+  "checked_on": "2026-12-22",
+  "method": "Downloaded both files from the authenticated Firebase console. Compared each file byte for byte with the original release and a separate public download from the pinned repository commit. Ran the offline verifier from the downloaded ZIP.",
+  "public_commit": "d022d25dd143fc4e3995e02a093155c9a81dc0c4",
+  "files": [
+    {
+      "name": "DE-001-SWARM-IT-v1.0.0.pdf",
+      "bytes": 123574,
+      "sha256": "784ce4a3a9107d54471f709a67b0ca125d65017776ab12decd34c06e866b097c",
+      "release_match": true,
+      "public_download_match": true
+    },
+    {
+      "name": "DE-001-SWARM-IT-v1.0.0.zip",
+      "bytes": 113068,
+      "sha256": "205c8d5d1773e68ac2384dc585c4d0c00223bcaaf55b23a2619851d16a88c791",
+      "release_match": true,
+      "public_download_match": true
+    }
+  ]
+}

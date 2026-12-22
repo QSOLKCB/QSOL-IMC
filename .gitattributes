@@ -3,3 +3,5 @@ research/academia/files/* binary
 research/full-text/files/* binary
 research/recovery/files/* binary
 research/recovery/previews/* binary
+research/evidence/DE-001/*.pdf binary
+research/evidence/DE-001/*.zip binary

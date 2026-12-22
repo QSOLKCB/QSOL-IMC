@@ -1,0 +1,74 @@
+{
+  "record_id": "DE-001",
+  "version": "1.0.0",
+  "checked_on": "2026-12-22",
+  "item": "https://archive.org/details/de-001-swarm-it-v-1.0.0",
+  "metadata": "https://archive.org/metadata/de-001-swarm-it-v-1.0.0",
+  "publication_date": "2026-12-22",
+  "download_root": "https://archive.org/download/de-001-swarm-it-v-1.0.0/",
+  "method": "Downloaded each of the 11 release files from Internet Archive without signing in. Compared each file byte for byte with the corresponding member of the verified Firebase ZIP. Checked the ten SHA256SUMS entries and ran the offline verifier on the downloaded set. Internet Archive service files and derivatives are outside this inventory.",
+  "perma": {
+    "url": "https://perma.cc/6TKS-HMU7",
+    "source": "https://archive.org/details/de-001-swarm-it-v-1.0.0",
+    "captured_on": "2026-12-22",
+    "scope": "The replay displayed the item title and description. Chromium blocked an embedded frame. File verification used Internet Archive directly."
+  },
+  "files": [
+    {
+      "name": "DE-001-SWARM-IT-v1.0.0.pdf",
+      "bytes": 123574,
+      "sha256": "784ce4a3a9107d54471f709a67b0ca125d65017776ab12decd34c06e866b097c"
+    },
+    {
+      "name": "LICENSE.md",
+      "bytes": 1398,
+      "sha256": "b143565b846fb7b520d52da68a391ac3a574870099816977c37c80728c2cdfc3"
+    },
+    {
+      "name": "README.md",
+      "bytes": 10315,
+      "sha256": "2d3ae8a7ff317bfcb80b9a3c93a86ab19081bb5bdf4177161531b008b8c66f47"
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 801,
+      "sha256": "52051f1125ffd798085d0b8c1b14085c3bfa4857b551d12ed3edbb47523fb87b"
+    },
+    {
+      "name": "glossary.csv",
+      "bytes": 9483,
+      "sha256": "450b5a97fc9f4e330773bb409770fe6ebe91cab39ce5fe0eafb458198b5c84fa"
+    },
+    {
+      "name": "glossary.md",
+      "bytes": 12470,
+      "sha256": "8e58f40281d9e2599eed197de7b0bd74a729ca36acecd2694daa14daff43b8be"
+    },
+    {
+      "name": "literature.csv",
+      "bytes": 623,
+      "sha256": "521c3b818451a5ac11b48a281a121b58d573dfd8752717d73e28ced6e567f875"
+    },
+    {
+      "name": "metadata.json",
+      "bytes": 3023,
+      "sha256": "8f6aa9a984bf8c028cc6687be76f8197897d5c203553aa4720e4f9744b25e4c4"
+    },
+    {
+      "name": "observations.csv",
+      "bytes": 1864,
+      "sha256": "a515e2073d905bb5c0e24cfad8351abb999cf6548f848ed212b9c6c7df372c63"
+    },
+    {
+      "name": "sources.csv",
+      "bytes": 3805,
+      "sha256": "8a548f9ff1e875aa7227ed90bb424c6987673232ae421e9e14854eb895701135"
+    },
+    {
+      "name": "verify.py",
+      "bytes": 3830,
+      "sha256": "ad4b7a69bc0454bd3df319720f35e46a59d9a01296bbec82ebee0dba427cd075"
+    }
+  ],
+  "zip_sha256": "205c8d5d1773e68ac2384dc585c4d0c00223bcaaf55b23a2619851d16a88c791"
+}
