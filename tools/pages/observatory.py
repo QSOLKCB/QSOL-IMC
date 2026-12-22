@@ -15,7 +15,8 @@ ROOT = 'research/software/'
 INDEX = ROOT + 'index.html'
 PROJECTS = ROOT + 'projects.json'
 REGISTRY = 'research/evidence/SOFTWARE-002/registry.json'
-RELEASES = 'research/evidence/SOFTWARE-004/releases.json'
+RELEASE_BATCHES = ('research/evidence/SOFTWARE-004/releases.json',
+                   'research/evidence/SOFTWARE-005/releases.json')
 HERE = Path(__file__).parent
 
 
@@ -43,8 +44,12 @@ def source_releases(evidence, admitted, names):
                 and row['title'] == release['title'] and row['licence'] == release['licence']
                 and row['publication_date'] == release['published_at'][:10]
                 and row['version'] == release['version'] and release['tag'] == 'v' + row['version']
-                and [p['name'] for p in row['authors'] or []] == [release['author']],
+                and [p['name'] for p in row['authors'] or []] == [release['author']]
+                and row['contributors'] == release.get('contributors', []),
                 'release metadata differs from accession')
+        credits = [dict(role='evidence', **release['credit_source'])] if 'credit_source' in release else []
+        require([s for s in row['sources'] if s['role'] == 'evidence'] == credits,
+                'credit source differs from accession')
         implementation = [s for s in row['sources'] if s['role'] == 'software implementation']
         links = [e['target'] for e in row['relationships'] if e['relation'] == 'software implementation']
         require(len(implementation) == 1 and implementation[0]['repository'] == repo
@@ -56,7 +61,8 @@ def source_releases(evidence, admitted, names):
         profiles.append(dict(id=key, name=name, path=accessions.path_for(key), repository=repo,
                              tag=release['tag'], commit=release['commit'], issued=row['publication_date'],
                              discipline=row['discipline'], summary=row['summary'], licence=row['licence'],
-                             author=release['author'], verification=row['evidence'][0]))
+                             author=release['author'], contributors=row['contributors'],
+                             verification=row['evidence'][0]))
     return profiles
 
 
@@ -149,10 +155,11 @@ def join(inputs, roster, files):
         require(versions and {v['doi'] for v in versions} == set(family), 'incomplete software family')
         result.append(dict(p, versions=versions, concept=concept))
     require(used == set(observations), 'unselected software identity')
-    releases = source_releases(inputs[RELEASES], {r['id']: r for r in accessions.records(files)},
-                               {name.lower() for name in roster})
+    admitted = {r['id']: r for r in accessions.records(files)}
+    names = {name.lower() for name in roster}
+    releases = [r for batch in RELEASE_BATCHES for r in source_releases(inputs[batch], admitted, names)]
     return dict(selection, projects=result, source_releases=releases,
-                releases_observed_on=inputs[RELEASES]['observed_on'])
+                releases_observed_on=max(inputs[batch]['observed_on'] for batch in RELEASE_BATCHES))
 
 
 def release_links(repo, release):
@@ -225,11 +232,13 @@ def mark(name):
 
 def release_html(r):
     repo = 'https://github.com/' + r['repository']
+    credits = ''.join(f'<p><strong>{escape(c["name"])}</strong> · {escape(c["role"])}</p>'
+                      for c in r['contributors'])
     return f'''<article class="sw-project" id="{r['name'].lower()}" tabindex="-1">
 <header><div><p class="eyebrow">{escape(r['discipline'])} / GitHub release</p>
 <h2>{r['name']}</h2></div><nav>{local_link(r, 'Cite record')}<a href="#collection">All projects ↑</a></nav></header>
 <p class="sw-lede">{escape(r['summary'])}</p>
-<p>{escape(r['author'])} · <time>{r['issued']}</time> · {escape(r['licence'])} · {r['id']}</p>
+{credits}<p>Implementation by {escape(r['author'])} · <time>{r['issued']}</time> · {escape(r['licence'])} · {r['id']}</p>
 <p class="sw-source">Source {release_links(repo, r)} · {local_link(r, 'Evidence and limits')}</p>
 <p class="sw-note">{escape(r['verification'])}</p></article>'''
 

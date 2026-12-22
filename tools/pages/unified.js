@@ -71,7 +71,11 @@
       link.href = row.path;
       heading.append(link);
       article.append(heading);
-      if (row.authors.length) article.append(element('p',row.authors.join(' · ')));
+      const credited = project?.link.dataset.release && row.credits.length;
+      if (credited) {
+        for (const c of row.credits) article.append(element('p', c.name + ' · ' + c.role));
+      }
+      if (row.authors.length) article.append(element('p', (credited ? 'Implementation by ' : '') + row.authors.join(' · ')));
       if (row.status) article.append(element('p', 'Reviewed metadata · ' + row.status));
       article.append(element('p', [row.id, row.doi, row.date ? (row.date_label || 'Published') + ' ' + row.date : 'Date unrecorded'].filter(Boolean).join(' · '), 'result-identity'));
       const availability = element('p', row.download ? 'Hosted by QSOL-IMC'

@@ -30,6 +30,18 @@ The [release review](../evidence/SOFTWARE-004/README.md) follows the [December c
 
 [Release identities](../evidence/SOFTWARE-004/releases.json) supply the Software Observatory’s source release section. The four previously reviewed DOI families retain their existing metadata and review process. The three entries add no hosted source archives. The [stage comparison](../evidence/SOFTWARE-004/public-stage-comparison.json) records the public changes.
 
+## SOFTWARE-005 · Software and concept credits
+
+Three [release records](../evidence/SOFTWARE-005/releases.json) preserve contributors alongside the implementation byline. The publication date for all three is 30 July 2026 in UTC. The records entered review on 22 December 2026. Version DOI status remains unknown.
+
+| Identity | Contributor and role | Software implementation |
+| --- | --- | --- |
+| BLOCH-100 | 罔 rō'nin (@theronin42) proposed the sphere-to-grid map, lookup table, frames and path extrapolation. | Trent Slade · BLOCH v1.0.0 visualisation |
+| COIN-100 | Sefray セーフ雷 (@Sefray1, IlyaSefray) proposed the animation and comparison of reference frames. | Trent Slade · coin v1.0.0 visualisation |
+| HERESY-SEC-030 | Dr. John Robitaille supplied HERESY-GEOM as DeltaKingZero and the parallel Forman resolution package as 3n0ch. | Trent Slade · HERESY-SEC v0.3.0 software |
+
+The [review and offline replay](../evidence/SOFTWARE-005/README.md) distinguish tagged evidence from two later acknowledgements. The coin title and version come from the tagged README and engine. The other two tags provide CITATION.cff files. Contributor roles travel with the plain text, BibTeX, RIS and CSL-JSON exports. The [site comparison](../evidence/SOFTWARE-005/public-stage-comparison.json) covers the three metadata pages. No download is added.
+
 ## Local downloads
 
 On 22 December 2026 the depositor confirmed the publication date and requested local hosting for the [RES=RAG preprint](res-rag-preprint/files/RES-RAG-CSNP-v1.1.0.pdf) and [CSNP-RP software](res-rag-software/files/CSNP-RP-Verifiers-v1.1.0.zip). Both files match the checksums recorded before local admission. The [stage comparison](../evidence/RES-RAG/local-stage-comparison.json) covers the new downloads, offline copies and updated pages. The original bibliography and historical full-text holdings remain frozen.

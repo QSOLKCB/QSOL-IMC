@@ -12,6 +12,14 @@ from reader_scholar import bib_value, citation_section, ris_entry
 from scholarly import canonical, meta, structured
 
 
+def release_credit(row):
+    """Carry credited ideas into software citations without changing the author list."""
+    if (row['classification'] == 'Software' and row['verification'] == 'source pinned'
+            and row['visibility'] == 'metadata only' and row['contributors']):
+        return '. '.join(c['name'] + ' · ' + c['role'] for c in row['contributors'])
+    return ''
+
+
 def citations(row, url):
     names = [p['name'] for p in row['authors'] or []]
     title = catalog.title(row)
@@ -21,6 +29,11 @@ def citations(row, url):
     plain = ([' · '.join(names)] if names else []) + [title, note]
     fields = {'title': '{' + bib_value(title) + '}', 'url': bib_value(url), 'note': bib_value(note)}
     csl = {'id': row['id'], 'type': 'software' if kind == 'Software' else 'document', 'title': title, 'genre': kind, 'URL': url}
+    credit = release_credit(row)
+    if credit:
+        plain.append(credit)
+        fields['note'] = bib_value(note + '. ' + credit)
+        csl['note'] = credit
     if names:
         fields['author'] = ' and '.join('{' + bib_value(name) + '}' for name in names)
         csl['author'] = [{'literal': name} for name in names]
@@ -39,7 +52,8 @@ def citations(row, url):
     plain.append('https://doi.org/' + row['doi'] if row['doi'] else url)
     bib = '@misc{' + row['id'] + ',\n' + ',\n'.join(
         f'  {key} = {{{value}}}' for key, value in fields.items()) + '\n}'
-    ris = ris_entry(dict(row, title=title, authors=names, publication_date=issued, resource_type=kind), url, genre=kind)
+    ris = ris_entry(dict(row, title=title, authors=names, publication_date=issued, resource_type=kind),
+                    url, genre=kind, credit=credit)
     return {'txt': '. '.join(plain), 'bib': bib, 'json': json.dumps([csl], ensure_ascii=False, indent=2),
             'ris': ris}
 
@@ -91,6 +105,10 @@ def reader(row, local, base, documents=False):
             source = sources[0]
             data['@type'] = 'SoftwareSourceCode'
             data['codeRepository'] = f'https://github.com/{source["repository"]}/tree/{source["commit"]}'
+            if credit := release_credit(row):
+                data['creditText'] = credit
+                data['contributor'] = [{'@type': 'Person', 'name': c['name']} for c in row['contributors']]
+                byline = ['Implementation by ' + person for person in byline]
     if row['publication_date']:
         data['datePublished'] = row['publication_date']
         head += meta('citation_publication_date', row['publication_date'].replace('-', '/'))

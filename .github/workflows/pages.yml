@@ -63,7 +63,8 @@ jobs:
           # RES=RAG local downloads in research/evidence/RES-RAG/local-stage-comparison.json
           # Project directory credit corrections in research/evidence/SOFTWARE-003/public-stage-comparison.json
           # Tagged software release accessions in research/evidence/SOFTWARE-004/public-stage-comparison.json
-          APPROVED_STAGE_SHA256: '29eafecb4480f3a02d592d752cda7fff032d68251f12210c550263c3ff302bdf'
+          # Software attribution and release accessions in research/evidence/SOFTWARE-005/public-stage-comparison.json
+          APPROVED_STAGE_SHA256: '042197d2ea1d56fb31f397b7d913eec2f5a9a5dba467b962110e0d0a2bc76db5'
         run: |
           set -euo pipefail
           python3 -B tools/pages/ledger.py "$RUNNER_TEMP/qsol-pages" "$RUNNER_TEMP/pages-files.sha256"

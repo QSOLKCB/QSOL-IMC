@@ -882,6 +882,153 @@
         }
       ],
       "record_sha256": "d99883a00f526601ccd60b98f9a9769f8daaceb2bac1ea883ab5124b40ba3879"
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "BLOCH-100",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "GitHub release 362239023 on 2026-07-30 matches BLOCH v1.0.0. The release version matches CITATION.cff and package.json. No DOI established for this edition."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The tagged CITATION.cff names Trent Slade for the software. NOTICE.md and the README credit 罔 rō'nin (@theronin42) for the concept. The ORCID and institute affiliation were cross-checked against the QSOL-IMC citation."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Tag and checkout agree on 907c7234a2d9f02b04d2058d8e01f81c7f658b99. SOFTWARE-005 records the tree, source hashes and GitHub release timestamp."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "MPL-2.0 covers the tagged implementation. The source notice preserves the original concept credit and the software lineage."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "The eight-point braid was generated locally. No imported recordings or personal data were used."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "This classical simulation uses generated vectors. It makes no physical measurements or predictions about an unknown quantum state."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "The 23 core tests, static check and five syntax checks passed. Replaying an eight-point braid over 96 steps reproduced the final hash of all 776 frames, including the starting positions. Reproduced with SOFTWARE-005/replay.py."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "File corrections under BLOCH-100 with the release, disputed field and source. Preserve the tag and review a new software edition separately."
+        }
+      ],
+      "record_sha256": "c77d7c174c6ed203765f196f4a630c2874f1d1343f5595f44898f5a5f948eda4"
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "COIN-100",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "GitHub release 362638288 on 2026-07-30 matches coin v1.0.0. The title comes from the tagged README and the version from coin-core.js. The tag has no root CITATION.cff. QSOL-IMC supplies the software citation. No DOI established for this edition."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The public brief, SOURCES.md and maintainer clarification in SOFTWARE-003 identify Sefray セーフ雷 (@Sefray1) as the originator of the brief and Trent Slade as the visualisation implementer. The later README identifies IlyaSefray. The ORCID and institute affiliation were cross-checked against the QSOL-IMC citation."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Tag and checkout agree on 10baed6dff77a90d4b76c503335861d23a0316d1. SOFTWARE-005 records the tree, source hashes and GitHub release timestamp."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "MPL-2.0 covers the tagged software and documentation. The catalogue links the public brief and preserves Sefray’s credit without copying the exchange."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "The checks used generated circles. The archive records public professional credits and links the provenance without reproducing correspondence."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The checks cover ideal planar rolling without slipping. The rolling-circle mathematics predates the visualisation."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "The release smoke suite passed. Equal circles produced two fixed-frame turns and one radial-frame turn. All 15 no-slip residuals stayed within 1e−10 across three geometries. Reproduced with SOFTWARE-005/replay.py."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "File corrections under COIN-100 with the release, disputed field and source. Preserve the tag and review a new software edition separately."
+        }
+      ],
+      "record_sha256": "f51b9d8c4b332e5aa6f2742947e06f6693c747c98d595e1fb31219938e531c8b"
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "HERESY-SEC-030",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "GitHub release 362414157 on 2026-07-30 matches HERESY-SEC v0.3.0. The release version agrees with the tagged CITATION.cff. The later Trinite acknowledgement supports attribution only. No DOI established for this edition."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The tagged CITATION.cff names Trent Slade. NOTICE.md and docs/SOURCE_LINEAGE.md preserve the upstream contributions. Trinite’s TRI-SEC-011 acknowledges Dr. John Robitaille for both roles. The ORCID and institute affiliation were cross-checked against the QSOL-IMC citation."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "Tag and checkout agree on facd730f38e72b7b1e51644f669358d5a4460c2a. SOFTWARE-005 records the tree, source hashes and GitHub release timestamp."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "MPL-2.0 covers the released code. The archive acknowledges QSOLAI and the independent HERESY-GEOM work. It hosts neither the specification nor the rebuilt zipapp."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "All checks used public local fixtures. No user history, operator activity or incident data enters the catalogue."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The checks used local examples. Agreement on replay cannot authenticate an event, establish detection accuracy or certify a deployed system."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "All 61 unit tests passed. The source and 179,551-byte Python zipapp passed the same seven self-checks. The architecture, network and size checks also passed. Reproduced with SOFTWARE-005/replay.py."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "File corrections under HERESY-SEC-030 with the release, disputed field and source. Preserve the tag and review a new software edition separately."
+        }
+      ],
+      "record_sha256": "509500fc0cde5dd025e9a2a1409dc0864941538cd3b38870f00ff8780e028ff7"
     }
   ]
 }

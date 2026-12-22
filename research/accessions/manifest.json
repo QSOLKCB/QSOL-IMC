@@ -1879,6 +1879,323 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "BLOCH-100",
+      "title": "BLOCH: Deterministic Manifold State-Space Laboratory",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "罔 rō'nin (@theronin42)",
+          "role": "Proposed the sphere-to-grid map, lookup table, path recording and extrapolation"
+        }
+      ],
+      "programme": {
+        "id": "software-bloch",
+        "title": "BLOCH — Recorded trajectories"
+      },
+      "discipline": "Scientific visualisation",
+      "classification": "Software",
+      "version": "1.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-07-30",
+      "registration_date": null,
+      "accession_date": "2026-12-22",
+      "summary": "BLOCH maps a path on a sphere to a two-dimensional grid and stores each step as an address. A reader can replay the path, inspect the lookup table and compare an extrapolation with later frames.",
+      "keywords": [
+        "BLOCH",
+        "Bloch sphere",
+        "RONIN-ZERO",
+        "theronin42",
+        "ronin",
+        "octahedral mapping",
+        "trajectory replay",
+        "lookup table",
+        "v1.0.0"
+      ],
+      "subjects": [
+        "Computational geometry",
+        "Scientific visualisation"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/BLOCH",
+          "commit": "907c7234a2d9f02b04d2058d8e01f81c7f658b99",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "CITATION.cff",
+            "NOTICE.md",
+            "fixtures/ronin-zero-profile.json",
+            "js/bloch-core.js",
+            "tests/core.test.js",
+            "tests/static.test.js"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "de3ba1224138274bc03d1de38b03b332040406a0",
+          "paths": [
+            "research/evidence/SOFTWARE-005/README.md",
+            "research/evidence/SOFTWARE-005/releases.json",
+            "research/evidence/SOFTWARE-005/results.json",
+            "research/evidence/SOFTWARE-005/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/BLOCH/releases/tag/v1.0.0",
+          "label": "BLOCH v1.0.0 on GitHub",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "source pinned",
+      "evidence": [
+        "The 23 core tests, static check and five syntax checks passed. Replaying an eight-point braid over 96 steps reproduced the final hash of all 776 frames, including the starting positions.",
+        "The notice credits 罔 rō'nin for the concept and explains the RONIN-ZERO profile name. Trent Slade implemented the visualisation."
+      ],
+      "licence": "MPL-2.0",
+      "rights": "MPL-2.0 covers the tagged implementation. The source notice preserves the original concept credit and the software lineage.",
+      "limitations": [
+        "This classical simulation uses generated vectors. It makes no physical measurements or predictions about an unknown quantum state.",
+        "The offline checks cover the engine and static files. They do not assess interactive rendering or the interpretation of sound.",
+        "AI assisted with metadata preparation and local checks. These automated results do not establish independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "COIN-100",
+      "title": "Coin Rotation Paradox Lab",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "Sefray セーフ雷 (@Sefray1, IlyaSefray)",
+          "role": "Proposed the animation and the comparison of reference frames"
+        }
+      ],
+      "programme": {
+        "id": "software-coin",
+        "title": "coin — Rolling circles"
+      },
+      "discipline": "Planar kinematics",
+      "classification": "Software",
+      "version": "1.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-07-30",
+      "registration_date": null,
+      "accession_date": "2026-12-22",
+      "summary": "The Coin Rotation Paradox Lab shows the same orbit from fixed and rotating viewpoints. For equal circles the rolling coin turns twice relative to the room and once relative to the line joining the centres.",
+      "keywords": [
+        "coin",
+        "coin rotation paradox",
+        "Sefray",
+        "IlyaSefray",
+        "Sefray1",
+        "rolling circles",
+        "reference frames",
+        "epicycloid",
+        "hypocycloid",
+        "VORTEX",
+        "v1.0.0"
+      ],
+      "subjects": [
+        "Classical mechanics",
+        "Mathematics education"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/coin",
+          "commit": "10baed6dff77a90d4b76c503335861d23a0316d1",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "docs/concept-thread.md",
+            "SOURCES.md",
+            "coin-core.js",
+            "tests/smoke.mjs"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "de3ba1224138274bc03d1de38b03b332040406a0",
+          "paths": [
+            "research/evidence/SOFTWARE-005/README.md",
+            "research/evidence/SOFTWARE-005/releases.json",
+            "research/evidence/SOFTWARE-005/results.json",
+            "research/evidence/SOFTWARE-005/replay.py"
+          ]
+        },
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/coin",
+          "commit": "a24594711dc0b2a3b1990728169565f18e613c8a",
+          "paths": [
+            "README.md"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/coin/releases/tag/v1.0.0",
+          "label": "coin v1.0.0 on GitHub",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "source pinned",
+      "evidence": [
+        "The release smoke suite passed. Equal circles produced two fixed-frame turns and one radial-frame turn. All 15 no-slip residuals stayed within 1e−10 across three geometries.",
+        "The release brief and SOURCES.md credit Sefray for the animation request and reference-frame comparison. Trent Slade implemented the visualisation. The later README links IlyaSefray."
+      ],
+      "licence": "MPL-2.0",
+      "rights": "MPL-2.0 covers the tagged software and documentation. The catalogue links the public brief and preserves Sefray’s credit without copying the exchange.",
+      "limitations": [
+        "The checks cover ideal planar rolling without slipping. The rolling-circle mathematics predates the visualisation.",
+        "The tagged README acknowledges the VORTEX interface design. The later credit link is separate from the tested release. No browser interaction was measured in this source replay.",
+        "AI assisted with metadata preparation and local checks. These automated results do not establish independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "HERESY-SEC-030",
+      "title": "HERESY-SEC v0.3.0: Dual-Window Geometric Evidence and Exact Replay for AI-Agent Actions",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "Dr. John Robitaille (DeltaKingZero, 3n0ch)",
+          "role": "Supplied the HERESY-GEOM architecture and parallel Forman resolution package"
+        }
+      ],
+      "programme": {
+        "id": "software-heresy-sec",
+        "title": "HERESY-SEC — Evidence replay"
+      },
+      "discipline": "Software verification",
+      "classification": "Software",
+      "version": "0.3.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-07-30",
+      "registration_date": null,
+      "accession_date": "2026-12-22",
+      "summary": "HERESY-SEC records decisions about descriptions of AI-agent actions. Version 0.3.0 compares short and long observation windows. A reviewer can replay the same inputs and compare the recorded decisions without executing the described actions.",
+      "keywords": [
+        "HERESY-SEC",
+        "HERESY-GEOM",
+        "Dr. J",
+        "John Robitaille",
+        "DeltaKingZero",
+        "3n0ch",
+        "Forman",
+        "QSOLAI",
+        "event replay",
+        "v0.3.0"
+      ],
+      "subjects": [
+        "Reproducible computing",
+        "Software verification"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/HERESY-SEC",
+          "commit": "facd730f38e72b7b1e51644f669358d5a4460c2a",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "CITATION.cff",
+            "NOTICE.md",
+            "docs/SOURCE_LINEAGE.md",
+            "heresy_sec/selftest.py",
+            "tests/test_forman_resolve.py",
+            "scripts/build_zipapp.py",
+            "scripts/verify_size.py",
+            "scripts/audit_architecture.py",
+            "scripts/audit_network.py"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "de3ba1224138274bc03d1de38b03b332040406a0",
+          "paths": [
+            "research/evidence/SOFTWARE-005/README.md",
+            "research/evidence/SOFTWARE-005/releases.json",
+            "research/evidence/SOFTWARE-005/results.json",
+            "research/evidence/SOFTWARE-005/replay.py"
+          ]
+        },
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/Trinite",
+          "commit": "c414907e07123dee540cbb446cae13fba9b1c4b2",
+          "paths": [
+            "docs/TRI-SEC-011.md"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/HERESY-SEC/releases/tag/v0.3.0",
+          "label": "HERESY-SEC v0.3.0 on GitHub",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": null,
+      "verification": "source pinned",
+      "evidence": [
+        "All 61 unit tests passed. The source and 179,551-byte Python zipapp passed the same seven self-checks. The architecture, network and size checks also passed.",
+        "The release notice credits DeltaKingZero for HERESY-GEOM and 3n0ch for the parallel Forman resolution package. Trinite acknowledges Dr. John Robitaille for both contributions. Trent Slade implemented the software."
+      ],
+      "licence": "MPL-2.0",
+      "rights": "MPL-2.0 covers the released code. The archive acknowledges QSOLAI and the independent HERESY-GEOM work. It hosts neither the specification nor the rebuilt zipapp.",
+      "limitations": [
+        "The checks used local examples. Agreement on replay cannot authenticate an event, establish detection accuracy or certify a deployed system.",
+        "No live services or real incident records were used. The independent specification and the QSOLAI source lineage retain their own credits.",
+        "AI assisted with metadata preparation and local checks. These automated results do not establish independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

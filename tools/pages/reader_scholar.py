@@ -28,7 +28,7 @@ def bib_value(value):
     return "".join(replacements.get(char, char) for char in str(value))
 
 
-def ris_entry(record, url, *, genre=None):
+def ris_entry(record, url, *, genre=None, credit=None):
     def field(tag, value):
         # A source line break must not become a second RIS field.
         return tag + "  - " + " ".join(str(value).splitlines())
@@ -44,6 +44,8 @@ def ris_entry(record, url, *, genre=None):
                        field("DA", record["publication_date"].replace("-", "/"))])
     if record.get("version"):
         fields.append(field("N1", "Recorded version " + record["version"]))
+    if credit:
+        fields.append(field("N1", credit))
     if genre:
         fields.append(field("M3", genre))
     fields.extend([field("UR", url), "ER  - "])
