@@ -163,7 +163,7 @@ Slade, T. (2026, December 10). *[QSOL-IMC — Research Sovereignty by Design: A 
 
 ## Licence
 
-The archive infrastructure uses the [Mozilla Public License 2.0](LICENSE). Research materials retain their own licences and attribution. Inclusion does not imply peer review or independent scientific validation. See the [licensing and attribution policy](LICENSING.md) and [academic standards](ACADEMIC_STANDARDS.md).
+The archive infrastructure uses the [Mozilla Public License 2.0](LICENSE). Research materials retain their own licences and attribution. Inclusion does not imply peer review or independent scientific validation. See [Licensing and attribution policy](LICENSING.md) and [Academic standards](ACADEMIC_STANDARDS.md).
 
 ---
 
