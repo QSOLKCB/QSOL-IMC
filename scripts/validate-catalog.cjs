@@ -34,7 +34,10 @@ assert.ok(html.includes(`${repos.length} curated project nodes`), "Social previe
 for (const id of ["total-nodes", "visible-nodes"]) {
   assert.ok(html.includes(`id="${id}">${repos.length}</strong>`), "Static directory count is stale");
 }
-assert.ok(!names.includes("ghostit") && !names.includes("QSOL-MAP"));
+for (const retired of ["ghostit", "QSOL-MAP", "ChatGPT"]) assert.ok(!names.includes(retired));
+assert.ok(repos.find(r => r.name === "QSOL-IMC-Desktop").description.includes("Formerly ChatGPT"));
+assert.ok(repos.find(r => r.name === "res-rag-viz").description.includes("companion"));
+assert.ok(html.includes("No separate DOI is proposed for the visualisation."));
 assert.ok(!/github\.com\/QSOLKCB\/ghostit\b/i.test(html), "Deleted fork linked from homepage");
 assert.ok(html.includes("Dr. John Robitaille (Dr. J) created ghostit."));
 assert.ok(repos.find(r => r.name === "AIPAP").description.includes("QSOL-MAP"));

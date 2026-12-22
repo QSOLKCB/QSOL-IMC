@@ -371,7 +371,8 @@ async function checkDirectory(page) {
   const cards = page.locator('#repo-grid .repo-card');
   const search = page.locator('#repo-search');
   assert.equal(await cards.count(), 98);
-  const terms = {Sefray1: 'coin', IlyaSefray: 'coin', theronin42: 'BLOCH', 'QSOL-MAP': 'AIPAP'};
+  const terms = {Sefray1: 'coin', IlyaSefray: 'coin', theronin42: 'BLOCH', 'QSOL-MAP': 'AIPAP',
+    'formerly ChatGPT': 'QSOL-IMC-Desktop', 'res-rag-viz': 'res-rag-viz'};
   for (const [query, repo] of Object.entries(terms)) {
     await search.fill(query);
     assert.equal(await cards.count(), 1);
@@ -384,6 +385,7 @@ async function checkDirectory(page) {
   await page.locator('#project-credits summary').click();
   const notes = await page.locator('#project-credits').innerText();
   for (const credit of ['Dr. John Robitaille', 'Sefray セーフ雷', "罔 rō'nin"]) assert(notes.includes(credit));
+  assert(notes.includes('No separate DOI is proposed for the visualisation.'));
   assert.equal(notes.split('Trent Slade (QSOL-IMC) implemented the visualisation.').length - 1, 2);
   return {projects: 98, terms, removed: 'ghostit'};
 }

@@ -53,6 +53,8 @@ Both outputs were published on 22 December 2026. Cite the preprint for the frame
 | [RES=RAG preprint](https://qsol-imc.com/research/accessions/res-rag-preprint/) | [Read PDF](https://qsol-imc.com/research/accessions/res-rag-preprint/files/RES-RAG-CSNP-v1.1.0.pdf) | [Read the preprint](https://figshare.com/articles/preprint/Untitled_Item/35459704/1) | [10.6084/m9.figshare.35459704.v1](https://doi.org/10.6084/m9.figshare.35459704.v1) |
 | [CSNP-RP software](https://qsol-imc.com/research/accessions/res-rag-software/) | [Download ZIP](https://qsol-imc.com/research/accessions/res-rag-software/files/CSNP-RP-Verifiers-v1.1.0.zip) | [Get the verifiers and test suite](https://figshare.com/articles/software/Untitled_Item/35459848/1) | [10.6084/m9.figshare.35459848.v1](https://doi.org/10.6084/m9.figshare.35459848.v1) |
 
+[res-rag-viz](https://github.com/QSOLKCB/res-rag-viz) is the visualisation and sonification companion. Cite the underlying work above with its [full author list](https://github.com/QSOLKCB/res-rag/blob/5eb1b1980f1de964857db35c427be3061dd4b9e7/AUTHORS.md). The lab has no separate DOI proposal.
+
 ## Research library
 
 | Searchable collection | Records |
@@ -69,6 +71,8 @@ Several records can describe different editions of the same work. The [original 
 Explore [GALAXY, GLUBALL, NEXUS and OPT](https://qsol-imc.com/research/software/) to compare archived citations with observed software releases. In the [portable edition](#portable-edition), open `research/software/index.html`. Search also accepts earlier identifiers such as `qsol-r0104`.
 
 [Project profiles](research/software/projects.json) · [Software census and DOI history](research/evidence/SOFTWARE-002/README.md) · [Screenshots and qualification](evidence/archive-009/README.md)
+
+The [22 December repository review](research/evidence/SOFTWARE-003/README.md) covers [165 public repositories](research/evidence/SOFTWARE-003/repositories.md) and proposes three software records for review. It also corrects the record for the deleted QSOLKCB fork of Dr. John Robitaille’s **ghostit** and distinguishes the concepts behind **coin** and **BLOCH** from Trent Slade’s visualisations.
 
 ### Research records and evidence
 

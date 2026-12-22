@@ -22,6 +22,9 @@ jobs:
       - name: Verify curated catalog and priority groups
         run: node scripts/validate-catalog.cjs
 
+      - name: Check the SOFTWARE-003 review and its attribution corrections
+        run: python3 -B research/evidence/SOFTWARE-003/verify.py
+
       - name: Verify DOI-HARVEST offline fixtures
         run: python3 -m unittest discover -s tools/doi-harvest -p 'test_*.py'
 

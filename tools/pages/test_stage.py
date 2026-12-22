@@ -77,6 +77,9 @@ class PagesTests(unittest.TestCase):
         self.assertNotIn("github.com/QSOLKCB/ghostit", home)
         for name, credit in (("coin", "Sefray セーフ雷"), ("BLOCH", "罔 rō'nin")):
             self.assertIn(f">{name}</a> — demonstration proposed by {credit}, visualisation by Trent Slade", home)
+        self.assertIn('href="https://github.com/QSOLKCB/res-rag-viz"', home)
+        self.assertIn('href="https://github.com/QSOLKCB/res-rag"', home)
+        self.assertIn("No separate DOI is proposed for the visualisation.", home)
         self.assertNotIn("ghostit", (self.out/"app.js").read_text())
         self.assertIn("8 HISTORICAL DOI REFERENCES", home)
         doi = "10.6084/m9.figshare.35275345.v1"
