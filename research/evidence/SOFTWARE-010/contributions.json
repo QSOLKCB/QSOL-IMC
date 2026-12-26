@@ -1,0 +1,147 @@
+{
+  "schema": "qsol.software.contributions.v1",
+  "id": "YTDLP-20261225-ENH",
+  "observed_on": "2026-12-27",
+  "repository": "jbruchon/yt-dlp-enhanced",
+  "tag": "2026.12.25-enh",
+  "release_id": 498668862,
+  "published_at": "2026-12-26T17:26:19Z",
+  "commit": "84681450f2716094b01d9e7d513d99d8798d6716",
+  "tree": "69cafddcc2b45a2650b4ad00a9ba57450bbea060",
+  "license_blob": "68a49daad8ff7e35068f2b7a97d643aab440eaec",
+  "previous": {
+    "tag": "2026.11.23",
+    "commit": "4a9371a78e47ef392df03ad1f650fcd0fe107d64"
+  },
+  "fork": "QSOLKCB/yt-dlp-enhanced",
+  "submitted_by": "EmergentMonk",
+  "merged_by": "jbruchon",
+  "pulls": [
+    {
+      "number": 4,
+      "label": "Parallel tests and maintenance",
+      "summary": "Added optional parallel test runs with serial comparison, preserved cookie state on load failure and tightened update checks, synchronisation and Linux build verification.",
+      "title": "Parallel Test Execution, Cookie Handling Fixes, Security Hardening, Linux Build Verification and Upstream Sync",
+      "merged_at": "2026-11-25T21:01:15Z",
+      "head": "06fa8450b39e70a6887c8dcb3d32733e1a7ee4c5",
+      "merge": "f933a5e4f099e6152f1671e52a5438355bdb41b5",
+      "tree": "548d2051e154ed4da7c9eb7168f2eb4df5814c78",
+      "ahead_by": 304,
+      "prior_work": []
+    },
+    {
+      "number": 6,
+      "label": "Suno metadata",
+      "summary": "Read public song and share metadata while ignoring the silent keep-alive stream.",
+      "title": "Suno Public-Vespene Gas Extractor - You've Run Out Of Minerals Edition",
+      "merged_at": "2026-11-26T18:45:04Z",
+      "head": "3b82bc1a508da89b37650cd3f8c1156be411f052",
+      "merge": "66f7d57f22e4ada2aaa389eb3c41112f3dd991d6",
+      "tree": "796440e87302a387964996536102a9eb311ede13",
+      "ahead_by": 264,
+      "prior_work": []
+    },
+    {
+      "number": 10,
+      "label": "Fragment deduplication and date parsing",
+      "summary": "Used invariants to avoid redundant work, refined date parsing and preserved URL metadata.",
+      "title": "Smarter fragment deduplication, better date parsing, and invariant-based optimisation",
+      "merged_at": "2026-12-05T13:25:56Z",
+      "head": "11e207e22233cd3d5aa1429750e4dcfcdc87975b",
+      "merge": "24d4ae58021ff7620e3d8bdac36d15b3f2e80da6",
+      "tree": "4673dcc89fdfa4afb355d71086cc84f12a880b6d",
+      "ahead_by": 72,
+      "prior_work": [
+        17923,
+        17854,
+        17851
+      ]
+    },
+    {
+      "number": 11,
+      "label": "HTTP byte ranges and DASH",
+      "summary": "Kept explicit byte ranges across retries and assembled supported DASH presentations only when all required parts were available.",
+      "title": "Preserve HTTP byte selections and download complete ranged DASH presentations",
+      "merged_at": "2026-12-03T20:52:55Z",
+      "head": "228cea9871012bb544a832c23bb3ef0c9e720178",
+      "merge": "fc679eddee637b5c615a6471fbc1c2096a44e660",
+      "tree": "096224f3afafb2b7ded9435e7ff454fc9fcb7caf",
+      "ahead_by": 76,
+      "prior_work": []
+    },
+    {
+      "number": 13,
+      "label": "HTTP header normalisation",
+      "summary": "Aligned header handling across requests, redirects and proxy authentication.",
+      "title": "On the Normalization of HTTP Headers: An Excessively Peer-Reviewed Exercise in HTTP Header Consistency",
+      "merged_at": "2026-12-05T13:26:13Z",
+      "head": "7b6c1ba53edd281e33cc8559794a92663175d100",
+      "merge": "9c68ff6036c43ada9b07e6ec1e6693a7bc6f7628",
+      "tree": "f9b4e2617e6f34953a0507527cbccc55b709b7ea",
+      "ahead_by": 71,
+      "prior_work": []
+    },
+    {
+      "number": 14,
+      "label": "XML and WebSocket parsing",
+      "summary": "Bounded numeric XML character conversion and handled repeated WebSocket response headers.",
+      "title": "Fix XML parsing and WebSocket header regressions",
+      "merged_at": "2026-12-03T20:48:58Z",
+      "head": "e71b394426214c982b72f2ab50fc0ca144f11053",
+      "merge": "b2088fddda0745f9e73c06e488ddd414524f9a23",
+      "tree": "a73d9b8170871b208e111c032f4009545708a57c",
+      "ahead_by": 77,
+      "prior_work": []
+    },
+    {
+      "number": 15,
+      "label": "Header regression test",
+      "summary": "Aligned the fragment deduplication test from PR #10 with the header spelling rules in PR #13. This change affected tests only.",
+      "title": "Fix header spelling regression test following PR #13",
+      "merged_at": "2026-12-06T17:49:07Z",
+      "head": "2006729786fd0859f65e0e535ca7b7c72267690e",
+      "merge": "36ce22c6a872b5d2317ae601eb509092ed62bb88",
+      "tree": "bb8edf6e5d4879de4f0b9bb02240b4ae5a1f69ca",
+      "ahead_by": 70,
+      "prior_work": []
+    },
+    {
+      "number": 16,
+      "label": "Empty query fields",
+      "summary": "Preserved empty fields such as the gap in b=2&&c=3 when updating encoded URLs.",
+      "title": "[utils] Preserve empty query fields during URL updates",
+      "merged_at": "2026-12-12T19:47:58Z",
+      "head": "b330fbb36adb9746561b473e6741ebccb5aa3f6c",
+      "merge": "9482d6bf97e5f11417bf984e86a7e7e3b883f99d",
+      "tree": "e691c87793b8d1252fd72fd78c5b4d99a41176c1",
+      "ahead_by": 27,
+      "prior_work": []
+    },
+    {
+      "number": 17,
+      "label": "TED dubbed audio",
+      "summary": "Added opt-in dubbed HLS audio while preserving the original language by default.",
+      "title": "[ie/ted] Add opt-in multilingual dubbed audio support",
+      "merged_at": "2026-12-12T19:48:13Z",
+      "head": "2120eb5365c0044a831c28938836dad5a4a2d31f",
+      "merge": "b2c800388631899c8696c3eca20f186f637e605c",
+      "tree": "9b9b8dc7110faf82f6d57922630022dce1c5afe5",
+      "ahead_by": 26,
+      "prior_work": [
+        18156
+      ]
+    },
+    {
+      "number": 18,
+      "label": "LibreWolf and Firefox profiles",
+      "summary": "Added Linux LibreWolf profile discovery, including Flatpak, and corrected Firefox profile selection and XDG path handling.",
+      "title": "[cookies] Add Linux LibreWolf support and correct Firefox profile discovery",
+      "merged_at": "2026-12-14T16:55:41Z",
+      "head": "3ca56d30825ad2e30ac2a3dbf8969d0d819adea2",
+      "merge": "2c6dcf81f9275b3357125e932d4a473fed23330f",
+      "tree": "3b1af6c6b6ee4ae0d38aad0de49eae7bfe293228",
+      "ahead_by": 11,
+      "prior_work": []
+    }
+  ]
+}
