@@ -1,0 +1,24 @@
+[
+  {
+    "id": "LAB2D-100",
+    "commit": "48e11c7acf1f9c52bd811d4734b5e6f8f8f8c0dc",
+    "bun": "1.3.6",
+    "tests": 130,
+    "rebuilt_sha256": {
+      "2DLab.html": "f4430175417c267f2198c43ce78bd214885bc42754862142633dbdf106fc8444",
+      "2DLab-SDK-Examples.html": "e863713d656b4c8fa7e19237acdcc578ec605ef27438960679cf3b26f27ce736",
+      "2DLab-SDK-1.0.0.zip": "d19638a6bcf85ffd9a1a6955d5b9909a1994e3ae2cc696472972be71a479c997"
+    },
+    "base": {
+      "matches": 1000,
+      "ticks": 509647,
+      "attempts": 51411
+    },
+    "tactical": {
+      "matches": 1000,
+      "orders": 31927,
+      "overwatch": 218,
+      "cover": 674
+    }
+  }
+]

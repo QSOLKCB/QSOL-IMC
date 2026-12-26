@@ -22,6 +22,7 @@ const REPOS = Object.freeze([
   { name: "CTC", category: "Research", description: "Models of mutually accelerating human–AI cognitive coevolution." },
   { name: "GALAXY", category: "Physics", description: "Deterministic galaxy dynamics on browser, CPU and GPU." },
   { name: "AIPAP", category: "Audio", description: "The AI Perception Audio Protocol (formerly QSOL-MAP) turns audio into reproducible measurements." },
+  { name: "2DLab", category: "Games", description: "2D Lab v1.0.0 turns sprite editing, game mechanics and strategy AI into playable experiments with a JavaScript SDK." },
   { name: "GAMES", category: "Games", description: "A collection of deterministic, offline browser games." },
   { name: "HERESY-API", category: "Games", description: "Software-art satire about APIs, abstraction and token-heavy ceremony." },
   { name: "QSOL-FED", category: "Security", description: "Federation protocols for independent computational worlds and AI councils." },
@@ -136,7 +137,7 @@ const PROJECT_GROUPS = Object.freeze([
   {
     id: "experiments", title: "Sound, play & experiments", code: "04",
     note: "Explore the rest: sonification, games, visualisation and assorted computational heresy.",
-    names: ["SPECTRAL", "SONIFICATION", "AIPAP", "res-rag-viz", "TONELAB", "SAW-1", "GAMES", "ARCADE", "QwakeTF", "CorpoWars", "BLOAT-OPS", "LOWBLOWLEGENDS", "QUICKSCOPER", "TrustMeBro", "ZERO-DAY-DREAD", "486", "RANDO", "QNTOY", "C64", "deepseekc64", "syn-son", "jitterbug", "SDMT-TATE-LAB", "VIZ", "GREEN_PR", "HERESY-API", "HERESY", "LCOS", "DORK", "WHOAMI-18437", "BRAINROTLLM"]
+    names: ["SPECTRAL", "SONIFICATION", "AIPAP", "res-rag-viz", "TONELAB", "SAW-1", "2DLab", "GAMES", "ARCADE", "QwakeTF", "CorpoWars", "BLOAT-OPS", "LOWBLOWLEGENDS", "QUICKSCOPER", "TrustMeBro", "ZERO-DAY-DREAD", "486", "RANDO", "QNTOY", "C64", "deepseekc64", "syn-son", "jitterbug", "SDMT-TATE-LAB", "VIZ", "GREEN_PR", "HERESY-API", "HERESY", "LCOS", "DORK", "WHOAMI-18437", "BRAINROTLLM"]
   }
 ]);
 const PRIORITY_NAMES = PROJECT_GROUPS.flatMap((group) => group.names);

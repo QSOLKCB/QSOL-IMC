@@ -18,7 +18,8 @@ REGISTRY = 'research/evidence/SOFTWARE-002/registry.json'
 EDITIONS = 'research/evidence/SOFTWARE-006/registry.json'
 RELEASE_BATCHES = ('research/evidence/SOFTWARE-004/releases.json',
                    'research/evidence/SOFTWARE-005/releases.json',
-                   'research/evidence/SOFTWARE-006/releases.json')
+                   'research/evidence/SOFTWARE-006/releases.json',
+                   'research/evidence/SOFTWARE-007/releases.json')
 HERE = Path(__file__).parent
 
 
@@ -27,6 +28,31 @@ def check_revision(revision):
         require(re.fullmatch('[a-f0-9]{40}', revision[key]), 'invalid source revision')
     if 'tag' in revision:
         require(re.fullmatch(r'v\d+\.\d+\.\d+', revision['tag']), 'invalid tag')
+
+
+def release_resources(release, row, name):
+    """Expose only reviewed Pages and tag-specific download links, never local files."""
+    if 'demo' not in release and 'assets' not in release:
+        return {}
+    references = [e for e in row['relationships'] if e['relation'] == 'references']
+    demo = release.get('demo')
+    require(demo == f'https://qsolkcb.github.io/{name}/' and release.get('assets'),
+            'missing release assets or unexpected demo')
+    expected = {demo: 'metadata checked'}
+    for link in references:
+        if link['target'].startswith(demo):
+            expected[link['target']] = 'metadata checked'
+    prefix = f'https://github.com/{release["repository"]}/releases/download/{release["tag"]}/'
+    for asset in release['assets']:
+        require(re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]*', asset['name'])
+                and asset['url'] == prefix + asset['name'] and asset['url'] not in expected
+                and re.fullmatch(r'[a-f0-9]{64}', asset['sha256']) and asset['bytes'] > 0,
+                'invalid release asset')
+        expected[asset['url']] = 'bytes checked'
+    require({e['target']: e['verification'] for e in references} == expected,
+            'release links differ from accession')
+    return dict(resources=[dict(url=e['target'], label=e['label']) for e in references],
+                assets=release['assets'])
 
 
 def source_releases(evidence, admitted, names):
@@ -65,7 +91,7 @@ def source_releases(evidence, admitted, names):
                              tag=release['tag'], commit=release['commit'], issued=row['publication_date'],
                              discipline=row['discipline'], summary=row['summary'], licence=row['licence'],
                              author=release['author'], contributors=row['contributors'],
-                             verification=row['evidence'][0]))
+                             verification=row['evidence'][0], **release_resources(release, row, name)))
     return profiles
 
 
@@ -256,11 +282,12 @@ def mark(name):
 
 def release_html(r):
     repo = 'https://github.com/' + r['repository']
+    resources = ''.join(anchor(link['url'], link['label']) for link in r.get('resources', []))
     credits = ''.join(f'<p><strong>{escape(c["name"])}</strong> · {escape(c["role"])}</p>'
                       for c in r['contributors'])
     return f'''<article class="sw-project" id="{r['name'].lower()}" tabindex="-1">
 <header><div><p class="eyebrow">{escape(r['discipline'])} / GitHub release</p>
-<h2>{r['name']}</h2></div><nav>{local_link(r, 'Cite record')}<a href="#collection">All projects ↑</a></nav></header>
+<h2>{r['name']}</h2></div><nav>{resources}{local_link(r, 'Cite record')}<a href="#collection">All projects ↑</a></nav></header>
 <p class="sw-lede">{escape(r['summary'])}</p>
 {credits}<p>Implementation by {escape(r['author'])} · <time>{r['issued']}</time> · {escape(r['licence'])} · {r['id']}</p>
 <p class="sw-source">Source {release_links(repo, r)} · {local_link(r, 'Evidence and limits')}</p>

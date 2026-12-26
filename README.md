@@ -2,7 +2,7 @@
 
 [![Release v2.5.0 — THE RESURRECTION](https://img.shields.io/badge/release-v2.5.0-blue)](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)
 [![Pages verification and deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apush+branch%3Amain)
-[![Search 1,399 research records](https://img.shields.io/badge/Research-1%2C399_records-087f8c)](https://qsol-imc.com/research/find/)
+[![Search 1,400 research records](https://img.shields.io/badge/Research-1%2C400_records-087f8c)](https://qsol-imc.com/research/find/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
 
 **[QSOL-IMC.COM](https://qsol-imc.com/) · [Search the research](https://qsol-imc.com/research/find/) · [Software release](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)**
@@ -61,12 +61,18 @@ Both outputs were published on 22 December 2026. Cite the preprint for the frame
 | --- | ---: |
 | [Historical bibliography](https://qsol-imc.com/research/publications/) | 1,077 |
 | [Academia manuscript editions](https://qsol-imc.com/research/academia/) | 297 |
-| [Research accessions](https://qsol-imc.com/research/accessions/) | 25 |
-| **[Unified search](https://qsol-imc.com/research/find/)** | **1,399** |
+| [Research accessions](https://qsol-imc.com/research/accessions/) | 26 |
+| **[Unified search](https://qsol-imc.com/research/find/)** | **1,400** |
 
 Several records can describe different editions of the same work. The [original holdings inventory](https://qsol-imc.com/research/publications/statistics.json) counts 337 distinct files by SHA-256. The recovery reader lists original filenames separately, including four pairs with identical contents.
 
 ### Software Observatory
+
+**[2D Lab v1.0.0 — The Game Making Laboratory](https://qsol-imc.com/research/software/#2dlab)** brings together six playable scenes, seven creation tools and three strategy games built with its JavaScript SDK. Edit the Relay Courier in the Sprite Workshop and choose **Play in Skyline** to try the new animation.
+
+[Open 2D Lab](https://qsolkcb.github.io/2DLab/) · [SDK examples](https://qsolkcb.github.io/2DLab/examples/sdk/) · [Portable ZIP](https://github.com/QSOLKCB/2DLab/releases/download/v1.0.0/2DLab-v1.0.0.zip) · [Checksums](https://github.com/QSOLKCB/2DLab/releases/download/v1.0.0/2DLab-v1.0.0-SHA256SUMS.txt) · [Cite LAB2D-100](https://qsol-imc.com/research/accessions/lab2d-100/)
+
+The [SOFTWARE-007 replay](research/evidence/SOFTWARE-007/README.md) reproduced the portable lab, SDK examples and SDK ZIP byte for byte. All 130 tests passed, and Base Command and Tactical Command each completed 1,000 seeded matches. See the [public site comparison](research/evidence/SOFTWARE-007/public-stage-comparison.json).
 
 The [Software Observatory](https://qsol-imc.com/research/software/) links each tagged release to its citation, exact source revision and local test results. Cite the version you used. For RSH and PROVENANCE, the family DOI groups editions. Zenodo retains the three version citations after removal on 1 December 2026. The institute provides metadata and links to the tagged software.
 
