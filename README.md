@@ -2,7 +2,7 @@
 
 [![Release v2.5.0 — THE RESURRECTION](https://img.shields.io/badge/release-v2.5.0-blue)](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)
 [![Pages verification and deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apush+branch%3Amain)
-[![Search 1,402 research records](https://img.shields.io/badge/Research-1%2C402_records-087f8c)](https://qsol-imc.com/research/find/)
+[![Search 1,405 research records](https://img.shields.io/badge/Research-1%2C405_records-087f8c)](https://qsol-imc.com/research/find/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
 
 **[QSOL-IMC.COM](https://qsol-imc.com/) · [Search the research](https://qsol-imc.com/research/find/) · [Software release](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)**
@@ -32,7 +32,7 @@ Four new catalogue entries document the recovery. Earlier identifiers remain int
 - [December 2026 recovery dataset](https://qsol-imc.com/research/accessions/figshare-35324578-v1/) provides the inventory and reproducibility materials.
 - [Retrospective verification study](https://qsol-imc.com/research/accessions/osf-kqz42/) documents the recovery checks under its own citation.
 
-### Digital Ethnography · DE-001 and DE-002
+### Digital Ethnography · DE-001, DE-002 and DE-003
 
 **[SWARM IT! How xQc made AI prompting a spectator sport](https://qsol-imc.com/research/accessions/de-001/)**
 
@@ -50,7 +50,15 @@ xQc asks Claude to hand its job to Astra. Just over a minute later, he threatens
 
 [Read the 8-page report](research/evidence/DE-002/DE-002-YOURE-FIRED-v1.0.0.pdf) · [Research ZIP](research/evidence/DE-002/DE-002-YOURE-FIRED-v1.0.0.zip) · [File verification](research/evidence/DE-002/release.json)
 
-Cite each field note using its own institutional ID and canonical URL. Neither has an assigned DOI.
+**[EAT YOUR WORDS! How two AI hosts turned a listener’s complaint into an on-air concession](https://qsol-imc.com/research/accessions/de-003/)**
+
+Trent Slade · 27 December 2026 · DE-003 v1.0.0 · CC BY 4.0 for original contributions
+
+“I was wrong” appears twice in the transcript. The first time it answers a puzzle. The second time it shows how an editor could manufacture a confession. The actual concession comes 35 lines later. Slade pairs 18 passages from the letter he commissioned and the Gemini Notebook discussion he transcribed with his own software. The field note follows the debate over a blue or black sky and continues the glossary with entries 55–63.
+
+[Read the 8-page report](research/evidence/DE-003/DE-003-EAT-YOUR-WORDS-v1.0.0.pdf) · [Research ZIP with both primary texts and offline reader](research/evidence/DE-003/DE-003-EAT-YOUR-WORDS-v1.0.0.zip) · [File verification](research/evidence/DE-003/release.json)
+
+Cite each field note using its own institutional ID and canonical URL. None of the three has an assigned DOI.
 
 ## RES=RAG and the Coherent State Network Protocol
 
@@ -69,8 +77,8 @@ Both outputs were published on 22 December 2026. Cite the preprint for the frame
 | --- | ---: |
 | [Historical bibliography](https://qsol-imc.com/research/publications/) | 1,077 |
 | [Academia manuscript editions](https://qsol-imc.com/research/academia/) | 297 |
-| [Research accessions](https://qsol-imc.com/research/accessions/) | 28 |
-| **[Unified search](https://qsol-imc.com/research/find/)** | **1,402** |
+| [Research accessions](https://qsol-imc.com/research/accessions/) | 31 |
+| **[Unified search](https://qsol-imc.com/research/find/)** | **1,405** |
 
 Several records can describe different editions of the same work. The [original holdings inventory](https://qsol-imc.com/research/publications/statistics.json) counts 337 distinct files by SHA-256. The recovery reader lists original filenames separately, including four pairs with identical contents.
 

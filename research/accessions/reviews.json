@@ -690,6 +690,55 @@
     {
       "schema": "qsol.academic-review.v1",
       "policy_version": "1.0.0",
+      "record_id": "DE-003",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "c3b6c66de6878f58c863a5dc4baae3dca1ca371670853c154f3cd4dd0d3c75fd",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "The title, date, version and DE-003 identifier agree with the report and ZIP. The third Digital Ethnography field note has its own citation and no assigned DOI."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The byline, QSOL-IMC affiliation and ORCID identify Trent Slade. The record credits his intervention and transcription. It identifies ChatGPT’s participation and assistance separately. Astra is the name used in the letter."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The pinned release receipt identifies the PDF, ZIP, commissioned letter and supplied transcript by size and SHA-256. The two primary texts matched the files supplied for this study."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The metadata links to the preserved Git files. The report and README limit CC BY 4.0 to original contributions and distinguish the primary texts, their display, the replay kit, third-party material and fonts."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "The materials document the author’s own intervention and generated dialogue. The production note describes the exchange without a chat export, private account details or recording. Pages admits the metadata only."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The record separates a performed concession from evidence about training, beliefs or persistent behaviour. It distinguishes the proposed prompt from actual settings and the transcript from audio."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "All 14 package digests passed. The standalone and embedded reports matched. The verifier checked the 18 alignments, pronoun counts and puzzle columns. A fresh FFmpeg replay matched all 100 input pairs and both cuts in order."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Record dated corrections under DE-003 with the affected line references and evidence. Preserve the original transcript and give a separately citable revision its own linked entry."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
       "record_id": "RES-RAG-PREPRINT",
       "scope": "Pages metadata and exact download",
       "record_sha256": "e43bbbc03fd6daee4fb93311753834c07879fe61f5fbefd74b7e50e1cc043073",

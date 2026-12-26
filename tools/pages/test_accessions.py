@@ -213,14 +213,21 @@ class AccessionTests(unittest.TestCase):
         self.assertEqual([edge['target'] for edge in row['relationships'][:2]], targets)
 
     def test_de_002_has_its_own_citation_and_links_the_earlier_field_note(self):
-        key = 'DE-002'
+        self.check_field_note('DE-002', ['DE-001'], ['xQc', 'Claude', 'Astra', 'MITNC', 'StartLux-Prism'])
+
+    def test_de_003_has_its_own_citation_and_links_both_earlier_field_notes(self):
+        self.check_field_note('DE-003', ['DE-001', 'DE-002'],
+                              ['Gemini Notebook', 'ChatGPT', 'Astra', 'The Tape', 'transcription'])
+
+    def check_field_note(self, key, earlier, terms):
         row = self.rows[key]
         page = self.stage[acc.path_for(key)]
-        self.assertEqual(row['programme'], self.rows['DE-001']['programme'])
-        self.assertIn(b'href="../de-001/index.html"', page)
-        self.assertIn(('associated research', 'DE-001'),
-                      [(e['relation'], e['target']) for e in row['relationships']])
-        url = SITE + 'research/accessions/de-002/'
+        related = [e['target'] for e in row['relationships'] if e['relation'] == 'associated research']
+        for target in earlier:
+            self.assertEqual(row['programme'], self.rows[target]['programme'])
+            self.assertIn(target, related)
+            self.assertIn(f'href="../{target.lower()}/index.html"'.encode(), page)
+        url = SITE + f'research/accessions/{key.lower()}/'
         self.assertEqual((row['doi'], row['doi_status']), (None, 'unassigned'))
         self.assertNotIn('citation_doi', Metadata(page).tags)
         entries = citations(row, url)
@@ -234,13 +241,31 @@ class AccessionTests(unittest.TestCase):
         rows, _ = search_records(self.stage)
         result, = [item for item in rows if item['id'] == key]
         self.assertEqual(result['type'], 'Research report')
-        for term in ('xQc', 'Claude', 'Astra', 'MITNC', 'StartLux-Prism'):
+        for term in terms:
             self.assertIn(term, result['terms'])
 
     def test_de_002_links_the_checked_pdf_and_package_at_the_same_revision(self):
-        row = self.rows['DE-002']
+        self.check_field_note_release('DE-002', 'DE-002-YOURE-FIRED-v1.0.0')
+
+    def test_de_003_pins_the_report_and_both_original_texts(self):
+        release, path = self.check_field_note_release('DE-003', 'DE-003-EAT-YOUR-WORDS-v1.0.0')
+        with zipfile.ZipFile(path) as archive:
+            sources = [s for s in json.loads(archive.read('sources.json')) if s['role'] == 'primary']
+            self.assertEqual([(s['id'], s['lines']) for s in sources], [('L', 121), ('T', 391)])
+            self.assertEqual(release['primary_sources'],
+                             [{k: s[k] for k in ('id', 'file', 'lines', 'bytes', 'sha256')} for s in sources])
+            for source in sources:
+                data = archive.read(source['file'])
+                self.assertEqual(len(data.decode('utf-8').splitlines()), source['lines'])
+                self.assertEqual((len(data), hashlib.sha256(data).hexdigest()),
+                                 (source['bytes'], source['sha256']))
+            self.assertIn('evidence/reader.html', archive.namelist())
+
+    def check_field_note_release(self, key, stem):
+        row = self.rows[key]
         source, = row['sources']
         receipt, = source['paths']
+        self.assertEqual(receipt, f'research/evidence/{key}/release.json')
         release = json.loads((ROOT / receipt).read_bytes())
         self.assertEqual((release['record_id'], release['title'], release['version']),
                          (row['id'], row['title'], row['version']))
@@ -249,8 +274,7 @@ class AccessionTests(unittest.TestCase):
         self.assertEqual(len(copies), 2)
         self.assertEqual(row['external_full_text'], copies[0])
         pdf, package = release['files']
-        self.assertEqual([pdf['name'], package['name']],
-                         ['DE-002-YOURE-FIRED-v1.0.0.pdf', 'DE-002-YOURE-FIRED-v1.0.0.zip'])
+        self.assertEqual([pdf['name'], package['name']], [stem + '.pdf', stem + '.zip'])
         folder = Path(receipt).parent
         for item, target in zip(release['files'], copies):
             path = folder / item['name']
@@ -268,6 +292,7 @@ class AccessionTests(unittest.TestCase):
             for line in checks:
                 digest, member = line.split('  ', 1)
                 self.assertEqual(hashlib.sha256(archive.read(member)).hexdigest(), digest)
+        return release, ROOT / folder / package['name']
 
     def test_de_001_archive_files_and_perma_page_have_distinct_checks(self):
         row = self.rows['DE-001']
