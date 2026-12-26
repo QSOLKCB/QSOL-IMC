@@ -14,7 +14,7 @@ const { repos, groups, ordered, categories } = JSON.parse(vm.runInContext(
   context
 ));
 const names = repos.map(repo => repo.name);
-assert.equal(repos.length, 99, "Update the reviewed catalog count when adding/removing projects");
+assert.equal(repos.length, 100, "Update the reviewed catalog count when adding/removing projects");
 assert.equal(new Set(names).size, repos.length, "Repository names must be unique");
 for (const repo of repos) {
   assert.match(repo.name, /^[A-Za-z0-9_.-]+$/);
@@ -24,6 +24,9 @@ for (const repo of repos) {
 }
 assert.equal(repos.find(r => r.name === "2DLab").category, "Games");
 assert.ok(groups.find(g => g.id === "experiments").names.includes("2DLab"));
+assert.equal(ordered[99].name, "GameTricks", "GameTricks is project #100");
+assert.equal(ordered[99].category, "Games");
+assert.ok(groups.find(g => g.id === "experiments").names.includes("GameTricks"));
 const priorities = groups.flatMap(group => group.names);
 assert.equal(new Set(groups.map(group => group.id)).size, groups.length, "Group IDs must be unique");
 assert.equal(new Set(priorities).size, priorities.length, "A repository must appear in exactly one group");

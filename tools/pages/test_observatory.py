@@ -16,6 +16,7 @@ from unified import search_records
 CREDITS = {'BLOCH-100': "罔 rō'nin (@theronin42)", 'COIN-100': 'Sefray セーフ雷 (@Sefray1, IlyaSefray)',
            'HERESY-SEC-030': 'Dr. John Robitaille (DeltaKingZero, 3n0ch)'}
 RELEASE_IDS = {*CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220', 'HERESY-700', 'LAB2D-100'}
+SNAPSHOT_IDS = {'GAMETRICKS-297DC59'}
 
 
 class ObservatoryTests(unittest.TestCase):
@@ -25,7 +26,8 @@ class ObservatoryTests(unittest.TestCase):
         cls.files, _ = assemble(ROOT, cls.policy)
         cls.selection = cls.policy['software_projects']
         cls.inputs = {k: json.loads((ROOT/k).read_bytes()) for k in
-                      [sw.PROJECTS, sw.REGISTRY, sw.EDITIONS, *sw.RELEASE_BATCHES, 'research/records.json']}
+                      [sw.PROJECTS, sw.REGISTRY, sw.EDITIONS, sw.SNAPSHOTS,
+                       *sw.RELEASE_BATCHES, 'research/records.json']}
         cls.data = json.loads(cls.files[sw.PROJECTS])
         cls.census = json.loads((ROOT / 'research/evidence/SOFTWARE-002/census.json').read_bytes())
 
@@ -87,7 +89,7 @@ class ObservatoryTests(unittest.TestCase):
                          set(self.policy['accession_ids']))
         admitted = [r for r in accessions.records(self.files) if r['classification'] == 'Software']
         zenodo = {*aliases.values(), 'GALAXY-060', 'OPT-110', 'RSH-410'}
-        self.assertEqual({r['id'] for r in admitted}, zenodo | {'RES-RAG-SOFTWARE'} | RELEASE_IDS)
+        self.assertEqual({r['id'] for r in admitted}, zenodo | {'RES-RAG-SOFTWARE'} | RELEASE_IDS | SNAPSHOT_IDS)
         for key, target in aliases.items():
             self.assertNotIn(key, rows)
             self.assertIn(key, rows[target]['terms'])
@@ -98,7 +100,7 @@ class ObservatoryTests(unittest.TestCase):
             self.assertEqual(len(r['authors']), {'RES-RAG-SOFTWARE': 9, 'RSH-410': 2}.get(r['id'], 1))
             self.assertEqual(csl['author'], [{'literal': person['name']} for person in r['authors']])
             self.assertIn('TY  - COMP', entry['ris'])
-            if r['id'] in RELEASE_IDS:
+            if r['id'] in RELEASE_IDS | SNAPSHOT_IDS:
                 self.assertIsNone(r['doi'])
                 self.assertEqual(r['doi_status'], 'unknown')
                 self.assertNotIn('DOI', csl)
@@ -115,6 +117,38 @@ class ObservatoryTests(unittest.TestCase):
                 self.assertEqual(value.count('10.5281/'), int(r['id'] in zenodo))
                 self.assertNotIn('ChatGPT', value)
                 self.assertNotIn('2026-12-13', value)
+
+    def test_gametricks_source_snapshot(self):
+        self.assertNotIn(sw.SNAPSHOTS, self.files)
+        project, = self.data['source_snapshots']
+        self.assertEqual({project['id']}, SNAPSHOT_IDS)
+        row = next(r for r in accessions.records(self.files) if r['id'] == project['id'])
+        replay = json.loads((ROOT / sw.SNAPSHOTS).with_name('results.json').read_bytes())
+        self.assertEqual((replay['id'], replay['commit']), (row['id'], project['commit']))
+        self.assertEqual((len(set(replay['labs'])), replay['tests']), (26, 49))
+        self.assertEqual(row['version'], 'Git 297dc59b725e')
+        self.assertEqual(row['visibility'], 'metadata only')
+        self.assertNotIn('tag', project)
+        self.assertNotIn('issued', project)
+        head = Metadata(self.files[project['path']])
+        self.assertNotIn('datePublished', head.jsonld)
+        self.assertNotIn('citation_publication_date', head.tags)
+        self.assertEqual(head.jsonld['codeRepository'], 'https://github.com/QSOLKCB/GameTricks/tree/' + replay['commit'])
+        self.assertIn(b'software/index.html#gametricks', self.files[project['path']])
+        self.assertIn(b'https://qsolkcb.github.io/GameTricks/', self.files[sw.INDEX])
+        self.assertNotIn(b'GameTricks/releases/', self.files[sw.INDEX])
+        self.assertIn(b'data-snapshot="GameTricks"', self.files['research/find/index.html'])
+        self.assertNotIn('issued', json.loads(citations(row, 'https://qsol-imc.com/')['json'])[0])
+
+    def test_reject_unbound_snapshot_or_release_claims(self):
+        for field, value in [('tag', 'v1.0.0'), ('published_at', '2026-12-26T07:29:43Z'),
+                             ('id', 'LAB2D-100'), ('repository', 'QSOLKCB/2DLab'),
+                             ('commit', 'f' * 40), ('author', 'Other'), ('file_sha256', {}),
+                             ('demo', 'https://example.org/')]:
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                inputs = copy.deepcopy(self.inputs)
+                inputs[sw.SNAPSHOTS]['snapshots'][0][field] = value
+                sw.join(inputs, self.selection, self.files)
 
     def test_source_release_identity_and_scope(self):
         for batch in sw.RELEASE_BATCHES:

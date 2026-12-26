@@ -375,24 +375,27 @@ async function checkRecoveredDocuments(page, base) {
 async function checkDirectory(page) {
   const cards = page.locator('#repo-grid .repo-card');
   const search = page.locator('#repo-search');
-  assert.equal(await cards.count(), 99);
-  const terms = {'2D Lab': '2DLab', Sefray1: 'coin', IlyaSefray: 'coin', theronin42: 'BLOCH', 'QSOL-MAP': 'AIPAP',
+  assert.equal(await cards.count(), 100);
+  assert.equal(await cards.last().locator('h4').textContent(), 'GameTricks');
+  assert.equal(await cards.last().locator('.node-meta span').first().textContent(), '#100');
+  const terms = {GameTricks: 'GameTricks', '2D Lab': '2DLab', Sefray1: 'coin', IlyaSefray: 'coin', theronin42: 'BLOCH', 'QSOL-MAP': 'AIPAP',
     'formerly ChatGPT': 'QSOL-IMC-Desktop', 'res-rag-viz': 'res-rag-viz'};
   for (const [query, repo] of Object.entries(terms)) {
     await search.fill(query);
     assert.equal(await cards.count(), 1);
     assert.equal(await cards.locator('a').getAttribute('href'), 'https://github.com/QSOLKCB/' + repo);
+    if (repo === 'GameTricks') assert.equal(await cards.locator('.node-meta span').first().textContent(), '#100');
   }
   await search.fill('ghostit');
   assert.equal(await cards.count(), 0);
   await search.fill('');
-  assert.equal(await cards.count(), 99);
+  assert.equal(await cards.count(), 100);
   await page.locator('#project-credits summary').click();
   const notes = await page.locator('#project-credits').innerText();
   for (const credit of ['Dr. John Robitaille', 'Sefray セーフ雷', "罔 rō'nin"]) assert(notes.includes(credit));
   assert(notes.includes('No separate DOI is proposed for the visualisation.'));
   assert.equal(notes.split('Trent Slade (QSOL-IMC) implemented the visualisation.').length - 1, 2);
-  return {projects: 99, terms, removed: 'ghostit'};
+  return {projects: 100, terms, removed: 'ghostit'};
 }
 
 async function checkSoftware(page, base, catalogue) {
@@ -448,7 +451,8 @@ async function checkSoftware(page, base, catalogue) {
     await page.waitForURL(target + '#' + slug);
     checks.push({name, destinations: new Set(expected).size, identities: project.versions.length + 1});
   }
-  for (const release of catalogue.source_releases) {
+  const sources = [...catalogue.source_releases, ...catalogue.source_snapshots];
+  for (const release of sources) {
     const slug = release.name.toLowerCase();
     await input.fill(release.name);
     assert.deepEqual(await visible.evaluateAll(nodes => nodes.map(n => n.id)), [slug]);
@@ -460,7 +464,8 @@ async function checkSoftware(page, base, catalogue) {
     }
     const urls = await article.locator('a').evaluateAll(links => links.map(a => a.href));
     assert(urls.includes(repo + '/tree/' + release.commit));
-    assert(urls.includes(repo + '/releases/tag/' + release.tag));
+    if (release.tag) assert(urls.includes(repo + '/releases/tag/' + release.tag));
+    else assert(!urls.some(url => url.startsWith(repo + '/releases/')));
     for (const resource of release.resources || []) assert(urls.includes(resource.url));
     await article.getByRole('link', {name: 'Cite record', exact: true}).click();
     assert.equal(page.url(), new URL(release.path, base).href);
@@ -470,7 +475,7 @@ async function checkSoftware(page, base, catalogue) {
     await page.goto(search);
     await page.locator('#unified-search input').fill(release.id);
     const result = page.locator('[data-result-id="' + release.id + '"]');
-    assert.match(await result.locator('.result-kind').innerText(), /GitHub release/);
+    assert.match(await result.locator('.result-kind').innerText(), release.tag ? /GitHub release/ : /Source snapshot/);
     for (const c of release.contributors) {
       assert((await result.innerText()).includes(c.name + ' · ' + c.role));
     }
@@ -483,7 +488,7 @@ async function checkSoftware(page, base, catalogue) {
   await input.fill('no-such-software-009');
   assert.equal(await visible.count(), 0);
   await page.locator('.sw-tools button').click();
-  assert.equal(await visible.count(), catalogue.projects.length + catalogue.source_releases.length);
+  assert.equal(await visible.count(), catalogue.projects.length + sources.length);
   assert(await input.evaluate(node => node === document.activeElement));
   return checks;
 }
@@ -579,6 +584,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
               assert(files.has(destination), 'search points outside existing publication pages');
             }
             const required = {
+              GameTricks: 'GAMETRICKS-297DC59', 'fast inverse square root': 'GAMETRICKS-297DC59',
               '2D Lab': 'LAB2D-100', '2DLab': 'LAB2D-100', 'Tactical Command': 'LAB2D-100',
               'qsol-r0095': 'PROVENANCE-111', 'qsol-r0094': 'PROVENANCE-120',
               '10.5281/zenodo.21959297': 'RSH-410', 'HERESY/360': 'HERESY-700',
@@ -599,9 +605,9 @@ async function qualify(site, receipt, chrome, baselinePath) {
               const link = card.locator('h2 a');
               assert.equal(await link.getAttribute('href'), '../accessions/' + id.toLowerCase() + '/index.html');
               checks.discovery[q] = id;
-              if (q === '2D Lab' || q === '2DLab') {
+              if (q === '2D Lab' || q === '2DLab' || q === 'GameTricks') {
                 assert.equal(await page.locator('#software-matches a:visible').getAttribute('href'),
-                  '../software/index.html#2dlab');
+                  '../software/index.html#' + (q === 'GameTricks' ? 'gametricks' : '2dlab'));
               }
               if (q === 'Alexandria') {
                 if (mode === 'root') await page.screenshot({path: path.join(screenshotDir, device + '-alexandria-query.png'), fullPage: true});
