@@ -113,7 +113,8 @@ const REPOS = Object.freeze([
   { name: "LOWBLOWLEGENDS", category: "Games", description: "A 2D arcade fighter with silly rivals, psychological warfare and unconventional finishing moves." },
   { name: "QUICKSCOPER", category: "Games", description: "A browser quickscope simulator with fast shooting, AI enemies and controller support." },
   { name: "TrustMeBro", category: "Games", description: "A satirical terminal game about auditing big tech claims, gathering receipts and surviving bureaucracy." },
-  { name: "ZERO-DAY-DREAD", category: "Games", description: "A satirical cybersecurity dashboard generating fictional advisories and absurd AI panic ratings." }
+  { name: "ZERO-DAY-DREAD", category: "Games", description: "A satirical cybersecurity dashboard generating fictional advisories and absurd AI panic ratings." },
+  { name: "GameTricks", category: "Games", description: "Explore 26 game tricks in browser labs covering graphics, vehicle physics and a C99 fast inverse square root." }
 ]);
 
 // Editorial importance: group order and name order are intentional, never alphabetical.
@@ -137,7 +138,7 @@ const PROJECT_GROUPS = Object.freeze([
   {
     id: "experiments", title: "Sound, play & experiments", code: "04",
     note: "Explore the rest: sonification, games, visualisation and assorted computational heresy.",
-    names: ["SPECTRAL", "SONIFICATION", "AIPAP", "res-rag-viz", "TONELAB", "SAW-1", "2DLab", "GAMES", "ARCADE", "QwakeTF", "CorpoWars", "BLOAT-OPS", "LOWBLOWLEGENDS", "QUICKSCOPER", "TrustMeBro", "ZERO-DAY-DREAD", "486", "RANDO", "QNTOY", "C64", "deepseekc64", "syn-son", "jitterbug", "SDMT-TATE-LAB", "VIZ", "GREEN_PR", "HERESY-API", "HERESY", "LCOS", "DORK", "WHOAMI-18437", "BRAINROTLLM"]
+    names: ["SPECTRAL", "SONIFICATION", "AIPAP", "res-rag-viz", "TONELAB", "SAW-1", "2DLab", "GAMES", "ARCADE", "QwakeTF", "CorpoWars", "BLOAT-OPS", "LOWBLOWLEGENDS", "QUICKSCOPER", "TrustMeBro", "ZERO-DAY-DREAD", "486", "RANDO", "QNTOY", "C64", "deepseekc64", "syn-son", "jitterbug", "SDMT-TATE-LAB", "VIZ", "GREEN_PR", "HERESY-API", "HERESY", "LCOS", "DORK", "WHOAMI-18437", "BRAINROTLLM", "GameTricks"]
   }
 ]);
 const PRIORITY_NAMES = PROJECT_GROUPS.flatMap((group) => group.names);

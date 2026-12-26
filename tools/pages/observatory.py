@@ -16,6 +16,7 @@ INDEX = ROOT + 'index.html'
 PROJECTS = ROOT + 'projects.json'
 REGISTRY = 'research/evidence/SOFTWARE-002/registry.json'
 EDITIONS = 'research/evidence/SOFTWARE-006/registry.json'
+SNAPSHOTS = 'research/evidence/SOFTWARE-008/snapshots.json'
 RELEASE_BATCHES = ('research/evidence/SOFTWARE-004/releases.json',
                    'research/evidence/SOFTWARE-005/releases.json',
                    'research/evidence/SOFTWARE-006/releases.json',
@@ -55,43 +56,69 @@ def release_resources(release, row, name):
                 assets=release['assets'])
 
 
-def source_releases(evidence, admitted, names):
-    """Bind tagged source editions to reviewed accessions without creating DOI families."""
-    require(evidence['schema'] == 'qsol.software.releases.v1', 'unexpected release evidence')
+def snapshot_resources(source, row, name):
+    """A Git revision identifies the code without implying a release or publication date."""
+    require(not {'tag', 'published_at', 'release_url', 'version', 'assets'} & source.keys()
+            and row['publication_date'] is None and row['registration_date'] is None
+            and row['version'] == 'Git ' + source['commit'][:12], 'unexpected snapshot edition')
+    blob = f'https://github.com/{source["repository"]}/blob/{source["commit"]}/'
+    demo = f'https://qsolkcb.github.io/{name}/'
+    references = [e for e in row['relationships'] if e['relation'] == 'references']
+    expected = {demo: 'metadata checked', blob + 'docs/RESULTS.md': 'source pinned',
+                blob + 'docs/SOURCES.md': 'source pinned'}
+    require(source['demo'] == demo and len(references) == len(expected)
+            and {e['target']: e['verification'] for e in references} == expected
+            and {'docs/RESULTS.md', 'docs/SOURCES.md'} <= source['file_sha256'].keys(),
+            'unexpected snapshot resources')
+    return dict(resources=[dict(url=e['target'], label=e['label']) for e in references])
+
+
+def source_profiles(evidence, admitted, names, *, snapshots=False):
+    """Bind source editions to reviewed accessions without creating DOI families."""
+    kind = 'snapshots' if snapshots else 'releases'
+    require(evidence['schema'] == f'qsol.software.{kind}.v1', 'unexpected source evidence')
     profiles = []
-    for release in sorted(evidence['releases'], key=lambda r: r['id']):
-        key, repo = release['id'], release['repository']
+    for source in sorted(evidence[kind], key=lambda r: r['id']):
+        key, repo = source['id'], source['repository']
         row = admitted.get(key)
-        check_revision(release)
+        check_revision(source)
         name = repo.removeprefix('QSOLKCB/')
         require(re.fullmatch(r'[a-zA-Z0-9_-]+', name) and name.lower() not in names
-                and repo == 'QSOLKCB/' + name, 'invalid or duplicate release project')
+                and repo == 'QSOLKCB/' + name, 'invalid or duplicate source project')
         names.add(name.lower())
         require(row and row['classification'] == 'Software' and row['verification'] == 'source pinned'
                 and row['doi'] is None and row['doi_status'] == 'unknown' and not accessions.download(row)
-                and row['title'] == release['title'] and row['licence'] == release['licence']
-                and row['publication_date'] == release['published_at'][:10]
-                and row['version'] == release['version'] and release['tag'] == 'v' + row['version']
-                and [p['name'] for p in row['authors'] or []] == [release['author']]
-                and row['contributors'] == release.get('contributors', []),
-                'release metadata differs from accession')
-        supplements = [dict(role='evidence', **release[field])
-                       for field in ('credit_source', 'development_source') if field in release]
+                and row['title'] == source['title'] and row['licence'] == source['licence']
+                and [p['name'] for p in row['authors'] or []] == [source['author']]
+                and row['contributors'] == source.get('contributors', []),
+                'source metadata differs from accession')
+        supplements = [dict(role='evidence', **source[field])
+                       for field in ('credit_source', 'development_source') if field in source]
         require([s for s in row['sources'] if s['role'] == 'evidence'] == supplements,
                 'supplementary source differs from accession')
         implementation = [s for s in row['sources'] if s['role'] == 'software implementation']
         links = [e['target'] for e in row['relationships'] if e['relation'] == 'software implementation']
         require(len(implementation) == 1 and implementation[0]['repository'] == repo
-                and implementation[0]['commit'] == release['commit']
-                and set(implementation[0]['paths']) == release['file_sha256'].keys()
-                and links == [release['release_url']]
-                and links[0] == f'https://github.com/{repo}/releases/tag/{release["tag"]}',
-                'source release or tag differs from accession')
+                and implementation[0]['commit'] == source['commit']
+                and set(implementation[0]['paths']) == source['file_sha256'].keys(),
+                'source revision differs from accession')
+        if snapshots:
+            tree = f'https://github.com/{repo}/tree/{source["commit"]}'
+            require(links == [tree] and row['external_full_text'] == tree, 'snapshot link mismatch')
+            edition = snapshot_resources(source, row, name)
+        else:
+            require(row['publication_date'] == source['published_at'][:10]
+                    and row['version'] == source['version'] and source['tag'] == 'v' + row['version']
+                    and links == [source['release_url']]
+                    and links[0] == f'https://github.com/{repo}/releases/tag/{source["tag"]}',
+                    'source release or tag differs from accession')
+            edition = dict(tag=source['tag'], issued=row['publication_date'],
+                           **release_resources(source, row, name))
         profiles.append(dict(id=key, name=name, path=accessions.path_for(key), repository=repo,
-                             tag=release['tag'], commit=release['commit'], issued=row['publication_date'],
+                             commit=source['commit'], **edition,
                              discipline=row['discipline'], summary=row['summary'], licence=row['licence'],
-                             author=release['author'], contributors=row['contributors'],
-                             verification=row['evidence'][0], **release_resources(release, row, name)))
+                             author=source['author'], contributors=row['contributors'],
+                             verification=row['evidence'][0]))
     return profiles
 
 
@@ -205,8 +232,10 @@ def join(inputs, roster, files):
     require(used == set(observations), 'unselected software identity')
     admitted = {r['id']: r for r in accessions.records(files)}
     names = {name.lower() for name in roster}
-    releases = [r for batch in RELEASE_BATCHES for r in source_releases(inputs[batch], admitted, names)]
-    return dict(selection, projects=result, source_releases=releases, observed_on=max(dates.values()),
+    releases = [r for batch in RELEASE_BATCHES for r in source_profiles(inputs[batch], admitted, names)]
+    snapshots = source_profiles(inputs[SNAPSHOTS], admitted, names, snapshots=True)
+    return dict(selection, projects=result, source_releases=releases, source_snapshots=snapshots,
+                observed_on=max(dates.values()), snapshots_observed_on=inputs[SNAPSHOTS]['observed_on'],
                 releases_observed_on=max(inputs[batch]['observed_on'] for batch in RELEASE_BATCHES))
 
 
@@ -280,17 +309,23 @@ def mark(name):
             'stroke-width="1.5" aria-hidden="true">' + paths.get(name, '') + '</svg>')
 
 
-def release_html(r):
+def source_html(r):
     repo = 'https://github.com/' + r['repository']
+    if 'tag' in r:
+        kind, date = 'GitHub release', f'<time>{r["issued"]}</time> · '
+        source = release_links(repo, r)
+    else:
+        kind, date = 'Source snapshot', ''
+        source = anchor(repo + '/tree/' + r['commit'], r['commit'][:12])
     resources = ''.join(anchor(link['url'], link['label']) for link in r.get('resources', []))
     credits = ''.join(f'<p><strong>{escape(c["name"])}</strong> · {escape(c["role"])}</p>'
                       for c in r['contributors'])
     return f'''<article class="sw-project" id="{r['name'].lower()}" tabindex="-1">
-<header><div><p class="eyebrow">{escape(r['discipline'])} / GitHub release</p>
+<header><div><p class="eyebrow">{escape(r['discipline'])} / {kind}</p>
 <h2>{r['name']}</h2></div><nav>{resources}{local_link(r, 'Cite record')}<a href="#collection">All projects ↑</a></nav></header>
 <p class="sw-lede">{escape(r['summary'])}</p>
-{credits}<p>Implementation by {escape(r['author'])} · <time>{r['issued']}</time> · {escape(r['licence'])} · {r['id']}</p>
-<p class="sw-source">Source {release_links(repo, r)} · {local_link(r, 'Evidence and limits')}</p>
+{credits}<p>Implementation by {escape(r['author'])} · {date}{escape(r['licence'])} · {r['id']}</p>
+<p class="sw-source">Source {source} · {local_link(r, 'Evidence and limits')}</p>
 <p class="sw-note">{escape(r['verification'])}</p></article>'''
 
 
@@ -300,35 +335,38 @@ def apply_software(files, inputs, roster):
     local = accessions.targets(files)
     files[PROJECTS] = (json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode()
     release_links_html, links, articles = [], [], []
-    for r in data['source_releases']:
+    sources = data['source_snapshots'] + data['source_releases']
+    for r in sources:
         slug = r['name'].lower()
+        edition = f"{r['tag']} · {r['issued']}" if 'tag' in r else 'Snapshot · ' + r['commit'][:7]
         release_links_html.append(f'''<a href="#{slug}" class="sw-tile"><strong>{r['name']}</strong>
-<span>{escape(r['discipline'])}</span><small>{r['tag']} · {r['issued']} →</small></a>''')
-        articles.append(release_html(r))
+<span>{escape(r['discipline'])}</span><small>{edition} →</small></a>''')
+        articles.append(source_html(r))
     for p in data['projects']:
         slug = p['name'].lower()
         count = len(p['versions'])
         links.append(f'''<a href="#{slug}" class="sw-tile sw-{slug}"><strong>{p['name']}{mark(p['name'])}</strong>
 <span>{escape(p['programme'])}</span><small>{count} version{'s' if count != 1 else ''} →</small></a>''')
         articles.append(project_html(p, local))
-    for p in [*data['source_releases'], *data['projects']]:
+    for p in [*sources, *data['projects']]:
         records = [p['concept'], *p['versions']] if 'concept' in p else [p]
         for record in records:
             path = record['path']
             back = anchor('../../software/index.html#' + p['name'].lower(), p['name'] + ' · Software observatory')
             require(files[path].count(b'</main>') == 1, 'ambiguous software reader')
             files[path] = files[path].replace(b'</main>', ('<nav>' + back + '</nav></main>').encode())
-    body = f'''<section class="sw" id="collection"><p class="eyebrow">Research software / {data['releases_observed_on']}</p>
+    observed = max(data['releases_observed_on'], data['snapshots_observed_on'])
+    body = f'''<section class="sw" id="collection"><p class="eyebrow">Research software / {observed}</p>
 <h1>Software observatory</h1>
-<p class="sw-lede">Find a citable release, inspect its source and see what the evidence supports.</p>
+<p class="sw-lede">Find a release or source snapshot, inspect its code and cite the version you used.</p>
 <div class="sw-tools"><form hidden role="search"><label for="sw-query">Filter projects</label>
 <input id="sw-query" type="search" placeholder="Project, language, version or DOI">
 <button type="reset">Clear</button><span role="status"></span></form>
 <a href="projects.json">Project data (JSON)</a></div>
-<nav class="sw-grid sw-releases" aria-label="Tagged software releases">{''.join(release_links_html)}</nav>
+<nav class="sw-grid sw-releases" aria-label="Source snapshots and tagged releases">{''.join(release_links_html)}</nav>
 <nav class="sw-grid" aria-label="Archived software families">{''.join(links)}</nav>
 <p class="sw-note">Citations work offline. Source links and demos need a connection.
-The GitHub releases use local citation records. Each DOI family lists its registry review date.</p>
+Snapshots identify a Git commit. Tagged releases include a publication date. Each DOI family lists its registry review date.</p>
 {''.join(articles)}<p><a href="../find/index.html">Search all research</a></p></section>'''
     files[INDEX] = page('Software observatory', body,
                         '<link rel="stylesheet" href="software.css"><script defer src="software.js"></script>')

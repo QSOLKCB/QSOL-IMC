@@ -1,0 +1,31 @@
+{
+  "schema": "qsol.software.snapshots.v1",
+  "observed_on": "2026-12-27",
+  "snapshots": [
+    {
+      "id": "GAMETRICKS-297DC59",
+      "repository": "QSOLKCB/GameTricks",
+      "title": "GameTricks",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "commit": "297dc59b725ed71bc5f12805278798793d66ae38",
+      "tree": "35fa24d2734bad30515cceec3b47d20603fb86dc",
+      "committed_at": "2026-12-26T07:29:43Z",
+      "demo": "https://qsolkcb.github.io/GameTricks/",
+      "file_sha256": {
+        "README.md": "192ffa9d88f053c5285d9550d37ce6dac92e80b0a762e804be5ac87e3cc3ea02",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "docs/SOURCES.md": "93caa7164c23a43b44e21ed637229d76dce2d3575a75b97bbc7558e27ef53c1c",
+        "docs/RESULTS.md": "53cb2c327367d4b0c069fe7d374610df0e4830c731359a0d68c5aec4c5b8f8b0",
+        "index.html": "cb6a7e9e50c397748246d6a4c8bfe892da92a53b51e3977326090e4e5f0d934d",
+        "src/labs.js": "eba59c4c9aa31502c6f1694dfd41077ecdf867f002cbd8dbf69ae36dafd9bc45",
+        "src/app.js": "ee4ade390c3218cf75a124210d0d2f427325afc06ba89c3020ce0ecce65ae4f5",
+        "src/math.js": "6f6e521e79d92bdb812b55963dfd6e32a4f61ee63f0ad57dec82ab3bab2ff809",
+        "include/gt_rsqrt.h": "33bed087416944b2131e183c50d41ddbe84484fcab28fbd74db3e9eae21eb6e1",
+        "tests/rsqrt.c": "50104fcc67e608f574df4b1165ed0d3e4da9d5f4cec2d0c4f57127e8df88cc4a",
+        "tests/labs.test.js": "a00bda243e88f4678f44bb1d412b164f4eb373375dbfb1c8b05163fc464fc789",
+        "tests/browser.py": "ddb0ff5ccf63ceaab6d83ff4fad4e1ff0fdd9603cdd25fc16dcce19190eca6e4"
+      }
+    }
+  ]
+}

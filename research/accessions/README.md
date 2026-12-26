@@ -61,6 +61,12 @@ The first three citations preserve assigned version DOIs and the registered issu
 
 [Attribution and replay](../evidence/SOFTWARE-007/README.md) · [Source and asset hashes](../evidence/SOFTWARE-007/releases.json) · [Test results](../evidence/SOFTWARE-007/results.json) · [Site comparison](../evidence/SOFTWARE-007/public-stage-comparison.json)
 
+## SOFTWARE-008 · GameTricks
+
+[GAMETRICKS-297DC59](https://qsol-imc.com/research/accessions/gametricks-297dc59/) describes the source revision of the 26 browser labs reviewed for project #100. The repository had no release or tag at review. The citation uses the Git revision and leaves the publication date and DOI unknown. The live labs can change.
+
+[Attribution and replay](../evidence/SOFTWARE-008/README.md) · [Source hashes](../evidence/SOFTWARE-008/snapshots.json) · [Test results](../evidence/SOFTWARE-008/results.json) · [Site comparison](../evidence/SOFTWARE-008/public-stage-comparison.json)
+
 ## Local downloads
 
 On 22 December 2026 the depositor confirmed the publication date and requested local hosting for the [RES=RAG preprint](res-rag-preprint/files/RES-RAG-CSNP-v1.1.0.pdf) and [CSNP-RP software](res-rag-software/files/CSNP-RP-Verifiers-v1.1.0.zip). Both files match the checksums recorded before local admission. The [stage comparison](../evidence/RES-RAG/local-stage-comparison.json) covers the new downloads, offline copies and updated pages. The original bibliography and historical full-text holdings remain frozen.

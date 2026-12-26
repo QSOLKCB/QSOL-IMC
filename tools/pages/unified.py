@@ -102,6 +102,9 @@ def apply_unified(files):
     if 'research/software/projects.json' in files:
         catalogue = json.loads(files['research/software/projects.json'])
         links = []
+        for p in catalogue['source_snapshots']:
+            links.append(f'<a hidden data-records="{p["id"]}" data-snapshot="{p["name"]}" '
+                         f'href="../software/index.html#{p["name"].lower()}">{p["name"]} · source snapshot →</a>')
         for p in catalogue['source_releases']:
             links.append(f'<a hidden data-records="{p["id"]}" data-release="{p["name"]}" '
                          f'href="../software/index.html#{p["name"].lower()}">{p["name"]} · release and evidence →</a>')

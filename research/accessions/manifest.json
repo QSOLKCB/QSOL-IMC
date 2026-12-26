@@ -2805,6 +2805,133 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "GAMETRICKS-297DC59",
+      "title": "GameTricks",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-gametricks",
+        "title": "GameTricks — Experimental game development"
+      },
+      "discipline": "Game development",
+      "classification": "Software",
+      "version": "Git 297dc59b725e",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": null,
+      "registration_date": null,
+      "accession_date": "2026-12-27",
+      "summary": "GameTricks presents 26 browser labs for comparing graphics, vehicle physics and numerical methods. Drag a divider across a mountain ridge to see where a simpler mesh loses detail. Test a fast inverse square root against native maths, or brake on a road with different grip under each wheel. Export the settings and measurements to replay a comparison.",
+      "keywords": [
+        "Game Tricks",
+        "JavaScript",
+        "C99",
+        "level of detail",
+        "parallax occlusion",
+        "procedural textures",
+        "reflection probes",
+        "fast inverse square root",
+        "occlusion culling",
+        "impostor forests",
+        "temporal reconstruction",
+        "screen-space reflections",
+        "ambient occlusion",
+        "cascaded shadows",
+        "tyre grip",
+        "suspension",
+        "traction control",
+        "ABS"
+      ],
+      "subjects": [
+        "Game development",
+        "Computer graphics",
+        "Vehicle dynamics",
+        "Numerical methods"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/GameTricks",
+          "commit": "297dc59b725ed71bc5f12805278798793d66ae38",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "docs/SOURCES.md",
+            "docs/RESULTS.md",
+            "index.html",
+            "src/labs.js",
+            "src/app.js",
+            "src/math.js",
+            "include/gt_rsqrt.h",
+            "tests/rsqrt.c",
+            "tests/labs.test.js",
+            "tests/browser.py"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "6f1a8192ec401cf1b2a2aa928de1d99b07d185a9",
+          "paths": [
+            "research/evidence/SOFTWARE-008/README.md",
+            "research/evidence/SOFTWARE-008/snapshots.json",
+            "research/evidence/SOFTWARE-008/results.json",
+            "research/evidence/SOFTWARE-008/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/GameTricks/tree/297dc59b725ed71bc5f12805278798793d66ae38",
+          "label": "GameTricks source at 297dc59",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://qsolkcb.github.io/GameTricks/",
+          "label": "Run the labs",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/GameTricks/blob/297dc59b725ed71bc5f12805278798793d66ae38/docs/RESULTS.md",
+          "label": "Measurements",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/GameTricks/blob/297dc59b725ed71bc5f12805278798793d66ae38/docs/SOURCES.md",
+          "label": "Sources",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/GameTricks/tree/297dc59b725ed71bc5f12805278798793d66ae38",
+      "verification": "source pinned",
+      "evidence": [
+        "All 49 tests passed, including a C99 check of the inverse square root implementation. The offline browser checks covered all 26 labs at desktop and phone widths.",
+        "The live landing page and lab registry matched the source snapshot at review time. The repository had no published release or tag."
+      ],
+      "licence": "Apache-2.0",
+      "rights": "Apache-2.0 covers the original code and generated examples. The source notes credit the videos, papers and guides, which remain subject to their respective owners’ terms.",
+      "limitations": [
+        "The live labs can change. Cite the pinned Git revision to identify the tested source.",
+        "The local browser checks used software rendering. Performance depends on the target scene, device and implementation.",
+        "AI assisted with metadata and replay. The project tests do not constitute independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

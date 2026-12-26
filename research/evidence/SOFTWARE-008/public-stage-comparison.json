@@ -1,0 +1,86 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "review": "SOFTWARE-008",
+  "baseline": {
+    "commit": "df29291046602c571b77e5dcce6f25544a667fa2",
+    "tree": "fc4aefe329bf6740f60dbbd4a0e6799423b0b2ab",
+    "ledger_sha256": "660b25c6a30cfbf12ade641349a482efe278de8e2cea9b7a18cd5cbf643ae7a3",
+    "files": 2314
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "b72113df7d93caa5b5524e0fcfb337dab7d2d4db3b891754351c8365e0bba932",
+    "files": 2315,
+    "internal_links_checked": 42010
+  },
+  "comparison": {
+    "method": "Compared every staged path and SHA-256 against merged #47. All 26 earlier accession records, reviews and reader pages are unchanged. The 1,077 historical records and their artifact entries are unchanged. A fresh portable restore reproduced the candidate ledger.",
+    "unchanged": 2304,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "app.js",
+        "before": "686139e2fe603204cd133675b3da49132d3d5a25e9f9850c2584826d3703fdf2",
+        "after": "5214f90b8c4844c5a6165254e6ecbe578e43338af63fd91559d177b368f105e4"
+      },
+      {
+        "path": "index.html",
+        "before": "43a21db8985dbee5282bda9fd34322b9daf0112280668dccb3303e44636a5df0",
+        "after": "2c1278223498d85641a955be7763c54e6c12c446d8440f6d290f1fa0090f0e1c"
+      },
+      {
+        "path": "research/accessions/index.html",
+        "before": "d6bbc3884e316bf2e3945db496173433a37d34d84ad9d2f06c0fabc41edd8ca4",
+        "after": "17107dde41a2eb4727e2c5f8c10e0661dae40b05773eb12d51059f3a9d410a9d"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "1b19998aac59eeb265b865cfa6327640eb278f667889ff458a45dedec867a38a",
+        "after": "96ec6ebf44146533a17be64971f017e4e7b5737ce11eb09e7a8e783f24f7011c"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "0b745c1a532e103bcd57a76bc5c586a5132ef5814e875353798308f4532f8f63",
+        "after": "6d6df9313f2479972304fd6758f1c4d0fbb1a7fc64d946359e997fcc901a83e3"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "eee2248d29ec94a87e3120b9a917a015f1d0a0cd60fe3169073a1c05b28d8660",
+        "after": "55a893bfe0de677edc1b680fbfb2235a87aa795a1f16281f9f0f3231f27cf760"
+      },
+      {
+        "path": "research/find/search.js",
+        "before": "149a93a76384814a0f472c142bc601fecd75b597fb1cc9fc22754cbc8e28e6e7",
+        "after": "dd96282afcd817c05d73b880f53890d5495f4771dd39be22a890ece9c7d5ba26"
+      },
+      {
+        "path": "research/software/index.html",
+        "before": "30a6c5a324acaedf44caba3b94e3826eadef33225e1e42fb09e536ed3ef267a3",
+        "after": "35814cc685235fa3420864aebcf39ef4192fb45ad8f08216605d63ccf44a47d4"
+      },
+      {
+        "path": "research/software/projects.json",
+        "before": "fdf7b1fc31310a06563e2bc7d23d46c453429cf3d48ec8f6277766c9f7d5c165",
+        "after": "a44b077365882c6ce03c54b63a5c08b564e0bd4ca4d5ae4604a75d5797ec3717"
+      },
+      {
+        "path": "sitemap.xml",
+        "before": "1a7ecfcfa68de8af396128049d3745f97c036dd6a8ff805df85f483a78c234c2",
+        "after": "ce65171640c7ebd118e20abd26ed8024a263e7856bc76f6f9579ae6397d8343d"
+      }
+    ],
+    "added": [
+      {
+        "path": "research/accessions/gametricks-297dc59/index.html",
+        "after": "218f88d0022e1c841f88b9719c59576ac5b0070e584913e0071582cd8f8437b5"
+      }
+    ]
+  },
+  "portable": {
+    "members": 2315,
+    "internal_links_checked": 42010,
+    "bytes": 114079588,
+    "sha256": "c8d0659a5d36807dd590abc20fe0ce9c6e155343eb7d37aefa739f5ba8c1f286",
+    "fresh_restoration": "PASS"
+  }
+}

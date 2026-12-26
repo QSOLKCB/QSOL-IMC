@@ -7,11 +7,11 @@
     "LICENSE": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
     "LICENSING.md": "48536f39797d319a83a032a6f791d1c2855929bf7aeb1c5299f01e74cb2c409f",
     "PRESERVATION.md": "9c9d7ce9a1c81946286bbfe138b3650707128899fe6590494f55d2f8d4097816",
-    "app.js": "686139e2fe603204cd133675b3da49132d3d5a25e9f9850c2584826d3703fdf2",
+    "app.js": "5214f90b8c4844c5a6165254e6ecbe578e43338af63fd91559d177b368f105e4",
     "assets/qsol-archive-banner.svg": "b9a472682e205ce0b1a33e02e4c02426213a137c93cb111b658653320d4c7b2a",
     "assets/qsol-constellation.svg": "9f91a9b7aa2ddc746252d5c39ea55553404efa7cd86778af8333abe4ceb6dc42",
     "effects.css": "ef6e1fd314106b9d172e47d4509d1a109519560ef2545900c26bdbc024d4ddc3",
-    "index.html": "847834b49c5e1ae5c88f50b43dfda635c2724db5e0beb70ecccabb8c8e432583",
+    "index.html": "0ec5f5379ec9aac99b96c246f893bc8daca60b650bfa4ea6910e50808cfebafd",
     "research/artifacts/SONIFICATION/2ca65c6540d7051a77ed571b83f5a9df453094ec/LICENSE": "32ee9dbf6196874fc9d406c54a888a6c4cbb9aa4a7f35b46befeaff43a78fe85",
     "research/artifacts/SPECTRAL/9287041aebf93b7d33a5bea0a138c7f79024c596/LICENSE": "a6b756449377a6d3b14d4038d18a0c6d2be954095ae10c137983c97ec034cd6d",
     "research/artifacts/UFF/596cd732df61587aa1a9801cad1ec13483b1347f/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
@@ -204,9 +204,9 @@
     "research/artifacts/manifest.json": "47e8613ceeff741f6a2ef9a59b447b7e498db50caec6a462d359fac9a2bc47a8",
     "research/evidence/ZENODO-001/observations.json": "4bfb9ca57a98cde87588469befbe9604f266aa18f86a475ec55d5d17ee4b768f",
     "tools/pages/repository-bundles.json": "e40a4167168e35b39427f41cf53dd2ac7eb8e80a89c9e03d6f0921ef04418ca9",
-    "research/accessions/manifest.json": "ad6eb3f9612b001516223da6408060162d55b0be8a2c75d1db6a28a0f230f5e1",
+    "research/accessions/manifest.json": "94a5e7d9451fbb777a5d775202e8dcc8a689cef56962b4a1f9da18cd0f9718c9",
     "research/accessions/schema.json": "5783d4c0072e6d2509c571ae3ff0129c842e8c1889ed70d1bc23dbcb4e1a88e6",
-    "research/accessions/reviews.json": "4f6773edb957d4ccba621912ac7ee1dac5890271c78d13e5602956e5484840a4",
+    "research/accessions/reviews.json": "3bb45ceab50b65301dc5e5f4b0f763f3328c298896bda28dcd1173d1f24b0d50",
     "research/evidence/SOFTWARE-002/registry.json": "4241729814185b33c0b7df7063427e40cbad20647c5c775b46b56857f858263e",
     "research/software/projects.json": "eee995b268ac22767875615120bca934a0091b5cb97283d275f445f99193d7ad",
     "tools/pages/recovery-markdown.json": "7ca38f21dbe9a424ebbccbf01549f38778997783f9c25cf0841f13ba11f1eec2",
@@ -214,11 +214,12 @@
     "research/evidence/SOFTWARE-005/releases.json": "c4003fddfc263ddfd4c3d0f211c8ff4d16373aec5c720f8e766c10d4f7b721ac",
     "research/evidence/SOFTWARE-006/releases.json": "5525cacffdc33eeb229894d2637d0a15d38dd3893ccf3362f5550bd5dc154967",
     "research/evidence/SOFTWARE-006/registry.json": "81bc826d64e1e07b4bffcf19fce326592dd2158ddb00c7b9fba579968d3e2c17",
-    "research/evidence/SOFTWARE-007/releases.json": "a59759a6d3bac5e595e544572f600d0e3fedb040909a05d971476933a5fcf92c"
+    "research/evidence/SOFTWARE-007/releases.json": "a59759a6d3bac5e595e544572f600d0e3fedb040909a05d971476933a5fcf92c",
+    "research/evidence/SOFTWARE-008/snapshots.json": "b9df683b5176dd90e24ad890667128eb5c80a26d134a582877a48f8dcb623cdf"
   },
   "optional_citation": "e632bd26e3bcb34caad213272d961cafa60ed927339c6548fd4b569e311853b8",
   "optional_mirrors": {
-    "index.html": "847834b49c5e1ae5c88f50b43dfda635c2724db5e0beb70ecccabb8c8e432583",
+    "index.html": "0ec5f5379ec9aac99b96c246f893bc8daca60b650bfa4ea6910e50808cfebafd",
     "preservation/mirrors.json": "dfe889d45a3c861f5deb11d0ef3ea76dfcce0ccb38e57cb9b5f0b69c57ba6077",
     "PRESERVATION.md": "9c9d7ce9a1c81946286bbfe138b3650707128899fe6590494f55d2f8d4097816"
   },
@@ -271,7 +272,8 @@
     "PROVENANCE-111",
     "PROVENANCE-120",
     "HERESY-700",
-    "LAB2D-100"
+    "LAB2D-100",
+    "GAMETRICKS-297DC59"
   ],
   "software_projects": [
     "GALAXY",

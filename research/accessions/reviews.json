@@ -1274,6 +1274,55 @@
           "evidence": "Report the affected field and LAB2D-100 to QSOL-IMC through the repository issue tracker. Retain earlier metadata and reviews in Git."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "GAMETRICKS-297DC59",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "62bbe0a56290f66bc051e886a6061938a68392de7bc46fb8aea8a484dbbd9880",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "GameTricks at commit 297dc59b725ed71bc5f12805278798793d66ae38. No GitHub releases or tags were present at review. The publication date and DOI are unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "All 11 commits through this snapshot name Trent Slade as author. The README identifies QSOL-IMC. The institutional profile supplies the ORCID. The source notes credit third-party material."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "SOFTWARE-008 pins the source tree, 12 selected files and a separate replay commit. Live index.html and src/labs.js matched the pinned copies."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "LICENSE and the README specify Apache-2.0 for original code and generated examples. Only metadata and links enter the public archive."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Public software metadata, source links, aggregate results and file digests only. No personal browser data or saved sessions."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The browser checks cover the software path at two viewport widths. No general performance or hardware equivalence claim."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "research/evidence/SOFTWARE-008/replay.py verified the tree and selected files, enumerated 26 lab IDs and reproduced 49 passing tests and 48,425 expectations in two fresh checkouts."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report the affected field and GAMETRICKS-297DC59 through the QSOL-IMC repository issue tracker. Retain earlier metadata and reviews in Git."
+        }
+      ]
     }
   ]
 }
