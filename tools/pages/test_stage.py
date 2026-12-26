@@ -71,7 +71,7 @@ class PagesTests(unittest.TestCase):
                          [[r for r in c["records"] if r["doi"] in allowed] for c in sources])
         home = (self.out/"index.html").read_text()
         for counter in ("total-nodes", "visible-nodes"):
-            self.assertEqual(home.count(f'id="{counter}">98</strong>'), 1)
+            self.assertEqual(home.count(f'id="{counter}">99</strong>'), 1)
         self.assertIn('id="project-credits"', home)
         self.assertIn("Dr. John Robitaille (Dr. J) created ghostit.", home)
         self.assertNotIn("github.com/QSOLKCB/ghostit", home)

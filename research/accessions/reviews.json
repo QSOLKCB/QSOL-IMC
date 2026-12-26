@@ -1225,6 +1225,55 @@
         }
       ],
       "record_sha256": "710eff4edfac4c8179d6d57d164272a0546259c659cce17cf98d5f52f2af1a95"
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "LAB2D-100",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "4e5e2199c4bd156173e01b53da890b291d705c72b28545b2c5d1a6446a0c1db7",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "GitHub release 498497313 identifies 2D Lab v1.0.0. GitHub published it on 26 December 2026 UTC. Its version DOI is unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The tagged NOTICE and release identify Trent Slade of QSOL-IMC and contributors. The institutional profile supplies the ORCID. Level-Edit and VANILLAJS are credited as upstream sources."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "SOFTWARE-007 pins the tag, source tree, 12 selected files, both release assets and a separate replay commit. The later README merge is outside the cited revision."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The tagged LICENSE and NOTICE specify Apache-2.0. Only descriptive metadata and external links enter the public archive."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Public release metadata, links, aggregate measurements and file digests only. No account details, user projects or saved game sessions."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "Results cover the published fixtures and toolchain. No claims about competitive balance, general browser support or independent review."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "research/evidence/SOFTWARE-007/replay.py verified both downloads, matched the three rebuilt products, passed 130 tests and replayed 2,000 seeded matches."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report the affected field and LAB2D-100 to QSOL-IMC through the repository issue tracker. Retain earlier metadata and reviews in Git."
+        }
+      ]
     }
   ]
 }
