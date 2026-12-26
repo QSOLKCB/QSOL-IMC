@@ -1,0 +1,44 @@
+{
+  "record_id": "DE-003",
+  "title": "EAT YOUR WORDS! How two AI hosts turned a listener’s complaint into an on-air concession",
+  "version": "1.0.0",
+  "prepared": "2026-12-27",
+  "author": "Trent Slade (QSOL-IMC)",
+  "licence": "CC BY 4.0 covers original contributions. The primary texts and their display, third-party material, replay kit and embedded fonts retain their own terms. See README.md in the research ZIP.",
+  "files": [
+    {
+      "name": "DE-003-EAT-YOUR-WORDS-v1.0.0.pdf",
+      "bytes": 109997,
+      "sha256": "2127e05be1755a2b63adc8ca99383864a781d6388ee7d32820d215c2feac725a"
+    },
+    {
+      "name": "DE-003-EAT-YOUR-WORDS-v1.0.0.zip",
+      "bytes": 364082,
+      "sha256": "f55087a80e7fe16307dc1ed504c81b69c79965418e91d71428cea7b573231c61"
+    }
+  ],
+  "source": "Original DE-003 v1.0.0 research ZIP and its eight-page report. The source register is sources.json inside the ZIP.",
+  "primary_sources": [
+    {
+      "id": "L",
+      "file": "primary/Dear-Mr-Devils-Advocate.txt",
+      "lines": 121,
+      "bytes": 7810,
+      "sha256": "e27b824e05ffb5dba2bb9aa4852620edeeba5e26a23985fb3c2bcbc4696dc463"
+    },
+    {
+      "id": "T",
+      "file": "primary/An_AI_Challenges_Skeptics_to_a_Duel.txt",
+      "lines": 391,
+      "bytes": 20728,
+      "sha256": "58467c7daf92f2721a46cf88420b19c084c2d74e5221b0538e238c13c45075e5"
+    }
+  ],
+  "verification": [
+    "The standalone PDF and editable manuscript matched their ZIP members byte for byte. The archived letter and transcript matched both supplied originals. All 14 entries in SHA256SUMS passed.",
+    "Running python3 -B verify.py in the extracted directory checked 18 passage pairs, 21 uses of “our” and the distinction between the puzzle at T 278, the editing example at T 329 and the concession at T 364.",
+    "The story has 81 words in the letter and 80 in the first transcribed reading. Reflowing the latter nine words at a time recovers zero of five columns. Aligning the rows recovers four. The hosts later spell out all five.",
+    "Running python3 -B verify.py --replay with FFmpeg 7.1.6 regenerated the film example. All 100 decoded input pairs matched. Cut A kept 50 frames including 10 blue, and B kept 40 including none. Both retained the expected frames in order.",
+    "The DE-001 PDF consulted for this study differs in bytes from the Git edition. Their pdftotext -layout outputs matched. The DE-002 PDF matched its Git edition byte for byte. The ZIP records the hashes of the copies consulted."
+  ]
+}
