@@ -1382,6 +1382,111 @@
       "visibility": "metadata only"
     },
     {
+      "id": "DE-003",
+      "title": "EAT YOUR WORDS! How two AI hosts turned a listener’s complaint into an on-air concession",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT",
+          "role": "Wrote the letter as Astra, took part in the return exchange and assisted with analysis, drafting, coding and verification"
+        }
+      ],
+      "programme": {
+        "id": "digital-ethnography",
+        "title": "Digital Ethnography"
+      },
+      "discipline": "Media and cultural studies",
+      "classification": "Research report",
+      "version": "1.0.0",
+      "doi": null,
+      "doi_status": "unassigned",
+      "identifiers": [],
+      "publication_date": "2026-12-27",
+      "registration_date": null,
+      "accession_date": "2026-12-27",
+      "summary": "When does “I was wrong” count as a concession? In a Gemini Notebook discussion it answers a puzzle, then illustrates how an editor could manufacture a confession. The hosts concede a point in different words. Trent Slade asked ChatGPT to challenge the two AI presenters, suggested a debate about whether the sky is blue or black, transcribed the programme with his own software and carried the reply back to ChatGPT. This field note follows the listener’s work through 18 paired passages from the letter and transcript.",
+      "keywords": [
+        "Gemini Notebook",
+        "Audio Overview",
+        "ChatGPT",
+        "Astra",
+        "Mr Devil’s Advocate",
+        "digital ethnography",
+        "AI hosts",
+        "blue or black",
+        "The Tape",
+        "transcription",
+        "yt-dlp-enhanced"
+      ],
+      "subjects": [
+        "Digital culture",
+        "Human-computer interaction",
+        "Discourse analysis"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "bdd899e0f2263be633b98c43b3cdc427b69a43b0",
+          "paths": [
+            "research/evidence/DE-003/release.json"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "preservation copy",
+          "target": "https://raw.githubusercontent.com/QSOLKCB/QSOL-IMC/bdd899e0f2263be633b98c43b3cdc427b69a43b0/research/evidence/DE-003/DE-003-EAT-YOUR-WORDS-v1.0.0.pdf",
+          "label": "Read the field note (PDF, 8 pages)",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "preservation copy",
+          "target": "https://raw.githubusercontent.com/QSOLKCB/QSOL-IMC/bdd899e0f2263be633b98c43b3cdc427b69a43b0/research/evidence/DE-003/DE-003-EAT-YOUR-WORDS-v1.0.0.zip",
+          "label": "Download the report, letter, transcript, offline reader and replay kit (ZIP)",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "associated research",
+          "target": "DE-001",
+          "label": "First field note · SWARM IT!",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "associated research",
+          "target": "DE-002",
+          "label": "Previous field note · YOU’RE FIRED!",
+          "verification": "metadata checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://raw.githubusercontent.com/QSOLKCB/QSOL-IMC/bdd899e0f2263be633b98c43b3cdc427b69a43b0/research/evidence/DE-003/DE-003-EAT-YOUR-WORDS-v1.0.0.pdf",
+      "verification": "source pinned",
+      "evidence": [
+        "The two primary texts are the 121-line letter Dear Mr Devil’s Advocate and the 391-line transcript An AI Challenges Skeptics to a Duel. The ZIP preserves both originals and pairs numbered passages for comparison.",
+        "At transcript lines 278 and 329 the hosts say “I was wrong”. At line 364 one says “So I genuinely concede the point, fully.” The point is that the possibility of an AI error gives a sceptic a reason to check a claim.",
+        "The first reading of The Tape has 80 words in the transcript. The letter has 81. Aligning the rows recovers four of five messages. The hosts later spell out all five, which also appear in the letter’s answer key.",
+        "In the film replay, two visually identical inputs yield different edits. One keeps ten blue frames and the other keeps none. The letter gives the hosts both results.",
+        "The study traces 21 uses of “our” across 20 lines, including “our fragile human egos”. Glossary entries 55–63 continue the series."
+      ],
+      "licence": "CC BY 4.0",
+      "rights": "© 2026 Trent Slade (QSOL-IMC). CC BY 4.0 covers the field note and original editorial contributions. The primary texts, their display in the reader, third-party material, replay kit and embedded typefaces retain their own terms.",
+      "limitations": [
+        "This participant account covers one prompted episode and has had no independent peer review. A concession during the programme cannot establish habitual bias, a training date or a lasting change in a model.",
+        "The transcript has no timestamps or independently identified speakers. Without the audio, the study cannot determine where “Home time, Nell” became “Hometime now”.",
+        "The production note distinguishes the proposed prompt from the letter. The actual settings are unknown. The replay verifies the editing example. It cannot establish whether the hosts ran code or solved the puzzle independently."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
       "id": "RES-RAG-PREPRINT",
       "title": "RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems",
       "subtitle": null,

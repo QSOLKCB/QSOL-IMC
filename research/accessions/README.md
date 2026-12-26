@@ -18,8 +18,11 @@ The July ETQ-303 publication and its concept remain qsol-r0034 and qsol-r0126. T
 | --- | --- | --- |
 | [DE-001 · SWARM IT!](https://qsol-imc.com/research/accessions/de-001/) | 22 December 2026 | [Release files](../evidence/DE-001/release.json) · [Archive readback](../evidence/DE-001/internet-archive-readback.json) |
 | [DE-002 · YOU’RE FIRED!](https://qsol-imc.com/research/accessions/de-002/) | 27 December 2026 | [Release files](../evidence/DE-002/release.json) · [Site comparison](../evidence/DE-002/public-stage-comparison.json) |
+| [DE-003 · EAT YOUR WORDS!](https://qsol-imc.com/research/accessions/de-003/) | 27 December 2026 | [Release files and primary sources](../evidence/DE-003/release.json) · [Site comparison](../evidence/DE-003/public-stage-comparison.json) |
 
-DE-002 links to DE-001 as associated research. Each field note has its own citation. Pages publishes metadata and links to the report and ZIP at a pinned Git revision. Only DE-001 has the archive readback shown here.
+Each field note has its own citation. DE-002 links to DE-001 and DE-003 links to both earlier studies. Pages publishes metadata and links to the report and ZIP at a pinned Git revision. Only DE-001 has the archive readback shown here.
+
+To compare the commissioned letter with the transcript, extract the [DE-003 research ZIP](../evidence/DE-003/DE-003-EAT-YOUR-WORDS-v1.0.0.zip) and open `evidence/reader.html`. The reader pairs 18 passages and numbers the complete texts. Run `python3 -B verify.py` from the extracted folder to check the evidence offline. Add `--replay` to regenerate the film example with FFmpeg and ffprobe.
 
 ## ARCHIVE-009 software proposals
 
