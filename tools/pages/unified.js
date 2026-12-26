@@ -14,8 +14,9 @@
   const software = document.getElementById('software-matches');
   const projects = new Map();
   for (const link of software?.children || []) {
-    const name = link.dataset.release || link.dataset.snapshot || link.hash.slice(1).toUpperCase();
-    const source = link.dataset.snapshot ? 'Source snapshot' : link.dataset.release && 'GitHub release';
+    const name = link.dataset.upstream || link.dataset.release || link.dataset.snapshot || link.hash.slice(1).toUpperCase();
+    const source = link.dataset.upstream ? 'Upstream contributions'
+      : link.dataset.snapshot ? 'Source snapshot' : link.dataset.release && 'GitHub release';
     for (const [index, id] of link.dataset.records.split(' ').entries()) {
       projects.set(id, {name, link, role: source || (index ? 'Version DOI' : 'Concept DOI')});
     }

@@ -1372,6 +1372,55 @@
           "evidence": "Report the affected field and DEMOLAB-090 to QSOL-IMC through the repository issue tracker. Retain prior metadata and reviews in Git."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "YTDLP-20261225-ENH",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "219f5fcc63e6b128544638a8eef55c7654eb81f54c0cd6908df170d34401ed2f",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "YTDLP-20261225-ENH identifies one contribution set in GitHub release 498668862. The UTC publication date differs from the tag. DOI status is unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "GitHub lists EmergentMonk as submitter from QSOLKCB and jbruchon as merger on all ten PRs. SOFTWARE-003 entry 156 preserves the project lineage. The author credit covers the submissions only."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "SOFTWARE-010 records the previous and current tag commits, release tree, ten PR heads, merge commits, trees, UTC merge times and GitHub comparison counts."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The pinned root LICENSE contains the Unlicense. This metadata record links out to the upstream material without redistributing code or binaries."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only public repository identities, professional credits and technical metadata are included."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "All ten merge commits precede the tag in Git history. No performance, line survival, binary verification or blanket project authorship claim."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "GitHub comparisons checked the ten merges against both tags. SOFTWARE-010/replay.py provides a separate offline check for a full clone. Account identities and publication times require GitHub records."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections with YTDLP-20261225-ENH and the affected PR number through QSOL-IMC issues. Preserve earlier evidence in Git."
+        }
+      ]
     }
   ]
 }

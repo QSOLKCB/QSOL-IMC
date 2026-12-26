@@ -17,6 +17,7 @@ PROJECTS = ROOT + 'projects.json'
 REGISTRY = 'research/evidence/SOFTWARE-002/registry.json'
 EDITIONS = 'research/evidence/SOFTWARE-006/registry.json'
 SNAPSHOTS = 'research/evidence/SOFTWARE-008/snapshots.json'
+CONTRIBUTIONS = 'research/evidence/SOFTWARE-010/contributions.json'
 RELEASE_BATCHES = ('research/evidence/SOFTWARE-004/releases.json',
                    'research/evidence/SOFTWARE-005/releases.json',
                    'research/evidence/SOFTWARE-006/releases.json',
@@ -130,6 +131,33 @@ def byline(person):
     return person['name'], orcids[0] if orcids else None
 
 
+def contribution_profile(data, admitted):
+    """Keep the external release separate from institute projects and release bylines."""
+    row = admitted.get(data['id'])
+    repo = data['repository']
+    pulls = sorted(data['pulls'], key=lambda p: p['number'])
+    require(data['schema'] == 'qsol.software.contributions.v1'
+            and repo == 'jbruchon/yt-dlp-enhanced' and data['submitted_by'] == 'EmergentMonk'
+            and data['merged_by'] == 'jbruchon' and data['fork'] == 'QSOLKCB/yt-dlp-enhanced'
+            and row and row['classification'] == 'Software' and row['verification'] == 'source pinned'
+            and row['visibility'] == 'metadata only' and row['version'] == data['tag']
+            and row['publication_date'] == data['published_at'][:10]
+            and row['external_full_text'] == f"https://github.com/{repo}/tree/{data['commit']}",
+            'invalid upstream contribution record')
+    check_revision(dict(commit=data['commit'], tree=data['tree']))
+    require([p['number'] for p in pulls] == [4, 6, 10, 11, 13, 14, 15, 16, 17, 18]
+            and len({p['merge'] for p in pulls}) == len(pulls), 'unexpected release contributions')
+    targets = [f"https://github.com/{repo}/releases/tag/{data['tag']}"]
+    for p in pulls:
+        check_revision(dict(commit=p['merge'], tree=p['tree']))
+        require(p['merge'] in row['keywords'] and p['merged_at'] < data['published_at']
+                and p['ahead_by'] > 0, 'unbound merge or date')
+        targets.append(f"https://github.com/{repo}/pull/{p['number']}")
+    require([e['target'] for e in row['relationships']] == targets, 'upstream links differ')
+    return dict(data, name=repo.split('/')[1], pulls=pulls, path=accessions.path_for(row['id']),
+                summary=row['summary'])
+
+
 def join(inputs, roster, files):
     selection, evidence = inputs[PROJECTS], inputs[REGISTRY]
     require(selection['schema'] == 'qsol.research.software.v1'
@@ -236,6 +264,7 @@ def join(inputs, roster, files):
     releases = [r for batch in RELEASE_BATCHES for r in source_profiles(inputs[batch], admitted, names)]
     snapshots = source_profiles(inputs[SNAPSHOTS], admitted, names, snapshots=True)
     return dict(selection, projects=result, source_releases=releases, source_snapshots=snapshots,
+                upstream_contributions=[contribution_profile(inputs[CONTRIBUTIONS], admitted)],
                 observed_on=max(dates.values()), snapshots_observed_on=inputs[SNAPSHOTS]['observed_on'],
                 releases_observed_on=max(inputs[batch]['observed_on'] for batch in RELEASE_BATCHES))
 
@@ -330,6 +359,23 @@ def source_html(r):
 <p class="sw-note">{escape(r['verification'])}</p></article>'''
 
 
+def contribution_html(r):
+    repo = 'https://github.com/' + r['repository']
+    items = []
+    for p in r['pulls']:
+        pr = anchor(f"{repo}/pull/{p['number']}", f"PR #{p['number']} · {p['label']}")
+        merge = anchor(repo + '/commit/' + p['merge'], p['merge'][:10])
+        items.append(f'''<li><h4>{pr}</h4><p>{escape(p['summary'])}</p>
+<div class="sw-date">Merged {escape(p['merged_at'][:10])} · {merge}</div></li>''')
+    return f'''<article class="sw-project" id="{r['name']}" tabindex="-1">
+<header><div><p class="eyebrow">Upstream contributions / {r['id']}</p>
+<h2>{r['name']}</h2></div><nav>{local_link(r, 'Cite contributions')}<a href="#collection">All projects ↑</a></nav></header>
+<p class="sw-lede">{escape(r['summary'])}</p>
+<p class="sw-source">{r['repository']} · {release_links(repo, r)} · Published {r['published_at'][:10]} UTC</p>
+<div class="sw-columns sw-pulls"><ol>{''.join(items)}</ol></div>
+<p class="sw-note">Each entry links to the discussion and merge commit. {local_link(r, 'Evidence and credits')}</p></article>'''
+
+
 def directory_numbers(files):
     """Use the homepage's reviewed group order, including projects outside the observatory."""
     groups = re.findall(r'^\s*names:\s*(\[[^\]]*\])', files['app.js'].decode(), re.M)
@@ -368,7 +414,12 @@ def apply_software(files, inputs, roster):
         links.append(f'''<a href="#{slug}" class="sw-tile sw-{slug}"><strong>{p['name']}{mark(p['name'])}</strong>
 <span>{escape(p['programme'])}</span>{tile_detail(p, detail)}</a>''')
         articles.append(project_html(p, local))
-    for p in [*sources, *data['projects']]:
+    upstream = data['upstream_contributions']
+    for r in upstream:
+        links.append(f'''<a href="#{r['name']}" class="sw-tile"><strong>{r['name']}</strong>
+<span>Upstream contributions</span><small>{len(r['pulls'])} PRs · {escape(r['tag'])} →</small></a>''')
+        articles.append(contribution_html(r))
+    for p in [*sources, *data['projects'], *upstream]:
         records = [p['concept'], *p['versions']] if 'concept' in p else [p]
         for record in records:
             path = record['path']
@@ -384,7 +435,7 @@ def apply_software(files, inputs, roster):
 <button type="reset">Clear</button><span role="status"></span></form>
 <a href="projects.json">Project data (JSON)</a></div>
 <nav class="sw-grid sw-releases" aria-label="Source snapshots and tagged releases">{''.join(release_links_html)}</nav>
-<nav class="sw-grid" aria-label="Archived software families">{''.join(links)}</nav>
+<nav class="sw-grid" aria-label="Software families and upstream contributions">{''.join(links)}</nav>
 <p class="sw-note">Citations work offline. Source links and demos need a connection.
 Snapshots identify a Git commit. Tagged releases include a publication date. Each DOI family lists its registry review date.</p>
 {''.join(articles)}<p><a href="../find/index.html">Search all research</a></p></section>'''

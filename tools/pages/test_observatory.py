@@ -18,6 +18,7 @@ CREDITS = {'BLOCH-100': "罔 rō'nin (@theronin42)", 'COIN-100': 'Sefray セー�
 RELEASE_IDS = {*CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220', 'HERESY-700', 'LAB2D-100',
                'DEMOLAB-090'}
 SNAPSHOT_IDS = {'GAMETRICKS-297DC59'}
+CONTRIBUTION_IDS = {'YTDLP-20261225-ENH'}
 
 
 class ObservatoryTests(unittest.TestCase):
@@ -27,7 +28,7 @@ class ObservatoryTests(unittest.TestCase):
         cls.files, _ = assemble(ROOT, cls.policy)
         cls.selection = cls.policy['software_projects']
         cls.inputs = {k: json.loads((ROOT/k).read_bytes()) for k in
-                      [sw.PROJECTS, sw.REGISTRY, sw.EDITIONS, sw.SNAPSHOTS,
+                      [sw.PROJECTS, sw.REGISTRY, sw.EDITIONS, sw.SNAPSHOTS, sw.CONTRIBUTIONS,
                        *sw.RELEASE_BATCHES, 'research/records.json']}
         cls.data = json.loads(cls.files[sw.PROJECTS])
         cls.census = json.loads((ROOT / 'research/evidence/SOFTWARE-002/census.json').read_bytes())
@@ -37,6 +38,7 @@ class ObservatoryTests(unittest.TestCase):
         source[sw.PROJECTS]['projects'].reverse()
         source[sw.REGISTRY]['observations'].reverse()
         source[sw.EDITIONS]['observations'].reverse()
+        source[sw.CONTRIBUTIONS]['pulls'].reverse()
         for batch in sw.RELEASE_BATCHES:
             source[batch]['releases'].reverse()
         self.assertEqual(sw.join(source, self.selection, self.files), self.data)
@@ -47,6 +49,36 @@ class ObservatoryTests(unittest.TestCase):
         self.assertNotIn(sw.EDITIONS, self.files)
         self.assertNotIn('research/evidence/SOFTWARE-002/census.json', self.files)
         self.assertEqual({p['name'] for p in self.data['projects']}, {'GLUBALL', 'NEXUS', 'OPT', 'GALAXY', 'RSH', 'PROVENANCE'})
+
+    def test_upstream_release_contributions(self):
+        group, = self.data['upstream_contributions']
+        self.assertEqual(group['repository'], 'jbruchon/yt-dlp-enhanced')
+        self.assertEqual(group['commit'], '84681450f2716094b01d9e7d513d99d8798d6716')
+        self.assertEqual([p['number'] for p in group['pulls']], [4, 6, 10, 11, 13, 14, 15, 16, 17, 18])
+        self.assertNotIn(sw.CONTRIBUTIONS, self.files)
+        self.assertNotIn(group['name'], sw.directory_numbers(self.files))
+        self.assertNotIn(group['id'], RELEASE_IDS)
+        row = next(r for r in accessions.records(self.files) if r['id'] == group['id'])
+        self.assertFalse(accessions.download(row))
+        for text in citations(row, group['path']).values():
+            for credit in ('Ten contributions', 'Trent Slade', 'Jody Bruchon', 'yt-dlp contributors'):
+                self.assertIn(credit, text)
+        for p in group['pulls']:
+            url = f"https://github.com/{group['repository']}/pull/{p['number']}"
+            for route in (group['path'], sw.INDEX):
+                self.assertIn(f'href="{url}"'.encode(), self.files[route])
+            self.assertIn(f"/commit/{p['merge']}".encode(), self.files[sw.INDEX])
+
+    def test_reject_wrong_upstream_release_or_merge(self):
+        for field, value in [('number', 25), ('merge', '0' * 40), ('merged_at', '2026-12-26T17:26:31Z'),
+                             ('ahead_by', 0), ('tag', '2026.11.23'), ('repository', 'QSOLKCB/yt-dlp-enhanced')]:
+            with self.subTest(field=field):
+                inputs = copy.deepcopy(self.inputs)
+                group = inputs[sw.CONTRIBUTIONS]
+                target = group if field in group else group['pulls'][0]
+                target[field] = value
+                with self.assertRaises(ValueError):
+                    sw.join(inputs, self.selection, self.files)
 
     def test_reject_changed_release_family_identity_or_role(self):
         for field in ['doi', 'creator', 'contributor', 'tag', 'commit', 'concept', 'proof', 'recovery',
@@ -90,7 +122,8 @@ class ObservatoryTests(unittest.TestCase):
                          set(self.policy['accession_ids']))
         admitted = [r for r in accessions.records(self.files) if r['classification'] == 'Software']
         zenodo = {*aliases.values(), 'GALAXY-060', 'OPT-110', 'RSH-410'}
-        self.assertEqual({r['id'] for r in admitted}, zenodo | {'RES-RAG-SOFTWARE'} | RELEASE_IDS | SNAPSHOT_IDS)
+        source_ids = RELEASE_IDS | SNAPSHOT_IDS | CONTRIBUTION_IDS
+        self.assertEqual({r['id'] for r in admitted}, zenodo | {'RES-RAG-SOFTWARE'} | source_ids)
         for key, target in aliases.items():
             self.assertNotIn(key, rows)
             self.assertIn(key, rows[target]['terms'])
@@ -101,7 +134,7 @@ class ObservatoryTests(unittest.TestCase):
             self.assertEqual(len(r['authors']), {'RES-RAG-SOFTWARE': 9, 'RSH-410': 2}.get(r['id'], 1))
             self.assertEqual(csl['author'], [{'literal': person['name']} for person in r['authors']])
             self.assertIn('TY  - COMP', entry['ris'])
-            if r['id'] in RELEASE_IDS | SNAPSHOT_IDS:
+            if r['id'] in source_ids:
                 self.assertIsNone(r['doi'])
                 self.assertEqual(r['doi_status'], 'unknown')
                 self.assertNotIn('DOI', csl)
