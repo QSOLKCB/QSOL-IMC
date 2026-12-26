@@ -20,7 +20,8 @@ SNAPSHOTS = 'research/evidence/SOFTWARE-008/snapshots.json'
 RELEASE_BATCHES = ('research/evidence/SOFTWARE-004/releases.json',
                    'research/evidence/SOFTWARE-005/releases.json',
                    'research/evidence/SOFTWARE-006/releases.json',
-                   'research/evidence/SOFTWARE-007/releases.json')
+                   'research/evidence/SOFTWARE-007/releases.json',
+                   'research/evidence/SOFTWARE-009/releases.json')
 HERE = Path(__file__).parent
 
 
@@ -329,9 +330,27 @@ def source_html(r):
 <p class="sw-note">{escape(r['verification'])}</p></article>'''
 
 
+def directory_numbers(files):
+    """Use the homepage's reviewed group order, including projects outside the observatory."""
+    groups = re.findall(r'^\s*names:\s*(\[[^\]]*\])', files['app.js'].decode(), re.M)
+    names = [name for group in groups for name in json.loads(group)]
+    require(names and len(names) == len(set(names)) and
+            f'id="total-nodes">{len(names)}</strong>'.encode() in files['index.html'],
+            'project directory numbering mismatch')
+    return {name: i for i, name in enumerate(names, 1)}
+
+
 def apply_software(files, inputs, roster):
     require(not any(k.startswith(ROOT) for k in files), 'software output collision')
     data = join(inputs, roster, files)
+    numbers = directory_numbers(files)
+
+    def tile_detail(project, detail):
+        number = numbers.get(project['name'])
+        if number is None:
+            return f'<small>{detail} →</small>'
+        return f'<small data-number="{number}">#{number:02d} · {detail} →</small>'
+
     local = accessions.targets(files)
     files[PROJECTS] = (json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode()
     release_links_html, links, articles = [], [], []
@@ -340,13 +359,14 @@ def apply_software(files, inputs, roster):
         slug = r['name'].lower()
         edition = f"{r['tag']} · {r['issued']}" if 'tag' in r else 'Snapshot · ' + r['commit'][:7]
         release_links_html.append(f'''<a href="#{slug}" class="sw-tile"><strong>{r['name']}</strong>
-<span>{escape(r['discipline'])}</span><small>{edition} →</small></a>''')
+<span>{escape(r['discipline'])}</span>{tile_detail(r, edition)}</a>''')
         articles.append(source_html(r))
     for p in data['projects']:
         slug = p['name'].lower()
         count = len(p['versions'])
+        detail = f"{count} version{'s' if count != 1 else ''}"
         links.append(f'''<a href="#{slug}" class="sw-tile sw-{slug}"><strong>{p['name']}{mark(p['name'])}</strong>
-<span>{escape(p['programme'])}</span><small>{count} version{'s' if count != 1 else ''} →</small></a>''')
+<span>{escape(p['programme'])}</span>{tile_detail(p, detail)}</a>''')
         articles.append(project_html(p, local))
     for p in [*sources, *data['projects']]:
         records = [p['concept'], *p['versions']] if 'concept' in p else [p]
@@ -360,7 +380,7 @@ def apply_software(files, inputs, roster):
 <h1>Software observatory</h1>
 <p class="sw-lede">Find a release or source snapshot, inspect its code and cite the version you used.</p>
 <div class="sw-tools"><form hidden role="search"><label for="sw-query">Filter projects</label>
-<input id="sw-query" type="search" placeholder="Project, language, version or DOI">
+<input id="sw-query" type="search" data-directory-size="{len(numbers)}" placeholder="Name, #number, language, version or DOI">
 <button type="reset">Clear</button><span role="status"></span></form>
 <a href="projects.json">Project data (JSON)</a></div>
 <nav class="sw-grid sw-releases" aria-label="Source snapshots and tagged releases">{''.join(release_links_html)}</nav>

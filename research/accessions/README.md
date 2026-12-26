@@ -67,6 +67,12 @@ The first three citations preserve assigned version DOIs and the registered issu
 
 [Attribution and replay](../evidence/SOFTWARE-008/README.md) · [Source hashes](../evidence/SOFTWARE-008/snapshots.json) · [Test results](../evidence/SOFTWARE-008/results.json) · [Site comparison](../evidence/SOFTWARE-008/public-stage-comparison.json)
 
+## SOFTWARE-009 · Demolab v0.9.0
+
+[DEMOLAB-090](https://qsol-imc.com/research/accessions/demolab-090/) identifies the audio studio, command line and cartridge SDK as one edition. GitHub published [The Curve Editor](https://github.com/QSOLKCB/Demolab/releases/tag/v0.9.0) on 26 December 2026 UTC. Its version DOI is unknown. The record links to the studio and the verified Linux x86-64 bundle. GitHub hosts the download.
+
+[Attribution and replay](../evidence/SOFTWARE-009/README.md) · [Source and asset hashes](../evidence/SOFTWARE-009/releases.json) · [Local results](../evidence/SOFTWARE-009/results.json) · [Site comparison](../evidence/SOFTWARE-009/public-stage-comparison.json)
+
 ## Local downloads
 
 On 22 December 2026 the depositor confirmed the publication date and requested local hosting for the [RES=RAG preprint](res-rag-preprint/files/RES-RAG-CSNP-v1.1.0.pdf) and [CSNP-RP software](res-rag-software/files/CSNP-RP-Verifiers-v1.1.0.zip). Both files match the checksums recorded before local admission. The [stage comparison](../evidence/RES-RAG/local-stage-comparison.json) covers the new downloads, offline copies and updated pages. The original bibliography and historical full-text holdings remain frozen.

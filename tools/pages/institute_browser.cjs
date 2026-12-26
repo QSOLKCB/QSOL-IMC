@@ -376,12 +376,14 @@ async function checkDirectory(page) {
   const cards = page.locator('#repo-grid .repo-card');
   const search = page.locator('#repo-search');
   const numbers = cards.locator('.node-meta > span:first-child:visible');
-  const expected = Array.from({length: 100}, (_, i) => '#' + String(i + 1).padStart(2, '0'));
-  assert.equal(await cards.count(), 100);
+  const expected = Array.from({length: 101}, (_, i) => '#' + String(i + 1).padStart(2, '0'));
+  assert.equal(await cards.count(), expected.length);
   assert.deepEqual(await numbers.allTextContents(), expected, 'show every project number in directory order');
   const names = await cards.locator('h4').allTextContents();
-  assert.equal(names.at(-1), 'GameTricks');
-  const terms = {GameTricks: 'GameTricks', '2D Lab': '2DLab', Sefray1: 'coin', IlyaSefray: 'coin', theronin42: 'BLOCH', 'QSOL-MAP': 'AIPAP',
+  assert.deepEqual(names.slice(99, 101), ['GameTricks', 'Demolab']);
+  const terms = {'#100': 'GameTricks', '100': 'GameTricks', '#101': 'Demolab', '101': 'Demolab',
+    ' #01 ': names[0], '1': names[0], '74': '2DLab', '486': '486', Demolab: 'Demolab',
+    GameTricks: 'GameTricks', '2D Lab': '2DLab', Sefray1: 'coin', IlyaSefray: 'coin', theronin42: 'BLOCH', 'QSOL-MAP': 'AIPAP',
     'formerly ChatGPT': 'QSOL-IMC-Desktop', 'res-rag-viz': 'res-rag-viz'};
   for (const [query, repo] of Object.entries(terms)) {
     await search.fill(query);
@@ -389,17 +391,25 @@ async function checkDirectory(page) {
     assert.equal(await cards.locator('a').getAttribute('href'), 'https://github.com/QSOLKCB/' + repo);
     assert.deepEqual(await numbers.allTextContents(), [expected[names.indexOf(repo)]], 'keep the number for ' + repo);
   }
-  await search.fill('ghostit');
+  for (const query of ['ghostit', '#0', '#486', '#100x']) {
+    await search.fill(query);
+    assert.equal(await cards.count(), 0, query);
+  }
+  await page.locator('#filters [data-category="Audio"]').click();
+  await search.fill('#100');
   assert.equal(await cards.count(), 0);
+  await search.fill('101');
+  assert.deepEqual(await numbers.allTextContents(), ['#101']);
+  await page.locator('#filters [data-category="ALL"]').click();
   await search.fill('');
-  assert.equal(await cards.count(), 100);
+  assert.equal(await cards.count(), expected.length);
   assert.deepEqual(await numbers.allTextContents(), expected, 'restore all project numbers after clearing search');
   await page.locator('#project-credits summary').click();
   const notes = await page.locator('#project-credits').innerText();
   for (const credit of ['Dr. John Robitaille', 'Sefray セーフ雷', "罔 rō'nin"]) assert(notes.includes(credit));
   assert(notes.includes('No separate DOI is proposed for the visualisation.'));
   assert.equal(notes.split('Trent Slade (QSOL-IMC) implemented the visualisation.').length - 1, 2);
-  return {projects: 100, terms, removed: 'ghostit'};
+  return {projects: expected.length, terms, removed: 'ghostit'};
 }
 
 async function checkSoftware(page, base, catalogue) {
@@ -411,6 +421,14 @@ async function checkSoftware(page, base, catalogue) {
   const input = page.locator('#sw-query');
   const visible = page.locator('.sw-project:visible');
   const checks = [];
+  for (const [query, slug] of [['#100', 'gametricks'], ['100', 'gametricks'], ['#101', 'demolab'],
+                              ['101', 'demolab'], ['#74', '2dlab'], ['04', 'galaxy']]) {
+    await input.fill(query);
+    assert.deepEqual(await visible.evaluateAll(nodes => nodes.map(n => n.id)), [slug], query);
+    assert.equal(await page.locator('.sw-tile:visible').getAttribute('href'), '#' + slug);
+  }
+  await input.fill('#01');
+  assert.equal(await visible.count(), 0, 'no observatory record for directory project #01');
   for (const project of catalogue.projects) {
     const name = project.name, slug = name.toLowerCase();
     const article = page.locator('#' + slug);
@@ -588,6 +606,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
               assert(files.has(destination), 'search points outside existing publication pages');
             }
             const required = {
+              Demolab: 'DEMOLAB-090', 'Ion trail': 'DEMOLAB-090', 'Relay Run': 'DEMOLAB-090',
               GameTricks: 'GAMETRICKS-297DC59', 'fast inverse square root': 'GAMETRICKS-297DC59',
               '2D Lab': 'LAB2D-100', '2DLab': 'LAB2D-100', 'Tactical Command': 'LAB2D-100',
               'qsol-r0095': 'PROVENANCE-111', 'qsol-r0094': 'PROVENANCE-120',
@@ -609,9 +628,9 @@ async function qualify(site, receipt, chrome, baselinePath) {
               const link = card.locator('h2 a');
               assert.equal(await link.getAttribute('href'), '../accessions/' + id.toLowerCase() + '/index.html');
               checks.discovery[q] = id;
-              if (q === '2D Lab' || q === '2DLab' || q === 'GameTricks') {
+              if (['2D Lab', '2DLab', 'GameTricks', 'Demolab'].includes(q)) {
                 assert.equal(await page.locator('#software-matches a:visible').getAttribute('href'),
-                  '../software/index.html#' + (q === 'GameTricks' ? 'gametricks' : '2dlab'));
+                  '../software/index.html#' + q.toLowerCase().replace(' ', ''));
               }
               if (q === 'Alexandria') {
                 if (mode === 'root') await page.screenshot({path: path.join(screenshotDir, device + '-alexandria-query.png'), fullPage: true});

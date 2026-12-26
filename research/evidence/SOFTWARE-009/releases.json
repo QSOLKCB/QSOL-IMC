@@ -1,0 +1,51 @@
+{
+  "schema": "qsol.software.releases.v1",
+  "observed_on": "2026-12-27",
+  "releases": [
+    {
+      "id": "DEMOLAB-090",
+      "repository": "QSOLKCB/Demolab",
+      "title": "Demolab — The Curve Editor",
+      "version": "0.9.0",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 498639499,
+      "tag": "v0.9.0",
+      "release_url": "https://github.com/QSOLKCB/Demolab/releases/tag/v0.9.0",
+      "published_at": "2026-12-26T16:52:33Z",
+      "commit": "eab6966f6b700ee472c9a9c8ec29489d184dd9aa",
+      "tree": "4c4e9d66baae964cfa1ef38a86740bf866d9a750",
+      "demo": "https://qsolkcb.github.io/Demolab/",
+      "assets": [
+        {
+          "name": "Demolab-v0.9.0-linux-x86_64.tar.gz",
+          "bytes": 2915032,
+          "sha256": "caf1c7e8cc68f0a9309eb724dc844c72dca453428f9f05ffbecb4650965e0f78",
+          "url": "https://github.com/QSOLKCB/Demolab/releases/download/v0.9.0/Demolab-v0.9.0-linux-x86_64.tar.gz"
+        }
+      ],
+      "file_sha256": {
+        "README.md": "03a55b5f4d4b45089dd0abf9eda3f1e4e587c855a71b5249e2076e72053ee819",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "406cf9a9011b57bda17b12b3371c4a95c65a4b534185916fc1ec51263bf12c78",
+        "index.html": "3007d6c972ffe611d9b978cc07132046f48396332f4969bece012a7a1309cca4",
+        "Cargo.toml": "d3380405c4ddefde054c2872172ffb23cef2cca2f17d07382690cdb86cccd728",
+        "Cargo.lock": "e354836ea73b74e83933ff7422cdadc0ce4555a8c21a7cd9dd9d36ae430ec2be",
+        "rust-toolchain.toml": "3f78e27b0c0d8e886125d62f92619166953fb4c194cdab585335336593f1b5d4",
+        "docs/SPECTRAL.md": "f4d0ed565627bfa04c939cd539814ac6fcd5121a0b5234fcc48c4fb2179b9d43",
+        "docs/CARTRIDGE.md": "f5f86b64538c69085ac3be478cf8b4bd2774ce0c5d6c5c1651900517c3a07924",
+        "docs/API.md": "970af1897ce558f77c6f3d4b43de821575edab6620b604507f20736f04e12aaf",
+        "sdk/demolab.js": "79f456e5df7f013635fba33c896a3edd4645a93e0e1f98b2a3f32356ee64ae88",
+        "sdk/demolab.h": "0cfc553fee4a6a07e4a74e267f345cfda3d6653572837c8d5792f85da78627a8",
+        "tools/build.py": "971364b7b6dc7ac1c28e9852824796f7d6e59c3ab03df691761aae8e9ea054b2",
+        "tests/cli.py": "00361726860c8329bf896d5dc5366669dd27acab46278bb9df14057ec5da1a9d",
+        "tests/cartridge.py": "454c4fd3ee57c6eeda3872ad1cb784c280c2ca4ba88fc15273038ef7bf42e945",
+        "tests/parity.mjs": "c8060f6ab84ca2b8d30f7e6d3af5269d14349b73ddcb61ae5c372cb2647353fd",
+        "tests/runtime.mjs": "23935b8437c55aa89b692019674e3c72877cb5b38ba812ad2a09733a3a010a58",
+        "tests/sweep.py": "5a2cacc251da44c9070aa710ef5a53580dcd26c305645e7dd66000f90cb71e60",
+        "tests/browser.py": "a6682cae5515d61b1e755ac8bb06fb135170db3443392d87522d90a8bc8bb12d",
+        "web/desk.js": "b5d6d06fb5cdc1a6c548a92d51d5aecc5485e58db41b662fe7e8e000d70e3835"
+      }
+    }
+  ]
+}
