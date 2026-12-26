@@ -1,0 +1,15 @@
+[
+  {
+    "id": "DEMOLAB-090",
+    "commit": "eab6966f6b700ee472c9a9c8ec29489d184dd9aa",
+    "bun": "1.3.6",
+    "archive_sha256": "caf1c7e8cc68f0a9309eb724dc844c72dca453428f9f05ffbecb4650965e0f78",
+    "files": 51,
+    "matched_source_files": 46,
+    "studio_sha256": "3007d6c972ffe611d9b978cc07132046f48396332f4969bece012a7a1309cca4",
+    "bank_sha256": "2f6e985f9c002457a48e35f0de16b888bff2dcc5509fe5726e942c598bdf045b",
+    "cartridge_wav_sha256": "21f3ad034ebf5d075f4291f257d05522e09a6b823e4db67e06cc61e86f0fb9de",
+    "native_wasm_comparisons": 169,
+    "effect_renders": 6500
+  }
+]
