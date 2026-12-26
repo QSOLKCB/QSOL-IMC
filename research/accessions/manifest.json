@@ -3067,6 +3067,186 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "YTDLP-20261225-ENH",
+      "title": "Ten contributions to yt-dlp-enhanced",
+      "subtitle": "Pull requests accepted for 2026.12.25-enh",
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "Jody Bruchon (@jbruchon)",
+          "role": "Maintainer of yt-dlp-enhanced and publisher of this release"
+        },
+        {
+          "name": "yt-dlp contributors",
+          "role": "Upstream software and prior work on fragments, dates, URL metadata and TED streams"
+        }
+      ],
+      "programme": {
+        "id": "software-upstream",
+        "title": "Upstream software contributions"
+      },
+      "discipline": "Software engineering",
+      "classification": "Software",
+      "version": "2026.12.25-enh",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-26",
+      "registration_date": null,
+      "accession_date": "2026-12-27",
+      "summary": "Jody Bruchon merged ten pull requests from Trent Slade (@EmergentMonk, QSOL-IMC) into yt-dlp-enhanced. They cover parallel testing, update checks, browser cookies, HTTP and DASH transfers, parsing, Suno metadata and dubbed TED audio. This citation covers those contributions. Cite Bruchon’s release for the complete program.",
+      "keywords": [
+        "yt-dlp-enhanced",
+        "2026.12.25-enh",
+        "SOFTWARE-010",
+        "EmergentMonk",
+        "Jody Bruchon",
+        "QSOLKCB/yt-dlp-enhanced",
+        "INVARIANT",
+        "invariant-based optimisation",
+        "cookies",
+        "XDG",
+        "Flatpak",
+        "HLS",
+        "HTTP headers",
+        "Suno",
+        "LibreWolf",
+        "Firefox",
+        "TED",
+        "WebSocket",
+        "encoded URLs",
+        "84681450f2716094b01d9e7d513d99d8798d6716",
+        "f933a5e4f099e6152f1671e52a5438355bdb41b5",
+        "66f7d57f22e4ada2aaa389eb3c41112f3dd991d6",
+        "24d4ae58021ff7620e3d8bdac36d15b3f2e80da6",
+        "fc679eddee637b5c615a6471fbc1c2096a44e660",
+        "9c68ff6036c43ada9b07e6ec1e6693a7bc6f7628",
+        "b2088fddda0745f9e73c06e488ddd414524f9a23",
+        "36ce22c6a872b5d2317ae601eb509092ed62bb88",
+        "9482d6bf97e5f11417bf984e86a7e7e3b883f99d",
+        "b2c800388631899c8696c3eca20f186f637e605c",
+        "2c6dcf81f9275b3357125e932d4a473fed23330f"
+      ],
+      "subjects": [
+        "Software maintenance",
+        "Open source contributions",
+        "Media extraction",
+        "Regression testing"
+      ],
+      "sources": [
+        {
+          "role": "source snapshot",
+          "repository": "jbruchon/yt-dlp-enhanced",
+          "commit": "84681450f2716094b01d9e7d513d99d8798d6716",
+          "paths": [
+            "README.md",
+            "LICENSE"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "720520e4275407bae1463601baf33f839c7eea4d",
+          "paths": [
+            "research/evidence/SOFTWARE-010/README.md",
+            "research/evidence/SOFTWARE-010/contributions.json",
+            "research/evidence/SOFTWARE-010/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/releases/tag/2026.12.25-enh",
+          "label": "Jody Bruchon’s release · 2026.12.25-enh",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/pull/4",
+          "label": "PR #4 · Parallel tests and maintenance · f933a5e4f0",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/pull/6",
+          "label": "PR #6 · Suno metadata · 66f7d57f22",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/pull/10",
+          "label": "PR #10 · Fragment deduplication and date parsing · 24d4ae5802",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/pull/11",
+          "label": "PR #11 · HTTP byte ranges and DASH · fc679eddee",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/pull/13",
+          "label": "PR #13 · HTTP header normalisation · 9c68ff6036",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/pull/14",
+          "label": "PR #14 · XML and WebSocket parsing · b2088fddda",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/pull/15",
+          "label": "PR #15 · Header regression test · 36ce22c6a8",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/pull/16",
+          "label": "PR #16 · Empty query fields · 9482d6bf97",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/pull/17",
+          "label": "PR #17 · TED dubbed audio · b2c8003886",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/pull/18",
+          "label": "PR #18 · LibreWolf and Firefox profiles · 2c6dcf81f9",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/jbruchon/yt-dlp-enhanced/tree/84681450f2716094b01d9e7d513d99d8798d6716",
+      "verification": "source pinned",
+      "evidence": [
+        "GitHub published release 498668862 on 26 December 2026 at 17:26:19 UTC. The tag points to 84681450f2716094b01d9e7d513d99d8798d6716.",
+        "All ten merge commits are ancestors of the tagged commit. None are ancestors of the preceding 2026.11.23 release. The register links the submissions to their merge commits and records the Git trees.",
+        "PR #10 credits yt-dlp pull requests #17923, #17854 and #17851. PR #17 credits yt-dlp pull request #18156."
+      ],
+      "licence": "Unlicense (tagged source)",
+      "rights": "Jody Bruchon maintains the enhanced fork of yt-dlp. The QSOLKCB fork supplied the patches. Third-party notices remain applicable. QSOL-IMC hosts metadata only.",
+      "limitations": [
+        "The tag identifies the source revision. Ancestry alone cannot establish which lines remain, binary behaviour or performance.",
+        "The keyframe change in PR #25 and the updater test in PR #26 fall outside this release.",
+        "AI assisted with metadata and verification. The checks have no independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

@@ -507,10 +507,24 @@ async function checkSoftware(page, base, catalogue) {
     await page.waitForURL(target + '#' + slug);
     checks.push({name: release.name, identities: 1, commit: release.commit});
   }
+  for (const group of catalogue.upstream_contributions) {
+    await input.fill(group.name);
+    assert.equal(await visible.count(), 1);
+    assert.equal(await visible.locator('.sw-pulls li').count(), group.pulls.length);
+    await visible.getByRole('link', {name: 'Cite contributions'}).click();
+    assert.equal(page.url(), new URL(group.path, base).href);
+    await page.goto(search);
+    await page.locator('#unified-search input').fill(group.id);
+    const result = page.locator('[data-result-id="' + group.id + '"]');
+    assert.match(await result.locator('.result-kind').innerText(), /Upstream contributions/);
+    await page.locator('#software-matches a:visible').click();
+    await page.waitForURL(target + '#' + group.name);
+    checks.push({name: group.name, identities: 1, commit: group.commit});
+  }
   await input.fill('no-such-software-009');
   assert.equal(await visible.count(), 0);
   await page.locator('.sw-tools button').click();
-  assert.equal(await visible.count(), catalogue.projects.length + sources.length);
+  assert.equal(await visible.count(), catalogue.projects.length + sources.length + catalogue.upstream_contributions.length);
   assert(await input.evaluate(node => node === document.activeElement));
   return checks;
 }
@@ -607,6 +621,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
             }
             const required = {
               Demolab: 'DEMOLAB-090', 'Ion trail': 'DEMOLAB-090', 'Relay Run': 'DEMOLAB-090',
+              '2026.12.25-enh': 'YTDLP-20261225-ENH', LibreWolf: 'YTDLP-20261225-ENH',
               GameTricks: 'GAMETRICKS-297DC59', 'fast inverse square root': 'GAMETRICKS-297DC59',
               '2D Lab': 'LAB2D-100', '2DLab': 'LAB2D-100', 'Tactical Command': 'LAB2D-100',
               'qsol-r0095': 'PROVENANCE-111', 'qsol-r0094': 'PROVENANCE-120',

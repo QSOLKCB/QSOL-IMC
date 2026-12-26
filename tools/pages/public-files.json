@@ -204,9 +204,9 @@
     "research/artifacts/manifest.json": "47e8613ceeff741f6a2ef9a59b447b7e498db50caec6a462d359fac9a2bc47a8",
     "research/evidence/ZENODO-001/observations.json": "4bfb9ca57a98cde87588469befbe9604f266aa18f86a475ec55d5d17ee4b768f",
     "tools/pages/repository-bundles.json": "e40a4167168e35b39427f41cf53dd2ac7eb8e80a89c9e03d6f0921ef04418ca9",
-    "research/accessions/manifest.json": "be4f07fb952f19635e9ac8ddf6c3aead204d4e737ee431e80aadc2f40afca95f",
+    "research/accessions/manifest.json": "da9712f85b201a6121885d6ba8d3a5fe55ee89d9d77fe835e2d7dc42fd3a7d0b",
     "research/accessions/schema.json": "5783d4c0072e6d2509c571ae3ff0129c842e8c1889ed70d1bc23dbcb4e1a88e6",
-    "research/accessions/reviews.json": "32885f12c1b11df1c634cc392358db37ba34d9d451f4195a8679ea8188fa8e9b",
+    "research/accessions/reviews.json": "f2f1ed0ef644170457c65670d5b0d09cdd60f3aae6131dfdf7362b0813027225",
     "research/evidence/SOFTWARE-002/registry.json": "4241729814185b33c0b7df7063427e40cbad20647c5c775b46b56857f858263e",
     "research/software/projects.json": "eee995b268ac22767875615120bca934a0091b5cb97283d275f445f99193d7ad",
     "tools/pages/recovery-markdown.json": "7ca38f21dbe9a424ebbccbf01549f38778997783f9c25cf0841f13ba11f1eec2",
@@ -216,7 +216,8 @@
     "research/evidence/SOFTWARE-006/registry.json": "81bc826d64e1e07b4bffcf19fce326592dd2158ddb00c7b9fba579968d3e2c17",
     "research/evidence/SOFTWARE-007/releases.json": "a59759a6d3bac5e595e544572f600d0e3fedb040909a05d971476933a5fcf92c",
     "research/evidence/SOFTWARE-008/snapshots.json": "b9df683b5176dd90e24ad890667128eb5c80a26d134a582877a48f8dcb623cdf",
-    "research/evidence/SOFTWARE-009/releases.json": "dc3730c5bdf3b15db209149b05b16ab960c27ea4bcc5b3e2977d79022e8d6b78"
+    "research/evidence/SOFTWARE-009/releases.json": "dc3730c5bdf3b15db209149b05b16ab960c27ea4bcc5b3e2977d79022e8d6b78",
+    "research/evidence/SOFTWARE-010/contributions.json": "af73d2f39f3cf4ca4b878bf8786ad31c74df163de37928ac62b0b58ddf019636"
   },
   "optional_citation": "e632bd26e3bcb34caad213272d961cafa60ed927339c6548fd4b569e311853b8",
   "optional_mirrors": {
@@ -275,7 +276,8 @@
     "HERESY-700",
     "LAB2D-100",
     "GAMETRICKS-297DC59",
-    "DEMOLAB-090"
+    "DEMOLAB-090",
+    "YTDLP-20261225-ENH"
   ],
   "software_projects": [
     "GALAXY",

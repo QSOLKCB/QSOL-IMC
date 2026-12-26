@@ -108,3 +108,9 @@ sha256sum research/accessions/{manifest,reviews,schema}.json
 ```
 
 The record fingerprint uses sorted JSON object keys, unescaped UTF-8, compact separators and no trailing newline. Ordered arrays remain significant. The outer manifest projects in ascending ID order. The stage contains a public manifest, index and a relative `<lowercase-id>/index.html` per record. The institutional catalogue retains its historical records and artifacts arrays and adds accessions with typed relationships, canonical addresses and counts. Unified search embeds the three collections offline. The synthetic test admits a fourth record in memory and exercises the same adapter, reader and exporters.
+
+## SOFTWARE-010 · Contributions to yt-dlp-enhanced
+
+[YTDLP-20261225-ENH](https://qsol-imc.com/research/accessions/ytdlp-20261225-enh/) groups ten accepted pull requests by Trent Slade (@EmergentMonk) in Jody Bruchon’s [2026.12.25-enh release](https://github.com/jbruchon/yt-dlp-enhanced/releases/tag/2026.12.25-enh). The [Software Observatory](https://qsol-imc.com/research/software/#yt-dlp-enhanced) links each change to its pull request and merge commit. The fork remains outside the numbered project directory. The record uses the UTC publication date of 26 December 2026. DOI status is unknown.
+
+[Attribution and scope](../evidence/SOFTWARE-010/README.md) · [Commit register](../evidence/SOFTWARE-010/contributions.json) · [Offline verification](../evidence/SOFTWARE-010/replay.py) · [Site comparison](../evidence/SOFTWARE-010/public-stage-comparison.json)

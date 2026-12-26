@@ -69,7 +69,8 @@ jobs:
           # GameTricks project 100 in research/evidence/SOFTWARE-008/public-stage-comparison.json
           # Visible project numbers in research/evidence/SOFTWARE-008/public-stage-comparison-numbers.json
           # Project number search and Demolab v0.9.0 in research/evidence/SOFTWARE-009/public-stage-comparison.json
-          APPROVED_STAGE_SHA256: 'b68a8067b6125703fa5957a104fe2ba4e8fbbb6b961d91b17ce0df8876b11af1'
+          # Upstream contributions in research/evidence/SOFTWARE-010/public-stage-comparison.json
+          APPROVED_STAGE_SHA256: 'bf0d7db192af28aea4a78c947494d6456ff8419646727b653fe737a479feec64'
         run: |
           set -euo pipefail
           python3 -B tools/pages/ledger.py "$RUNNER_TEMP/qsol-pages" "$RUNNER_TEMP/pages-files.sha256"

@@ -70,6 +70,8 @@ Several records can describe different editions of the same work. The [original 
 
 Find any of the **101 curated projects** in the [directory](https://qsol-imc.com/#constellation-index) by name or number. Enter `#100` or `100` for GameTricks and `#101` or `101` for Demolab. The [Software Observatory](https://qsol-imc.com/research/software/) uses the same numbers for projects with a directory entry.
 
+**[Ten contributions to yt-dlp-enhanced](https://qsol-imc.com/research/software/#yt-dlp-enhanced)** · Jody Bruchon’s [2026.12.25-enh release](https://github.com/jbruchon/yt-dlp-enhanced/releases/tag/2026.12.25-enh) includes ten pull requests from Trent Slade (@EmergentMonk). Explore the changes from HTTP byte ranges to Linux LibreWolf profiles, [cite the contributions](https://qsol-imc.com/research/accessions/ytdlp-20261225-enh/) or [check the merge history](research/evidence/SOFTWARE-010/README.md).
+
 **[#101 · Demolab v0.9.0 — The Curve Editor](https://qsol-imc.com/research/software/#demolab)** turns data into game audio. [Edit Ion trail](https://qsolkcb.github.io/Demolab/#curve), change a generated note in the tracker and compare the result with the original. [Play Relay Run](https://qsolkcb.github.io/Demolab/#cartridge) to hear a soundbank respond to game events.
 
 [Open studio](https://qsolkcb.github.io/Demolab/) · [Release and Linux download](https://github.com/QSOLKCB/Demolab/releases/tag/v0.9.0) · [Cite DEMOLAB-090](https://qsol-imc.com/research/accessions/demolab-090/) · [Reproduce the checks](research/evidence/SOFTWARE-009/README.md)
