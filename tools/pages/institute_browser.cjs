@@ -375,21 +375,25 @@ async function checkRecoveredDocuments(page, base) {
 async function checkDirectory(page) {
   const cards = page.locator('#repo-grid .repo-card');
   const search = page.locator('#repo-search');
+  const numbers = cards.locator('.node-meta > span:first-child:visible');
+  const expected = Array.from({length: 100}, (_, i) => '#' + String(i + 1).padStart(2, '0'));
   assert.equal(await cards.count(), 100);
-  assert.equal(await cards.last().locator('h4').textContent(), 'GameTricks');
-  assert.equal(await cards.last().locator('.node-meta span').first().textContent(), '#100');
+  assert.deepEqual(await numbers.allTextContents(), expected, 'show every project number in directory order');
+  const names = await cards.locator('h4').allTextContents();
+  assert.equal(names.at(-1), 'GameTricks');
   const terms = {GameTricks: 'GameTricks', '2D Lab': '2DLab', Sefray1: 'coin', IlyaSefray: 'coin', theronin42: 'BLOCH', 'QSOL-MAP': 'AIPAP',
     'formerly ChatGPT': 'QSOL-IMC-Desktop', 'res-rag-viz': 'res-rag-viz'};
   for (const [query, repo] of Object.entries(terms)) {
     await search.fill(query);
     assert.equal(await cards.count(), 1);
     assert.equal(await cards.locator('a').getAttribute('href'), 'https://github.com/QSOLKCB/' + repo);
-    if (repo === 'GameTricks') assert.equal(await cards.locator('.node-meta span').first().textContent(), '#100');
+    assert.deepEqual(await numbers.allTextContents(), [expected[names.indexOf(repo)]], 'keep the number for ' + repo);
   }
   await search.fill('ghostit');
   assert.equal(await cards.count(), 0);
   await search.fill('');
   assert.equal(await cards.count(), 100);
+  assert.deepEqual(await numbers.allTextContents(), expected, 'restore all project numbers after clearing search');
   await page.locator('#project-credits summary').click();
   const notes = await page.locator('#project-credits').innerText();
   for (const credit of ['Dr. John Robitaille', 'Sefray セーフ雷', "罔 rō'nin"]) assert(notes.includes(credit));
