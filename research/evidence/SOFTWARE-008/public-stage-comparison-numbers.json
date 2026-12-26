@@ -1,0 +1,36 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "review": "SOFTWARE-008",
+  "baseline": {
+    "commit": "98be7ba21280352b76c71da596947c82a78fee45",
+    "tree": "f73e2342c3bf28c7dbd3f2580206b98f3c68c156",
+    "ledger_sha256": "b72113df7d93caa5b5524e0fcfb337dab7d2d4db3b891754351c8365e0bba932",
+    "files": 2315
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "d25c3854270eee068928addf7021cc69fa63d40697dd4f5b049d124728c290da",
+    "files": 2315,
+    "internal_links_checked": 42010
+  },
+  "comparison": {
+    "method": "Compared all staged paths and SHA-256 digests against merged #48. Only the institute stylesheet changed to show project numbers. A fresh portable restore reproduced the candidate ledger.",
+    "unchanged": 2314,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "assets/institute.css",
+        "before": "7dffb2436e6668ccecc39c94683469a338dfa7cc938ea8b6a44e35ae3c1f6cda",
+        "after": "ac8c633ec47c05b725ac45f17b97b442aa3411ed866c22dd93afc3bf1000ad7b"
+      }
+    ],
+    "added": []
+  },
+  "portable": {
+    "members": 2315,
+    "internal_links_checked": 42010,
+    "bytes": 114079606,
+    "sha256": "b3915d1a175054dbe09a78a02a00ce3bac0bec3c7f515511d1fb75ac341facab",
+    "fresh_restoration": "PASS"
+  }
+}

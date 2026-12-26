@@ -67,7 +67,8 @@ jobs:
           # Historical software editions in research/evidence/SOFTWARE-006/public-stage-comparison.json
           # 2D Lab v1.0.0 in research/evidence/SOFTWARE-007/public-stage-comparison.json
           # GameTricks project 100 in research/evidence/SOFTWARE-008/public-stage-comparison.json
-          APPROVED_STAGE_SHA256: 'b72113df7d93caa5b5524e0fcfb337dab7d2d4db3b891754351c8365e0bba932'
+          # Visible project numbers in research/evidence/SOFTWARE-008/public-stage-comparison-numbers.json
+          APPROVED_STAGE_SHA256: 'd25c3854270eee068928addf7021cc69fa63d40697dd4f5b049d124728c290da'
         run: |
           set -euo pipefail
           python3 -B tools/pages/ledger.py "$RUNNER_TEMP/qsol-pages" "$RUNNER_TEMP/pages-files.sha256"
