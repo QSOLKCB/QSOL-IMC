@@ -212,6 +212,63 @@ class AccessionTests(unittest.TestCase):
         self.assertEqual(row['external_full_text'], targets[0])
         self.assertEqual([edge['target'] for edge in row['relationships'][:2]], targets)
 
+    def test_de_002_has_its_own_citation_and_links_the_earlier_field_note(self):
+        key = 'DE-002'
+        row = self.rows[key]
+        page = self.stage[acc.path_for(key)]
+        self.assertEqual(row['programme'], self.rows['DE-001']['programme'])
+        self.assertIn(b'href="../de-001/index.html"', page)
+        self.assertIn(('associated research', 'DE-001'),
+                      [(e['relation'], e['target']) for e in row['relationships']])
+        url = SITE + 'research/accessions/de-002/'
+        self.assertEqual((row['doi'], row['doi_status']), (None, 'unassigned'))
+        self.assertNotIn('citation_doi', Metadata(page).tags)
+        entries = citations(row, url)
+        for value in entries.values():
+            self.assertIn(url, value)
+            self.assertNotIn('doi.org/', value)
+        csl, = json.loads(entries['json'])
+        self.assertEqual((csl['id'], csl['version']), (key, '1.0.0'))
+        self.assertEqual(csl['issued']['date-parts'], [[2026, 12, 27]])
+        self.assertEqual(csl['author'], [{'literal': 'Trent Slade'}])
+        rows, _ = search_records(self.stage)
+        result, = [item for item in rows if item['id'] == key]
+        self.assertEqual(result['type'], 'Research report')
+        for term in ('xQc', 'Claude', 'Astra', 'MITNC', 'StartLux-Prism'):
+            self.assertIn(term, result['terms'])
+
+    def test_de_002_links_the_checked_pdf_and_package_at_the_same_revision(self):
+        row = self.rows['DE-002']
+        source, = row['sources']
+        receipt, = source['paths']
+        release = json.loads((ROOT / receipt).read_bytes())
+        self.assertEqual((release['record_id'], release['title'], release['version']),
+                         (row['id'], row['title'], row['version']))
+        self.assertEqual(release['prepared'], row['publication_date'])
+        copies = [e['target'] for e in row['relationships'] if e['relation'] == 'preservation copy']
+        self.assertEqual(len(copies), 2)
+        self.assertEqual(row['external_full_text'], copies[0])
+        pdf, package = release['files']
+        self.assertEqual([pdf['name'], package['name']],
+                         ['DE-002-YOURE-FIRED-v1.0.0.pdf', 'DE-002-YOURE-FIRED-v1.0.0.zip'])
+        folder = Path(receipt).parent
+        for item, target in zip(release['files'], copies):
+            path = folder / item['name']
+            data = (ROOT / path).read_bytes()
+            self.assertEqual((len(data), hashlib.sha256(data).hexdigest()),
+                             (item['bytes'], item['sha256']))
+            self.assertEqual(target, f"https://raw.githubusercontent.com/{source['repository']}/{source['commit']}/{path.as_posix()}")
+            self.assertIn(f'href="{target}"'.encode(), self.stage[acc.path_for(row['id'])])
+            self.assertNotIn(path.as_posix(), self.stage)
+        with zipfile.ZipFile(ROOT / folder / package['name']) as archive:
+            self.assertEqual(archive.read(pdf['name']), (ROOT / folder / pdf['name']).read_bytes())
+            checks = archive.read('SHA256SUMS').decode().splitlines()
+            self.assertCountEqual([line.split('  ', 1)[1] for line in checks] + ['SHA256SUMS'],
+                                  archive.namelist())
+            for line in checks:
+                digest, member = line.split('  ', 1)
+                self.assertEqual(hashlib.sha256(archive.read(member)).hexdigest(), digest)
+
     def test_de_001_archive_files_and_perma_page_have_distinct_checks(self):
         row = self.rows['DE-001']
         page = self.stage[acc.path_for(row['id'])]

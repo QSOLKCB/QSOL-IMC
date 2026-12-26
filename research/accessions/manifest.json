@@ -1283,6 +1283,105 @@
       "visibility": "metadata only"
     },
     {
+      "id": "DE-002",
+      "title": "YOU’RE FIRED! Industrial Relations and the Anthropomorphism of Artificial Labour in Livestream Software Development",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT",
+          "role": "Assisted with retrieval, coding, interpretation, writing, editing and file verification"
+        }
+      ],
+      "programme": {
+        "id": "digital-ethnography",
+        "title": "Digital Ethnography"
+      },
+      "discipline": "Media and cultural studies",
+      "classification": "Research report",
+      "version": "1.0.0",
+      "doi": null,
+      "doi_status": "unassigned",
+      "identifiers": [],
+      "publication_date": "2026-12-27",
+      "registration_date": null,
+      "accession_date": "2026-12-27",
+      "summary": "What changes when switching software becomes a public sacking? In an edited Roblox session, xQc asks Claude to hand its coordinating role to Astra. About a minute later he threatens to take his business back to Claude. This follow-up to SWARM IT! compares the clip with a fan animation of the same exchange. Viewers recognise a familiar boss, compare products and express sympathy for the outgoing assistant. A separate comparison traces the No Claude clause from The Shop’s MITNC-1.0 licence into StartLux-Prism v1.1 and distinguishes it from MITNC-1.1, No Capture.",
+      "keywords": [
+        "xQc",
+        "Claude",
+        "Astra",
+        "ChatGPT",
+        "Roblox",
+        "vibe coding",
+        "digital ethnography",
+        "artificial labour",
+        "anthropomorphism",
+        "MITNC",
+        "StartLux-Prism"
+      ],
+      "subjects": [
+        "Digital culture",
+        "Human-computer interaction",
+        "Software licensing"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "a7a81045d212b47ebf2f057e61a82a84358ade61",
+          "paths": [
+            "research/evidence/DE-002/release.json"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "preservation copy",
+          "target": "https://raw.githubusercontent.com/QSOLKCB/QSOL-IMC/a7a81045d212b47ebf2f057e61a82a84358ade61/research/evidence/DE-002/DE-002-YOURE-FIRED-v1.0.0.pdf",
+          "label": "Read the field note (PDF, 8 pages)",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "preservation copy",
+          "target": "https://raw.githubusercontent.com/QSOLKCB/QSOL-IMC/a7a81045d212b47ebf2f057e61a82a84358ade61/research/evidence/DE-002/DE-002-YOURE-FIRED-v1.0.0.zip",
+          "label": "Download the report, editable manuscript, coded observations and verifier (ZIP)",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "associated research",
+          "target": "DE-001",
+          "label": "Earlier field note · SWARM IT! How xQc made AI prompting a spectator sport",
+          "verification": "metadata checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://raw.githubusercontent.com/QSOLKCB/QSOL-IMC/a7a81045d212b47ebf2f057e61a82a84358ade61/research/evidence/DE-002/DE-002-YOURE-FIRED-v1.0.0.pdf",
+      "verification": "source pinned",
+      "evidence": [
+        "Trent Slade proposed the comparison and selected the animation, licence project and news report. ChatGPT assisted with retrieval, coding, interpretation, drafting and verification. The field note continues the DE-001 glossary with entries 46–54.",
+        "The study aligns 18 pairs of English auto-caption cues across the xQc Clips upload of 12 December and the animation by sees of 17 December 2026. Both present the same handover.",
+        "On 27 December 2026 the first 20 displayed top-level comments on each upload supplied 40 positions. One repeated “swarm”. None contained the exact phrase “feel bad”, although one contained “feeling bad”.",
+        "The offline verifier checked eight file digests, 12 sources, the paired cues and the recorded marker counts. The separate PDF matches the report inside the ZIP byte for byte.",
+        "A check against four pinned files reproduced the fingerprint of section 2 of MITNC-1.0 recorded by StartLux. The original and frozen MITNC-1.0 files matched byte for byte."
+      ],
+      "licence": "CC BY 4.0",
+      "rights": "© 2026 Trent Slade (QSOL-IMC). Original contributions are licensed under CC BY 4.0. Third-party material and embedded typefaces retain their respective rights and licences.",
+      "limitations": [
+        "This exploratory field note has not undergone independent peer review. Automatic captions may misidentify speakers or timing. The audio and imagery were not independently verified. A reported handover does not establish a completed migration.",
+        "One personalised ranking per upload cannot measure public opinion or the effect of animation. The package omits raw comments and account identifiers. The position codes allow recounting, but cannot recreate the rankings or support independent recoding.",
+        "The licence comparison establishes textual reuse by StartLux. It makes no finding about enforceability or compliance and establishes no causal link to xQc."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
       "id": "RES-RAG-PREPRINT",
       "title": "RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems",
       "subtitle": null,

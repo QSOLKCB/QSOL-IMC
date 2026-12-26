@@ -32,7 +32,7 @@ Four new catalogue entries document the recovery. Earlier identifiers remain int
 - [December 2026 recovery dataset](https://qsol-imc.com/research/accessions/figshare-35324578-v1/) provides the inventory and reproducibility materials.
 - [Retrospective verification study](https://qsol-imc.com/research/accessions/osf-kqz42/) documents the recovery checks under its own citation.
 
-### Digital Ethnography · DE-001
+### Digital Ethnography · DE-001 and DE-002
 
 **[SWARM IT! How xQc made AI prompting a spectator sport](https://qsol-imc.com/research/accessions/de-001/)**
 
@@ -42,7 +42,15 @@ How does a command to software become a joke that an audience can join? This exp
 
 [Read the 13-page report](research/evidence/DE-001/DE-001-SWARM-IT-v1.0.0.pdf) · [Research ZIP](research/evidence/DE-001/DE-001-SWARM-IT-v1.0.0.zip) · [11 files on Internet Archive](https://archive.org/details/de-001-swarm-it-v-1.0.0) · [Perma.cc page capture](https://perma.cc/6TKS-HMU7) · [File verification](research/evidence/DE-001/internet-archive-readback.json)
 
-Cite the institutional record using **DE-001** and its canonical URL. No DOI has been assigned.
+**[YOU’RE FIRED! Industrial Relations and the Anthropomorphism of Artificial Labour in Livestream Software Development](https://qsol-imc.com/research/accessions/de-002/)**
+
+Trent Slade · 27 December 2026 · DE-002 v1.0.0 · CC BY 4.0 for original contributions
+
+xQc asks Claude to hand its job to Astra. Just over a minute later, he threatens to take his business back to Claude. The follow-up to *SWARM IT!* pairs 18 caption cues across an edit and a fan animation, examines 40 comment positions and continues the glossary with entries 46–54. A separate document check traces the original MITNC-1.0 exclusion to the StartLux-Prism v1.1 licence.
+
+[Read the 8-page report](research/evidence/DE-002/DE-002-YOURE-FIRED-v1.0.0.pdf) · [Research ZIP](research/evidence/DE-002/DE-002-YOURE-FIRED-v1.0.0.zip) · [File verification](research/evidence/DE-002/release.json)
+
+Cite each field note using its own institutional ID and canonical URL. Neither has an assigned DOI.
 
 ## RES=RAG and the Coherent State Network Protocol
 
