@@ -44,7 +44,7 @@
         "tests/runtime.mjs": "23935b8437c55aa89b692019674e3c72877cb5b38ba812ad2a09733a3a010a58",
         "tests/sweep.py": "5a2cacc251da44c9070aa710ef5a53580dcd26c305645e7dd66000f90cb71e60",
         "tests/browser.py": "a6682cae5515d61b1e755ac8bb06fb135170db3443392d87522d90a8bc8bb12d",
-        ".github/workflows/check.yml": "ce5e33cdaa000310bfe6d3d0024dc32e007c1df87e937b177f51079f25836629"
+        "web/desk.js": "b5d6d06fb5cdc1a6c548a92d51d5aecc5485e58db41b662fe7e8e000d70e3835"
       }
     }
   ]
