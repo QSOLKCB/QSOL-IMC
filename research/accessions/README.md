@@ -55,6 +55,12 @@ The [review and offline replay](../evidence/SOFTWARE-005/README.md) distinguish 
 
 The first three citations preserve assigned version DOIs and the registered issue dates. Each Zenodo page retains a citation after removal. The two recovery aliases remain searchable without adding duplicate public identities. HERESY uses the release date and has unknown DOI status. All four entries are metadata only.
 
+## SOFTWARE-007 · 2D Lab v1.0.0
+
+[LAB2D-100](https://qsol-imc.com/research/accessions/lab2d-100/) covers the lab, its seven creation tools and SDK 1.0.0 in one software citation. GitHub published the [release](https://github.com/QSOLKCB/2DLab/releases/tag/v1.0.0) on 26 December 2026 UTC. Its version DOI is unknown. The institute hosts metadata and links to GitHub for the portable ZIP and checksums. The earlier repository census remains unchanged.
+
+[Attribution and replay](../evidence/SOFTWARE-007/README.md) · [Source and asset hashes](../evidence/SOFTWARE-007/releases.json) · [Test results](../evidence/SOFTWARE-007/results.json) · [Site comparison](../evidence/SOFTWARE-007/public-stage-comparison.json)
+
 ## Local downloads
 
 On 22 December 2026 the depositor confirmed the publication date and requested local hosting for the [RES=RAG preprint](res-rag-preprint/files/RES-RAG-CSNP-v1.1.0.pdf) and [CSNP-RP software](res-rag-software/files/CSNP-RP-Verifiers-v1.1.0.zip). Both files match the checksums recorded before local admission. The [stage comparison](../evidence/RES-RAG/local-stage-comparison.json) covers the new downloads, offline copies and updated pages. The original bibliography and historical full-text holdings remain frozen.

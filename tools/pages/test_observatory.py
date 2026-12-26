@@ -15,7 +15,7 @@ from unified import search_records
 
 CREDITS = {'BLOCH-100': "罔 rō'nin (@theronin42)", 'COIN-100': 'Sefray セーフ雷 (@Sefray1, IlyaSefray)',
            'HERESY-SEC-030': 'Dr. John Robitaille (DeltaKingZero, 3n0ch)'}
-RELEASE_IDS = {*CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220', 'HERESY-700'}
+RELEASE_IDS = {*CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220', 'HERESY-700', 'LAB2D-100'}
 
 
 class ObservatoryTests(unittest.TestCase):
@@ -131,10 +131,13 @@ class ObservatoryTests(unittest.TestCase):
                    for x in json.loads((ROOT / batch).with_name('results.json').read_bytes())}
         drafts = json.loads((evidence / 'SOFTWARE-003/drafts.json').read_bytes())['records']
         census = {r['name']: r for r in json.loads((evidence / 'SOFTWARE-003/census.json').read_bytes())['repositories']}
+        # The 2D Lab release postdates the frozen 22 December census.
+        later = {'2DLab': dict(commit='48e11c7acf1f9c52bd811d4734b5e6f8f8f8c0dc',
+                               tag='v1.0.0', published_at='2026-12-26T14:25:30Z')}
         for p in releases:
             key, path = p['id'], p['path']
             row = admitted[key]
-            source = census[p['name']]['release']
+            source = later.get(p['name']) or census[p['name']]['release']
             self.assertEqual(p['commit'], source['commit'])
             self.assertEqual(p['commit'], results[key]['commit'])
             self.assertEqual(row['publication_date'], source['published_at'][:10])
@@ -167,6 +170,38 @@ class ObservatoryTests(unittest.TestCase):
             release_url = f"https://github.com/{p['repository']}/releases/tag/{p['tag']}"
             self.assertIn(release_url.encode(), self.files[sw.INDEX])
             self.assertIn(path.removesuffix('index.html').encode(), self.files['sitemap.xml'])
+
+    def test_2dlab_published_assets_and_search(self):
+        lab = next(r for r in self.data['source_releases'] if r['id'] == 'LAB2D-100')
+        base = 'https://github.com/QSOLKCB/2DLab/releases/download/v1.0.0/'
+        demo = 'https://qsolkcb.github.io/2DLab/'
+        self.assertEqual([r['url'] for r in lab['resources']], [
+            demo, demo + 'examples/sdk/', base + '2DLab-v1.0.0.zip', base + '2DLab-v1.0.0-SHA256SUMS.txt'])
+        for link in lab['resources']:
+            for page in (sw.INDEX, lab['path']):
+                self.assertIn(f'href="{link["url"]}"'.encode(), self.files[page])
+        archive = next(a for a in lab['assets'] if a['name'].endswith('.zip'))
+        self.assertEqual(archive['bytes'], 526604)
+        self.assertEqual(archive['sha256'], '587cfe3016ad5bbc8f43c9abb961a44a53581d04461f5ad668f14db399cb2a44')
+        self.assertIn(archive['sha256'].encode(), self.files[lab['path']])
+        row, = [r for r in search_records(self.files)[0] if r['id'] == lab['id']]
+        self.assertEqual(row['title'], '2D Lab — The Game Making Laboratory')
+        self.assertTrue({'2DLab', 'Tactical Command', 'Sprite Workshop'} <= set(row['terms']))
+
+    def test_reject_unreviewed_release_resources(self):
+        for case in ('demo', 'missing', 'redirect', 'digest'):
+            inputs = copy.deepcopy(self.inputs)
+            lab, = inputs['research/evidence/SOFTWARE-007/releases.json']['releases']
+            if case == 'demo':
+                lab['demo'] = 'https://example.org/'
+            elif case == 'missing':
+                lab['assets'].pop()
+            elif case == 'redirect':
+                lab['assets'][0]['url'] = lab['release_url']
+            else:
+                lab['assets'][0]['sha256'] = 'malformed'
+            with self.subTest(case=case), self.assertRaises(ValueError):
+                sw.join(inputs, self.selection, self.files)
 
     def test_release_credits_survive_projection_and_all_citations(self):
         admitted = {r['id']: r for r in accessions.records(self.files)}

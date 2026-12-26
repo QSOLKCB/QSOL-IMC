@@ -375,8 +375,8 @@ async function checkRecoveredDocuments(page, base) {
 async function checkDirectory(page) {
   const cards = page.locator('#repo-grid .repo-card');
   const search = page.locator('#repo-search');
-  assert.equal(await cards.count(), 98);
-  const terms = {Sefray1: 'coin', IlyaSefray: 'coin', theronin42: 'BLOCH', 'QSOL-MAP': 'AIPAP',
+  assert.equal(await cards.count(), 99);
+  const terms = {'2D Lab': '2DLab', Sefray1: 'coin', IlyaSefray: 'coin', theronin42: 'BLOCH', 'QSOL-MAP': 'AIPAP',
     'formerly ChatGPT': 'QSOL-IMC-Desktop', 'res-rag-viz': 'res-rag-viz'};
   for (const [query, repo] of Object.entries(terms)) {
     await search.fill(query);
@@ -386,13 +386,13 @@ async function checkDirectory(page) {
   await search.fill('ghostit');
   assert.equal(await cards.count(), 0);
   await search.fill('');
-  assert.equal(await cards.count(), 98);
+  assert.equal(await cards.count(), 99);
   await page.locator('#project-credits summary').click();
   const notes = await page.locator('#project-credits').innerText();
   for (const credit of ['Dr. John Robitaille', 'Sefray セーフ雷', "罔 rō'nin"]) assert(notes.includes(credit));
   assert(notes.includes('No separate DOI is proposed for the visualisation.'));
   assert.equal(notes.split('Trent Slade (QSOL-IMC) implemented the visualisation.').length - 1, 2);
-  return {projects: 98, terms, removed: 'ghostit'};
+  return {projects: 99, terms, removed: 'ghostit'};
 }
 
 async function checkSoftware(page, base, catalogue) {
@@ -452,7 +452,8 @@ async function checkSoftware(page, base, catalogue) {
     const slug = release.name.toLowerCase();
     await input.fill(release.name);
     assert.deepEqual(await visible.evaluateAll(nodes => nodes.map(n => n.id)), [slug]);
-    const article = page.locator('#' + slug);
+    // A repository name can begin with a digit, which needs escaping in a CSS ID selector.
+    const article = page.locator('[id="' + slug + '"]');
     const repo = 'https://github.com/' + release.repository;
     for (const c of release.contributors) {
       assert((await article.innerText()).includes(c.name + ' · ' + c.role));
@@ -460,6 +461,7 @@ async function checkSoftware(page, base, catalogue) {
     const urls = await article.locator('a').evaluateAll(links => links.map(a => a.href));
     assert(urls.includes(repo + '/tree/' + release.commit));
     assert(urls.includes(repo + '/releases/tag/' + release.tag));
+    for (const resource of release.resources || []) assert(urls.includes(resource.url));
     await article.getByRole('link', {name: 'Cite record', exact: true}).click();
     assert.equal(page.url(), new URL(release.path, base).href);
     assert.equal(await page.locator('meta[name="citation_doi"]').count(), 0);
@@ -577,6 +579,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
               assert(files.has(destination), 'search points outside existing publication pages');
             }
             const required = {
+              '2D Lab': 'LAB2D-100', '2DLab': 'LAB2D-100', 'Tactical Command': 'LAB2D-100',
               'qsol-r0095': 'PROVENANCE-111', 'qsol-r0094': 'PROVENANCE-120',
               '10.5281/zenodo.21959297': 'RSH-410', 'HERESY/360': 'HERESY-700',
               'Sefray': 'COIN-100', 'theronin42': 'BLOCH-100', '3n0ch': 'HERESY-SEC-030',
@@ -596,6 +599,10 @@ async function qualify(site, receipt, chrome, baselinePath) {
               const link = card.locator('h2 a');
               assert.equal(await link.getAttribute('href'), '../accessions/' + id.toLowerCase() + '/index.html');
               checks.discovery[q] = id;
+              if (q === '2D Lab' || q === '2DLab') {
+                assert.equal(await page.locator('#software-matches a:visible').getAttribute('href'),
+                  '../software/index.html#2dlab');
+              }
               if (q === 'Alexandria') {
                 if (mode === 'root') await page.screenshot({path: path.join(screenshotDir, device + '-alexandria-query.png'), fullPage: true});
                 await link.focus();

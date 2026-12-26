@@ -2671,6 +2671,140 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "LAB2D-100",
+      "title": "2D Lab — The Game Making Laboratory",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-2dlab",
+        "title": "2D Lab — Game development"
+      },
+      "discipline": "Game development",
+      "classification": "Software",
+      "version": "1.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-26",
+      "registration_date": null,
+      "accession_date": "2026-12-27",
+      "summary": "2D Lab lets players change a game rule and see what happens frame by frame. Draw a sprite and run it across the rooftops, or replay a dodge after changing the angle of a projectile spiral. The browser lab brings together six playable scenes, seven creation tools and three strategy games built with its JavaScript SDK.",
+      "keywords": [
+        "2DLab",
+        "v1.0.0",
+        "2D and 2.5D games",
+        "JavaScript SDK",
+        "Canvas 2D",
+        "Sprite Workshop",
+        "Terrain Workshop",
+        "Graphics Workshop",
+        "Action Editor",
+        "Light & Colour Workshop",
+        "Pattern Workshop",
+        "The Turntable",
+        "Field Command",
+        "Base Command",
+        "Tactical Command",
+        "VANILLAJS",
+        "Level-Edit",
+        "offline games"
+      ],
+      "subjects": [
+        "Game mechanics",
+        "Computer graphics",
+        "Real-time strategy",
+        "Turn-based tactics"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/2DLab",
+          "commit": "48e11c7acf1f9c52bd811d4734b5e6f8f8f8c0dc",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "NOTICE",
+            "index.html",
+            "docs/SDK.md",
+            "sdk/v1/index.mjs",
+            "examples/sdk/index.html",
+            "tools/standalone.py",
+            "tools/sdk.py",
+            "tests/sdk_kit.py",
+            "tests/base_soak.mjs",
+            "tests/tactical_soak.mjs"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "e7fd8906c1ce3d3677559c03cc6e7bb187faadfb",
+          "paths": [
+            "research/evidence/SOFTWARE-007/README.md",
+            "research/evidence/SOFTWARE-007/releases.json",
+            "research/evidence/SOFTWARE-007/results.json",
+            "research/evidence/SOFTWARE-007/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/2DLab/releases/tag/v1.0.0",
+          "label": "2D Lab v1.0.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://qsolkcb.github.io/2DLab/",
+          "label": "Open 2D Lab",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://qsolkcb.github.io/2DLab/examples/sdk/",
+          "label": "Try the SDK examples",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/2DLab/releases/download/v1.0.0/2DLab-v1.0.0.zip",
+          "label": "Download the portable ZIP",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/2DLab/releases/download/v1.0.0/2DLab-v1.0.0-SHA256SUMS.txt",
+          "label": "SHA-256 checksums",
+          "verification": "bytes checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/2DLab/tree/48e11c7acf1f9c52bd811d4734b5e6f8f8f8c0dc",
+      "verification": "source pinned",
+      "evidence": [
+        "All 130 tests passed. The offline lab, SDK examples and SDK ZIP rebuilt byte for byte from the tag. Two seeded runs covered 1,000 Base Command matches and 1,000 Tactical Command matches.",
+        "Base Command ran for 509,647 simulation ticks. Tactical Command processed 31,927 orders, including 218 overwatch reactions.",
+        "The GitHub ZIP contains START-HERE.html and the SDK kit. It is 526,604 bytes and its SHA-256 is 587cfe3016ad5bbc8f43c9abb961a44a53581d04461f5ad668f14db399cb2a44."
+      ],
+      "licence": "Apache-2.0",
+      "rights": "The release credits Trent Slade (QSOL-IMC) and contributors. Its NOTICE identifies the Level-Edit terrain and map sources and VANILLAJS timing, motion and sprite modules. Retain the licence and notices when reusing the SDK.",
+      "limitations": [
+        "GitHub hosts the downloads. The live lab can change after release. Cite the tagged version for reproducible work.",
+        "The seeded matches exercise simulation rules. They do not measure game balance or establish compatibility with every browser.",
+        "AI assisted with metadata and replay. The checks are not independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

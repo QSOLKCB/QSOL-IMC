@@ -1,0 +1,49 @@
+{
+  "schema": "qsol.software.releases.v1",
+  "observed_on": "2026-12-27",
+  "releases": [
+    {
+      "id": "LAB2D-100",
+      "repository": "QSOLKCB/2DLab",
+      "title": "2D Lab — The Game Making Laboratory",
+      "version": "1.0.0",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 498497313,
+      "tag": "v1.0.0",
+      "release_url": "https://github.com/QSOLKCB/2DLab/releases/tag/v1.0.0",
+      "published_at": "2026-12-26T14:25:30Z",
+      "commit": "48e11c7acf1f9c52bd811d4734b5e6f8f8f8c0dc",
+      "tree": "969e2a88fc2c28c9df07b119c141556c34783d7c",
+      "demo": "https://qsolkcb.github.io/2DLab/",
+      "assets": [
+        {
+          "name": "2DLab-v1.0.0-SHA256SUMS.txt",
+          "bytes": 179,
+          "sha256": "b87b413349967a676101cea4ee9d2977104d0412029674b26b6698adbe5fb8cb",
+          "url": "https://github.com/QSOLKCB/2DLab/releases/download/v1.0.0/2DLab-v1.0.0-SHA256SUMS.txt"
+        },
+        {
+          "name": "2DLab-v1.0.0.zip",
+          "bytes": 526604,
+          "sha256": "587cfe3016ad5bbc8f43c9abb961a44a53581d04461f5ad668f14db399cb2a44",
+          "url": "https://github.com/QSOLKCB/2DLab/releases/download/v1.0.0/2DLab-v1.0.0.zip"
+        }
+      ],
+      "file_sha256": {
+        "README.md": "32949ce3df61be5bf6c469ddf7da3477c44f992328515391b713ef082d0201fa",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "ef53980074cc8959c3a2c1a2527cb4c7480c21bd6642f9e69dda5003bc71093a",
+        "index.html": "d93dcb3fa7c99f19d25073e4a6a2d6ec5986da2abeca0e10dcd06d3bef113a04",
+        "docs/SDK.md": "0559e67936203e225db80fd93535c4659400998d84aed1637dad9edbe8a9ad5f",
+        "sdk/v1/index.mjs": "44204fc0458b3f0d97bf01cb30d4f4367531447af919434d408dc3cbc171397f",
+        "examples/sdk/index.html": "139afaff9f25084240772115c4ef59e7b36e5d90f318aeced1ce36d4a2247018",
+        "tools/standalone.py": "eaacc44d335108edd0fe1cdb9dcdf9ee90517d0f2824730bd3c5729255597b38",
+        "tools/sdk.py": "09091fd966660740839577cd5d328aebb05b2f5652bbf261e83935d4b5957efb",
+        "tests/sdk_kit.py": "76603081a5d606ed53aa27d34bef7ba932d9f60426bb9e741ec09a6445cec728",
+        "tests/base_soak.mjs": "b9e93a7e3374ef106491c81ce4f7394057ab7bb1dc847a14f9c20d21033f35ef",
+        "tests/tactical_soak.mjs": "556b99c69ce30b2dca9e028672515c4d2426a03d777e2c8e23e4d5b5d0e1ab21"
+      }
+    }
+  ]
+}

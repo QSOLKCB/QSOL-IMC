@@ -136,8 +136,8 @@
       for (const link of software.children) link.hidden = true;
       for (const row of results) {
         const project = projects.get(row.id);
-        if (project && query && [project.name, row.id, row.doi, row.doi.split('.').pop()]
-            .some(value => normalize(value) === query)) {
+        if (project && query && (normalize(project.name) === query.replace(/\s/g, '') ||
+            [row.id, row.doi, row.doi.split('.').pop()].some(value => normalize(value) === query))) {
           software.hidden = project.link.hidden = false;
         }
       }
