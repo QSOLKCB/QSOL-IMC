@@ -15,7 +15,8 @@ from unified import search_records
 
 CREDITS = {'BLOCH-100': "罔 rō'nin (@theronin42)", 'COIN-100': 'Sefray セーフ雷 (@Sefray1, IlyaSefray)',
            'HERESY-SEC-030': 'Dr. John Robitaille (DeltaKingZero, 3n0ch)'}
-RELEASE_IDS = {*CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220', 'HERESY-700', 'LAB2D-100'}
+RELEASE_IDS = {*CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220', 'HERESY-700', 'LAB2D-100',
+               'DEMOLAB-090'}
 SNAPSHOT_IDS = {'GAMETRICKS-297DC59'}
 
 
@@ -165,9 +166,11 @@ class ObservatoryTests(unittest.TestCase):
                    for x in json.loads((ROOT / batch).with_name('results.json').read_bytes())}
         drafts = json.loads((evidence / 'SOFTWARE-003/drafts.json').read_bytes())['records']
         census = {r['name']: r for r in json.loads((evidence / 'SOFTWARE-003/census.json').read_bytes())['repositories']}
-        # The 2D Lab release postdates the frozen 22 December census.
+        # These releases postdate the frozen 22 December census.
         later = {'2DLab': dict(commit='48e11c7acf1f9c52bd811d4734b5e6f8f8f8c0dc',
-                               tag='v1.0.0', published_at='2026-12-26T14:25:30Z')}
+                               tag='v1.0.0', published_at='2026-12-26T14:25:30Z'),
+                 'Demolab': dict(commit='eab6966f6b700ee472c9a9c8ec29489d184dd9aa',
+                                 tag='v0.9.0', published_at='2026-12-26T16:52:33Z')}
         for p in releases:
             key, path = p['id'], p['path']
             row = admitted[key]
@@ -221,6 +224,25 @@ class ObservatoryTests(unittest.TestCase):
         row, = [r for r in search_records(self.files)[0] if r['id'] == lab['id']]
         self.assertEqual(row['title'], '2D Lab — The Game Making Laboratory')
         self.assertTrue({'2DLab', 'Tactical Command', 'Sprite Workshop'} <= set(row['terms']))
+
+    def test_demolab_release_and_project_numbers(self):
+        lab = next(r for r in self.data['source_releases'] if r['id'] == 'DEMOLAB-090')
+        archive, = lab['assets']
+        demo = 'https://qsolkcb.github.io/Demolab/'
+        self.assertEqual([r['url'] for r in lab['resources']], [
+            demo,
+            'https://github.com/QSOLKCB/Demolab/releases/download/v0.9.0/Demolab-v0.9.0-linux-x86_64.tar.gz'])
+        self.assertEqual(archive['bytes'], 2915032)
+        self.assertEqual(archive['sha256'], 'caf1c7e8cc68f0a9309eb724dc844c72dca453428f9f05ffbecb4650965e0f78')
+        self.assertIn(archive['sha256'].encode(), self.files[lab['path']])
+        for link in lab['resources']:
+            for page in (sw.INDEX, lab['path']):
+                self.assertIn(f'href="{link["url"]}"'.encode(), self.files[page])
+        numbers = sw.directory_numbers(self.files)
+        self.assertEqual([numbers[name] for name in ('2DLab', 'GameTricks', 'Demolab')], [74, 100, 101])
+        self.assertNotIn('CULTography', numbers)
+        with self.assertRaises(ValueError):
+            sw.directory_numbers({**self.files, 'app.js': self.files['app.js'].replace(b', "Demolab"]', b']')})
 
     def test_reject_unreviewed_release_resources(self):
         for case in ('demo', 'missing', 'redirect', 'digest'):

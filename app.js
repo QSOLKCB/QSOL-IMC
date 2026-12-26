@@ -114,7 +114,8 @@ const REPOS = Object.freeze([
   { name: "QUICKSCOPER", category: "Games", description: "A browser quickscope simulator with fast shooting, AI enemies and controller support." },
   { name: "TrustMeBro", category: "Games", description: "A satirical terminal game about auditing big tech claims, gathering receipts and surviving bureaucracy." },
   { name: "ZERO-DAY-DREAD", category: "Games", description: "A satirical cybersecurity dashboard generating fictional advisories and absurd AI panic ratings." },
-  { name: "GameTricks", category: "Games", description: "Explore 26 game tricks in browser labs covering graphics, vehicle physics and a C99 fast inverse square root." }
+  { name: "GameTricks", category: "Games", description: "Explore 26 game tricks in browser labs covering graphics, vehicle physics and a C99 fast inverse square root." },
+  { name: "Demolab", category: "Audio", description: "Demolab v0.9.0 turns data into editable game audio with a curve editor, tracker, Rust CLI and offline WebAssembly studio." }
 ]);
 
 // Editorial importance: group order and name order are intentional, never alphabetical.
@@ -138,7 +139,7 @@ const PROJECT_GROUPS = Object.freeze([
   {
     id: "experiments", title: "Sound, play & experiments", code: "04",
     note: "Explore the rest: sonification, games, visualisation and assorted computational heresy.",
-    names: ["SPECTRAL", "SONIFICATION", "AIPAP", "res-rag-viz", "TONELAB", "SAW-1", "2DLab", "GAMES", "ARCADE", "QwakeTF", "CorpoWars", "BLOAT-OPS", "LOWBLOWLEGENDS", "QUICKSCOPER", "TrustMeBro", "ZERO-DAY-DREAD", "486", "RANDO", "QNTOY", "C64", "deepseekc64", "syn-son", "jitterbug", "SDMT-TATE-LAB", "VIZ", "GREEN_PR", "HERESY-API", "HERESY", "LCOS", "DORK", "WHOAMI-18437", "BRAINROTLLM", "GameTricks"]
+    names: ["SPECTRAL", "SONIFICATION", "AIPAP", "res-rag-viz", "TONELAB", "SAW-1", "2DLab", "GAMES", "ARCADE", "QwakeTF", "CorpoWars", "BLOAT-OPS", "LOWBLOWLEGENDS", "QUICKSCOPER", "TrustMeBro", "ZERO-DAY-DREAD", "486", "RANDO", "QNTOY", "C64", "deepseekc64", "syn-son", "jitterbug", "SDMT-TATE-LAB", "VIZ", "GREEN_PR", "HERESY-API", "HERESY", "LCOS", "DORK", "WHOAMI-18437", "BRAINROTLLM", "GameTricks", "Demolab"]
   }
 ]);
 const PRIORITY_NAMES = PROJECT_GROUPS.flatMap((group) => group.names);
@@ -238,10 +239,14 @@ function createCard(repo) {
 
 function filteredRepos() {
   const query = state.query.trim().toLowerCase();
+  // Resolve against the full directory before filtering. Keep bare text searches such as "486".
+  const number = /^#?(\d+)$/.exec(query);
+  const position = number && Number(number[1]);
+  const byNumber = number && (query.startsWith("#") || position <= ORDERED_REPOS.length);
   return ORDERED_REPOS.filter((repo) => {
-    const categoryMatch = state.category === "ALL" || repo.category === state.category;
-    const queryMatch = !query || `${repo.name} ${repo.description} ${repo.category} ${CATEGORY_CODES[repo.category]}`.toLowerCase().includes(query);
-    return categoryMatch && queryMatch;
+    if (state.category !== "ALL" && repo.category !== state.category) return false;
+    if (byNumber) return repo === ORDERED_REPOS[position - 1];
+    return !query || `${repo.name} ${repo.description} ${repo.category} ${CATEGORY_CODES[repo.category]}`.toLowerCase().includes(query);
   });
 }
 

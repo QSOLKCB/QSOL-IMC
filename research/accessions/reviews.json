@@ -1323,6 +1323,55 @@
           "evidence": "Report the affected field and GAMETRICKS-297DC59 through the QSOL-IMC repository issue tracker. Retain earlier metadata and reviews in Git."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "DEMOLAB-090",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "5b79180c0c13d3840b175b7144f11cd6a6b5fdee49a02d980073977f4c626993",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "GitHub release 498639499 identifies Demolab v0.9.0, published on 26 December 2026 UTC. The version DOI is unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The tagged NOTICE and release credit Trent Slade / QSOL-IMC and contributors. The institute profile supplies the ORCID. Gmakyr, Circuit Overdrive, SPECTRAL and VANILLAJS are credited in the source notice."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "SOFTWARE-009 pins the release tag, tree, 20 selected files, Linux archive and separate verification commit. The public studio matched the tagged index.html."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The tagged LICENSE and NOTICE specify Apache-2.0. The public archive contains descriptive metadata and external links only."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Public release information, aggregate verification results and hashes. No user recordings, voice data or private recipes."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The local checks use release binaries and supplied cases. The upstream workflow ran the Rust tests. No listening quality or general latency claim."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "research/evidence/SOFTWARE-009/replay.py verified the archive, reproduced the studio and soundbank, checked C99 playback, ran 169 native/WASM comparisons and swept 6,500 stock effects."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report the affected field and DEMOLAB-090 to QSOL-IMC through the repository issue tracker. Retain prior metadata and reviews in Git."
+        }
+      ]
     }
   ]
 }

@@ -2932,6 +2932,141 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "DEMOLAB-090",
+      "title": "Demolab — The Curve Editor",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-demolab",
+        "title": "Demolab — Game audio"
+      },
+      "discipline": "Audio and sonification",
+      "classification": "Software",
+      "version": "0.9.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-26",
+      "registration_date": null,
+      "accession_date": "2026-12-27",
+      "summary": "Demolab turns editable recipes into speech, sound effects and music for games. Draw a curve over the synthetic Ion trail readings, change a generated note in the tracker, then compare the mix with the original. The offline WebAssembly studio and command line share a Rust engine. The cartridge SDK lets a game load a soundbank and replay timed events.",
+      "keywords": [
+        "Demolab",
+        "v0.9.0",
+        "The Curve Editor",
+        "Ion trail",
+        "tracker editing",
+        "Relay Run",
+        "Rust",
+        "WebAssembly",
+        "WASM",
+        "C99",
+        "DMLB",
+        "cartridge SDK",
+        "soundbank",
+        "speech synthesis",
+        "sound effects",
+        "game music",
+        "JSON Lines API",
+        "stereo WAV",
+        "Voice Factory",
+        "Noise Foundry",
+        "Spectral Engine",
+        "Conductor",
+        "Mixing Desk"
+      ],
+      "subjects": [
+        "Game audio",
+        "Sonification",
+        "Sound synthesis",
+        "Interactive music"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/Demolab",
+          "commit": "eab6966f6b700ee472c9a9c8ec29489d184dd9aa",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "NOTICE",
+            "index.html",
+            "Cargo.toml",
+            "Cargo.lock",
+            "rust-toolchain.toml",
+            "docs/SPECTRAL.md",
+            "docs/CARTRIDGE.md",
+            "docs/API.md",
+            "sdk/demolab.js",
+            "sdk/demolab.h",
+            "tools/build.py",
+            "tests/cli.py",
+            "tests/cartridge.py",
+            "tests/parity.mjs",
+            "tests/runtime.mjs",
+            "tests/sweep.py",
+            "tests/browser.py",
+            "web/desk.js"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "060611938590282088745910e250ca8cc94b53a0",
+          "paths": [
+            "research/evidence/SOFTWARE-009/README.md",
+            "research/evidence/SOFTWARE-009/releases.json",
+            "research/evidence/SOFTWARE-009/results.json",
+            "research/evidence/SOFTWARE-009/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/Demolab/releases/tag/v0.9.0",
+          "label": "Demolab v0.9.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://qsolkcb.github.io/Demolab/",
+          "label": "Open studio",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Demolab/releases/download/v0.9.0/Demolab-v0.9.0-linux-x86_64.tar.gz",
+          "label": "Linux x86-64 (tar.gz)",
+          "verification": "bytes checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/Demolab/tree/eab6966f6b700ee472c9a9c8ec29489d184dd9aa",
+      "verification": "source pinned",
+      "evidence": [
+        "The published binaries passed 169 native and WebAssembly comparisons. A sweep of 6,500 stock effects found no silence, clipping or duplicate WAV hashes within each group.",
+        "The studio bundled from the tagged web sources and released WebAssembly matched the live HTML at review time. The repacked Relay Run bank matched the download. Browser checks covered curve edits, tracker edits and WAV exports.",
+        "GitHub hosts the 2,915,032-byte Linux x86-64 archive. Its SHA-256 is caf1c7e8cc68f0a9309eb724dc844c72dca453428f9f05ffbecb4650965e0f78."
+      ],
+      "licence": "Apache-2.0",
+      "rights": "Trent Slade / QSOL-IMC and contributors. The release notice credits Gmakyr for adapted speech data, Circuit Overdrive for the sequencer design and SPECTRAL and VANILLAJS for design influences. Retain the Apache-2.0 licence and notices.",
+      "limitations": [
+        "The live studio can change. Cite the tagged edition for reproducibility. The native download targets Linux x86-64.",
+        "The replay uses published binaries. Byte comparisons cover the supplied fixtures. Listening quality and device latency require separate assessment.",
+        "AI assisted with metadata and replay. The checks are not independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }
