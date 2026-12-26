@@ -1,0 +1,26 @@
+{
+  "record_id": "DE-002",
+  "title": "YOU’RE FIRED! Industrial Relations and the Anthropomorphism of Artificial Labour in Livestream Software Development",
+  "version": "1.0.0",
+  "prepared": "2026-12-27",
+  "author": "Trent Slade (QSOL-IMC)",
+  "licence": "CC BY 4.0 for original contributions. Third-party material and embedded fonts retain their own terms. See README.md in the research package.",
+  "files": [
+    {
+      "name": "DE-002-YOURE-FIRED-v1.0.0.pdf",
+      "bytes": 121559,
+      "sha256": "dfa1aa17ef1c55c27e8ed1f264188991839240fe352a34681a13a8695a6933ad"
+    },
+    {
+      "name": "DE-002-YOURE-FIRED-v1.0.0.zip",
+      "bytes": 113300,
+      "sha256": "af2678fbf6f74229464b3b5e4c53046b2867d809ff099308d1726e65328ffa91"
+    }
+  ],
+  "source": "Original DE-002 v1.0.0 research package and the PDF verified against its SHA256SUMS.",
+  "verification": [
+    "The standalone eight-page report is byte-identical to the PDF in the ZIP. All eight files listed in SHA256SUMS passed.",
+    "The offline verifier checked 12 source keys, 18 pairs of caption times and 40 coded comment positions. It cannot recover the comment rankings or verify the audio.",
+    "An additional run with the four pinned source files reproduced the normalised SHA-256 of MITNC-1.0 section 2 recorded by StartLux. The ZIP records file identities and the procedure without redistributing those texts."
+  ]
+}

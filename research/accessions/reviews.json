@@ -641,6 +641,55 @@
     {
       "schema": "qsol.academic-review.v1",
       "policy_version": "1.0.0",
+      "record_id": "DE-002",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "a6a38aef94109dda985675d809a08e4aafa099dfaa65356a3f9e972ce6033698",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "The title, version and 27 December 2026 date match the field note and package. DE-002 is a separately citable follow-up to DE-001. No DOI is assigned."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The report identifies Trent Slade, QSOL-IMC and ORCID 0009-0002-4515-9237. ChatGPT assistance is credited separately."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The pinned release receipt binds the PDF and ZIP by filename, size and SHA-256. The package records the Git revisions and blob identities for the licence comparison."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The record links to the original release files in Git. CC BY 4.0 covers original contributions only. Third-party material and embedded fonts retain their own terms."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "The accession summarises public material. The code table records upload and position without commenter handles, identifiers or raw posts."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "Two presentations of one exchange, a ranked snapshot and a textual comparison support distinct observations. The record distinguishes these from peer review, technical migration, causal influence and legal conclusions."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "The extracted package passed its offline verifier. The report matched the embedded PDF. An additional run using the four pinned licence files reproduced the section fingerprint."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Keep DE-002 for dated corrections in Git. Record any independently citable revision separately and retain the relationship to DE-001."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
       "record_id": "RES-RAG-PREPRINT",
       "scope": "Pages metadata and exact download",
       "record_sha256": "e43bbbc03fd6daee4fb93311753834c07879fe61f5fbefd74b7e50e1cc043073",

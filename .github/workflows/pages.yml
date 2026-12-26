@@ -70,7 +70,8 @@ jobs:
           # Visible project numbers in research/evidence/SOFTWARE-008/public-stage-comparison-numbers.json
           # Project number search and Demolab v0.9.0 in research/evidence/SOFTWARE-009/public-stage-comparison.json
           # Upstream contributions in research/evidence/SOFTWARE-010/public-stage-comparison.json
-          APPROVED_STAGE_SHA256: 'bf0d7db192af28aea4a78c947494d6456ff8419646727b653fe737a479feec64'
+          # DE-002 ledger delta in research/evidence/DE-002/public-stage-comparison.json
+          APPROVED_STAGE_SHA256: 'f05927e9679a5c58b7a476511284b02c1e5cbf984a019ae6895cf374424ab130'
         run: |
           set -euo pipefail
           python3 -B tools/pages/ledger.py "$RUNNER_TEMP/qsol-pages" "$RUNNER_TEMP/pages-files.sha256"

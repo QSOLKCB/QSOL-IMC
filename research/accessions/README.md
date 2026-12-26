@@ -12,6 +12,15 @@ ARCHIVE-008 introduced three public metadata entries. The [Academic Standards](.
 
 The July ETQ-303 publication and its concept remain qsol-r0034 and qsol-r0126. The Internet Archive copy preserves July’s original files. The December recovery record retains the title after the local ID prefix, with the full registry string recorded in the observation. The Figshare software citation for QSOL-IMC v2.0.0 already appears on the homepage and stays there. These references add no search identities.
 
+## Digital Ethnography
+
+| Research report | Prepared | Evidence |
+| --- | --- | --- |
+| [DE-001 · SWARM IT!](https://qsol-imc.com/research/accessions/de-001/) | 22 December 2026 | [Release files](../evidence/DE-001/release.json) · [Archive readback](../evidence/DE-001/internet-archive-readback.json) |
+| [DE-002 · YOU’RE FIRED!](https://qsol-imc.com/research/accessions/de-002/) | 27 December 2026 | [Release files](../evidence/DE-002/release.json) · [Site comparison](../evidence/DE-002/public-stage-comparison.json) |
+
+DE-002 links to DE-001 as associated research. Each field note has its own citation. Pages publishes metadata and links to the report and ZIP at a pinned Git revision. Only DE-001 has the archive readback shown here.
+
 ## ARCHIVE-009 software proposals
 
 The [Software Observatory review](../evidence/SOFTWARE-002/README.md) proposes five metadata entries using the existing scope and schema. The reviewed mappings preserve qsol-r0106 as GALAXY-050, qsol-r0103 as GALAXY-070-080 and qsol-r0104 as NEXUS-100. The earlier numbers remain recovery references. GALAXY-060 and OPT-110 came from historical version links. The combined GALAXY registration spans two source tags and has one citation.

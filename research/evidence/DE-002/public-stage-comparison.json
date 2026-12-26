@@ -1,0 +1,66 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "review": "DE-002",
+  "baseline": {
+    "commit": "91d2a0856324730faa27eb95009c1419b64a1931",
+    "tree": "c4da79aef9827a32799f0098db3fd1d797447fe8",
+    "ledger_sha256": "bf0d7db192af28aea4a78c947494d6456ff8419646727b653fe737a479feec64",
+    "files": 2317
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "f05927e9679a5c58b7a476511284b02c1e5cbf984a019ae6895cf374424ab130",
+    "files": 2318,
+    "internal_links_checked": 42086
+  },
+  "comparison": {
+    "method": "Compared all staged paths and SHA-256 digests with merged PR #51. The 29 earlier accessions, reviews and reader pages are unchanged. The restored portable ledger matches the staged ledger byte for byte.",
+    "unchanged": 2311,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "index.html",
+        "before": "0e98f231b1008db62aed73c1a8768d7cd8a5695fc3b982c24a3949ec89483469",
+        "after": "3322eb0deffeccf51df9c0bc961c3eb52c21e600902832ac0a2ecc052c954fc4"
+      },
+      {
+        "path": "research/accessions/index.html",
+        "before": "8deb6af82720c05f263e3f95658c685f7263bee2a1ca96586e44b0c61c8f5dea",
+        "after": "a568baf8d53cff0b8ab198bb4f0f4faa1399156d89be9fdd5ba8f3aae7f940ce"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "2ae0af9220f881ab3827898a4fecc6a640cd6c4594c5b8e1b2d92b501c618276",
+        "after": "08870c2e66ba9bba648beacab763f35eb2a255d90d1b5802ada80ed0968c85da"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "10aff07bdf9c8d1aebf7945454b6199399f93a114ae2264470f6360845738849",
+        "after": "53537aa33c2efcb734915efc0f6477e0e86a5841d784e2f9df288a09b698ef36"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "42366bd358976ce8a907dde346fdfcacb59747189b4533c3bbf2395b06e0042d",
+        "after": "3c1485df83246a948845a8432dd6dd83d43ab18270e9c5df8b87836515f75037"
+      },
+      {
+        "path": "sitemap.xml",
+        "before": "7c051bb1b2b71d0286d373dd386b2fe2be12481ca67fa5468c754bbfa2188030",
+        "after": "9e913d2f5aee560a990ba4c3664ae9fe9093ce046e970f93f873979e38c5b254"
+      }
+    ],
+    "added": [
+      {
+        "path": "research/accessions/de-002/index.html",
+        "after": "36c8df817df488a3e84b3fb2e3939595afd48645f5591070607e9fe7408b47cf"
+      }
+    ]
+  },
+  "portable": {
+    "members": 2318,
+    "internal_links_checked": 42086,
+    "bytes": 114107384,
+    "sha256": "79bb8983aa4a8230e511399ad4f8f36fadd3514057475e6c326158b4fd22f4f9",
+    "fresh_restoration": "PASS"
+  }
+}
