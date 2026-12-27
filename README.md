@@ -1,38 +1,29 @@
 # ![QSOL-IMC — Sovereign Research Archive](assets/qsol-archive-banner.svg)
 
-[![Release v2.5.0 — THE RESURRECTION](https://img.shields.io/badge/release-v2.5.0-blue)](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)
+[![Release v2.6.0 — CREDIT WHERE IT’S DUE](https://img.shields.io/badge/release-v2.6.0-blue)](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.6.0)
 [![Pages verification and deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apush+branch%3Amain)
+[![Explore 101 curated projects](https://img.shields.io/badge/Projects-101-6556a8)](https://qsol-imc.com/#constellation-index)
 [![Search 1,405 research records](https://img.shields.io/badge/Research-1%2C405_records-087f8c)](https://qsol-imc.com/research/find/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
 
-**[QSOL-IMC.COM](https://qsol-imc.com/) · [Search the research](https://qsol-imc.com/research/find/) · [Software release](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)**
+**[QSOL-IMC.COM](https://qsol-imc.com/) · [Search the research](https://qsol-imc.com/research/find/) · [Software Observatory](https://qsol-imc.com/research/software/) · [v2.6.0 release notes](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.6.0)**
 
 QSOL-IMC is an independent multidisciplinary research institute founded by [Trent Slade](https://orcid.org/0009-0002-4515-9237) in Adelaide, Australia. The Sovereign Research Archive provides public access to original manuscripts, mathematical and computational research, software, creative works and their bibliographic histories.
 
-## v2.5.0 — THE RESURRECTION
+## v2.6.0 — CREDIT WHERE IT’S DUE
 
-The [recovered document library](https://qsol-imc.com/research/recovery/) brings **94 documents from 29 projects** back online. You can read a single paper, download its original file or restore the full 163-file collection. This release also opens the Digital Ethnography programme with [DE-001 · SWARM IT!](https://qsol-imc.com/research/accessions/de-001/).
+Released 27 December 2026 · [14 merged pull requests](https://github.com/QSOLKCB/QSOL-IMC/compare/v2.5.0...v2.6.0)
 
-### ARCHIVE-010 · Read or restore the collection
+This release adds **18 citable records** to the archive, including 15 software records, one preprint and two Digital Ethnography field notes.
 
-| Goal | Where to start |
-| --- | --- |
-| Read a document | [Browse 94 originals](https://qsol-imc.com/research/recovery/) by title, project, format, filename, inventory ID or SHA-256 digest. |
-| Restore the collection | [Download the 163-file ZIP (236 MiB)](https://archive.org/download/qsol-recovery-grouped-163.private/QSOL-Recovery-Grouped-163.private.zip) and follow the [restore and checksum guide](research/evidence/ARCHIVE-010/restore-2026-12-15.md). |
-| Audit the recovery | Compare the [Figshare inventory and verifier](https://doi.org/10.6084/m9.figshare.35324578.v1), [Internet Archive files](https://archive.org/download/qsol-recovery-grouped-163.private/) and [OSF retrospective study](https://osf.io/kqz42/overview). |
+Who proposed the idea, and who built it? Sefray セーフ雷 proposed comparing a rolling coin in two reference frames. Trent Slade built the visualisation. Choose **Cite this record** on the [Coin Rotation Paradox Lab](https://qsol-imc.com/research/accessions/coin-100/) page to see both credits in plain text, BibTeX, RIS and CSL-JSON.
 
-The reader opens 30 PDFs, offers labelled PDF previews for 11 Word documents and displays 31 Markdown, 15 plain-text and 7 JSON files. All 94 original downloads matched the corresponding files in the recovery ZIP byte for byte. The full list and downloads work with JavaScript disabled.
+- **Find a project by number.** Search the [101-project directory](https://qsol-imc.com/#constellation-index) for `#74` to open 2D Lab, `#100` for GameTricks or `#101` for Demolab.
+- **Trace a contribution.** Follow [ten pull requests](https://qsol-imc.com/research/software/#yt-dlp-enhanced) from Trent Slade’s working fork to Jody Bruchon’s yt-dlp-enhanced release.
+- **Cite the work you used.** The [RES=RAG preprint](https://qsol-imc.com/research/accessions/res-rag-preprint/) and [CSNP-RP verifier suite](https://qsol-imc.com/research/accessions/res-rag-software/) each have a Figshare DOI and a local download.
+- **Read the new field notes.** [YOU’RE FIRED!](https://qsol-imc.com/research/accessions/de-002/) follows an AI handover on a livestream. [EAT YOUR WORDS!](https://qsol-imc.com/research/accessions/de-003/) pairs a listener’s letter with the reply from two AI hosts.
 
-The ZIP restores **44 project groups across 82 folders**. All 163 paths and SHA-256 digests matched across the [Internet Archive download](research/evidence/ARCHIVE-010/internet-archive-163-readback.json), [Firebase verification summary](research/evidence/ARCHIVE-010/firebase-163-readback-summary.json) and grouped inventory. The broader inventory covers 179 files, including 16 handled separately.
-
-Four new catalogue entries document the recovery. Earlier identifiers remain intact.
-
-- [The International YAML War Crimes Tribunal](https://qsol-imc.com/research/accessions/qsol-archive-010-0001/) preserves the recovered dialogue, report and provenance as technical satire.
-- The [FP-HIST-001 and FP-HIST-002 collection](https://qsol-imc.com/research/accessions/qsol-archive-010-0002/) preserves five documentary editions on fixed-point arithmetic and software history.
-- [December 2026 recovery dataset](https://qsol-imc.com/research/accessions/figshare-35324578-v1/) provides the inventory and reproducibility materials.
-- [Retrospective verification study](https://qsol-imc.com/research/accessions/osf-kqz42/) documents the recovery checks under its own citation.
-
-### Digital Ethnography · DE-001, DE-002 and DE-003
+## Digital Ethnography · DE-001, DE-002 and DE-003
 
 **[SWARM IT! How xQc made AI prompting a spectator sport](https://qsol-imc.com/research/accessions/de-001/)**
 
@@ -96,7 +87,7 @@ Find any of the **101 curated projects** in the [directory](https://qsol-imc.com
 
 [Run the labs](https://qsolkcb.github.io/GameTricks/) · [Cite the source snapshot](https://qsol-imc.com/research/accessions/gametricks-297dc59/) · [Reproduce the 49 tests](research/evidence/SOFTWARE-008/README.md)
 
-**[2D Lab v1.0.0 — The Game Making Laboratory](https://qsol-imc.com/research/software/#2dlab)** brings together six playable scenes, seven creation tools and three strategy games built with its JavaScript SDK. Edit the Relay Courier in the Sprite Workshop and choose **Play in Skyline** to try the new animation.
+**[#74 · 2D Lab v1.0.0 — The Game Making Laboratory](https://qsol-imc.com/research/software/#2dlab)** brings together six playable scenes, seven creation tools and three strategy games built with its JavaScript SDK. Edit the Relay Courier in the Sprite Workshop and choose **Play in Skyline** to try the new animation.
 
 [Open 2D Lab](https://qsolkcb.github.io/2DLab/) · [SDK examples](https://qsolkcb.github.io/2DLab/examples/sdk/) · [Portable ZIP](https://github.com/QSOLKCB/2DLab/releases/download/v1.0.0/2DLab-v1.0.0.zip) · [Checksums](https://github.com/QSOLKCB/2DLab/releases/download/v1.0.0/2DLab-v1.0.0-SHA256SUMS.txt) · [Cite LAB2D-100](https://qsol-imc.com/research/accessions/lab2d-100/)
 
@@ -134,6 +125,27 @@ The Observatory also compares archived DOI families for GALAXY, GLUBALL, NEXUS, 
 
 The [22 December repository review](research/evidence/SOFTWARE-003/README.md) covers [165 public repositories](research/evidence/SOFTWARE-003/repositories.md) and proposed AIPAP, CULTography and QSOL-NEXUS for initial review. It also corrects the record for the deleted QSOLKCB fork of Dr. John Robitaille’s **ghostit** and distinguishes the concepts behind **coin** and **BLOCH** from Trent Slade’s visualisations.
 
+### ARCHIVE-010 · Read or restore the collection
+
+The [recovered document library](https://qsol-imc.com/research/recovery/) brings together **94 documents from 29 projects**. You can read a single paper, download its original file or restore the full 163-file collection.
+
+| Goal | Where to start |
+| --- | --- |
+| Read a document | [Browse 94 originals](https://qsol-imc.com/research/recovery/) by title, project, format, filename, inventory ID or SHA-256 digest. |
+| Restore the collection | [Download the 163-file ZIP (236 MiB)](https://archive.org/download/qsol-recovery-grouped-163.private/QSOL-Recovery-Grouped-163.private.zip) and follow the [restore and checksum guide](research/evidence/ARCHIVE-010/restore-2026-12-15.md). |
+| Audit the recovery | Compare the [Figshare inventory and verifier](https://doi.org/10.6084/m9.figshare.35324578.v1), [Internet Archive files](https://archive.org/download/qsol-recovery-grouped-163.private/) and [OSF retrospective study](https://osf.io/kqz42/overview). |
+
+The reader opens 30 PDFs, offers labelled PDF previews for 11 Word documents and displays 31 Markdown, 15 plain-text and 7 JSON files. All 94 original downloads matched the corresponding files in the recovery ZIP byte for byte. The full list and downloads work with JavaScript disabled.
+
+The ZIP restores **44 project groups across 82 folders**. All 163 paths and SHA-256 digests matched across the [Internet Archive download](research/evidence/ARCHIVE-010/internet-archive-163-readback.json), [Firebase verification summary](research/evidence/ARCHIVE-010/firebase-163-readback-summary.json) and grouped inventory. The broader inventory covers 179 files, including 16 handled separately.
+
+Four catalogue entries document the recovery. Earlier identifiers remain intact.
+
+- [The International YAML War Crimes Tribunal](https://qsol-imc.com/research/accessions/qsol-archive-010-0001/) preserves the recovered dialogue, report and provenance as technical satire.
+- The [FP-HIST-001 and FP-HIST-002 collection](https://qsol-imc.com/research/accessions/qsol-archive-010-0002/) preserves five documentary editions on fixed-point arithmetic and software history.
+- [December 2026 recovery dataset](https://qsol-imc.com/research/accessions/figshare-35324578-v1/) provides the inventory and reproducibility materials.
+- [Retrospective verification study](https://qsol-imc.com/research/accessions/osf-kqz42/) documents the recovery checks under its own citation.
+
 ### Research records and evidence
 
 - [IDENTITY-001 — The Identity Boundaries](https://qsol-imc.com/research/accessions/identity-001/) documents INV-007 through INV-009. [Executable references and evidence](research/evidence/IDENTITY-001/README.md)
@@ -169,7 +181,7 @@ Search by title, author, DOI, local identifier or recorded research programme. F
 Use Git, Python 3.11 or later and a web browser. These examples use [uv](https://docs.astral.sh/uv/) and the GNU `sha256sum` utility. System Python can run the same scripts directly.
 
 ```bash
-git clone --branch v2.5.0 --depth 1 https://github.com/QSOLKCB/QSOL-IMC.git
+git clone --branch v2.6.0 --depth 1 https://github.com/QSOLKCB/QSOL-IMC.git
 cd QSOL-IMC
 
 archive_run=$(mktemp -d "${TMPDIR:-/tmp}/qsol-institute.XXXXXX")
@@ -192,17 +204,17 @@ sha256sum "$archive_run/QSOL-IMC-portable.zip"
 
 Open `restored/index.html` directly in a browser. Search, citation exports and local research downloads work without an internet connection.
 
-The [v2.5.0 tag](https://github.com/QSOLKCB/QSOL-IMC/tree/v2.5.0) fixes the source version for these commands. The portable ZIP contains the staged website. Use the [recovery ZIP](research/evidence/ARCHIVE-010/restore-2026-12-15.md) for the complete 163-file collection. External links require a network connection.
+The [v2.6.0 tag](https://github.com/QSOLKCB/QSOL-IMC/tree/v2.6.0) fixes the source version for these commands. The portable ZIP contains the staged website. Use the [recovery ZIP](research/evidence/ARCHIVE-010/restore-2026-12-15.md) for the complete 163-file collection. External links require a network connection.
 
 ## Preservation and verification
 
-The [v2.5.0 release checks](https://github.com/QSOLKCB/QSOL-IMC/actions/runs/50935350687) covered 73 Pages regression tests, 2,297 staged files and 41,624 internal links. The independent build and offline restoration produced identical [file ledgers](research/evidence/DE-001/public-stage-comparison.json).
+The [v2.6.0 release checks](https://github.com/QSOLKCB/QSOL-IMC/actions/runs/52026848968) passed all 92 Pages regression tests and checked 42,109 internal links across 2,319 files. Two local builds and a fresh offline restoration produced identical [file ledgers](https://github.com/QSOLKCB/QSOL-IMC/blob/v2.6.0/research/evidence/DE-003/public-stage-comparison.json).
 
 To verify the restored website, run these commands in the same shell.
 
 ```bash
 uv run --no-project python -B tools/pages/ledger.py "$archive_run/restored" "$archive_run/pages.sha256"
-printf '%s  %s\n' 949e307e4b8463754dc25642aa84971de08778baf5284425569563e99ca9d74a "$archive_run/pages.sha256" | sha256sum --check
+printf '%s  %s\n' e51b06f53979b30e9ce081506885860bcb4e47fe62953fade32b6f7214afd6ed "$archive_run/pages.sha256" | sha256sum --check
 ```
 
 ### Alexandria preservation copies
@@ -218,7 +230,7 @@ ALEXANDRIA-003, the Legacy Collection edition, has been prepared and restoration
 
 **Current software release**
 
-QSOL-IMC (2026). *[QSOL-IMC v2.5.0 — THE RESURRECTION](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.5.0)*. GitHub. [Source commit](https://github.com/QSOLKCB/QSOL-IMC/commit/b8bd80cd99e941b074353c299899ae91a66ba972)
+QSOL-IMC (2026, December 27). *[QSOL-IMC v2.6.0 — CREDIT WHERE IT’S DUE](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.6.0)*. GitHub. [Source commit `a800568e`](https://github.com/QSOLKCB/QSOL-IMC/commit/a800568e55294123a8066f7889f8cc4c06485127)
 
 For individual works, cite the creators, version and identifier on the research record.
 
