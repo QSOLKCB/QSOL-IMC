@@ -5123,6 +5123,171 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "PQCR-200",
+      "title": "PQCR — Post-Quantum Cryptography Research: The Portable Crypto-Agility Record",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-pqcr",
+        "title": "PQCR — Post-Quantum Cryptography Research"
+      },
+      "discipline": "Computer science",
+      "classification": "Software",
+      "version": "2.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-29",
+      "registration_date": null,
+      "accession_date": "2026-12-30",
+      "summary": "PQCR v2.0.0 tests whether another operator can reproduce cryptographic decisions after a provider update or a change of processor. An Ubuntu ARM64 replay matched all 52 ML-DSA-65 archive cases and 24 ML-KEM-768 cases from the Linux x86-64 reference. The three native module hashes changed. Without providers the control verified the package and left all 76 live cases unresolved.",
+      "keywords": [
+        "PQCR",
+        "v2.0.0",
+        "The Portable Crypto-Agility Record",
+        "SOFTWARE-014",
+        "post-quantum cryptography",
+        "crypto-agility",
+        "ML-DSA-65",
+        "ML-KEM-768",
+        "cryptographic bill of materials",
+        "CBOM",
+        "ARM64",
+        "x86-64",
+        "Ada/SPARK",
+        "GNATprove",
+        "independent replay",
+        "offline verification",
+        "provider migration",
+        "PQCR-204-R2",
+        "PQCR-205",
+        "PQCR-206"
+      ],
+      "subjects": [
+        "Post-quantum cryptography",
+        "Software interoperability",
+        "Reproducible research"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/PQCR",
+          "commit": "d82742926a4534273084f61d7c86482a363daba7",
+          "paths": [
+            "LICENSE",
+            "README.md",
+            "CITATION.cff",
+            "ROADMAP.md",
+            "docs/DURABLE_RECORD.md",
+            "docs/INDEPENDENT_ARM64.md",
+            "docs/V2_WORKSTATION.md",
+            "docs/CHECKED_BOUNDARY_II.md",
+            "scripts/package.py",
+            "scripts/workstation.py",
+            "terrain/r2.py",
+            "boundary/parity.py",
+            "durable/study.py",
+            "evidence/PQCR-202/PQCR-202-v1.zip",
+            "evidence/PQCR-204-R2/local/verification.json",
+            "evidence/PQCR-205-206/R1/proof.txt",
+            "evidence/PQCR-205-206/R1/parity/summary.json"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "926af3fb996f16ba40f4bba793b7c99a6fa48d5c",
+          "paths": [
+            "research/evidence/SOFTWARE-014/README.md",
+            "research/evidence/SOFTWARE-014/releases.json",
+            "research/evidence/SOFTWARE-014/results.json",
+            "research/evidence/SOFTWARE-014/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/PQCR/releases/tag/v2.0.0",
+          "label": "PQCR v2.0.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/PQCR/releases/download/v2.0.0/PQCR-202-v1.zip",
+          "label": "Portable evidence package (ZIP)",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/PQCR/releases/download/v2.0.0/PQCR-202-verify.py",
+          "label": "Standalone verifier (Python)",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/PQCR/releases/download/v2.0.0/PQCR-v2.0.0-Operator-Kit.zip",
+          "label": "Operator kit (ZIP)",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/PQCR/releases/download/v2.0.0/PQCR-v2.0.0-Qualification.zip",
+          "label": "Qualification and audit records (ZIP)",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/PQCR/releases/download/v2.0.0/PQCR-v2.0.0-SHA256SUMS.txt",
+          "label": "SHA-256 checksums",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/PQCR/releases/download/v2.0.0/PQCR-v2.0.0-Source.zip",
+          "label": "Tagged source (ZIP)",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "prior version",
+          "target": "PQCR-100",
+          "label": "Earlier edition · v1.0.0 — The Reproducible Archive",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/PQCR/tree/d82742926a4534273084f61d7c86482a363daba7",
+      "verification": "source pinned",
+      "evidence": [
+        "The six release files matched GitHub’s SHA-256 digests. The 274 source files reproduced the tagged Git tree. All 66 qualification evidence files and 12 operator files matched the source.",
+        "The 209 tests passed on the extracted source. Six offline audits reproduced the stored results byte for byte, including the ARM64 comparison and x86-64 workstation return.",
+        "The release records 228 matches across baseline, update and rollback, 3,200 synthetic endurance cycles, 1,500 matching admission decisions and 77 discharged SPARK checks.",
+        "GitHub release 503070221 was published on 29 December 2026 UTC, 30 December in Adelaide. The DOI in the tagged citation file belongs to the earlier PQCR-100 archive.",
+        "PQCR-202-v1.zip · 615,825 bytes · SHA-256 0590064e9be5333a98866b976300ae1a4bd4db6f1a00fa39841c66a0a22bac07",
+        "PQCR-202-verify.py · 10,989 bytes · SHA-256 f09c280328484fa46d002a25a50ce6457da92da5ad5606fdcb5ad850af48128b",
+        "PQCR-v2.0.0-Operator-Kit.zip · 228,785 bytes · SHA-256 a75570bf217ef01cece9613767e33893f036b85bf6048e397be4a5a74d5b778a",
+        "PQCR-v2.0.0-Qualification.zip · 893,435 bytes · SHA-256 0d27ca752d315b6c285fa5387649f80f3c6a49ff53f07a93556767a6a8c0f7d0",
+        "PQCR-v2.0.0-SHA256SUMS.txt · 447 bytes · SHA-256 68cbf3dc4f338b487058b4e84ac8554d8428f349011decc3ea27ac4d3442c169",
+        "PQCR-v2.0.0-Source.zip · 1,456,899 bytes · SHA-256 cba250bbb09157f60a470cd8d3951c99f30080d73d2f9121a05c6443f998357a"
+      ],
+      "licence": "MPL-2.0",
+      "rights": "Trent Slade / QSOL-IMC. PQCR source code uses MPL-2.0. External standards, test data and libraries retain their own terms.",
+      "limitations": [
+        "The comparison covers the recorded inputs, builds and platforms. The SPARK proof covers the bounded admission model. It excludes provider internals and ZIP decoding.",
+        "This review audited existing records. It did not repeat live cryptographic operations or rerun GNATprove. Workstation isolation was operator-declared.",
+        "AI assisted with cataloguing and verification. These checks have no independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

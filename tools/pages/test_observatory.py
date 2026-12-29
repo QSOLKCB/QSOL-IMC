@@ -21,7 +21,7 @@ GAME_TAGS = {
     'RSL-200': 'v2.0.0', 'OUTRUIN3D-200': 'v2.0.0', 'LEVEL-EDIT-200': 'v2.0.0',
 }
 RELEASE_IDS = {*GAME_TAGS, *CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220', 'HERESY-700', 'LAB2D-100',
-               'DEMOLAB-090', 'PQCR-100'}
+               'DEMOLAB-090', 'PQCR-100', 'PQCR-200'}
 SNAPSHOT_IDS = {'GAMETRICKS-297DC59'}
 PQCR_DOI = '10.6084/m9.figshare.35508883.v1'
 CONTRIBUTION_IDS = {'YTDLP-20261225-ENH', 'YTDLP-20261229'}
@@ -256,7 +256,10 @@ class ObservatoryTests(unittest.TestCase):
         for p in releases:
             key, path = p['id'], p['path']
             row = admitted[key]
-            if key in GAME_TAGS:
+            if key == 'PQCR-200':
+                source = dict(commit='d82742926a4534273084f61d7c86482a363daba7',
+                              tag='v2.0.0', published_at='2026-12-29T21:45:44Z')
+            elif key in GAME_TAGS:
                 source = dict(commit=results[key]['commit'], published_at='2026-12-29', tag=GAME_TAGS[key])
             else:
                 source = later.get(p['name']) or census[p['name']]['release']
@@ -401,6 +404,52 @@ class ObservatoryTests(unittest.TestCase):
         self.assertIn(pins[kit].encode(), page)
         for path in ('docs/WORKSTATION_REPLAY.md', kit):
             self.assertIn(f'https://github.com/QSOLKCB/PQCR/blob/{pkg["commit"]}/{path}'.encode(), page)
+
+    def test_pqcr_same_day_editions_and_downloads(self):
+        index = self.files[sw.INDEX].decode()
+        self.assertEqual(index.count('href="#pqcr" class="sw-tile"'), 1)
+        article = index.split('<article class="sw-project" id="pqcr"')[1].split('</article>')[0]
+        current, earlier = article.split('data-edition="PQCR-100"')
+        self.assertIn('data-edition="PQCR-200"', current)
+        self.assertNotIn(PQCR_DOI, current)
+        self.assertIn(PQCR_DOI, earlier)
+        editions = [r for r in self.data['source_releases'] if r['name'] == 'PQCR']
+        self.assertEqual(len(editions), 2)
+        for order in (editions, editions[::-1]):
+            new, old = sw.source_groups(order)['pqcr']
+            self.assertEqual((new['id'], old['id']), ('PQCR-200', 'PQCR-100'))
+            self.assertEqual(new['issued'], old['issued'])
+        reader = self.files[new['path']].decode()
+        self.assertIn('../pqcr-100/index.html', reader)
+        # The prior-version link carries the old DOI. No v2 citation may inherit it.
+        prior = reader.split('Prior version · ')[1].split('</li>')[0]
+        self.assertIn('PQCR-100', prior)
+        self.assertIn(PQCR_DOI, prior)
+        self.assertNotIn(PQCR_DOI, reader.replace(prior, ''))
+        source, = [r for r in accessions.records(self.files) if r['id'] == new['id']]
+        for citation in citations(source, 'https://qsol-imc.com/' + new['path']).values():
+            self.assertNotIn(PQCR_DOI, citation)
+        self.assertEqual(len(new['assets']), 6)
+        self.assertEqual(sum(a['bytes'] for a in new['assets']), 3206380)
+        for asset in new['assets']:
+            self.assertIn(asset['sha256'], reader)
+            self.assertIn(asset['url'], reader)
+            self.assertIn(asset['url'], current)
+        row, = [r for r in search_records(self.files)[0] if r['id'] == new['id']]
+        self.assertFalse(row['doi'])
+        self.assertTrue({'PQCR', 'ARM64', 'crypto-agility', 'PQCR-204-R2'} <= set(row['terms']))
+
+    def test_pqcr_reject_inherited_doi_missing_assets_and_reversed_history(self):
+        for field, value in [('doi', PQCR_DOI), ('assets', []), ('assets', None),
+                             ('published_at', '2026-12-29T00:00:00Z')]:
+            inputs = copy.deepcopy(self.inputs)
+            release, = inputs['research/evidence/SOFTWARE-014/releases.json']['releases']
+            if value is None:
+                del release[field]
+            else:
+                release[field] = value
+            with self.subTest(field=field, value=value), self.assertRaises(ValueError):
+                sw.join(inputs, self.selection, self.files)
 
     def test_release_doi_must_match_reviewed_accession(self):
         for doi in (None, PQCR_DOI.removesuffix('.v1'), PQCR_DOI.replace('.v1', '.v2')):

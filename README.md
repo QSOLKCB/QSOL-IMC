@@ -3,7 +3,7 @@
 [![Release v2.6.0 — CREDIT WHERE IT’S DUE](https://img.shields.io/badge/release-v2.6.0-blue)](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.6.0)
 [![Pages verification and deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apush+branch%3Amain)
 [![Explore 108 curated projects](https://img.shields.io/badge/Projects-108-6556a8)](https://qsol-imc.com/#constellation-index)
-[![Search 1,417 research records](https://img.shields.io/badge/Research-1%2C417_records-087f8c)](https://qsol-imc.com/research/find/)
+[![Search 1,418 research records](https://img.shields.io/badge/Research-1%2C418_records-087f8c)](https://qsol-imc.com/research/find/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
 
 **[QSOL-IMC.COM](https://qsol-imc.com/) · [Search the research](https://qsol-imc.com/research/find/) · [Software Observatory](https://qsol-imc.com/research/software/) · [v2.6.0 release notes](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.6.0)**
@@ -76,8 +76,8 @@ Both outputs were published on 22 December 2026. Cite the preprint for the frame
 | --- | ---: |
 | [Historical bibliography](https://qsol-imc.com/research/publications/) | 1,077 |
 | [Academia manuscript editions](https://qsol-imc.com/research/academia/) | 297 |
-| [Research accessions](https://qsol-imc.com/research/accessions/) | 43 |
-| **[Unified search](https://qsol-imc.com/research/find/)** | **1,417** |
+| [Research accessions](https://qsol-imc.com/research/accessions/) | 44 |
+| **[Unified search](https://qsol-imc.com/research/find/)** | **1,418** |
 
 Several records can describe different editions of the same work. The [original holdings inventory](https://qsol-imc.com/research/publications/statistics.json) counts 337 distinct files by SHA-256. The recovery reader lists original filenames separately, including four pairs with identical contents.
 
@@ -103,11 +103,15 @@ Change one input and replay the result. Start with a jump in **2D Lab**, a gate 
 
 [Review all nine source revisions and 41 download hashes](research/evidence/SOFTWARE-013/README.md) · [Repeat the checks offline](research/evidence/SOFTWARE-013/replay.py)
 
+#### #102 · PQCR v2.0.0 — THE PORTABLE CRYPTO-AGILITY RECORD
+
+Can a second operator reproduce the same decisions when the processor and provider binaries change? The [Ubuntu ARM64 replay](https://github.com/QSOLKCB/PQCR/blob/v2.0.0/docs/INDEPENDENT_ARM64.md#reviewed-return) matched all **76 live cases** against the x86-64 reference. Without providers, the control still verified the evidence package and left all 76 live cases unresolved.
+
+[Software Observatory](https://qsol-imc.com/research/software/#pqcr) · [Cite PQCR-200](https://qsol-imc.com/research/accessions/pqcr-200/) · [Download v2.0.0](https://github.com/QSOLKCB/PQCR/releases/tag/v2.0.0) · [Verify all six release files offline](research/evidence/SOFTWARE-014/README.md)
+
+**Original archive · v1.0.0 — THE REPRODUCIBLE ARCHIVE.** Three replays matched the 20 signed archive decisions and all 15,327 report bytes using the same provider binaries. The [Figshare DOI 10.6084/m9.figshare.35508883.v1](https://doi.org/10.6084/m9.figshare.35508883.v1) identifies this edition only. [Cite PQCR-100](https://qsol-imc.com/research/accessions/pqcr-100/) · [Download v1.0.0](https://github.com/QSOLKCB/PQCR/releases/tag/v1.0.0) · [Audit the four records](research/evidence/SOFTWARE-011/README.md)
+
 #### Other software and contributions
-
-**[#102 · PQCR v1.0.0 — THE REPRODUCIBLE ARCHIVE](https://qsol-imc.com/research/software/#pqcr)** asks whether another computer can reproduce a signed archive’s verification report. The local, CI and Ubuntu workstation runs agreed on all 20 decisions and first failures. Each reproduced the same 15,327 bytes using the same provider binaries. The audit also preserves the initial unsupported attempt and its correction.
-
-[Release](https://github.com/QSOLKCB/PQCR/releases/tag/v1.0.0) · [Figshare DOI 10.6084/m9.figshare.35508883.v1](https://doi.org/10.6084/m9.figshare.35508883.v1) · [Cite PQCR-100](https://qsol-imc.com/research/accessions/pqcr-100/) · [Audit the four records offline](research/evidence/SOFTWARE-011/README.md)
 
 **[VK subtitles and Windows updates](https://qsol-imc.com/research/software/#yt-dlp-enhanced-20261229)** · Jody Bruchon merged two more changes from Trent Slade on 29 December 2026 UTC. [PR #28](https://github.com/jbruchon/yt-dlp-enhanced/pull/28) keeps video formats available when a VK subtitle title is missing. [PR #31](https://github.com/jbruchon/yt-dlp-enhanced/pull/31) prepares verified update files for Windows users running `yt-dlp.exe -U`. [Cite the two contributions](https://qsol-imc.com/research/accessions/ytdlp-20261229/) or [check the credits and post-merge results](research/evidence/SOFTWARE-012/README.md).
 

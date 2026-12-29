@@ -25,7 +25,8 @@ RELEASE_BATCHES = ('research/evidence/SOFTWARE-004/releases.json',
                    'research/evidence/SOFTWARE-007/releases.json',
                    'research/evidence/SOFTWARE-009/releases.json',
                    'research/evidence/SOFTWARE-011/releases.json',
-                   'research/evidence/SOFTWARE-013/releases.json')
+                   'research/evidence/SOFTWARE-013/releases.json',
+                   'research/evidence/SOFTWARE-014/releases.json')
 HERE = Path(__file__).parent
 
 
@@ -38,24 +39,30 @@ def check_revision(revision):
 
 def release_resources(release, row, name):
     """Expose only reviewed Pages and tag-specific download links, never local files."""
-    if 'demo' not in release and 'assets' not in release:
-        return {}
     references = [e for e in row['relationships'] if e['relation'] == 'references']
-    demo = release.get('demo')
-    require(demo == f'https://qsolkcb.github.io/{name}/' and isinstance(release.get('assets'), list),
-            'missing release assets or unexpected demo')
-    expected = {demo: 'metadata checked'}
-    for link in references:
-        if link['target'].startswith(demo):
-            expected[link['target']] = 'metadata checked'
     prefix = f'https://github.com/{release["repository"]}/releases/download/{release["tag"]}/'
+    if 'demo' not in release and 'assets' not in release:
+        require(not any(e['target'].startswith(prefix) for e in references), 'missing release assets')
+        return {}
+    require(isinstance(release.get('assets'), list), 'missing release assets')
+    expected = {}
+    if 'demo' in release:
+        demo = release['demo']
+        require(demo == f'https://qsolkcb.github.io/{name}/', 'unexpected demo')
+        expected[demo] = 'metadata checked'
+        for link in references:
+            if link['target'].startswith(demo):
+                expected[link['target']] = 'metadata checked'
+    else:
+        require(release['assets'], 'empty release without a demo')
     for asset in release['assets']:
         require(re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]*', asset['name'])
                 and asset['url'] == prefix + asset['name'] and asset['url'] not in expected
                 and re.fullmatch(r'[a-f0-9]{64}', asset['sha256']) and asset['bytes'] > 0,
                 'invalid release asset')
         expected[asset['url']] = 'bytes checked'
-    require({e['target']: e['verification'] for e in references} == expected,
+    require(len(references) == len(expected)
+            and {e['target']: e['verification'] for e in references} == expected,
             'release links differ from accession')
     return dict(resources=[dict(url=e['target'], label=e['label']) for e in references],
                 assets=release['assets'])
@@ -115,12 +122,13 @@ def source_profiles(evidence, admitted, names, *, snapshots=False):
             require(links == [tree] and row['external_full_text'] == tree, 'snapshot link mismatch')
             edition = snapshot_resources(source, row, name)
         else:
-            require(row['publication_date'] == source['published_at'][:10]
+            require(re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z', source['published_at'])
+                    and row['publication_date'] == source['published_at'][:10]
                     and row['version'] == source['version'] and source['tag'] == 'v' + row['version']
                     and links == [source['release_url']]
                     and links[0] == f'https://github.com/{repo}/releases/tag/{source["tag"]}',
                     'source release or tag differs from accession')
-            edition = dict(tag=source['tag'], issued=row['publication_date'],
+            edition = dict(tag=source['tag'], issued=row['publication_date'], published_at=source['published_at'],
                            **release_resources(source, row, name))
             if row['doi']:
                 edition['doi'] = row['doi']
@@ -135,7 +143,8 @@ def source_profiles(evidence, admitted, names, *, snapshots=False):
 def source_groups(sources):
     """Keep every accession independently citable behind a stable project anchor."""
     groups = {}
-    for source in sorted(sources, key=lambda r: r.get('issued', ''), reverse=True):
+    # Multiple editions can ship on the same UTC date. Snapshots have no publication time.
+    for source in sorted(sources, key=lambda r: r.get('published_at', ''), reverse=True):
         groups.setdefault(source['name'].lower(), []).append(source)
     return groups
 
