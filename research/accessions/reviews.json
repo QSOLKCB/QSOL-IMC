@@ -2107,6 +2107,55 @@
           "evidence": "Report corrections through QSOL-IMC issues with LEVEL-EDIT-200 and the affected tag or filename. Preserve the earlier citation history."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "PQCR-200",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "1c4a9e15effc8d39d4d6ecd47f082cc73c39f6a4ca7a088ff829e9649f76e55a",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "GitHub release 503070221 and tag v2.0.0 identify PQCR-200. The prior version PQCR-100 retains the Figshare DOI. No DOI is assigned here."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The release credits Trent Slade, QSOL-IMC and ORCID 0009-0002-4515-9237. EmergentMonk operated the separately reviewed replays."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "SOFTWARE-014 binds six published attachments to their hashes and records the tag, commit, tree, UTC publication time and 17 source file digests."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The tagged LICENSE specifies MPL-2.0. The record links to external downloads and retains the distinction between source and third-party terms."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only public release metadata, digests, links and aggregate results are included. Private paths and key material are excluded."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The 76 live matches and 76 unresolved control cases remain distinct. The SPARK results concern the bounded admission policy only."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "The replay reconstructed the 274-file tree and compared both kits and the evidence set. All 209 source tests passed. Six provider-free audit outputs matched the release."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report the affected field and PQCR-200 through QSOL-IMC issues. Keep earlier accessions and evidence in Git."
+        }
+      ]
     }
   ]
 }

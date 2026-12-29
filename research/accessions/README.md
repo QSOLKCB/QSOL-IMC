@@ -132,7 +132,7 @@ The record fingerprint uses sorted JSON object keys, unescaped UTF-8, compact se
 
 ## SOFTWARE-011 · PQCR v1.0.0 — THE REPRODUCIBLE ARCHIVE
 
-[PQCR-100](https://qsol-imc.com/research/accessions/pqcr-100/) identifies Trent Slade’s tagged software and research evidence. [Figshare DOI 10.6084/m9.figshare.35508883.v1](https://doi.org/10.6084/m9.figshare.35508883.v1) identifies version 1 of the four-file software deposit. [Directory project #102](https://qsol-imc.com/research/software/#pqcr) links to the same edition. The local record carries metadata, with the public replay kit in the tagged source. The audit preserves the unsupported attempt, its correction and two further successful runs.
+[PQCR-100](https://qsol-imc.com/research/accessions/pqcr-100/) identifies Trent Slade’s tagged software and research evidence. [Figshare DOI 10.6084/m9.figshare.35508883.v1](https://doi.org/10.6084/m9.figshare.35508883.v1) identifies version 1 of the four-file software deposit. [Directory project #102](https://qsol-imc.com/research/software/#pqcr) lists this release under earlier editions. The local record carries metadata, with the public replay kit in the tagged source. The audit preserves the unsupported attempt, its correction and two further successful runs.
 
 [Attribution and replay](../evidence/SOFTWARE-011/README.md) · [Source hashes](../evidence/SOFTWARE-011/releases.json) · [Audit results](../evidence/SOFTWARE-011/results.json) · [Site comparison](../evidence/SOFTWARE-011/public-stage-comparison.json)
 
@@ -159,3 +159,9 @@ These metadata-only records use the GitHub publication date of 29 December 2026 
 | #108 · [Level-Edit](https://qsol-imc.com/research/software/#level-edit) | [v2.0.0 · The Blueprint](https://github.com/QSOLKCB/Level-Edit/releases/tag/v2.0.0) | [LEVEL-EDIT-200](https://qsol-imc.com/research/accessions/level-edit-200/) |
 
 [Review and replay](../evidence/SOFTWARE-013/README.md) · [Tag, tree and asset register](../evidence/SOFTWARE-013/releases.json) · [Results](../evidence/SOFTWARE-013/results.json) · [Site comparison](../evidence/SOFTWARE-013/public-stage-comparison.json)
+
+## SOFTWARE-014 · PQCR v2.0.0 — THE PORTABLE CRYPTO-AGILITY RECORD
+
+[PQCR-200](https://qsol-imc.com/research/accessions/pqcr-200/) identifies the [GitHub release](https://github.com/QSOLKCB/PQCR/releases/tag/v2.0.0) of 29 December 2026 UTC (30 December in Adelaide). [Project #102](https://qsol-imc.com/research/software/#pqcr) lists both versions. Only [PQCR-100](https://qsol-imc.com/research/accessions/pqcr-100/) carries the [v1.0.0 Figshare DOI](https://doi.org/10.6084/m9.figshare.35508883.v1). Use the v2 tag and source commit to cite the portability study.
+
+[Review and offline replay](../evidence/SOFTWARE-014/README.md) · [Release register](../evidence/SOFTWARE-014/releases.json) · [Results](../evidence/SOFTWARE-014/results.json) · [Site comparison](../evidence/SOFTWARE-014/public-stage-comparison.json)

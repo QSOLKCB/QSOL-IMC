@@ -116,7 +116,7 @@ const REPOS = Object.freeze([
   { name: "ZERO-DAY-DREAD", category: "Games", description: "A satirical cybersecurity dashboard generating fictional advisories and absurd AI panic ratings." },
   { name: "GameTricks", category: "Games", description: "GameTricks v1.0.0 explores 26 graphics, physics and numerical experiments with side-by-side browser comparisons." },
   { name: "Demolab", category: "Audio", description: "Demolab v2.0.1 turns editable recipes into game audio with a Rust CLI, WebAssembly studio and cartridge SDK." },
-  { name: "PQCR", category: "Security", description: "Post-quantum cryptography research. Replay a signed archive offline and compare all 20 decisions and report bytes." },
+  { name: "PQCR", category: "Security", description: "Post-quantum cryptography research. Compare 76 live cases across ARM64 and x86-64 or audit the portable evidence offline." },
   { name: "3DLab", category: "Games", description: "3D Lab v2.0.0 connects terrain, physics and animation experiments to Blender assets, Godot examples and a Rust CLI." },
   { name: "VANILLAJS", category: "Games", description: "VANILLAJS v4.0.0 separates simulation from rendering so developers can replay the same commands at different frame rates." },
   { name: "WEAPON-MODEL-FOUNDRY", category: "Games", description: "Weapon Model Foundry v2.0.0 lets artists paint fictional game props, inspect silhouettes and export animated GLBs." },
