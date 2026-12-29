@@ -19,7 +19,7 @@ This release adds **18 citable records** to the archive, including 15 software r
 Who proposed the idea, and who built it? Sefray セーフ雷 proposed comparing a rolling coin in two reference frames. Trent Slade built the visualisation. Choose **Cite this record** on the [Coin Rotation Paradox Lab](https://qsol-imc.com/research/accessions/coin-100/) page to see both credits in plain text, BibTeX, RIS and CSL-JSON.
 
 - **Find a project by number.** Search the [project directory](https://qsol-imc.com/#constellation-index) for `#74` to open 2D Lab, `#100` for GameTricks or `#101` for Demolab.
-- **Trace a contribution.** Follow [ten pull requests](https://qsol-imc.com/research/software/#yt-dlp-enhanced) from Trent Slade’s working fork to Jody Bruchon’s yt-dlp-enhanced release.
+- **Trace a contribution.** Explore the [ten contributions in Jody Bruchon’s December release](https://qsol-imc.com/research/software/#yt-dlp-enhanced) and [two later merges](https://qsol-imc.com/research/software/#yt-dlp-enhanced-20261229).
 - **Cite the work you used.** The [RES=RAG preprint](https://qsol-imc.com/research/accessions/res-rag-preprint/) and [CSNP-RP verifier suite](https://qsol-imc.com/research/accessions/res-rag-software/) each have a Figshare DOI and a local download.
 - **Read the new field notes.** [YOU’RE FIRED!](https://qsol-imc.com/research/accessions/de-002/) follows an AI handover on a livestream. [EAT YOUR WORDS!](https://qsol-imc.com/research/accessions/de-003/) pairs a listener’s letter with the reply from two AI hosts.
 
@@ -88,6 +88,8 @@ Find any of the **102 curated projects** in the [directory](https://qsol-imc.com
 **[#102 · PQCR v1.0.0 — THE REPRODUCIBLE ARCHIVE](https://qsol-imc.com/research/software/#pqcr)** asks whether another computer can reproduce a signed archive’s verification report. The local, CI and Ubuntu workstation runs agreed on all 20 decisions and first failures. Each reproduced the same 15,327 bytes using the same provider binaries. The audit also preserves the initial unsupported attempt and its correction.
 
 [Release](https://github.com/QSOLKCB/PQCR/releases/tag/v1.0.0) · [Figshare DOI 10.6084/m9.figshare.35508883.v1](https://doi.org/10.6084/m9.figshare.35508883.v1) · [Cite PQCR-100](https://qsol-imc.com/research/accessions/pqcr-100/) · [Audit the four records offline](research/evidence/SOFTWARE-011/README.md)
+
+**[VK subtitles and Windows updates](https://qsol-imc.com/research/software/#yt-dlp-enhanced-20261229)** · Jody Bruchon merged two more changes from Trent Slade on 29 December 2026 UTC. [PR #28](https://github.com/jbruchon/yt-dlp-enhanced/pull/28) keeps video formats available when a VK subtitle title is missing. [PR #31](https://github.com/jbruchon/yt-dlp-enhanced/pull/31) prepares verified update files for Windows users running `yt-dlp.exe -U`. [Cite the two contributions](https://qsol-imc.com/research/accessions/ytdlp-20261229/) or [check the credits and post-merge results](research/evidence/SOFTWARE-012/README.md).
 
 **[Ten contributions to yt-dlp-enhanced](https://qsol-imc.com/research/software/#yt-dlp-enhanced)** · Jody Bruchon’s [2026.12.25-enh release](https://github.com/jbruchon/yt-dlp-enhanced/releases/tag/2026.12.25-enh) includes ten pull requests from Trent Slade (@EmergentMonk). Explore the changes from HTTP byte ranges to Linux LibreWolf profiles, [cite the contributions](https://qsol-imc.com/research/accessions/ytdlp-20261225-enh/) or [check the merge history](research/evidence/SOFTWARE-010/README.md).
 

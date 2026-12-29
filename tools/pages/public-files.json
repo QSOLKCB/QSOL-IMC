@@ -204,9 +204,9 @@
     "research/artifacts/manifest.json": "47e8613ceeff741f6a2ef9a59b447b7e498db50caec6a462d359fac9a2bc47a8",
     "research/evidence/ZENODO-001/observations.json": "4bfb9ca57a98cde87588469befbe9604f266aa18f86a475ec55d5d17ee4b768f",
     "tools/pages/repository-bundles.json": "e40a4167168e35b39427f41cf53dd2ac7eb8e80a89c9e03d6f0921ef04418ca9",
-    "research/accessions/manifest.json": "abf7d59b55003ebeb11037335646bb9c64e43d9ea41e804fa90ee0752a3ee815",
+    "research/accessions/manifest.json": "311b2c5f64f97b5177788ad261c53d1592100fa4665588448af14883c3449b48",
     "research/accessions/schema.json": "5783d4c0072e6d2509c571ae3ff0129c842e8c1889ed70d1bc23dbcb4e1a88e6",
-    "research/accessions/reviews.json": "15bb7f3d0965a9a91b1f4b4acf07fae5ca2c56933f63d8289d471cf4ea75aa39",
+    "research/accessions/reviews.json": "fa85876dfac5b4ae292d6055d5da5bcdefa86ac45f152dfd60609771027a5e69",
     "research/evidence/SOFTWARE-002/registry.json": "4241729814185b33c0b7df7063427e40cbad20647c5c775b46b56857f858263e",
     "research/software/projects.json": "eee995b268ac22767875615120bca934a0091b5cb97283d275f445f99193d7ad",
     "tools/pages/recovery-markdown.json": "7ca38f21dbe9a424ebbccbf01549f38778997783f9c25cf0841f13ba11f1eec2",
@@ -218,7 +218,8 @@
     "research/evidence/SOFTWARE-008/snapshots.json": "b9df683b5176dd90e24ad890667128eb5c80a26d134a582877a48f8dcb623cdf",
     "research/evidence/SOFTWARE-009/releases.json": "dc3730c5bdf3b15db209149b05b16ab960c27ea4bcc5b3e2977d79022e8d6b78",
     "research/evidence/SOFTWARE-010/contributions.json": "af73d2f39f3cf4ca4b878bf8786ad31c74df163de37928ac62b0b58ddf019636",
-    "research/evidence/SOFTWARE-011/releases.json": "3cfcc11803ff27a35fd227af033afb9142a3d5ae51eb6bef56132e3a5edd9b40"
+    "research/evidence/SOFTWARE-011/releases.json": "3cfcc11803ff27a35fd227af033afb9142a3d5ae51eb6bef56132e3a5edd9b40",
+    "research/evidence/SOFTWARE-012/contributions.json": "048d8744166c2e23f211794fa65522995aa871ac5f069cc680e5a225414f6f00"
   },
   "optional_citation": "e632bd26e3bcb34caad213272d961cafa60ed927339c6548fd4b569e311853b8",
   "optional_mirrors": {
@@ -282,7 +283,8 @@
     "GAMETRICKS-297DC59",
     "DEMOLAB-090",
     "YTDLP-20261225-ENH",
-    "PQCR-100"
+    "PQCR-100",
+    "YTDLP-20261229"
   ],
   "software_projects": [
     "GALAXY",

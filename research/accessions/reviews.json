@@ -1617,6 +1617,55 @@
           "evidence": "Report the field and PQCR-100 to the QSOL-IMC issue tracker. Preserve prior metadata and reviews in Git."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "YTDLP-20261229",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "b5e133706b47d5cf662589f7da00b297cf5af1f08501a1d47f328059368799e7",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "YTDLP-20261229 identifies two upstream contributions by their public merge date in UTC. No DOI or release is assumed."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "EmergentMonk submitted both PRs through QSOLKCB. Jody Bruchon merged them. The record credits upstream patches, the investigation, examples and reports separately."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "SOFTWARE-012 pins both PR heads, master commits, parents, trees and SHA-256 values for all seven changed files. Both commits descend from the earlier release."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "Both source trees contain the same root Unlicense. The accession publishes metadata and links only."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "All identities and technical references are public GitHub or institutional records."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "Eight push workflow records distinguish 34 successful jobs and four skipped publication jobs across two merges. The contribution covers native updates and makes no claim of WinGet delivery."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "The extracted Git trees matched GitHub. Focused tests passed on both trees. The offline replay checks source hashes and the consistency of saved CI observations. GitHub supplies account identities and run status."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections with YTDLP-20261229 and the relevant PR number through QSOL-IMC issues. Preserve earlier evidence in Git."
+        }
+      ]
     }
   ]
 }

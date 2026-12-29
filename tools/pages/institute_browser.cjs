@@ -518,6 +518,8 @@ async function checkSoftware(page, base, catalogue) {
   }
   for (const group of catalogue.upstream_contributions) {
     await input.fill(group.name);
+    assert.equal(await visible.count(), catalogue.upstream_contributions.filter(item => item.name === group.name).length);
+    await input.fill(group.id);
     assert.equal(await visible.count(), 1);
     assert.equal(await visible.locator('.sw-pulls li').count(), group.pulls.length);
     await visible.getByRole('link', {name: 'Cite contributions'}).click();
@@ -527,7 +529,7 @@ async function checkSoftware(page, base, catalogue) {
     const result = page.locator('[data-result-id="' + group.id + '"]');
     assert.match(await result.locator('.result-kind').innerText(), /Upstream contributions/);
     await page.locator('#software-matches a:visible').click();
-    await page.waitForURL(target + '#' + group.name);
+    await page.waitForURL(target + '#' + (group.slug || group.name));
     checks.push({name: group.name, identities: 1, commit: group.commit});
   }
   await input.fill('no-such-software-009');
@@ -632,6 +634,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
               '10.6084/m9.figshare.35508883.v1': 'PQCR-100',
               PQCR: 'PQCR-100', 'ML-DSA-65': 'PQCR-100', 'PQCR-006-R3': 'PQCR-100',
               Demolab: 'DEMOLAB-090', 'Ion trail': 'DEMOLAB-090', 'Relay Run': 'DEMOLAB-090',
+              'VK subtitles': 'YTDLP-20261229', 'SHA2-256SUMS': 'YTDLP-20261229',
               '2026.12.25-enh': 'YTDLP-20261225-ENH', LibreWolf: 'YTDLP-20261225-ENH',
               GameTricks: 'GAMETRICKS-297DC59', 'fast inverse square root': 'GAMETRICKS-297DC59',
               '2D Lab': 'LAB2D-100', '2DLab': 'LAB2D-100', 'Tactical Command': 'LAB2D-100',

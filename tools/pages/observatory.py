@@ -18,6 +18,7 @@ REGISTRY = 'research/evidence/SOFTWARE-002/registry.json'
 EDITIONS = 'research/evidence/SOFTWARE-006/registry.json'
 SNAPSHOTS = 'research/evidence/SOFTWARE-008/snapshots.json'
 CONTRIBUTIONS = 'research/evidence/SOFTWARE-010/contributions.json'
+MERGES = 'research/evidence/SOFTWARE-012/contributions.json'
 RELEASE_BATCHES = ('research/evidence/SOFTWARE-004/releases.json',
                    'research/evidence/SOFTWARE-005/releases.json',
                    'research/evidence/SOFTWARE-006/releases.json',
@@ -163,6 +164,36 @@ def contribution_profile(data, admitted):
                 summary=row['summary'])
 
 
+def merge_profile(data, release, admitted):
+    """Cite master commits separately from the preceding tagged contribution set."""
+    repo = release['repository']
+    row = admitted.get(data['id'])
+    pulls = sorted(data['pulls'], key=lambda p: p['number'])
+    require(data['schema'] == 'qsol.software.merges.v1' and data['branch'] == 'master'
+            and all(data[k] == release[k] for k in ('repository', 'fork', 'submitted_by', 'merged_by'))
+            and data['previous'] == {k: release[k] for k in ('tag', 'commit')}
+            and row and row['classification'] == 'Software' and row['verification'] == 'source pinned'
+            and row['visibility'] == 'metadata only' and row['version'] == 'PRs 28 and 31'
+            and [(p['number'], p['issue']) for p in pulls] == [(28, 27), (31, 29)],
+            'invalid upstream merge record')
+    first, last = pulls
+    sources = [(s['repository'], s['commit']) for s in row['sources'] if s['role'] == 'source snapshot']
+    base = f'https://github.com/{repo}'
+    require(sources == [(repo, p['merge']) for p in pulls] and first['merge'] == last['parent']
+            and row['external_full_text'] == base + '/tree/' + last['merge']
+            and release['published_at'] < first['merged_at'] < last['merged_at']
+            and 0 < first['ahead_of_tag'] < last['ahead_of_tag'], 'unbound upstream history')
+    targets = []
+    for p in pulls:
+        check_revision(dict(commit=p['merge'], tree=p['tree']))
+        require(p['merged_at'][:10] == row['publication_date'] and p['merge'] in row['keywords'],
+                'unbound merge or date')
+        targets.extend([f"{base}/pull/{p['number']}", f"{base}/actions/runs/{p['runs']['Core Tests']}"])
+    require([r['target'] for r in row['relationships'][:len(targets)]] == targets, 'unbound CI or pull')
+    return dict(data, name=release['name'], slug=release['name'] + '-' + row['publication_date'].replace('-', ''),
+                pulls=pulls, path=accessions.path_for(row['id']), summary=row['summary'], commit=last['merge'])
+
+
 def join(inputs, roster, files):
     selection, evidence = inputs[PROJECTS], inputs[REGISTRY]
     require(selection['schema'] == 'qsol.research.software.v1'
@@ -268,8 +299,10 @@ def join(inputs, roster, files):
     names = {name.lower() for name in roster}
     releases = [r for batch in RELEASE_BATCHES for r in source_profiles(inputs[batch], admitted, names)]
     snapshots = source_profiles(inputs[SNAPSHOTS], admitted, names, snapshots=True)
+    release = contribution_profile(inputs[CONTRIBUTIONS], admitted)
+    merges = merge_profile(inputs[MERGES], release, admitted)
     return dict(selection, projects=result, source_releases=releases, source_snapshots=snapshots,
-                upstream_contributions=[contribution_profile(inputs[CONTRIBUTIONS], admitted)],
+                upstream_contributions=[release, merges],
                 observed_on=max(dates.values()), snapshots_observed_on=inputs[SNAPSHOTS]['observed_on'],
                 releases_observed_on=max(inputs[batch]['observed_on'] for batch in RELEASE_BATCHES))
 
@@ -372,13 +405,21 @@ def contribution_html(r):
     for p in r['pulls']:
         pr = anchor(f"{repo}/pull/{p['number']}", f"PR #{p['number']} · {p['label']}")
         merge = anchor(repo + '/commit/' + p['merge'], p['merge'][:10])
+        checks = ''
+        if 'runs' in p:
+            run = p['runs']['Core Tests']
+            checks = ' · ' + anchor(f'{repo}/actions/runs/{run}', 'Core tests')
         items.append(f'''<li><h4>{pr}</h4><p>{escape(p['summary'])}</p>
-<div class="sw-date">Merged {escape(p['merged_at'][:10])} · {merge}</div></li>''')
-    return f'''<article class="sw-project" id="{r['name']}" tabindex="-1">
+<div class="sw-date">Merged {escape(p['merged_at'][:10])} · {merge}{checks}</div></li>''')
+    if 'tag' in r:
+        source = f"{release_links(repo, r)} · Published {r['published_at'][:10]} UTC"
+    else:
+        source = 'Merged into master · ' + anchor(repo + '/tree/' + r['commit'], 'Source after both changes')
+    return f'''<article class="sw-project" id="{r.get('slug', r['name'])}" data-upstream="{r['name']}" tabindex="-1">
 <header><div><p class="eyebrow">Upstream contributions / {r['id']}</p>
 <h2>{r['name']}</h2></div><nav>{local_link(r, 'Cite contributions')}<a href="#collection">All projects ↑</a></nav></header>
 <p class="sw-lede">{escape(r['summary'])}</p>
-<p class="sw-source">{r['repository']} · {release_links(repo, r)} · Published {r['published_at'][:10]} UTC</p>
+<p class="sw-source">{r['repository']} · {source}</p>
 <div class="sw-columns sw-pulls"><ol>{''.join(items)}</ol></div>
 <p class="sw-note">Each entry links to the discussion and merge commit. {local_link(r, 'Evidence and credits')}</p></article>'''
 
@@ -423,17 +464,18 @@ def apply_software(files, inputs, roster):
         articles.append(project_html(p, local))
     upstream = data['upstream_contributions']
     for r in upstream:
-        links.append(f'''<a href="#{r['name']}" class="sw-tile"><strong>{r['name']}</strong>
-<span>Upstream contributions</span><small>{len(r['pulls'])} PRs · {escape(r['tag'])} →</small></a>''')
+        edition = r.get('tag') or 'Merged ' + r['pulls'][-1]['merged_at'][:10]
+        links.append(f'''<a href="#{r.get('slug', r['name'])}" class="sw-tile"><strong>{r['name']}</strong>
+<span>Upstream contributions</span><small>{len(r['pulls'])} PRs · {escape(edition)} →</small></a>''')
         articles.append(contribution_html(r))
     for p in [*sources, *data['projects'], *upstream]:
         records = [p['concept'], *p['versions']] if 'concept' in p else [p]
         for record in records:
             path = record['path']
-            back = anchor('../../software/index.html#' + p['name'].lower(), p['name'] + ' · Software observatory')
+            back = anchor('../../software/index.html#' + p.get('slug', p['name'].lower()), p['name'] + ' · Software observatory')
             require(files[path].count(b'</main>') == 1, 'ambiguous software reader')
             files[path] = files[path].replace(b'</main>', ('<nav>' + back + '</nav></main>').encode())
-    observed = max(data['releases_observed_on'], data['snapshots_observed_on'])
+    observed = max(data['releases_observed_on'], data['snapshots_observed_on'], *(p['observed_on'] for p in upstream))
     body = f'''<section class="sw" id="collection"><p class="eyebrow">Research software / {observed}</p>
 <h1>Software observatory</h1>
 <p class="sw-lede">Find a release or source snapshot, inspect its code and cite the version you used.</p>
