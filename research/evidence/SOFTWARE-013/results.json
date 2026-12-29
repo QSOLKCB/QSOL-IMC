@@ -1,0 +1,115 @@
+[
+  {
+    "id": "GAMETRICKS-100",
+    "commit": "4f2cb8705929e9fa1681a0df31b4f0317bd52784",
+    "tree": "1344ada4cd597cfb51461de6b8d8b1117b4b1280",
+    "source_files": 141,
+    "asset_count": 0,
+    "asset_bytes": 0,
+    "manifest_entries": 0,
+    "zip_members": {}
+  },
+  {
+    "id": "LAB2D-200",
+    "commit": "c68456334978c852c52258d2df84bbd3499beb19",
+    "tree": "d5dce9dc52288103e0f3f294ea9aab8dffc92564",
+    "source_files": 301,
+    "asset_count": 7,
+    "asset_bytes": 2581893,
+    "manifest_entries": 6,
+    "zip_members": {
+      "2DLab-candidate.zip": 7,
+      "2DLab-SDK-1.0.0.zip": 17
+    }
+  },
+  {
+    "id": "LAB3D-200",
+    "commit": "b4d36108ecdd020bf985d882b47abc6d28d0f73d",
+    "tree": "9b1a3d090526a1ace26b93d4206215f392ffe818",
+    "source_files": 423,
+    "asset_count": 8,
+    "asset_bytes": 16100094,
+    "manifest_entries": 7,
+    "zip_members": {
+      "3DLab-Game-Kit.zip": 13,
+      "3DLab-Godot.zip": 10,
+      "Portable.zip": 8
+    }
+  },
+  {
+    "id": "DEMOLAB-201",
+    "commit": "c7db817bc27b9d4e8434c5ff74847778ab21e912",
+    "tree": "a04c0176e83cbd0c8f963e5b5afed81974c3ae60",
+    "source_files": 164,
+    "asset_count": 4,
+    "asset_bytes": 155169099,
+    "manifest_entries": 3,
+    "zip_members": {
+      "Demolab-v2.0.1-qualification.zip": 753
+    }
+  },
+  {
+    "id": "VANILLAJS-400",
+    "commit": "5cbb36099015dbc24bd08876a1548447e7d650a3",
+    "tree": "e70135dc055735e45d09fab8247a2983980ec111",
+    "source_files": 3215,
+    "asset_count": 5,
+    "asset_bytes": 11720721,
+    "manifest_entries": 4,
+    "zip_members": {
+      "agent.zip": 29,
+      "authoring.zip": 6,
+      "offline.zip": 1142
+    }
+  },
+  {
+    "id": "WMF-200",
+    "commit": "26cd60fa79ad98a9b0575c8086210de5db332789",
+    "tree": "09d673f9f96487dd08f57419b54cb89d9aa8efb7",
+    "source_files": 345,
+    "asset_count": 6,
+    "asset_bytes": 35057182,
+    "manifest_entries": 5,
+    "zip_members": {
+      "Foundry-Blender-v2.0.0.zip": 105,
+      "Foundry-offline.zip": 52,
+      "Foundry-Qualification-v2.0.0.zip": 16
+    }
+  },
+  {
+    "id": "RSL-200",
+    "commit": "226963f2c6d3226a65ed405ff7b77056a9965513",
+    "tree": "f221ab8c8b7518908fd1272402400d481baceb19",
+    "source_files": 207,
+    "asset_count": 2,
+    "asset_bytes": 2706944,
+    "manifest_entries": 1,
+    "zip_members": {}
+  },
+  {
+    "id": "OUTRUIN3D-200",
+    "commit": "9764dfc9c898e9b78ddd1e5baf7e44ebfa9d4198",
+    "tree": "983ac9580d828ee67d6ca212ff9fd5a808ab13ec",
+    "source_files": 316,
+    "asset_count": 3,
+    "asset_bytes": 523275,
+    "manifest_entries": 2,
+    "zip_members": {
+      "Outruin3D-Offline-v2.0.0.zip": 54
+    }
+  },
+  {
+    "id": "LEVEL-EDIT-200",
+    "commit": "e1b2ed6e285d60e750d6f644948851c39df47776",
+    "tree": "75f488f7457ba117351c504da944db569bc1653a",
+    "source_files": 188,
+    "asset_count": 6,
+    "asset_bytes": 3612614,
+    "manifest_entries": 5,
+    "zip_members": {
+      "Level-Edit-AI-Kit.zip": 75,
+      "Level-Edit-Exporter.zip": 79,
+      "Level-Edit-PhaseOne.zip": 6
+    }
+  }
+]
