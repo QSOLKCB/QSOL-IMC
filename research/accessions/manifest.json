@@ -3700,6 +3700,188 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "YTDLP-20261229",
+      "title": "VK subtitles and Windows updates in yt-dlp-enhanced",
+      "subtitle": "Contributions merged on 29 December 2026 UTC",
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "Jody Bruchon (@jbruchon)",
+          "role": "Maintainer of yt-dlp-enhanced who merged both changes"
+        },
+        {
+          "name": "yt-dlp contributors",
+          "role": "Upstream project, including VK fixes by savvag44 and ctengel and a parsing suggestion from dirkf"
+        },
+        {
+          "name": "Fred-Vatin",
+          "role": "Reported the VK failure and requested WinGet support"
+        },
+        {
+          "name": "Mixs279, 0xvd, WanHaes and danubedataflow",
+          "role": "Upstream report, investigation and examples for the VK regression"
+        }
+      ],
+      "programme": {
+        "id": "software-upstream",
+        "title": "Upstream software contributions"
+      },
+      "discipline": "Software engineering",
+      "classification": "Software",
+      "version": "PRs 28 and 31",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-29",
+      "registration_date": null,
+      "accession_date": "2026-12-30",
+      "summary": "Jody Bruchon merged two contributions from Trent Slade (@EmergentMonk, QSOL-IMC). PR #28 keeps video formats and working subtitles available when VK sends incomplete track data. PR #31 lets the Windows updater compare numeric versions and prepares verified metadata for future -enh releases.",
+      "keywords": [
+        "yt-dlp-enhanced",
+        "SOFTWARE-012",
+        "EmergentMonk",
+        "Jody Bruchon",
+        "QSOLKCB/yt-dlp-enhanced",
+        "PR #28",
+        "PR #31",
+        "VK subtitles",
+        "null title",
+        "Windows self-update",
+        "yt-dlp.exe -U",
+        "SHA2-256SUMS",
+        "_update_spec",
+        "release automation",
+        "yt-dlp/yt-dlp#16530",
+        "e62fc29ea51ed567de4de154d50c394e5e68d0cc",
+        "d4a7daa01496a13bbc9526a6dcfe4be97549d663"
+      ],
+      "subjects": [
+        "Software maintenance",
+        "Open source contributions",
+        "Media extraction",
+        "Windows updates",
+        "Regression testing"
+      ],
+      "sources": [
+        {
+          "role": "source snapshot",
+          "repository": "jbruchon/yt-dlp-enhanced",
+          "commit": "e62fc29ea51ed567de4de154d50c394e5e68d0cc",
+          "paths": [
+            "test/test_vk.py",
+            "yt_dlp/extractor/vk.py"
+          ]
+        },
+        {
+          "role": "source snapshot",
+          "repository": "jbruchon/yt-dlp-enhanced",
+          "commit": "d4a7daa01496a13bbc9526a6dcfe4be97549d663",
+          "paths": [
+            "devscripts/README.md",
+            "devscripts/enhanced_release.py",
+            "test/test_enhanced_release.py",
+            "yt_dlp/update.py"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "b5860100b23acd1f6692b44fe1da81d51152f4d6",
+          "paths": [
+            "research/evidence/SOFTWARE-012/README.md",
+            "research/evidence/SOFTWARE-012/contributions.json",
+            "research/evidence/SOFTWARE-012/checks.json",
+            "research/evidence/SOFTWARE-012/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/pull/28",
+          "label": "PR #28 · VK subtitle handling · e62fc29ea5",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/actions/runs/52593455945",
+          "label": "PR #28 · Post-merge core tests",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/pull/31",
+          "label": "PR #31 · Windows self-update · d4a7daa014",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/actions/runs/52593721434",
+          "label": "PR #31 · Post-merge core tests",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/issues/27",
+          "label": "Report #27 · VK extraction",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/jbruchon/yt-dlp-enhanced/issues/29",
+          "label": "Request #29 · WinGet support",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/yt-dlp/yt-dlp/issues/16530",
+          "label": "VK report and examples",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/yt-dlp/yt-dlp/pull/16761",
+          "label": "savvag44 · Language and title handling",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/yt-dlp/yt-dlp/pull/17173",
+          "label": "ctengel and dirkf · Title handling and rpartition suggestion",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/yt-dlp-enhanced/actions/runs/52401362247/job/162090374998",
+          "label": "Windows qualification before merge",
+          "verification": "metadata checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/jbruchon/yt-dlp-enhanced/tree/d4a7daa01496a13bbc9526a6dcfe4be97549d663",
+      "verification": "source pinned",
+      "evidence": [
+        "The two master commits were merged at 19:10:34 and 19:12:04 UTC. The second has the first as its parent. The citation date records their public merge.",
+        "Each push passed 17 jobs including seven Windows configurations. GitHub skipped the GitHub release and PyPI jobs on both pushes. The 14 test logs per push showed five VK tests passing. All 14 on the second push also passed eight new updater tests.",
+        "Two live VK metadata checks before merge returned 17 and 42 formats. The separate Windows check used a running fixture and simulated responses. The local review verified both Git trees and seven changed files."
+      ],
+      "licence": "Unlicense (upstream source)",
+      "rights": "Jody Bruchon maintains the enhanced fork of yt-dlp. QSOL-IMC hosts descriptive metadata and links. Third-party notices remain applicable.",
+      "limitations": [
+        "These changes follow the release documented in SOFTWARE-010. This record establishes their inclusion in master only.",
+        "The Windows change covers the built-in updater. WinGet packaging and a live upgrade to a newer release are outside this verification.",
+        "AI assisted with cataloguing and verification. The checks have no independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

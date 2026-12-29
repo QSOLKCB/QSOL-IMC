@@ -103,8 +103,10 @@ def apply_unified(files):
         catalogue = json.loads(files['research/software/projects.json'])
         links = []
         for p in catalogue['upstream_contributions']:
+            slug = p.get('slug', p['name'])
+            edition = escape(p.get('tag') or 'Merged ' + p['pulls'][-1]['merged_at'][:10])
             links.append(f'<a hidden data-records="{p["id"]}" data-upstream="{p["name"]}" '
-                         f'href="../software/index.html#{p["name"]}">{p["name"]} · contributions →</a>')
+                         f'href="../software/index.html#{slug}">{p["name"]} · {edition} →</a>')
         for p in catalogue['source_snapshots']:
             links.append(f'<a hidden data-records="{p["id"]}" data-snapshot="{p["name"]}" '
                          f'href="../software/index.html#{p["name"].lower()}">{p["name"]} · source snapshot →</a>')

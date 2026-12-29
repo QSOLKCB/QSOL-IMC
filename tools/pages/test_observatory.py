@@ -19,7 +19,7 @@ RELEASE_IDS = {*CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220', 'HERE
                'DEMOLAB-090', 'PQCR-100'}
 SNAPSHOT_IDS = {'GAMETRICKS-297DC59'}
 PQCR_DOI = '10.6084/m9.figshare.35508883.v1'
-CONTRIBUTION_IDS = {'YTDLP-20261225-ENH'}
+CONTRIBUTION_IDS = {'YTDLP-20261225-ENH', 'YTDLP-20261229'}
 
 
 class ObservatoryTests(unittest.TestCase):
@@ -29,7 +29,7 @@ class ObservatoryTests(unittest.TestCase):
         cls.files, _ = assemble(ROOT, cls.policy)
         cls.selection = cls.policy['software_projects']
         cls.inputs = {k: json.loads((ROOT/k).read_bytes()) for k in
-                      [sw.PROJECTS, sw.REGISTRY, sw.EDITIONS, sw.SNAPSHOTS, sw.CONTRIBUTIONS,
+                      [sw.PROJECTS, sw.REGISTRY, sw.EDITIONS, sw.SNAPSHOTS, sw.CONTRIBUTIONS, sw.MERGES,
                        *sw.RELEASE_BATCHES, 'research/records.json']}
         cls.data = json.loads(cls.files[sw.PROJECTS])
         cls.census = json.loads((ROOT / 'research/evidence/SOFTWARE-002/census.json').read_bytes())
@@ -40,6 +40,7 @@ class ObservatoryTests(unittest.TestCase):
         source[sw.REGISTRY]['observations'].reverse()
         source[sw.EDITIONS]['observations'].reverse()
         source[sw.CONTRIBUTIONS]['pulls'].reverse()
+        source[sw.MERGES]['pulls'].reverse()
         for batch in sw.RELEASE_BATCHES:
             source[batch]['releases'].reverse()
         self.assertEqual(sw.join(source, self.selection, self.files), self.data)
@@ -52,7 +53,8 @@ class ObservatoryTests(unittest.TestCase):
         self.assertEqual({p['name'] for p in self.data['projects']}, {'GLUBALL', 'NEXUS', 'OPT', 'GALAXY', 'RSH', 'PROVENANCE'})
 
     def test_upstream_release_contributions(self):
-        group, = self.data['upstream_contributions']
+        group, later = self.data['upstream_contributions']
+        self.assertEqual(later['previous']['commit'], group['commit'])
         self.assertEqual(group['repository'], 'jbruchon/yt-dlp-enhanced')
         self.assertEqual(group['commit'], '84681450f2716094b01d9e7d513d99d8798d6716')
         self.assertEqual([p['number'] for p in group['pulls']], [4, 6, 10, 11, 13, 14, 15, 16, 17, 18])
@@ -69,6 +71,40 @@ class ObservatoryTests(unittest.TestCase):
             for route in (group['path'], sw.INDEX):
                 self.assertIn(f'href="{url}"'.encode(), self.files[route])
             self.assertIn(f"/commit/{p['merge']}".encode(), self.files[sw.INDEX])
+
+    def test_upstream_merges_have_separate_citation_and_push_evidence(self):
+        release, merges = self.data['upstream_contributions']
+        self.assertNotIn('tag', merges)
+        self.assertNotIn(sw.MERGES, self.files)
+        self.assertNotIn(merges['name'], sw.directory_numbers(self.files))
+        self.assertEqual(merges['name'], release['name'])
+        self.assertEqual(merges['slug'], 'yt-dlp-enhanced-20261229')
+        self.assertEqual([p['number'] for p in merges['pulls']], [28, 31])
+        row = next(r for r in accessions.records(self.files) if r['id'] == merges['id'])
+        self.assertFalse(accessions.download(row))
+        for text in citations(row, merges['path']).values():
+            for term in ('Trent Slade', 'Jody Bruchon', 'savvag44', 'ctengel', 'dirkf', 'Fred-Vatin'):
+                self.assertIn(term, text)
+        for path in (merges['path'], 'research/find/index.html'):
+            self.assertIn(b'software/index.html#yt-dlp-enhanced-20261229', self.files[path])
+        for p in merges['pulls']:
+            for path in (merges['path'], sw.INDEX):
+                self.assertIn(f"/pull/{p['number']}".encode(), self.files[path])
+                self.assertIn(f"/actions/runs/{p['runs']['Core Tests']}".encode(), self.files[path])
+            self.assertIn(f"/commit/{p['merge']}".encode(), self.files[sw.INDEX])
+            self.assertNotIn(f"/pull/{p['number']}".encode(), self.files[release['path']])
+
+    def test_reject_misassigned_upstream_merge_or_checks(self):
+        for key, value in [('number', 25), ('issue', 26), ('merge', 'a' * 40), ('parent', 'b' * 40),
+                           ('merged_at', '2026-12-25T00:00:00Z'), ('tree', 'bad'), ('ahead_of_tag', 0),
+                           ('runs', {'Core Tests': 1}), ('branch', 'dev'), ('merged_by', 'EmergentMonk')]:
+            with self.subTest(key=key):
+                data = copy.deepcopy(self.inputs)
+                group = data[sw.MERGES]
+                target = group if key in group else group['pulls'][1]
+                target[key] = value
+                with self.assertRaises(ValueError):
+                    sw.join(data, self.selection, self.files)
 
     def test_reject_wrong_upstream_release_or_merge(self):
         for field, value in [('number', 25), ('merge', '0' * 40), ('merged_at', '2026-12-26T17:26:31Z'),

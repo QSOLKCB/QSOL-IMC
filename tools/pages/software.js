@@ -16,11 +16,11 @@
     const byNumber = match && (value.trim().startsWith('#') || position <= Number(input.dataset.directorySize));
     const words = value.trim().toLowerCase().replace(/^https?:\/\/doi\.org\//, '').split(/\s+/);
     // NEXUS is the geometry project. QSOL-NEXUS has its own software record.
-    const exact = words.length === 1 && projects.find(p => p.article.id === words[0]);
+    const exact = words.length === 1 && projects.some(p => p.article.id === words[0]);
     let count = 0;
     for (const {article, tile, number, terms} of projects) {
       const show = byNumber ? number === String(position)
-        : exact ? article === exact.article : words.every(word => terms.includes(word));
+        : exact ? article.id === words[0] || article.dataset.upstream === words[0] : words.every(word => terms.includes(word));
       article.hidden = tile.hidden = !show;
       if (show) count++;
     }

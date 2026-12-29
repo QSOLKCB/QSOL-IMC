@@ -1,0 +1,81 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "review": "SOFTWARE-012",
+  "baseline": {
+    "commit": "be7c3873a89cba39f55681b7c3dd84dd8879e024",
+    "tree": "0b0d7a006a8c338c58e532006101d8067dbb1eaa",
+    "ledger_sha256": "7d0690e134e709f40fcc6cdd79ddc42c84dddb6b1390c6104effcd503d5cfacb",
+    "files": 2321
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "8008503d140e5bb2c9b735e766c64508125a3f1716cb74e7a8d3e8201f3dbdc4",
+    "files": 2322,
+    "internal_links_checked": 42187
+  },
+  "comparison": {
+    "method": "Compared all staged paths and SHA-256 digests with main after PR #57. All 33 earlier accession records, reviews and reader pages are unchanged. The restored portable copy matched the full candidate ledger.",
+    "unchanged": 2312,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "index.html",
+        "before": "2e51fc1335afbd71aac95af11adf8c272a39c6544b92ac3f1b64d3bfe1c9e5ce",
+        "after": "8c6c318df6f4fa9cd4123d31a414b09d2d23b8108a088721c111cc468131b2b7"
+      },
+      {
+        "path": "research/accessions/index.html",
+        "before": "01d1f3e882418ca84ce5d5708b1b59e454cb2109c1f72e35ffc0c2cb86340a71",
+        "after": "d76ad277a926c719d103551d19166bb4ec9a7464c5c8670a36e53bffa22b4763"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "e2e8f1d821a524942335c00d5ac220ac7464176b299e733559223ce4a2b1a5d0",
+        "after": "4822a90313f714bc7f177e39f1dccd7f3721b923aaa51c8b90dd7d0445add6ba"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "f10c5b3510dd3fd3efe058726c7784f9465e3b56ce8533f756b021b005f79b07",
+        "after": "b7ac816e9f55cff89f37e9c6bd17b0fee100941573335ce02e2d6bdb5b7a6205"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "f85d8d0041bb3f2802f09b8282b2de2f18cce09afbc3e52aab04bfed9bfdffc4",
+        "after": "44bae9b760a3827159d3e3049f1719493860f7769b4e74dd8fe837b331f3b201"
+      },
+      {
+        "path": "research/software/index.html",
+        "before": "6b31bbecd79828da05284f62e325d811d0abf5e0edf6a80d4ae3a46c6f8dcb2c",
+        "after": "55d9fad6b3c8286a843f0eb2c0d3bdca4e663bc89264134aa0792eb6d8629a76"
+      },
+      {
+        "path": "research/software/projects.json",
+        "before": "8cfe84012effda58738f026fc8d8006f79fd7e8bf04d5aa86c94b5010e8738ce",
+        "after": "cea881e8050972d1d26b42e608f3af013dc4e8ed00d17e5c972ed5e59f716486"
+      },
+      {
+        "path": "research/software/software.js",
+        "before": "df4a0c4ae4e60e8662c0e80139ac0840ac6a8c60b2708cfb2d66fc7c88393496",
+        "after": "d7a3a1fa7b49d33e81e7467b8b5c99cca23de922d260d1af6122c7c2cb8b0724"
+      },
+      {
+        "path": "sitemap.xml",
+        "before": "f8a5ec83751fba871317f31a72ff9fa9fe148165f7197f7a20595335cb3d8c75",
+        "after": "7cab3c22df0908d28a44978e5be0c0818abe4863e7bc536d8e98851478892c13"
+      }
+    ],
+    "added": [
+      {
+        "path": "research/accessions/ytdlp-20261229/index.html",
+        "sha256": "2abf5a9d173fbbdc2a01ece62bf6c5fd1635b21b79c8e3c1c2a659a25d86a2fd"
+      }
+    ]
+  },
+  "portable": {
+    "members": 2322,
+    "internal_links_checked": 42187,
+    "bytes": 114138897,
+    "sha256": "2111dceee29d8b047b864f2ff9311d6afaeeb11e909235ba80aeda3c060a1626",
+    "fresh_restoration": "PASS"
+  }
+}

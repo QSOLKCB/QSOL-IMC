@@ -75,7 +75,8 @@ jobs:
           # DE-004 ledger delta in research/evidence/DE-004/public-stage-comparison.json
           # PQCR v1.0.0 in research/evidence/SOFTWARE-011/public-stage-comparison.json
           # PQCR-100 DOI in research/evidence/SOFTWARE-011/figshare-stage-comparison.json
-          APPROVED_STAGE_SHA256: '7d0690e134e709f40fcc6cdd79ddc42c84dddb6b1390c6104effcd503d5cfacb'
+          # VK and Windows updater merges in research/evidence/SOFTWARE-012/public-stage-comparison.json
+          APPROVED_STAGE_SHA256: '8008503d140e5bb2c9b735e766c64508125a3f1716cb74e7a8d3e8201f3dbdc4'
         run: |
           set -euo pipefail
           python3 -B tools/pages/ledger.py "$RUNNER_TEMP/qsol-pages" "$RUNNER_TEMP/pages-files.sha256"
