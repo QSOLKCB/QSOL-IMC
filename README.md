@@ -3,7 +3,7 @@
 [![Release v2.6.0 — CREDIT WHERE IT’S DUE](https://img.shields.io/badge/release-v2.6.0-blue)](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.6.0)
 [![Pages verification and deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apush+branch%3Amain)
 [![Explore 101 curated projects](https://img.shields.io/badge/Projects-101-6556a8)](https://qsol-imc.com/#constellation-index)
-[![Search 1,405 research records](https://img.shields.io/badge/Research-1%2C405_records-087f8c)](https://qsol-imc.com/research/find/)
+[![Search 1,406 research records](https://img.shields.io/badge/Research-1%2C406_records-087f8c)](https://qsol-imc.com/research/find/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
 
 **[QSOL-IMC.COM](https://qsol-imc.com/) · [Search the research](https://qsol-imc.com/research/find/) · [Software Observatory](https://qsol-imc.com/research/software/) · [v2.6.0 release notes](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.6.0)**
@@ -23,7 +23,7 @@ Who proposed the idea, and who built it? Sefray セーフ雷 proposed comparing 
 - **Cite the work you used.** The [RES=RAG preprint](https://qsol-imc.com/research/accessions/res-rag-preprint/) and [CSNP-RP verifier suite](https://qsol-imc.com/research/accessions/res-rag-software/) each have a Figshare DOI and a local download.
 - **Read the new field notes.** [YOU’RE FIRED!](https://qsol-imc.com/research/accessions/de-002/) follows an AI handover on a livestream. [EAT YOUR WORDS!](https://qsol-imc.com/research/accessions/de-003/) pairs a listener’s letter with the reply from two AI hosts.
 
-## Digital Ethnography · DE-001, DE-002 and DE-003
+## Digital Ethnography · DE-001 to DE-004
 
 **[SWARM IT! How xQc made AI prompting a spectator sport](https://qsol-imc.com/research/accessions/de-001/)**
 
@@ -49,7 +49,15 @@ Trent Slade · 27 December 2026 · DE-003 v1.0.0 · CC BY 4.0 for original contr
 
 [Read the 8-page report](research/evidence/DE-003/DE-003-EAT-YOUR-WORDS-v1.0.0.pdf) · [Research ZIP with both primary texts and offline reader](research/evidence/DE-003/DE-003-EAT-YOUR-WORDS-v1.0.0.zip) · [File verification](research/evidence/DE-003/release.json)
 
-Cite each field note using its own institutional ID and canonical URL. None of the three has an assigned DOI.
+**[SWARM IT! II: Eight Agents, One Polymath and a Very Nervous GitHub Account](https://qsol-imc.com/research/accessions/de-004/)**
+
+Trent Slade · 29 December 2026 · DE-004 v1.0.0 · CC BY 4.0 for original contributions
+
+In the first *SWARM IT!*, xQc asked his AI assistants for screenshots. A week later Slade sent one to his. Eight Codex CLI sessions filled his desktop alongside the chat that produced their briefs. Slade follows the work of deciding what to merge and what still needs checking. In one case, a review bot spotted a 32-pixel export error 114 seconds after a simulation job passed on the same revision. The glossary continues with entries 64–72.
+
+[Read the 9-page report](research/evidence/DE-004/DE-004-SWARM-IT-II-v1.0.0.pdf) · [Research ZIP with the screenshot, GitHub timeline and offline verifier](research/evidence/DE-004/DE-004-SWARM-IT-II-v1.0.0.zip) · [File verification](research/evidence/DE-004/release.json)
+
+Cite each field note using its own institutional ID and canonical URL. None of the four has an assigned DOI.
 
 ## RES=RAG and the Coherent State Network Protocol
 
@@ -68,8 +76,8 @@ Both outputs were published on 22 December 2026. Cite the preprint for the frame
 | --- | ---: |
 | [Historical bibliography](https://qsol-imc.com/research/publications/) | 1,077 |
 | [Academia manuscript editions](https://qsol-imc.com/research/academia/) | 297 |
-| [Research accessions](https://qsol-imc.com/research/accessions/) | 31 |
-| **[Unified search](https://qsol-imc.com/research/find/)** | **1,405** |
+| [Research accessions](https://qsol-imc.com/research/accessions/) | 32 |
+| **[Unified search](https://qsol-imc.com/research/find/)** | **1,406** |
 
 Several records can describe different editions of the same work. The [original holdings inventory](https://qsol-imc.com/research/publications/statistics.json) counts 337 distinct files by SHA-256. The recovery reader lists original filenames separately, including four pairs with identical contents.
 

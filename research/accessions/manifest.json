@@ -1487,6 +1487,123 @@
       "visibility": "metadata only"
     },
     {
+      "id": "DE-004",
+      "title": "SWARM IT! II: Eight Agents, One Polymath and a Very Nervous GitHub Account",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "ChatGPT",
+          "role": "Drafted the briefs, suggested the title, participated in the exchange and assisted with research, analysis, writing and verification"
+        }
+      ],
+      "programme": {
+        "id": "digital-ethnography",
+        "title": "Digital Ethnography"
+      },
+      "discipline": "Media and cultural studies",
+      "classification": "Research report",
+      "version": "1.0.0",
+      "doi": null,
+      "doi_status": "unassigned",
+      "identifiers": [],
+      "publication_date": "2026-12-29",
+      "registration_date": null,
+      "accession_date": "2026-12-29",
+      "summary": "When xQc asked his AI assistants for screenshots, Trent Slade was watching. A week later, Slade sent a screenshot of his own desktop to ChatGPT. Eight windows held Codex CLI sessions. The ninth held the conversation that produced their briefs. This field note follows the work Slade kept for himself, from deciding who could merge a change to listening for an engine click that a numerical test could only describe.",
+      "keywords": [
+        "Codex CLI",
+        "ChatGPT",
+        "xQc",
+        "GitHub",
+        "digital ethnography",
+        "autoethnography",
+        "AI agents",
+        "pull requests",
+        "code review",
+        "GameTricks",
+        "2DLab",
+        "3DLab",
+        "Demolab",
+        "WEAPON-MODEL-FOUNDRY",
+        "RailShooterLab",
+        "Outruin3D",
+        "VANILLAJS"
+      ],
+      "subjects": [
+        "Digital culture",
+        "Human-computer interaction",
+        "Collaborative software development"
+      ],
+      "sources": [
+        {
+          "role": "evidence",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "30285cf6a7520466d1e779e76c28cbd677a467d6",
+          "paths": [
+            "research/evidence/DE-004/release.json"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "preservation copy",
+          "target": "https://raw.githubusercontent.com/QSOLKCB/QSOL-IMC/30285cf6a7520466d1e779e76c28cbd677a467d6/research/evidence/DE-004/DE-004-SWARM-IT-II-v1.0.0.pdf",
+          "label": "Read the field note (PDF, 9 pages)",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "preservation copy",
+          "target": "https://raw.githubusercontent.com/QSOLKCB/QSOL-IMC/30285cf6a7520466d1e779e76c28cbd677a467d6/research/evidence/DE-004/DE-004-SWARM-IT-II-v1.0.0.zip",
+          "label": "Download the report, desktop screenshot, GitHub records and offline verifier (ZIP)",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "associated research",
+          "target": "DE-001",
+          "label": "First field note · SWARM IT!",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "associated research",
+          "target": "DE-002",
+          "label": "Second field note · YOU’RE FIRED!",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "associated research",
+          "target": "DE-003",
+          "label": "Previous field note · EAT YOUR WORDS!",
+          "verification": "metadata checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://raw.githubusercontent.com/QSOLKCB/QSOL-IMC/30285cf6a7520466d1e779e76c28cbd677a467d6/research/evidence/DE-004/DE-004-SWARM-IT-II-v1.0.0.pdf",
+      "verification": "source pinned",
+      "evidence": [
+        "Slade identifies eight concurrent sessions on his Adelaide desktop. The screenshot, window key and selected exchanges connect the sessions to eight separate repositories. The briefs ask for pull requests and leave the merge decision with the operator.",
+        "All eight roadmap proposals were open together for 13 minutes 52 seconds. Their merges spanned 72 seconds. By the end of the displayed minute, 10:30 ACDT, four repositories had a first implementation proposal merged. At most two of those four were open together.",
+        "The first four changes concern shadow movement, jump timing, terrain joins and engine sound. The Demolab report gives sample measurements and leaves a listening sheet for the operator.",
+        "In a separate follow-up on 2DLab #16, a review bot flagged an export problem 114 seconds after the simulation job passed on the same revision. Sixteen padded frames in one row need 1,056 pixels. The exporter allows 1,024. The research ZIP checks the arithmetic and timeline offline.",
+        "Glossary entries 64–72 continue the series, from “Overview” to “Very nervous”."
+      ],
+      "licence": "CC BY 4.0",
+      "rights": "© 2026 Trent Slade (QSOL-IMC). CC BY 4.0 covers original contributions. Third-party material, interface elements and fonts retain their own terms.",
+      "limitations": [
+        "Slade supplied the screenshot and account. ChatGPT participated in the exchange and helped reconstruct the first-person narrative for author review. The study has had no independent peer review.",
+        "Open windows and pull requests cannot establish simultaneous model activity, review effort or a productivity gain. The briefs show intended instructions. The study has no complete terminal transcripts or process trace.",
+        "The author selected the later review example after seeing the correction. It provides no defect rate. The verifier checks stored observations and calculations. It does not rerun the games, workflow jobs or browser test."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
       "id": "RES-RAG-PREPRINT",
       "title": "RES=RAG and the Coherent State Network Protocol: A Formal Architecture for Endogenous Stability in Human-Machine Systems",
       "subtitle": null,
