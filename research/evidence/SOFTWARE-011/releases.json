@@ -1,0 +1,47 @@
+{
+  "schema": "qsol.software.releases.v1",
+  "observed_on": "2026-12-29",
+  "releases": [
+    {
+      "id": "PQCR-100",
+      "repository": "QSOLKCB/PQCR",
+      "title": "PQCR — Post-Quantum Cryptography Research: The Reproducible Archive",
+      "version": "1.0.0",
+      "author": "Trent Slade",
+      "licence": "MPL-2.0",
+      "github_release_id": 501916804,
+      "tag": "v1.0.0",
+      "release_url": "https://github.com/QSOLKCB/PQCR/releases/tag/v1.0.0",
+      "published_at": "2026-12-29T05:33:25Z",
+      "commit": "928b342dd92f85ae0bf5ec8bb87eba655268e72a",
+      "tree": "040e80c39f5bd5650cee7adf6cdd15359b74b4ee",
+      "file_sha256": {
+        "README.md": "61d3ee058a052196338f7344e9f9697daf91d2c0fb81263fca68163bd04d27d0",
+        "LICENSE": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+        "ROADMAP.md": "506f426166e8183f95693436a8cf86e8b9a8fbc7b5520b62a8b8021c392cf89b",
+        "uv.lock": "1f4af3a3d21c2575b62a8fcb1e6fb385960e78a41f43da1d197cc2a205a19059",
+        "docs/METHOD.md": "79679b6f9757e875d98eeb5d45c7e5141a493bcd59dfd2d8ede63e3ca855948e",
+        "docs/INDEPENDENT_REPLAY.md": "1c5e331d659535b9f33a2715f4716f0344fa11c7d019d20422d9f3a9cfee8b77",
+        "docs/WORKSTATION_REPLAY.md": "44b5efe6a513eb4135b67df6174acdd8002adb474c2281efead0b102a94ae02a",
+        "evidence/PQCR-001A/archive/report.json": "373ab35bded145d9c913b038bf2003887d2350e6d27e6d74492a848a26d9b153",
+        "evidence/PQCR-001B/archive.json": "9b1c7e08155c2ace7aec01dc3f2f953bed958ae01cc7acb6068199a113fdeb9b",
+        "evidence/PQCR-002/report.json": "5db7c6292a4c72ff971f4b0e495c14441bae6c4a2071fd1af3fdd99e7c06871d",
+        "evidence/PQCR-003/report.json": "27e191cf4d6fc110bf4f5a83f3d083823ae3464918e29b286ba30a1c5db8998c",
+        "evidence/PQCR-004/report.json": "d5f98360a0cd8392824a2af6fea5ceb53c1c2bda993cce0d9e70ae511812327c",
+        "evidence/PQCR-005/gnatprove.txt": "ce41096b246c646acde2e8bdf5fbad6d300f4767093f4a664c9c915401768615",
+        "evidence/PQCR-006/PQCR-006-v1.zip": "2e94197fb85326355ff0907134cc62ac0ba4165976ff3f83c923cb4518f0ab47",
+        "evidence/PQCR-006/R3/SHA256SUMS": "383d1b91f7f2f8be30f4ca78e80ac577c1f5169e106411adb82a8749d9fbf3ad",
+        "evidence/PQCR-006/R3/audit.json": "e997c4b7c1a63ffa7927363b15d4c6455bcdce75d1f359621a2b8ceb7554741d",
+        "evidence/PQCR-006/R3/environment.txt": "f9581ca637a06bc9c4f4fc83768c8b86f100f68238e3a6756c19ed6f03a731d5",
+        "evidence/PQCR-006/R3/result.json": "e997c4b7c1a63ffa7927363b15d4c6455bcdce75d1f359621a2b8ceb7554741d",
+        "evidence/PQCR-006/R3/revision.txt": "ec7cbbc8be2860ed55fb33e86b98e55ca0d1c000ad3fb54ed5536ee2898b06e7",
+        "evidence/PQCR-006/R3/status.txt": "08c4fbabc47cc9307de33bca078f35425d4da0defd3daf613cea472e24d6899e",
+        "evidence/PQCR-006/records/08d56c4604b7aaba590c3d24ae4c71e9bf1fbc07b97f3f1aa51e53772009f827.json": "08d56c4604b7aaba590c3d24ae4c71e9bf1fbc07b97f3f1aa51e53772009f827",
+        "evidence/PQCR-006/records/1ea1a86f370210c1088ee6a36673182d0a18b3adfad5131eabc49cc87075765a.json": "1ea1a86f370210c1088ee6a36673182d0a18b3adfad5131eabc49cc87075765a",
+        "evidence/PQCR-006/records/6539040e38eb54e211166d99e37854ccfcb2c60cddf1fab6948f62457e81c798.json": "6539040e38eb54e211166d99e37854ccfcb2c60cddf1fab6948f62457e81c798",
+        "evidence/PQCR-006/records/a3db1b7d47a04bf0276f1086a5d664fde88d6b5dbd59a6aebde7572406401fff.json": "a3db1b7d47a04bf0276f1086a5d664fde88d6b5dbd59a6aebde7572406401fff",
+        "evidence/PQCR-006/release.json": "2b65fa4d12b84fcb4b947c3e2f18bf6af87c81f18622cf23f865d936b4402f18"
+      }
+    }
+  ]
+}
