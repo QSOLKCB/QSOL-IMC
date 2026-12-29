@@ -129,3 +129,9 @@ The record fingerprint uses sorted JSON object keys, unescaped UTF-8, compact se
 [YTDLP-20261225-ENH](https://qsol-imc.com/research/accessions/ytdlp-20261225-enh/) groups ten accepted pull requests by Trent Slade (@EmergentMonk) in Jody Bruchon’s [2026.12.25-enh release](https://github.com/jbruchon/yt-dlp-enhanced/releases/tag/2026.12.25-enh). The [Software Observatory](https://qsol-imc.com/research/software/#yt-dlp-enhanced) links each change to its pull request and merge commit. The fork remains outside the numbered project directory. The record uses the UTC publication date of 26 December 2026. DOI status is unknown.
 
 [Attribution and scope](../evidence/SOFTWARE-010/README.md) · [Commit register](../evidence/SOFTWARE-010/contributions.json) · [Offline verification](../evidence/SOFTWARE-010/replay.py) · [Site comparison](../evidence/SOFTWARE-010/public-stage-comparison.json)
+
+## SOFTWARE-011 · PQCR v1.0.0 — THE REPRODUCIBLE ARCHIVE
+
+[PQCR-100](https://qsol-imc.com/research/accessions/pqcr-100/) identifies Trent Slade’s tagged software and research evidence. [Directory project #102](https://qsol-imc.com/research/software/#pqcr) links to the same edition. The local record carries metadata, with the public replay kit in the tagged source. The audit preserves the unsupported attempt, its correction and two further successful runs.
+
+[Attribution and replay](../evidence/SOFTWARE-011/README.md) · [Source hashes](../evidence/SOFTWARE-011/releases.json) · [Audit results](../evidence/SOFTWARE-011/results.json) · [Site comparison](../evidence/SOFTWARE-011/public-stage-comparison.json)

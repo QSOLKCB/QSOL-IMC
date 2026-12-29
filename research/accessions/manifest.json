@@ -3568,6 +3568,136 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "PQCR-100",
+      "title": "PQCR — Post-Quantum Cryptography Research: The Reproducible Archive",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-pqcr",
+        "title": "PQCR — Post-Quantum Cryptography Research"
+      },
+      "discipline": "Computer science",
+      "classification": "Software",
+      "version": "1.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-29",
+      "registration_date": null,
+      "accession_date": "2026-12-29",
+      "summary": "Can another computer reproduce a signed archive’s verification report byte for byte? PQCR compares two providers on original and altered files, then packages the public inputs for offline replay. Six studies cover ML-DSA signatures, ML-KEM shared secrets, verification costs, provider migration, Ada/SPARK interface checks and independent replay.",
+      "keywords": [
+        "PQCR",
+        "v1.0.0",
+        "The Reproducible Archive",
+        "post-quantum cryptography",
+        "signed archive",
+        "ML-DSA-65",
+        "ML-KEM-768",
+        "SLH-DSA-SHA2-192s",
+        "OpenSSL",
+        "PQClean",
+        "Ada/SPARK",
+        "GNATprove",
+        "provider migration",
+        "independent replay",
+        "PQCR-006-R3"
+      ],
+      "subjects": [
+        "Post-quantum cryptography",
+        "Software interoperability",
+        "Reproducible research"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/PQCR",
+          "commit": "928b342dd92f85ae0bf5ec8bb87eba655268e72a",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "ROADMAP.md",
+            "uv.lock",
+            "docs/METHOD.md",
+            "docs/INDEPENDENT_REPLAY.md",
+            "docs/WORKSTATION_REPLAY.md",
+            "evidence/PQCR-001A/archive/report.json",
+            "evidence/PQCR-001B/archive.json",
+            "evidence/PQCR-002/report.json",
+            "evidence/PQCR-003/report.json",
+            "evidence/PQCR-004/report.json",
+            "evidence/PQCR-005/gnatprove.txt",
+            "evidence/PQCR-006/PQCR-006-v1.zip",
+            "evidence/PQCR-006/R3/SHA256SUMS",
+            "evidence/PQCR-006/R3/audit.json",
+            "evidence/PQCR-006/R3/environment.txt",
+            "evidence/PQCR-006/R3/result.json",
+            "evidence/PQCR-006/R3/revision.txt",
+            "evidence/PQCR-006/R3/status.txt",
+            "evidence/PQCR-006/records/08d56c4604b7aaba590c3d24ae4c71e9bf1fbc07b97f3f1aa51e53772009f827.json",
+            "evidence/PQCR-006/records/1ea1a86f370210c1088ee6a36673182d0a18b3adfad5131eabc49cc87075765a.json",
+            "evidence/PQCR-006/records/6539040e38eb54e211166d99e37854ccfcb2c60cddf1fab6948f62457e81c798.json",
+            "evidence/PQCR-006/records/a3db1b7d47a04bf0276f1086a5d664fde88d6b5dbd59a6aebde7572406401fff.json",
+            "evidence/PQCR-006/release.json"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "d907b94fe99f75655ddc8a86848d266aee55658c",
+          "paths": [
+            "research/evidence/SOFTWARE-011/README.md",
+            "research/evidence/SOFTWARE-011/releases.json",
+            "research/evidence/SOFTWARE-011/results.json",
+            "research/evidence/SOFTWARE-011/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/PQCR/releases/tag/v1.0.0",
+          "label": "PQCR v1.0.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/PQCR/blob/928b342dd92f85ae0bf5ec8bb87eba655268e72a/docs/WORKSTATION_REPLAY.md",
+          "label": "Workstation replay and scope",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/PQCR/blob/928b342dd92f85ae0bf5ec8bb87eba655268e72a/evidence/PQCR-006/PQCR-006-v1.zip",
+          "label": "Portable replay kit (ZIP, 184,940 bytes)",
+          "verification": "bytes checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/PQCR/tree/928b342dd92f85ae0bf5ec8bb87eba655268e72a",
+      "verification": "source pinned",
+      "evidence": [
+        "Local, CI and workstation runs matched all 20 decisions and first failures, reproducing the same 15,327-byte report. Four original cases passed and 16 altered cases failed at the expected check.",
+        "The offline audit retained the earlier unsupported attempt and linked it to its successful correction. A fresh live replay also matched all 20 cases.",
+        "The release tree passed 110 regression tests. The portable kit SHA-256 is 2e94197fb85326355ff0907134cc62ac0ba4165976ff3f83c923cb4518f0ab47."
+      ],
+      "licence": "MPL-2.0",
+      "rights": "Trent Slade / QSOL-IMC. The software is available under MPL-2.0. External standards, test data and provider libraries retain their respective terms.",
+      "limitations": [
+        "The three successful records share the same provider binaries. The replay covers the public signed archive only. It does not repeat the other studies or certify deployment security.",
+        "AI assisted with metadata and verification. These checks have no independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

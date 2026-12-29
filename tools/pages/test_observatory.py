@@ -16,7 +16,7 @@ from unified import search_records
 CREDITS = {'BLOCH-100': "罔 rō'nin (@theronin42)", 'COIN-100': 'Sefray セーフ雷 (@Sefray1, IlyaSefray)',
            'HERESY-SEC-030': 'Dr. John Robitaille (DeltaKingZero, 3n0ch)'}
 RELEASE_IDS = {*CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220', 'HERESY-700', 'LAB2D-100',
-               'DEMOLAB-090'}
+               'DEMOLAB-090', 'PQCR-100'}
 SNAPSHOT_IDS = {'GAMETRICKS-297DC59'}
 CONTRIBUTION_IDS = {'YTDLP-20261225-ENH'}
 
@@ -128,7 +128,8 @@ class ObservatoryTests(unittest.TestCase):
             self.assertNotIn(key, rows)
             self.assertIn(key, rows[target]['terms'])
         for r in admitted:
-            entry = citations(r, 'https://qsol-imc.com/' + accessions.path_for(r['id']))
+            url = 'https://qsol-imc.com/' + accessions.path_for(r['id'])
+            entry = citations(r, url)
             csl, = json.loads(entry['json'])
             self.assertEqual((csl['type'], csl['version'], csl.get('DOI')), ('software', r['version'], r['doi']))
             self.assertEqual(len(r['authors']), {'RES-RAG-SOFTWARE': 9, 'RSH-410': 2}.get(r['id'], 1))
@@ -139,10 +140,13 @@ class ObservatoryTests(unittest.TestCase):
                 self.assertEqual(r['doi_status'], 'unknown')
                 self.assertNotIn('DOI', csl)
                 self.assertNotIn('DO  - ', entry['ris'])
+                # Admission can coincide with publication. Moving admission must leave every export intact.
+                self.assertEqual(citations(dict(r, accession_date='2030-01-01'), url), entry)
+                if r['publication_date']:
+                    self.assertEqual(csl['issued']['date-parts'], [list(map(int, r['publication_date'].split('-')))])
                 for text in entry.values():
                     self.assertNotIn('10.5281/', text)
                     self.assertNotIn('10.6084/', text)
-                    self.assertNotIn(r['accession_date'], text)
                     self.assertIn(r['version'], text)
                 continue
             self.assertIn('DO  - ' + r['doi'], entry['ris'])
@@ -202,6 +206,8 @@ class ObservatoryTests(unittest.TestCase):
         # These releases postdate the frozen 22 December census.
         later = {'2DLab': dict(commit='48e11c7acf1f9c52bd811d4734b5e6f8f8f8c0dc',
                                tag='v1.0.0', published_at='2026-12-26T14:25:30Z'),
+                 'PQCR': dict(commit='928b342dd92f85ae0bf5ec8bb87eba655268e72a',
+                              tag='v1.0.0', published_at='2026-12-29T05:33:25Z'),
                  'Demolab': dict(commit='eab6966f6b700ee472c9a9c8ec29489d184dd9aa',
                                  tag='v0.9.0', published_at='2026-12-26T16:52:33Z')}
         for p in releases:
@@ -275,7 +281,33 @@ class ObservatoryTests(unittest.TestCase):
         self.assertEqual([numbers[name] for name in ('2DLab', 'GameTricks', 'Demolab')], [74, 100, 101])
         self.assertNotIn('CULTography', numbers)
         with self.assertRaises(ValueError):
-            sw.directory_numbers({**self.files, 'app.js': self.files['app.js'].replace(b', "Demolab"]', b']')})
+            sw.directory_numbers({**self.files, 'app.js': self.files['app.js'].replace(b', "PQCR"]', b']')})
+
+    def test_pqcr_release_and_replay_history(self):
+        pkg, = [r for r in self.data['source_releases'] if r['id'] == 'PQCR-100']
+        self.assertEqual(sw.directory_numbers(self.files)['PQCR'], 102)
+        self.assertEqual((pkg['tag'], pkg['licence']), ('v1.0.0', 'MPL-2.0'))
+        row, = [r for r in search_records(self.files)[0] if r['id'] == pkg['id']]
+        self.assertTrue({'PQCR', 'ML-DSA-65', 'PQCR-006-R3'} <= set(row['terms']))
+        evidence = ROOT / 'research/evidence/SOFTWARE-011'
+        release, = self.inputs['research/evidence/SOFTWARE-011/releases.json']['releases']
+        results, = json.loads((evidence / 'results.json').read_bytes())
+        pins = release['file_sha256']
+        report = pins['evidence/PQCR-001A/archive/report.json']
+        self.assertEqual(results['report_bytes'], 15327)
+        self.assertEqual(results['files_checked'], len(pins))
+        self.assertEqual({r['record_sha256'] for r in results['records']},
+                         {v for k, v in pins.items() if k.startswith('evidence/PQCR-006/records/')})
+        self.assertCountEqual([(r['outcome'], r['chain_length']) for r in results['records']],
+                              [('UNSUPPORTED', 1), ('MATCH', 2), ('MATCH', 1), ('MATCH', 1)])
+        for record in results['records']:
+            if record['outcome'] == 'MATCH':
+                self.assertEqual((record['report_sha256'], record['summary']['matched']), (report, 20))
+        page = self.files[pkg['path']]
+        kit = 'evidence/PQCR-006/PQCR-006-v1.zip'
+        self.assertIn(pins[kit].encode(), page)
+        for path in ('docs/WORKSTATION_REPLAY.md', kit):
+            self.assertIn(f'https://github.com/QSOLKCB/PQCR/blob/{pkg["commit"]}/{path}'.encode(), page)
 
     def test_reject_unreviewed_release_resources(self):
         for case in ('demo', 'missing', 'redirect', 'digest'):
