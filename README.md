@@ -2,8 +2,8 @@
 
 [![Release v2.6.0 — CREDIT WHERE IT’S DUE](https://img.shields.io/badge/release-v2.6.0-blue)](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.6.0)
 [![Pages verification and deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apush+branch%3Amain)
-[![Explore 102 curated projects](https://img.shields.io/badge/Projects-102-6556a8)](https://qsol-imc.com/#constellation-index)
-[![Search 1,407 research records](https://img.shields.io/badge/Research-1%2C407_records-087f8c)](https://qsol-imc.com/research/find/)
+[![Explore 108 curated projects](https://img.shields.io/badge/Projects-108-6556a8)](https://qsol-imc.com/#constellation-index)
+[![Search 1,417 research records](https://img.shields.io/badge/Research-1%2C417_records-087f8c)](https://qsol-imc.com/research/find/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
 
 **[QSOL-IMC.COM](https://qsol-imc.com/) · [Search the research](https://qsol-imc.com/research/find/) · [Software Observatory](https://qsol-imc.com/research/software/) · [v2.6.0 release notes](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.6.0)**
@@ -76,14 +76,34 @@ Both outputs were published on 22 December 2026. Cite the preprint for the frame
 | --- | ---: |
 | [Historical bibliography](https://qsol-imc.com/research/publications/) | 1,077 |
 | [Academia manuscript editions](https://qsol-imc.com/research/academia/) | 297 |
-| [Research accessions](https://qsol-imc.com/research/accessions/) | 33 |
-| **[Unified search](https://qsol-imc.com/research/find/)** | **1,407** |
+| [Research accessions](https://qsol-imc.com/research/accessions/) | 43 |
+| **[Unified search](https://qsol-imc.com/research/find/)** | **1,417** |
 
 Several records can describe different editions of the same work. The [original holdings inventory](https://qsol-imc.com/research/publications/statistics.json) counts 337 distinct files by SHA-256. The recovery reader lists original filenames separately, including four pairs with identical contents.
 
 ### Software Observatory
 
-Find any of the **102 curated projects** in the [directory](https://qsol-imc.com/#constellation-index) by name or number. Enter `#102` or `102` for PQCR. The [Software Observatory](https://qsol-imc.com/research/software/) uses the same numbers for projects with a directory entry.
+Find any of the **108 curated projects** in the [directory](https://qsol-imc.com/#constellation-index) by name or number. Enter `#102` or `102` for PQCR. The [Software Observatory](https://qsol-imc.com/research/software/) uses the same numbers for projects with a directory entry.
+
+#### Game development · Nine releases from 29 December 2026
+
+Change one input and replay the result. Start with a jump in **2D Lab**, a gate in **3D Lab** or a route in **Level-Edit**. The live projects can change. Use the release links for the original files and the citation links for a specific edition.
+
+| Project | GitHub release | Cite this edition |
+| --- | --- | --- |
+| #100 · [GameTricks](https://qsol-imc.com/research/software/#gametricks) | [v1.0.0 · The Gauntlet](https://github.com/QSOLKCB/GameTricks/releases/tag/v1.0.0) | [GAMETRICKS-100](https://qsol-imc.com/research/accessions/gametricks-100/) |
+| #74 · [2D Lab](https://qsol-imc.com/research/software/#2dlab) | [v2.0.0 · The Game Making Laboratory](https://github.com/QSOLKCB/2DLab/releases/tag/v2.0.0) | [LAB2D-200](https://qsol-imc.com/research/accessions/lab2d-200/) |
+| #103 · [3D Lab](https://qsol-imc.com/research/software/#3dlab) | [v2.0.0 · The Refinery](https://github.com/QSOLKCB/3DLab/releases/tag/v2.0.0) | [LAB3D-200](https://qsol-imc.com/research/accessions/lab3d-200/) |
+| #101 · [Demolab](https://qsol-imc.com/research/software/#demolab) | [v2.0.1 · The Sound of Independence](https://github.com/QSOLKCB/Demolab/releases/tag/v2.0.1) | [DEMOLAB-201](https://qsol-imc.com/research/accessions/demolab-201/) |
+| #104 · [VANILLAJS](https://qsol-imc.com/research/software/#vanillajs) | [v4.0.0 · The Independent Engine](https://github.com/QSOLKCB/VANILLAJS/releases/tag/v4.0.0) | [VANILLAJS-400](https://qsol-imc.com/research/accessions/vanillajs-400/) |
+| #105 · [Weapon Model Foundry](https://qsol-imc.com/research/software/#weapon-model-foundry) | [v2.0.0 · The Arsenal](https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/tag/v2.0.0) | [WMF-200](https://qsol-imc.com/research/accessions/wmf-200/) |
+| #106 · [Rail Shooter Lab](https://qsol-imc.com/research/software/#railshooterlab) | [v2.0.0 · One Tick Later](https://github.com/QSOLKCB/RailShooterLab/releases/tag/v2.0.0) | [RSL-200](https://qsol-imc.com/research/accessions/rsl-200/) |
+| #107 · [Outruin 3D](https://qsol-imc.com/research/software/#outruin3d) | [v2.0.0 · The Racing Line](https://github.com/QSOLKCB/Outruin3D/releases/tag/v2.0.0) | [OUTRUIN3D-200](https://qsol-imc.com/research/accessions/outruin3d-200/) |
+| #108 · [Level-Edit](https://qsol-imc.com/research/software/#level-edit) | [v2.0.0 · The Blueprint](https://github.com/QSOLKCB/Level-Edit/releases/tag/v2.0.0) | [LEVEL-EDIT-200](https://qsol-imc.com/research/accessions/level-edit-200/) |
+
+[Review all nine source revisions and 41 download hashes](research/evidence/SOFTWARE-013/README.md) · [Repeat the checks offline](research/evidence/SOFTWARE-013/replay.py)
+
+#### Other software and contributions
 
 **[#102 · PQCR v1.0.0 — THE REPRODUCIBLE ARCHIVE](https://qsol-imc.com/research/software/#pqcr)** asks whether another computer can reproduce a signed archive’s verification report. The local, CI and Ubuntu workstation runs agreed on all 20 decisions and first failures. Each reproduced the same 15,327 bytes using the same provider binaries. The audit also preserves the initial unsupported attempt and its correction.
 
@@ -93,21 +113,9 @@ Find any of the **102 curated projects** in the [directory](https://qsol-imc.com
 
 **[Ten contributions to yt-dlp-enhanced](https://qsol-imc.com/research/software/#yt-dlp-enhanced)** · Jody Bruchon’s [2026.12.25-enh release](https://github.com/jbruchon/yt-dlp-enhanced/releases/tag/2026.12.25-enh) includes ten pull requests from Trent Slade (@EmergentMonk). Explore the changes from HTTP byte ranges to Linux LibreWolf profiles, [cite the contributions](https://qsol-imc.com/research/accessions/ytdlp-20261225-enh/) or [check the merge history](research/evidence/SOFTWARE-010/README.md).
 
-**[#101 · Demolab v0.9.0 — The Curve Editor](https://qsol-imc.com/research/software/#demolab)** turns data into game audio. [Edit Ion trail](https://qsolkcb.github.io/Demolab/#curve), change a generated note in the tracker and compare the result with the original. [Play Relay Run](https://qsolkcb.github.io/Demolab/#cartridge) to hear a soundbank respond to game events.
+**Earlier editions** · [2D Lab v1.0.0](https://qsol-imc.com/research/accessions/lab2d-100/) · [GameTricks snapshot 297dc59](https://qsol-imc.com/research/accessions/gametricks-297dc59/) · [Demolab v0.9.0](https://qsol-imc.com/research/accessions/demolab-090/)
 
-[Open studio](https://qsolkcb.github.io/Demolab/) · [Release and Linux download](https://github.com/QSOLKCB/Demolab/releases/tag/v0.9.0) · [Cite DEMOLAB-090](https://qsol-imc.com/research/accessions/demolab-090/) · [Reproduce the checks](research/evidence/SOFTWARE-009/README.md)
-
-**[GameTricks](https://qsol-imc.com/research/software/#gametricks) is the 100th curated project in the [directory](https://qsol-imc.com/#group-experiments).** Its 26 browser labs let you test graphics, vehicle physics and numerical methods. [Split the mountain view](https://qsolkcb.github.io/GameTricks/#alpine?wire=true&compare=true&cut=50) to see how many triangles you can remove before the ridge changes shape.
-
-[Run the labs](https://qsolkcb.github.io/GameTricks/) · [Cite the source snapshot](https://qsol-imc.com/research/accessions/gametricks-297dc59/) · [Reproduce the 49 tests](research/evidence/SOFTWARE-008/README.md)
-
-**[#74 · 2D Lab v1.0.0 — The Game Making Laboratory](https://qsol-imc.com/research/software/#2dlab)** brings together six playable scenes, seven creation tools and three strategy games built with its JavaScript SDK. Edit the Relay Courier in the Sprite Workshop and choose **Play in Skyline** to try the new animation.
-
-[Open 2D Lab](https://qsolkcb.github.io/2DLab/) · [SDK examples](https://qsolkcb.github.io/2DLab/examples/sdk/) · [Portable ZIP](https://github.com/QSOLKCB/2DLab/releases/download/v1.0.0/2DLab-v1.0.0.zip) · [Checksums](https://github.com/QSOLKCB/2DLab/releases/download/v1.0.0/2DLab-v1.0.0-SHA256SUMS.txt) · [Cite LAB2D-100](https://qsol-imc.com/research/accessions/lab2d-100/)
-
-The [SOFTWARE-007 replay](research/evidence/SOFTWARE-007/README.md) reproduced the portable lab, SDK examples and SDK ZIP byte for byte. All 130 tests passed, and Base Command and Tactical Command each completed 1,000 seeded matches. See the [public site comparison](research/evidence/SOFTWARE-007/public-stage-comparison.json).
-
-The [Software Observatory](https://qsol-imc.com/research/software/) links each tagged release to its citation, exact source revision and local test results. Cite the version you used. For RSH and PROVENANCE, the family DOI groups editions. Zenodo retains the three version citations after removal on 1 December 2026. The institute provides metadata and links to the tagged software.
+The [Software Observatory](https://qsol-imc.com/research/software/) links each tagged release to its citation, exact source revision and verification details. Cite the version you used. For RSH and PROVENANCE, the family DOI groups editions. Zenodo retains the three version citations after removal on 1 December 2026. The institute provides metadata and links to the tagged software.
 
 | Edition | Version record | What to cite |
 | --- | --- | --- |

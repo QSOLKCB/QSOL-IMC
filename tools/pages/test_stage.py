@@ -71,7 +71,7 @@ class PagesTests(unittest.TestCase):
                          [[r for r in c["records"] if r["doi"] in allowed] for c in sources])
         home = (self.out/"index.html").read_text()
         for counter in ("total-nodes", "visible-nodes"):
-            self.assertEqual(home.count(f'id="{counter}">102</strong>'), 1)
+            self.assertEqual(home.count(f'id="{counter}">108</strong>'), 1)
         self.assertIn('aria-describedby="project-search-help"', home)
         self.assertIn('id="project-credits"', home)
         self.assertIn("Dr. John Robitaille (Dr. J) created ghostit.", home)

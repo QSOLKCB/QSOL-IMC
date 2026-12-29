@@ -376,13 +376,16 @@ async function checkDirectory(page) {
   const cards = page.locator('#repo-grid .repo-card');
   const search = page.locator('#repo-search');
   const numbers = cards.locator('.node-meta > span:first-child:visible');
-  const expected = Array.from({length: 102}, (_, i) => '#' + String(i + 1).padStart(2, '0'));
+  const expected = Array.from({length: 108}, (_, i) => '#' + String(i + 1).padStart(2, '0'));
   assert.equal(await cards.count(), expected.length);
   assert.deepEqual(await numbers.allTextContents(), expected, 'show every project number in directory order');
   const names = await cards.locator('h4').allTextContents();
-  assert.deepEqual(names.slice(99), ['GameTricks', 'Demolab', 'PQCR']);
+  assert.deepEqual(names.slice(99), ['GameTricks', 'Demolab', 'PQCR', '3DLab', 'VANILLAJS',
+    'WEAPON-MODEL-FOUNDRY', 'RailShooterLab', 'Outruin3D', 'Level-Edit']);
   const terms = {'#100': 'GameTricks', '100': 'GameTricks', '#101': 'Demolab', '101': 'Demolab',
     '#102': 'PQCR', '102': 'PQCR', PQCR: 'PQCR', 'post-quantum': 'PQCR',
+    '#103': '3DLab', '#104': 'VANILLAJS', '#105': 'WEAPON-MODEL-FOUNDRY',
+    '#106': 'RailShooterLab', '#107': 'Outruin3D', '#108': 'Level-Edit',
     ' #01 ': names[0], '1': names[0], '74': '2DLab', '486': '486', Demolab: 'Demolab',
     GameTricks: 'GameTricks', '2D Lab': '2DLab', Sefray1: 'coin', IlyaSefray: 'coin', theronin42: 'BLOCH', 'QSOL-MAP': 'AIPAP',
     'formerly ChatGPT': 'QSOL-IMC-Desktop', 'res-rag-viz': 'res-rag-viz'};
@@ -424,6 +427,8 @@ async function checkSoftware(page, base, catalogue) {
   const checks = [];
   for (const [query, slug] of [['#100', 'gametricks'], ['100', 'gametricks'], ['#101', 'demolab'],
                               ['101', 'demolab'], ['#102', 'pqcr'], ['102', 'pqcr'],
+                              ['#103', '3dlab'], ['#104', 'vanillajs'], ['#105', 'weapon-model-foundry'],
+                              ['#106', 'railshooterlab'], ['#107', 'outruin3d'], ['#108', 'level-edit'],
                               ['10.6084/m9.figshare.35508883.v1', 'pqcr'],
                               ['#74', '2dlab'], ['04', 'galaxy']]) {
     await input.fill(query);
@@ -482,7 +487,7 @@ async function checkSoftware(page, base, catalogue) {
     await input.fill(release.name);
     assert.deepEqual(await visible.evaluateAll(nodes => nodes.map(n => n.id)), [slug]);
     // A repository name can begin with a digit, which needs escaping in a CSS ID selector.
-    const article = page.locator('[id="' + slug + '"]');
+    const article = page.locator('[id="' + slug + '"] [data-edition="' + release.id + '"]');
     const repo = 'https://github.com/' + release.repository;
     for (const c of release.contributors) {
       assert((await article.innerText()).includes(c.name + ' · ' + c.role));
@@ -535,7 +540,7 @@ async function checkSoftware(page, base, catalogue) {
   await input.fill('no-such-software-009');
   assert.equal(await visible.count(), 0);
   await page.locator('.sw-tools button').click();
-  assert.equal(await visible.count(), catalogue.projects.length + sources.length + catalogue.upstream_contributions.length);
+  assert.equal(await visible.count(), catalogue.projects.length + new Set(sources.map(s => s.name)).size + catalogue.upstream_contributions.length);
   assert(await input.evaluate(node => node === document.activeElement));
   return checks;
 }
@@ -638,6 +643,10 @@ async function qualify(site, receipt, chrome, baselinePath) {
               '2026.12.25-enh': 'YTDLP-20261225-ENH', LibreWolf: 'YTDLP-20261225-ENH',
               GameTricks: 'GAMETRICKS-297DC59', 'fast inverse square root': 'GAMETRICKS-297DC59',
               '2D Lab': 'LAB2D-100', '2DLab': 'LAB2D-100', 'Tactical Command': 'LAB2D-100',
+              'Skyline Relay': 'LAB2D-200', 'The Gauntlet': 'GAMETRICKS-100',
+              'The Sound of Independence': 'DEMOLAB-201', '3DLab': 'LAB3D-200', VANILLAJS: 'VANILLAJS-400',
+              'Weapon Model Foundry': 'WMF-200', RailShooterLab: 'RSL-200', Outruin3D: 'OUTRUIN3D-200',
+              'Level-Edit': 'LEVEL-EDIT-200',
               'qsol-r0095': 'PROVENANCE-111', 'qsol-r0094': 'PROVENANCE-120',
               '10.5281/zenodo.21959297': 'RSH-410', 'HERESY/360': 'HERESY-700',
               'Sefray': 'COIN-100', 'theronin42': 'BLOCH-100', '3n0ch': 'HERESY-SEC-030',

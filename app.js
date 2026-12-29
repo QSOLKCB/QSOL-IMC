@@ -22,7 +22,7 @@ const REPOS = Object.freeze([
   { name: "CTC", category: "Research", description: "Models of mutually accelerating human–AI cognitive coevolution." },
   { name: "GALAXY", category: "Physics", description: "Deterministic galaxy dynamics on browser, CPU and GPU." },
   { name: "AIPAP", category: "Audio", description: "The AI Perception Audio Protocol (formerly QSOL-MAP) turns audio into reproducible measurements." },
-  { name: "2DLab", category: "Games", description: "2D Lab v1.0.0 turns sprite editing, game mechanics and strategy AI into playable experiments with a JavaScript SDK." },
+  { name: "2DLab", category: "Games", description: "2D Lab v2.0.0 lets you move a jump by one tick, compare replays and build scenes with a JavaScript SDK." },
   { name: "GAMES", category: "Games", description: "A collection of deterministic, offline browser games." },
   { name: "HERESY-API", category: "Games", description: "Software-art satire about APIs, abstraction and token-heavy ceremony." },
   { name: "QSOL-FED", category: "Security", description: "Federation protocols for independent computational worlds and AI councils." },
@@ -114,9 +114,15 @@ const REPOS = Object.freeze([
   { name: "QUICKSCOPER", category: "Games", description: "A browser quickscope simulator with fast shooting, AI enemies and controller support." },
   { name: "TrustMeBro", category: "Games", description: "A satirical terminal game about auditing big tech claims, gathering receipts and surviving bureaucracy." },
   { name: "ZERO-DAY-DREAD", category: "Games", description: "A satirical cybersecurity dashboard generating fictional advisories and absurd AI panic ratings." },
-  { name: "GameTricks", category: "Games", description: "Explore 26 game tricks in browser labs covering graphics, vehicle physics and a C99 fast inverse square root." },
-  { name: "Demolab", category: "Audio", description: "Demolab v0.9.0 turns data into editable game audio with a curve editor, tracker, Rust CLI and offline WebAssembly studio." },
-  { name: "PQCR", category: "Security", description: "Post-quantum cryptography research. Replay a signed archive offline and compare all 20 decisions and report bytes." }
+  { name: "GameTricks", category: "Games", description: "GameTricks v1.0.0 explores 26 graphics, physics and numerical experiments with side-by-side browser comparisons." },
+  { name: "Demolab", category: "Audio", description: "Demolab v2.0.1 turns editable recipes into game audio with a Rust CLI, WebAssembly studio and cartridge SDK." },
+  { name: "PQCR", category: "Security", description: "Post-quantum cryptography research. Replay a signed archive offline and compare all 20 decisions and report bytes." },
+  { name: "3DLab", category: "Games", description: "3D Lab v2.0.0 connects terrain, physics and animation experiments to Blender assets, Godot examples and a Rust CLI." },
+  { name: "VANILLAJS", category: "Games", description: "VANILLAJS v4.0.0 separates simulation from rendering so developers can replay the same commands at different frame rates." },
+  { name: "WEAPON-MODEL-FOUNDRY", category: "Games", description: "Weapon Model Foundry v2.0.0 lets artists paint fictional game props, inspect silhouettes and export animated GLBs." },
+  { name: "RailShooterLab", category: "Games", description: "Rail Shooter Lab v2.0.0 lets you compare cover and dodge timing across two arcade campaigns at 120 ticks per second." },
+  { name: "Outruin3D", category: "Games", description: "Outruin 3D v2.0.0 combines arcade racing, pursuit and cockpit driving with repeatable braking and handling experiments." },
+  { name: "Level-Edit", category: "Games", description: "Level-Edit v2.0.0 lets designers change a map, test routes with simulated players and take over at the decisive turn." }
 ]);
 
 // Editorial importance: group order and name order are intentional, never alphabetical.
@@ -140,7 +146,7 @@ const PROJECT_GROUPS = Object.freeze([
   {
     id: "experiments", title: "Sound, play & experiments", code: "04",
     note: "Explore the rest: sonification, games, visualisation and assorted computational heresy.",
-    names: ["SPECTRAL", "SONIFICATION", "AIPAP", "res-rag-viz", "TONELAB", "SAW-1", "2DLab", "GAMES", "ARCADE", "QwakeTF", "CorpoWars", "BLOAT-OPS", "LOWBLOWLEGENDS", "QUICKSCOPER", "TrustMeBro", "ZERO-DAY-DREAD", "486", "RANDO", "QNTOY", "C64", "deepseekc64", "syn-son", "jitterbug", "SDMT-TATE-LAB", "VIZ", "GREEN_PR", "HERESY-API", "HERESY", "LCOS", "DORK", "WHOAMI-18437", "BRAINROTLLM", "GameTricks", "Demolab", "PQCR"]
+    names: ["SPECTRAL", "SONIFICATION", "AIPAP", "res-rag-viz", "TONELAB", "SAW-1", "2DLab", "GAMES", "ARCADE", "QwakeTF", "CorpoWars", "BLOAT-OPS", "LOWBLOWLEGENDS", "QUICKSCOPER", "TrustMeBro", "ZERO-DAY-DREAD", "486", "RANDO", "QNTOY", "C64", "deepseekc64", "syn-son", "jitterbug", "SDMT-TATE-LAB", "VIZ", "GREEN_PR", "HERESY-API", "HERESY", "LCOS", "DORK", "WHOAMI-18437", "BRAINROTLLM", "GameTricks", "Demolab", "PQCR", "3DLab", "VANILLAJS", "WEAPON-MODEL-FOUNDRY", "RailShooterLab", "Outruin3D", "Level-Edit"]
   }
 ]);
 const PRIORITY_NAMES = PROJECT_GROUPS.flatMap((group) => group.names);

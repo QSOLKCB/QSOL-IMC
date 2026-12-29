@@ -15,7 +15,12 @@ from unified import search_records
 
 CREDITS = {'BLOCH-100': "罔 rō'nin (@theronin42)", 'COIN-100': 'Sefray セーフ雷 (@Sefray1, IlyaSefray)',
            'HERESY-SEC-030': 'Dr. John Robitaille (DeltaKingZero, 3n0ch)'}
-RELEASE_IDS = {*CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220', 'HERESY-700', 'LAB2D-100',
+GAME_TAGS = {
+    'GAMETRICKS-100': 'v1.0.0', 'LAB2D-200': 'v2.0.0', 'LAB3D-200': 'v2.0.0',
+    'DEMOLAB-201': 'v2.0.1', 'VANILLAJS-400': 'v4.0.0', 'WMF-200': 'v2.0.0',
+    'RSL-200': 'v2.0.0', 'OUTRUIN3D-200': 'v2.0.0', 'LEVEL-EDIT-200': 'v2.0.0',
+}
+RELEASE_IDS = {*GAME_TAGS, *CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220', 'HERESY-700', 'LAB2D-100',
                'DEMOLAB-090', 'PQCR-100'}
 SNAPSHOT_IDS = {'GAMETRICKS-297DC59'}
 PQCR_DOI = '10.6084/m9.figshare.35508883.v1'
@@ -211,7 +216,8 @@ class ObservatoryTests(unittest.TestCase):
         self.assertEqual(head.jsonld['codeRepository'], 'https://github.com/QSOLKCB/GameTricks/tree/' + replay['commit'])
         self.assertIn(b'software/index.html#gametricks', self.files[project['path']])
         self.assertIn(b'https://qsolkcb.github.io/GameTricks/', self.files[sw.INDEX])
-        self.assertNotIn(b'GameTricks/releases/', self.files[sw.INDEX])
+        self.assertNotIn(b'GameTricks/releases/', self.files[project['path']])
+        self.assertIn(b'GameTricks/releases/tag/v1.0.0', self.files[sw.INDEX])
         self.assertIn(b'data-snapshot="GameTricks"', self.files['research/find/index.html'])
         self.assertNotIn('issued', json.loads(citations(row, 'https://qsol-imc.com/')['json'])[0])
 
@@ -250,7 +256,10 @@ class ObservatoryTests(unittest.TestCase):
         for p in releases:
             key, path = p['id'], p['path']
             row = admitted[key]
-            source = later.get(p['name']) or census[p['name']]['release']
+            if key in GAME_TAGS:
+                source = dict(commit=results[key]['commit'], published_at='2026-12-29', tag=GAME_TAGS[key])
+            else:
+                source = later.get(p['name']) or census[p['name']]['release']
             self.assertEqual(p['commit'], source['commit'])
             self.assertEqual(p['commit'], results[key]['commit'])
             self.assertEqual(row['publication_date'], source['published_at'][:10])
@@ -289,6 +298,40 @@ class ObservatoryTests(unittest.TestCase):
             self.assertIn(release_url.encode(), self.files[sw.INDEX])
             self.assertIn(path.removesuffix('index.html').encode(), self.files['sitemap.xml'])
 
+    def test_game_release_pages_and_history(self):
+        index = self.files[sw.INDEX].decode()
+        earlier = {'GAMETRICKS-100': 'GAMETRICKS-297DC59', 'LAB2D-200': 'LAB2D-100',
+                   'DEMOLAB-201': 'DEMOLAB-090'}
+        names = ['3DLab', 'VANILLAJS', 'WEAPON-MODEL-FOUNDRY', 'RailShooterLab', 'Outruin3D', 'Level-Edit']
+        numbers = sw.directory_numbers(self.files)
+        self.assertEqual([numbers[n] for n in names], list(range(103, 109)))
+        assets = []
+        for r in self.data['source_releases']:
+            if r['id'] not in GAME_TAGS:
+                continue
+            slug = r['name'].lower()
+            start = f'<article class="sw-project" id="{slug}"'
+            self.assertEqual(index.count(start), 1)
+            self.assertEqual(index.count(f'href="#{slug}" class="sw-tile"'), 1)
+            article = index.split(start)[1].split('</article>')[0]
+            ids = [part.split('"')[0] for part in article.split('data-edition="')[1:]]
+            self.assertEqual(ids, [r['id']] + ([earlier[r['id']]] if r['id'] in earlier else []))
+            reader = self.files[r['path']].decode()
+            for link in r['resources']:
+                self.assertIn(f'href="{link["url"]}"', reader)
+                self.assertIn(f'href="{link["url"]}"', article)
+            for asset in r['assets']:
+                self.assertIn(asset['sha256'], reader)
+                assets.append(asset)
+        self.assertEqual((len(assets), sum(a['bytes'] for a in assets)), (41, 227471822))
+
+    def test_reject_repeated_release(self):
+        inputs = copy.deepcopy(self.inputs)
+        batch = inputs['research/evidence/SOFTWARE-013/releases.json']['releases']
+        batch.append(batch[0])
+        with self.assertRaisesRegex(ValueError, 'duplicate source accession'):
+            sw.join(inputs, self.selection, self.files)
+
     def test_2dlab_published_assets_and_search(self):
         lab = next(r for r in self.data['source_releases'] if r['id'] == 'LAB2D-100')
         base = 'https://github.com/QSOLKCB/2DLab/releases/download/v1.0.0/'
@@ -323,7 +366,7 @@ class ObservatoryTests(unittest.TestCase):
         self.assertEqual([numbers[name] for name in ('2DLab', 'GameTricks', 'Demolab')], [74, 100, 101])
         self.assertNotIn('CULTography', numbers)
         with self.assertRaises(ValueError):
-            sw.directory_numbers({**self.files, 'app.js': self.files['app.js'].replace(b', "PQCR"]', b']')})
+            sw.directory_numbers({**self.files, 'app.js': self.files['app.js'].replace(b', "Level-Edit"]', b']')})
 
     def test_pqcr_release_and_replay_history(self):
         pkg, = [r for r in self.data['source_releases'] if r['id'] == 'PQCR-100']

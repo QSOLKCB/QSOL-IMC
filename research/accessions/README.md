@@ -141,3 +141,21 @@ The record fingerprint uses sorted JSON object keys, unescaped UTF-8, compact se
 [YTDLP-20261229](https://qsol-imc.com/research/accessions/ytdlp-20261229/) covers two contributions from Trent Slade (@EmergentMonk) that Jody Bruchon merged into master on 29 December 2026 UTC. [PR #28](https://github.com/jbruchon/yt-dlp-enhanced/pull/28) preserves video formats and valid subtitles when VK returns incomplete track data. [PR #31](https://github.com/jbruchon/yt-dlp-enhanced/pull/31) handles numeric versions and Windows updater metadata for enhanced releases. The [Software Observatory](https://qsol-imc.com/research/software/#yt-dlp-enhanced-20261229) separates these merges from the ten contributions in SOFTWARE-010. The merge date identifies the public source changes. DOI status is unknown.
 
 [Credits and scope](../evidence/SOFTWARE-012/README.md) · [Commit register](../evidence/SOFTWARE-012/contributions.json) · [Post-merge CI](../evidence/SOFTWARE-012/checks.json) · [Offline verification](../evidence/SOFTWARE-012/replay.py) · [Site comparison](../evidence/SOFTWARE-012/public-stage-comparison.json)
+
+## SOFTWARE-013 · Nine game development releases
+
+These metadata-only records use the GitHub publication date of 29 December 2026 UTC. The three earlier entries for 2D Lab, GameTricks and Demolab retain their original identifiers. The directory adds projects 103 through 108.
+
+| Project | GitHub release | Cite this edition |
+| --- | --- | --- |
+| #100 · [GameTricks](https://qsol-imc.com/research/software/#gametricks) | [v1.0.0 · The Gauntlet](https://github.com/QSOLKCB/GameTricks/releases/tag/v1.0.0) | [GAMETRICKS-100](https://qsol-imc.com/research/accessions/gametricks-100/) |
+| #74 · [2D Lab](https://qsol-imc.com/research/software/#2dlab) | [v2.0.0 · The Game Making Laboratory](https://github.com/QSOLKCB/2DLab/releases/tag/v2.0.0) | [LAB2D-200](https://qsol-imc.com/research/accessions/lab2d-200/) |
+| #103 · [3D Lab](https://qsol-imc.com/research/software/#3dlab) | [v2.0.0 · The Refinery](https://github.com/QSOLKCB/3DLab/releases/tag/v2.0.0) | [LAB3D-200](https://qsol-imc.com/research/accessions/lab3d-200/) |
+| #101 · [Demolab](https://qsol-imc.com/research/software/#demolab) | [v2.0.1 · The Sound of Independence](https://github.com/QSOLKCB/Demolab/releases/tag/v2.0.1) | [DEMOLAB-201](https://qsol-imc.com/research/accessions/demolab-201/) |
+| #104 · [VANILLAJS](https://qsol-imc.com/research/software/#vanillajs) | [v4.0.0 · The Independent Engine](https://github.com/QSOLKCB/VANILLAJS/releases/tag/v4.0.0) | [VANILLAJS-400](https://qsol-imc.com/research/accessions/vanillajs-400/) |
+| #105 · [Weapon Model Foundry](https://qsol-imc.com/research/software/#weapon-model-foundry) | [v2.0.0 · The Arsenal](https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/tag/v2.0.0) | [WMF-200](https://qsol-imc.com/research/accessions/wmf-200/) |
+| #106 · [Rail Shooter Lab](https://qsol-imc.com/research/software/#railshooterlab) | [v2.0.0 · One Tick Later](https://github.com/QSOLKCB/RailShooterLab/releases/tag/v2.0.0) | [RSL-200](https://qsol-imc.com/research/accessions/rsl-200/) |
+| #107 · [Outruin 3D](https://qsol-imc.com/research/software/#outruin3d) | [v2.0.0 · The Racing Line](https://github.com/QSOLKCB/Outruin3D/releases/tag/v2.0.0) | [OUTRUIN3D-200](https://qsol-imc.com/research/accessions/outruin3d-200/) |
+| #108 · [Level-Edit](https://qsol-imc.com/research/software/#level-edit) | [v2.0.0 · The Blueprint](https://github.com/QSOLKCB/Level-Edit/releases/tag/v2.0.0) | [LEVEL-EDIT-200](https://qsol-imc.com/research/accessions/level-edit-200/) |
+
+[Review and replay](../evidence/SOFTWARE-013/README.md) · [Tag, tree and asset register](../evidence/SOFTWARE-013/releases.json) · [Results](../evidence/SOFTWARE-013/results.json) · [Site comparison](../evidence/SOFTWARE-013/public-stage-comparison.json)

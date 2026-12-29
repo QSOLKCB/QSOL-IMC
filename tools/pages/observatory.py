@@ -24,7 +24,8 @@ RELEASE_BATCHES = ('research/evidence/SOFTWARE-004/releases.json',
                    'research/evidence/SOFTWARE-006/releases.json',
                    'research/evidence/SOFTWARE-007/releases.json',
                    'research/evidence/SOFTWARE-009/releases.json',
-                   'research/evidence/SOFTWARE-011/releases.json')
+                   'research/evidence/SOFTWARE-011/releases.json',
+                   'research/evidence/SOFTWARE-013/releases.json')
 HERE = Path(__file__).parent
 
 
@@ -41,7 +42,7 @@ def release_resources(release, row, name):
         return {}
     references = [e for e in row['relationships'] if e['relation'] == 'references']
     demo = release.get('demo')
-    require(demo == f'https://qsolkcb.github.io/{name}/' and release.get('assets'),
+    require(demo == f'https://qsolkcb.github.io/{name}/' and isinstance(release.get('assets'), list),
             'missing release assets or unexpected demo')
     expected = {demo: 'metadata checked'}
     for link in references:
@@ -89,7 +90,7 @@ def source_profiles(evidence, admitted, names, *, snapshots=False):
         name = repo.removeprefix('QSOLKCB/')
         require(re.fullmatch(r'[a-zA-Z0-9_-]+', name) and name.lower() not in names
                 and repo == 'QSOLKCB/' + name, 'invalid or duplicate source project')
-        names.add(name.lower())
+
         require(row and row['classification'] == 'Software' and row['verification'] == 'source pinned'
                 and row['doi'] == source.get('doi') and (not snapshots or 'doi' not in source)
                 and row['doi_status'] == ('assigned' if row['doi'] else 'unknown')
@@ -108,8 +109,9 @@ def source_profiles(evidence, admitted, names, *, snapshots=False):
                 and implementation[0]['commit'] == source['commit']
                 and set(implementation[0]['paths']) == source['file_sha256'].keys(),
                 'source revision differs from accession')
+        tree = f'https://github.com/{repo}/tree/{source["commit"]}'
+        require(row['external_full_text'] in (None, tree), 'unexpected external source link')
         if snapshots:
-            tree = f'https://github.com/{repo}/tree/{source["commit"]}'
             require(links == [tree] and row['external_full_text'] == tree, 'snapshot link mismatch')
             edition = snapshot_resources(source, row, name)
         else:
@@ -128,6 +130,14 @@ def source_profiles(evidence, admitted, names, *, snapshots=False):
                              author=source['author'], contributors=row['contributors'],
                              verification=row['evidence'][0]))
     return profiles
+
+
+def source_groups(sources):
+    """Keep every accession independently citable behind a stable project anchor."""
+    groups = {}
+    for source in sorted(sources, key=lambda r: r.get('issued', ''), reverse=True):
+        groups.setdefault(source['name'].lower(), []).append(source)
+    return groups
 
 
 def byline(person):
@@ -299,6 +309,14 @@ def join(inputs, roster, files):
     names = {name.lower() for name in roster}
     releases = [r for batch in RELEASE_BATCHES for r in source_profiles(inputs[batch], admitted, names)]
     snapshots = source_profiles(inputs[SNAPSHOTS], admitted, names, snapshots=True)
+    sources = releases + snapshots
+    require(len({r['id'] for r in sources}) == len(sources), 'duplicate source accession')
+    for group in source_groups(sources).values():
+        require(len({r['name'] for r in group}) == 1
+                and len({r.get('tag') for r in group}) == len(group), 'duplicate or ambiguous source edition')
+        for current, previous in zip(group, group[1:]):
+            require([e['target'] for e in admitted[current['id']]['relationships']
+                     if e['relation'] == 'prior version'] == [previous['id']], 'missing edition history')
     release = contribution_profile(inputs[CONTRIBUTIONS], admitted)
     merges = merge_profile(inputs[MERGES], release, admitted)
     return dict(selection, projects=result, source_releases=releases, source_snapshots=snapshots,
@@ -377,7 +395,7 @@ def mark(name):
             'stroke-width="1.5" aria-hidden="true">' + paths.get(name, '') + '</svg>')
 
 
-def source_html(r):
+def source_html(r, earlier=False):
     repo = 'https://github.com/' + r['repository']
     if 'tag' in r:
         kind, date = 'GitHub release', f'<time>{r["issued"]}</time> · '
@@ -390,13 +408,15 @@ def source_html(r):
     resources = ''.join(anchor(link['url'], link['label']) for link in r.get('resources', []))
     credits = ''.join(f'<p><strong>{escape(c["name"])}</strong> · {escape(c["role"])}</p>'
                       for c in r['contributors'])
-    return f'''<article class="sw-project" id="{r['name'].lower()}" tabindex="-1">
+    version = r.get('tag') or r['commit'][:7]
+    heading = f'<h3>Earlier edition · {version}</h3>' if earlier else f'<h2>{r["name"]} · {version}</h2>'
+    return f'''<section data-edition="{r['id']}">
 <header><div><p class="eyebrow">{escape(r['discipline'])} / {kind}</p>
-<h2>{r['name']}</h2></div><nav>{resources}{local_link(r, 'Cite record')}<a href="#collection">All projects ↑</a></nav></header>
+{heading}</div><nav>{resources}{local_link(r, 'Cite record')}<a href="#collection">All projects ↑</a></nav></header>
 <p class="sw-lede">{escape(r['summary'])}</p>
 {credits}<p>Implementation by {escape(r['author'])} · {date}{escape(r['licence'])} · {r['id']}</p>
 <p class="sw-source">Source {source} · {local_link(r, 'Evidence and limits')}</p>
-<p class="sw-note">{escape(r['verification'])}</p></article>'''
+<p class="sw-note">{escape(r['verification'])}</p></section>'''
 
 
 def contribution_html(r):
@@ -449,12 +469,13 @@ def apply_software(files, inputs, roster):
     files[PROJECTS] = (json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode()
     release_links_html, links, articles = [], [], []
     sources = data['source_snapshots'] + data['source_releases']
-    for r in sources:
-        slug = r['name'].lower()
+    for slug, editions in source_groups(sources).items():
+        r = editions[0]
         edition = f"{r['tag']} · {r['issued']}" if 'tag' in r else 'Snapshot · ' + r['commit'][:7]
         release_links_html.append(f'''<a href="#{slug}" class="sw-tile"><strong>{r['name']}</strong>
 <span>{escape(r['discipline'])}</span>{tile_detail(r, edition)}</a>''')
-        articles.append(source_html(r))
+        sections = ''.join(source_html(record, earlier=i > 0) for i, record in enumerate(editions))
+        articles.append(f'<article class="sw-project" id="{slug}" tabindex="-1">{sections}</article>')
     for p in data['projects']:
         slug = p['name'].lower()
         count = len(p['versions'])

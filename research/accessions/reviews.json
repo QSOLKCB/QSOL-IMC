@@ -1666,6 +1666,447 @@
           "evidence": "Report corrections with YTDLP-20261229 and the relevant PR number through QSOL-IMC issues. Preserve earlier evidence in Git."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "GAMETRICKS-100",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "51e78de0ccce79f08e1d858cd3d3a1a116ddc690b316628f570b69b3ed3305cb",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "GAMETRICKS-100 identifies GitHub release 501934416 of QSOLKCB/GameTricks at v1.0.0. The public date uses UTC. DOI status is unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Trent Slade (QSOL-IMC) is credited for the implementation. GitHub lists EmergentMonk as publisher. The source notebook identifies the videos and technical references that inspired the experiments. Their creators retain rights to the original material."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The tag resolves to 4f2cb8705929e9fa1681a0df31b4f0317bd52784. The reconstructed source tree matched 1344ada4cd597cfb51461de6b8d8b1117b4b1280."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The pinned LICENSE contains Apache-2.0. The accession links to external artefacts and preserves the scope of third-party credits."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only public project, release and professional identity information appears in this entry."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The release and its documentation support the feature description. The review establishes byte identity. Runtime and performance claims remain with the project."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "SOFTWARE-013/replay.py verified 141 source files and 0 attached downloads (0 bytes) offline. GitHub supplies the publication metadata."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections through QSOL-IMC issues with GAMETRICKS-100 and the affected tag or filename. Preserve the earlier citation history."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "LAB2D-200",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "c40d76877f9d30f088dc5ec4143a08a774660156e8f74eedeba1a1bf274fd102",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "LAB2D-200 identifies GitHub release 502123778 of QSOLKCB/2DLab at v2.0.0. The public date uses UTC. DOI status is unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Trent Slade (QSOL-IMC) is credited for the implementation. GitHub lists EmergentMonk as publisher. The NOTICE file identifies Level-Edit map and movement adaptations and the modules used in the laboratory."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The tag resolves to c68456334978c852c52258d2df84bbd3499beb19. The reconstructed source tree matched d5dce9dc52288103e0f3f294ea9aab8dffc92564."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The pinned LICENSE contains Apache-2.0. The accession links to external artefacts and preserves the scope of third-party credits."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only public project, release and professional identity information appears in this entry."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The release and its documentation support the feature description. The review establishes byte identity. Runtime and performance claims remain with the project."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "SOFTWARE-013/replay.py verified 301 source files and 7 attached downloads (2,581,893 bytes) offline. GitHub supplies the publication metadata."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections through QSOL-IMC issues with LAB2D-200 and the affected tag or filename. Preserve the earlier citation history."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "LAB3D-200",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "4acc879cdcb49749b4ad8c78532434c3896c1159b1f80098c90d8d489b3f372d",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "LAB3D-200 identifies GitHub release 502067923 of QSOLKCB/3DLab at v2.0.0. The public date uses UTC. DOI status is unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Trent Slade (QSOL-IMC) is credited for the implementation. GitHub lists EmergentMonk as publisher. The source guide and notices trace adapted work from GameTricks, Demolab and other QSOL-IMC projects. Keep the bundled third-party licences."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The tag resolves to b4d36108ecdd020bf985d882b47abc6d28d0f73d. The reconstructed source tree matched 9b1a3d090526a1ace26b93d4206215f392ffe818."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The pinned LICENSE contains Apache-2.0. The accession links to external artefacts and preserves the scope of third-party credits."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only public project, release and professional identity information appears in this entry."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The release and its documentation support the feature description. The review establishes byte identity. Runtime and performance claims remain with the project."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "SOFTWARE-013/replay.py verified 423 source files and 8 attached downloads (16,100,094 bytes) offline. GitHub supplies the publication metadata."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections through QSOL-IMC issues with LAB3D-200 and the affected tag or filename. Preserve the earlier citation history."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "DEMOLAB-201",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "12bb7c9107e7210e0b1d22f0512dde921a40654eec1ac629dbb71ae90f0de31c",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "DEMOLAB-201 identifies GitHub release 502108756 of QSOLKCB/Demolab at v2.0.1. The public date uses UTC. DOI status is unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Trent Slade (QSOL-IMC) is credited for the implementation. GitHub lists EmergentMonk as publisher. The notice credits Gmakyr for adapted speech data, Circuit Overdrive for sequencer design and additional QSOL-IMC influences."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The tag resolves to c7db817bc27b9d4e8434c5ff74847778ab21e912. The reconstructed source tree matched a04c0176e83cbd0c8f963e5b5afed81974c3ae60."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The pinned LICENSE contains Apache-2.0. The accession links to external artefacts and preserves the scope of third-party credits."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only public project, release and professional identity information appears in this entry."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The release and its documentation support the feature description. The review establishes byte identity. Runtime and performance claims remain with the project."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "SOFTWARE-013/replay.py verified 164 source files and 4 attached downloads (155,169,099 bytes) offline. GitHub supplies the publication metadata."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections through QSOL-IMC issues with DEMOLAB-201 and the affected tag or filename. Preserve the earlier citation history."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "VANILLAJS-400",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "876f34916081392fdf2f7438dc8470bbcf21acce0dba32920f932d1bf20a1d33",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "VANILLAJS-400 identifies GitHub release 502628595 of QSOLKCB/VANILLAJS at v4.0.0. The public date uses UTC. DOI status is unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Trent Slade (QSOL-IMC) is credited for the implementation. GitHub lists EmergentMonk as publisher. The project notice describes source adaptations including the VOIDWARD campaign. Retain the dependency and demo notices."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The tag resolves to 5cbb36099015dbc24bd08876a1548447e7d650a3. The reconstructed source tree matched e70135dc055735e45d09fab8247a2983980ec111."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The pinned LICENSE contains Apache-2.0. The accession links to external artefacts and preserves the scope of third-party credits."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only public project, release and professional identity information appears in this entry."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The release and its documentation support the feature description. The review establishes byte identity. Runtime and performance claims remain with the project."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "SOFTWARE-013/replay.py verified 3,215 source files and 5 attached downloads (11,720,721 bytes) offline. GitHub supplies the publication metadata."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections through QSOL-IMC issues with VANILLAJS-400 and the affected tag or filename. Preserve the earlier citation history."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "WMF-200",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "a444ab55b8e61f77ddd782538b8cb61f721a7efdbd22f3c583ca667c7d6b150c",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "WMF-200 identifies GitHub release 502412159 of QSOLKCB/WEAPON-MODEL-FOUNDRY at v2.0.0. The public date uses UTC. DOI status is unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Trent Slade (QSOL-IMC) is credited for the implementation. GitHub lists EmergentMonk as publisher. The workshop builds on PhaseOne. The examples preserve credits for FPSJS, VANILLAJS and the Three.js authors."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The tag resolves to 26cd60fa79ad98a9b0575c8086210de5db332789. The reconstructed source tree matched 09d673f9f96487dd08f57419b54cb89d9aa8efb7."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The pinned LICENSE contains Apache-2.0. The accession links to external artefacts and preserves the scope of third-party credits."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only public project, release and professional identity information appears in this entry."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The release and its documentation support the feature description. The review establishes byte identity. Runtime and performance claims remain with the project."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "SOFTWARE-013/replay.py verified 345 source files and 6 attached downloads (35,057,182 bytes) offline. GitHub supplies the publication metadata."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections through QSOL-IMC issues with WMF-200 and the affected tag or filename. Preserve the earlier citation history."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "RSL-200",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "a680e3637e50be6857e0b7903e4694d518247a9548aee323455d9f37079011fb",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "RSL-200 identifies GitHub release 502220755 of QSOLKCB/RailShooterLab at v2.0.0. The public date uses UTC. DOI status is unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Trent Slade (QSOL-IMC) is credited for the implementation. GitHub lists EmergentMonk as publisher. The project notice credits the adapted QSOL-IMC modules and records the use of OpenAI image generation for title art and distant scenery."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The tag resolves to 226963f2c6d3226a65ed405ff7b77056a9965513. The reconstructed source tree matched f221ab8c8b7518908fd1272402400d481baceb19."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The pinned LICENSE contains Apache-2.0. The accession links to external artefacts and preserves the scope of third-party credits."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only public project, release and professional identity information appears in this entry."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The release and its documentation support the feature description. The review establishes byte identity. Runtime and performance claims remain with the project."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "SOFTWARE-013/replay.py verified 207 source files and 2 attached downloads (2,706,944 bytes) offline. GitHub supplies the publication metadata."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections through QSOL-IMC issues with RSL-200 and the affected tag or filename. Preserve the earlier citation history."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "OUTRUIN3D-200",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "e100e993172f02a443f617fd90d66f1d9fe950501b661e9299430880b2f82823",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "OUTRUIN3D-200 identifies GitHub release 502301871 of QSOLKCB/Outruin3D at v2.0.0. The public date uses UTC. DOI status is unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Trent Slade (QSOL-IMC) is credited for the implementation. GitHub lists EmergentMonk as publisher. The notices describe the VANILLAJS pursuit adaptation and bundled components. The release credits GameTricks and Demolab for driving, graphics and sound work."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The tag resolves to 9764dfc9c898e9b78ddd1e5baf7e44ebfa9d4198. The reconstructed source tree matched 983ac9580d828ee67d6ca212ff9fd5a808ab13ec."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The pinned LICENSE contains Apache-2.0. The accession links to external artefacts and preserves the scope of third-party credits."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only public project, release and professional identity information appears in this entry."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The release and its documentation support the feature description. The review establishes byte identity. Runtime and performance claims remain with the project."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "SOFTWARE-013/replay.py verified 316 source files and 3 attached downloads (523,275 bytes) offline. GitHub supplies the publication metadata."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections through QSOL-IMC issues with OUTRUIN3D-200 and the affected tag or filename. Preserve the earlier citation history."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "LEVEL-EDIT-200",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "6206e81b900a1a0dd3bae6b56bd65f94eab99850ceedbcfa9efa39b8c4c56681",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "LEVEL-EDIT-200 identifies GitHub release 502917737 of QSOLKCB/Level-Edit at v2.0.0. The public date uses UTC. DOI status is unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "Trent Slade (QSOL-IMC) is credited for the implementation. GitHub lists EmergentMonk as publisher. The paired editor includes PhaseOne Relay Lab with its Three.js notices. Selected artwork comes from Weapon Model Foundry."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The tag resolves to e1b2ed6e285d60e750d6f644948851c39df47776. The reconstructed source tree matched 75f488f7457ba117351c504da944db569bc1653a."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The pinned LICENSE contains Apache-2.0. The accession links to external artefacts and preserves the scope of third-party credits."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "Only public project, release and professional identity information appears in this entry."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The release and its documentation support the feature description. The review establishes byte identity. Runtime and performance claims remain with the project."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "SOFTWARE-013/replay.py verified 188 source files and 6 attached downloads (3,612,614 bytes) offline. GitHub supplies the publication metadata."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report corrections through QSOL-IMC issues with LEVEL-EDIT-200 and the affected tag or filename. Preserve the earlier citation history."
+        }
+      ]
     }
   ]
 }

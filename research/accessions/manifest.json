@@ -3882,6 +3882,1247 @@
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"
+    },
+    {
+      "id": "GAMETRICKS-100",
+      "title": "GameTricks — The Gauntlet",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-gametricks",
+        "title": "GameTricks — Experimental game development"
+      },
+      "discipline": "Experimental game development",
+      "classification": "Software",
+      "version": "1.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-29",
+      "registration_date": null,
+      "accession_date": "2026-12-30",
+      "summary": "Slide the comparison across an alpine ridge to see where removing triangles changes its outline. The Gauntlet collects 26 browser experiments on visibility, lighting, tyre grip and numerical methods, with reusable JavaScript and C99 examples.",
+      "keywords": [
+        "GameTricks",
+        "v1.0.0",
+        "The Gauntlet",
+        "Alpine",
+        "fast inverse square root",
+        "occlusion culling",
+        "split friction",
+        "tyre grip",
+        "shadows",
+        "C99",
+        "JavaScript",
+        "4f2cb8705929e9fa1681a0df31b4f0317bd52784",
+        "SOFTWARE-013"
+      ],
+      "subjects": [
+        "Game development",
+        "Experimental game development",
+        "Reproducible software"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/GameTricks",
+          "commit": "4f2cb8705929e9fa1681a0df31b4f0317bd52784",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "ROADMAP.md",
+            "index.html",
+            "docs/SOURCES.md",
+            "docs/RESULTS.md",
+            "docs/R006.md",
+            "src/app.js",
+            "src/grip.js"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "a89d11cea2841b2d589e0b5c1d6739fceb83ce99",
+          "paths": [
+            "research/evidence/SOFTWARE-013/README.md",
+            "research/evidence/SOFTWARE-013/releases.json",
+            "research/evidence/SOFTWARE-013/results.json",
+            "research/evidence/SOFTWARE-013/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/GameTricks/releases/tag/v1.0.0",
+          "label": "GameTricks v1.0.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://qsolkcb.github.io/GameTricks/",
+          "label": "Open live project",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "prior version",
+          "target": "GAMETRICKS-297DC59",
+          "label": "Earlier catalogue entry · Git 297dc59b725e",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/GameTricks/tree/4f2cb8705929e9fa1681a0df31b4f0317bd52784",
+      "verification": "source pinned",
+      "evidence": [
+        "The source archive reproduced the tagged Git tree across 141 files. This release has no separately uploaded assets. The tag identifies the source edition.",
+        "GitHub release 501934416 was published at 2026-12-29T05:54:26Z. The register pins the source revision, tree and selected file hashes."
+      ],
+      "licence": "Apache-2.0",
+      "rights": "Trent Slade / QSOL-IMC and contributors. The source notebook identifies the videos and technical references that inspired the experiments. Their creators retain rights to the original material. Third-party terms remain applicable.",
+      "limitations": [
+        "The tagged source is the archived edition. The live labs can change. Performance results depend on the tested scene and device.",
+        "The live page can change. The archive review checked file integrity without executing the downloads or repeating the project benchmarks. AI assisted with cataloguing and verification. There was no independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "LAB2D-200",
+      "title": "2D Lab — The Game Making Laboratory",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-2dlab",
+        "title": "2D Lab — Game development"
+      },
+      "discipline": "Game development",
+      "classification": "Software",
+      "version": "2.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-29",
+      "registration_date": null,
+      "accession_date": "2026-12-30",
+      "summary": "Move a jump by one simulation tick in Skyline Relay and follow the runner’s ground contact, input buffer and landing. Compare attempts across six scenes, build sprites and terrain in seven workshops, or test strategy rules in three games.",
+      "keywords": [
+        "2DLab",
+        "v2.0.0",
+        "The Game Making Laboratory",
+        "2D Lab",
+        "Skyline Relay",
+        "Tactical Command",
+        "Animation Foundry",
+        "Sprite Workshop",
+        "JavaScript SDK",
+        "Canvas",
+        "WebGL 2",
+        "c68456334978c852c52258d2df84bbd3499beb19",
+        "SOFTWARE-013"
+      ],
+      "subjects": [
+        "Game development",
+        "Reproducible software"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/2DLab",
+          "commit": "c68456334978c852c52258d2df84bbd3499beb19",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "NOTICE",
+            "ROADMAP.md",
+            "index.html",
+            "docs/SDK.md",
+            "src/app.mjs",
+            "examples/sdk/index.html"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "a89d11cea2841b2d589e0b5c1d6739fceb83ce99",
+          "paths": [
+            "research/evidence/SOFTWARE-013/README.md",
+            "research/evidence/SOFTWARE-013/releases.json",
+            "research/evidence/SOFTWARE-013/results.json",
+            "research/evidence/SOFTWARE-013/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/2DLab/releases/tag/v2.0.0",
+          "label": "2DLab v2.0.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://qsolkcb.github.io/2DLab/",
+          "label": "Open live project",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/2DLab-candidate.zip",
+          "label": "Portable ZIP",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/2DLab-candidate.zip.sha256",
+          "label": "ZIP digest",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/2DLab-SDK-1.0.0.zip",
+          "label": "SDK 1.0.0",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/2DLab-SDK-Examples.html",
+          "label": "SDK examples",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/2DLab.html",
+          "label": "Standalone HTML",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/qualification.json",
+          "label": "Qualification",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/SHA256SUMS",
+          "label": "Checksums",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "prior version",
+          "target": "LAB2D-100",
+          "label": "Earlier catalogue entry · 1.0.0",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/2DLab/tree/c68456334978c852c52258d2df84bbd3499beb19",
+      "verification": "source pinned",
+      "evidence": [
+        "The source archive reproduced the tagged Git tree across 301 files. All 7 downloads matched GitHub’s SHA-256 digests. The published checksum list covered the other 6 files.",
+        "GitHub release 502123778 was published at 2026-12-29T09:06:31Z. The register pins the source revision, tree and selected file hashes.",
+        "2DLab-candidate.zip · 813,962 bytes · SHA-256 631e3bf62682d139ccc3e6ff56a4e2676d4441486258a33be27c9cc8668e6164",
+        "2DLab-candidate.zip.sha256 · 86 bytes · SHA-256 24c3e53a4f469607f5051a7355b804f70d98975e9a63e1b83da6c23885393ab2",
+        "2DLab-SDK-1.0.0.zip · 278,654 bytes · SHA-256 4cb013bd31095400886b6738c3fbddbb4349eb93530da860f87bdf235dfc8d84",
+        "2DLab-SDK-Examples.html · 449,776 bytes · SHA-256 245fd00ac9644454c1f03fec2628a6758875b9a670397de4818bb27f52f5df19",
+        "2DLab.html · 1,036,984 bytes · SHA-256 2c211347d30808e6ad1d8e226f34770c8356b3ac2aab251acee22e948afb8d0a",
+        "qualification.json · 1,914 bytes · SHA-256 a147cef84675cdf7e198581af425567eab9268213ce2299de145b0b0cb2ea954",
+        "SHA256SUMS · 517 bytes · SHA-256 7119dd28b0e8d0385c4b1299631e26ebd3771e09adf6d47439f282c71a5ea7e6"
+      ],
+      "licence": "Apache-2.0",
+      "rights": "Trent Slade / QSOL-IMC and contributors. The NOTICE file identifies Level-Edit map and movement adaptations and the modules used in the laboratory. Third-party terms remain applicable.",
+      "limitations": [
+        "The SDK archive has its own version, 1.0.0. The laboratory release is 2.0.0.",
+        "The live page can change. The archive review checked file integrity without executing the downloads or repeating the project benchmarks. AI assisted with cataloguing and verification. There was no independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "LAB3D-200",
+      "title": "3D Lab — The Refinery",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-3dlab",
+        "title": "3D Lab — 3D graphics and simulation"
+      },
+      "discipline": "3D graphics and simulation",
+      "classification": "Software",
+      "version": "2.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-29",
+      "registration_date": null,
+      "accession_date": "2026-12-30",
+      "summary": "Replay a missed gate, fly over a seeded valley or change the surface of the Kite model. The Refinery connects four playable scenes to terrain, lighting and animation experiments, a Rust command line and Godot examples.",
+      "keywords": [
+        "3DLab",
+        "v2.0.0",
+        "The Refinery",
+        "3D Lab",
+        "Kite",
+        "Signal Rush",
+        "Blender",
+        "Godot",
+        "GLB",
+        "Rust",
+        "terrain streaming",
+        "b4d36108ecdd020bf985d882b47abc6d28d0f73d",
+        "SOFTWARE-013"
+      ],
+      "subjects": [
+        "Game development",
+        "3D graphics and simulation",
+        "Reproducible software"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/3DLab",
+          "commit": "b4d36108ecdd020bf985d882b47abc6d28d0f73d",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "NOTICE",
+            "ROADMAP.md",
+            "site/index.html",
+            "docs/SOURCES.md",
+            "docs/QUALIFICATION.md",
+            "cli/src/main.rs",
+            "site/src/app.js"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "a89d11cea2841b2d589e0b5c1d6739fceb83ce99",
+          "paths": [
+            "research/evidence/SOFTWARE-013/README.md",
+            "research/evidence/SOFTWARE-013/releases.json",
+            "research/evidence/SOFTWARE-013/results.json",
+            "research/evidence/SOFTWARE-013/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/3DLab/releases/tag/v2.0.0",
+          "label": "3DLab v2.0.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://qsolkcb.github.io/3DLab/",
+          "label": "Open live project",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/3DLab-Game-Kit.zip",
+          "label": "Game kit",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/3DLab-Godot.zip",
+          "label": "Godot ZIP",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/3DLab.html",
+          "label": "Standalone HTML",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/Kite.blend",
+          "label": "Kite model",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/lab3d-linux-x86_64.tar.gz",
+          "label": "Linux x86-64",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/Portable.zip",
+          "label": "Portable ZIP",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/qualification.json",
+          "label": "Qualification",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/SHA256SUMS",
+          "label": "Checksums",
+          "verification": "bytes checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/3DLab/tree/b4d36108ecdd020bf985d882b47abc6d28d0f73d",
+      "verification": "source pinned",
+      "evidence": [
+        "The source archive reproduced the tagged Git tree across 423 files. All 8 downloads matched GitHub’s SHA-256 digests. The published checksum list covered the other 7 files.",
+        "GitHub release 502067923 was published at 2026-12-29T08:15:38Z. The register pins the source revision, tree and selected file hashes.",
+        "3DLab-Game-Kit.zip · 60,017 bytes · SHA-256 5395cff68f34ee37ac73c56e1b19a8c1b4505d99a4501279269b2898f766ea7f",
+        "3DLab-Godot.zip · 1,144,319 bytes · SHA-256 be6111603480b88c2c59719c6ff78456a6822a7ecac167f943f15e2129f3a224",
+        "3DLab.html · 11,066,153 bytes · SHA-256 06460195f456d8693e5f3bd5a61a9606de4ee998fd22a66acaa774eb25ef78ae",
+        "Kite.blend · 121,050 bytes · SHA-256 659afb1997c84261d20b6153aaa5b7f695a2b92367f39edb73f20bb420106cc0",
+        "lab3d-linux-x86_64.tar.gz · 2,499,772 bytes · SHA-256 c699ea09f32e8d534485f43995aacd51bdb415ad62e60dd880422916837e0359",
+        "Portable.zip · 1,207,133 bytes · SHA-256 19c736b02f922b1a4353d7146bd34e08cac73e6b09cd278d9f6c74886190f908",
+        "qualification.json · 1,073 bytes · SHA-256 48a80e949b57ed1ccce81247857bf56375db3e42c2c0070ed82fa95a05bd9e74",
+        "SHA256SUMS · 577 bytes · SHA-256 c7c2a1be3a46225b4896514c32c6795e01bd235c1abcca7ca8d9fdc217f2d6e9"
+      ],
+      "licence": "Apache-2.0",
+      "rights": "Trent Slade / QSOL-IMC and contributors. The source guide and notices trace adapted work from GameTricks, Demolab and other QSOL-IMC projects. Keep the bundled third-party licences. Third-party terms remain applicable.",
+      "limitations": [
+        "The command line covers selected measurements. Browser rendering and Godot playback have different feature sets.",
+        "The live page can change. The archive review checked file integrity without executing the downloads or repeating the project benchmarks. AI assisted with cataloguing and verification. There was no independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "DEMOLAB-201",
+      "title": "Demolab — The Sound of Independence",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-demolab",
+        "title": "Demolab — Game audio"
+      },
+      "discipline": "Audio and sonification",
+      "classification": "Software",
+      "version": "2.0.1",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-29",
+      "registration_date": null,
+      "accession_date": "2026-12-30",
+      "summary": "Design a sound in the browser, edit its envelope and replay it from a game cartridge. The Sound of Independence shares a Rust synthesis engine across the WebAssembly studio and Linux tools for speech, effects and music.",
+      "keywords": [
+        "Demolab",
+        "v2.0.1",
+        "The Sound of Independence",
+        "procedural audio",
+        "WebAssembly",
+        "Rust",
+        "Relay Run",
+        "Voice Factory",
+        "soundbank",
+        "tracker",
+        "cartridge SDK",
+        "offline audio",
+        "c7db817bc27b9d4e8434c5ff74847778ab21e912",
+        "SOFTWARE-013"
+      ],
+      "subjects": [
+        "Game development",
+        "Audio and sonification",
+        "Reproducible software"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/Demolab",
+          "commit": "c7db817bc27b9d4e8434c5ff74847778ab21e912",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "NOTICE",
+            "ROADMAP.md",
+            "index.html",
+            "docs/QUALIFICATION.md",
+            "Cargo.toml",
+            "src/lib.rs",
+            "sdk/demolab.js"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "a89d11cea2841b2d589e0b5c1d6739fceb83ce99",
+          "paths": [
+            "research/evidence/SOFTWARE-013/README.md",
+            "research/evidence/SOFTWARE-013/releases.json",
+            "research/evidence/SOFTWARE-013/results.json",
+            "research/evidence/SOFTWARE-013/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/Demolab/releases/tag/v2.0.1",
+          "label": "Demolab v2.0.1 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://qsolkcb.github.io/Demolab/",
+          "label": "Open live project",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Demolab/releases/download/v2.0.1/Demolab-v2.0.1-linux-x86_64.tar.gz",
+          "label": "Linux x86-64",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Demolab/releases/download/v2.0.1/Demolab-v2.0.1-qualification.zip",
+          "label": "Qualification ZIP",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Demolab/releases/download/v2.0.1/Demolab-v2.0.1.html",
+          "label": "Standalone HTML",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Demolab/releases/download/v2.0.1/SHA256SUMS",
+          "label": "Checksums",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "prior version",
+          "target": "DEMOLAB-090",
+          "label": "Earlier catalogue entry · 0.9.0",
+          "verification": "source pinned"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/Demolab/tree/c7db817bc27b9d4e8434c5ff74847778ab21e912",
+      "verification": "source pinned",
+      "evidence": [
+        "The source archive reproduced the tagged Git tree across 164 files. All 4 downloads matched GitHub’s SHA-256 digests. The published checksum list covered the other 3 files.",
+        "GitHub release 502108756 was published at 2026-12-29T08:53:45Z. The register pins the source revision, tree and selected file hashes.",
+        "Demolab-v2.0.1-linux-x86_64.tar.gz · 5,050,869 bytes · SHA-256 c24071ed87bf16b46d52fc1b6061db044dbe2cd4d9c9b220eb0f100242d4c175",
+        "Demolab-v2.0.1-qualification.zip · 147,683,079 bytes · SHA-256 e7d277966b651b62a24e24ee4a54900ac726ee49072b0068688428019061e6ba",
+        "Demolab-v2.0.1.html · 2,434,865 bytes · SHA-256 9e4c8b172a645110660d861eeaffbe88a8019461ca54ebf40fc6763a250fcaee",
+        "SHA256SUMS · 286 bytes · SHA-256 f2cb260f6473c3034cd01dee7cc33fdfd0096b6ad7ddd7285e62acb53cc6781c"
+      ],
+      "licence": "Apache-2.0",
+      "rights": "Trent Slade / QSOL-IMC and contributors. The notice credits Gmakyr for adapted speech data, Circuit Overdrive for sequencer design and additional QSOL-IMC influences. Third-party terms remain applicable.",
+      "limitations": [
+        "The native tools target Linux x86-64. Device latency and listening quality require separate evaluation.",
+        "The live page can change. The archive review checked file integrity without executing the downloads or repeating the project benchmarks. AI assisted with cataloguing and verification. There was no independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "VANILLAJS-400",
+      "title": "VANILLAJS — The Independent Engine",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-vanillajs",
+        "title": "VANILLAJS — Game engines"
+      },
+      "discipline": "Game engines",
+      "classification": "Software",
+      "version": "4.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-29",
+      "registration_date": null,
+      "accession_date": "2026-12-30",
+      "summary": "Run the same driving commands at different display rates and locate the first tick where a steering change alters the car’s state. The Independent Engine separates simulation from rendering and exposes replay, authoring and agent tools.",
+      "keywords": [
+        "VANILLAJS",
+        "v4.0.0",
+        "The Independent Engine",
+        "HORIZON",
+        "JavaScript",
+        "fixed timestep",
+        "deterministic replay",
+        "agent SDK",
+        "headless",
+        "Bun",
+        "5cbb36099015dbc24bd08876a1548447e7d650a3",
+        "SOFTWARE-013"
+      ],
+      "subjects": [
+        "Game development",
+        "Game engines",
+        "Reproducible software"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/VANILLAJS",
+          "commit": "5cbb36099015dbc24bd08876a1548447e7d650a3",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "NOTICE",
+            "ROADMAP.md",
+            "index.html",
+            "BUILD_A_GAME.md",
+            "api/agent/index.js",
+            "api/README.md"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "a89d11cea2841b2d589e0b5c1d6739fceb83ce99",
+          "paths": [
+            "research/evidence/SOFTWARE-013/README.md",
+            "research/evidence/SOFTWARE-013/releases.json",
+            "research/evidence/SOFTWARE-013/results.json",
+            "research/evidence/SOFTWARE-013/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/VANILLAJS/releases/tag/v4.0.0",
+          "label": "VANILLAJS v4.0.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://qsolkcb.github.io/VANILLAJS/",
+          "label": "Open live project",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/VANILLAJS/releases/download/v4.0.0/agent.zip",
+          "label": "Agent kit",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/VANILLAJS/releases/download/v4.0.0/authoring.zip",
+          "label": "Authoring kit",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/VANILLAJS/releases/download/v4.0.0/offline.zip",
+          "label": "Offline ZIP",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/VANILLAJS/releases/download/v4.0.0/qualification.json",
+          "label": "Qualification",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/VANILLAJS/releases/download/v4.0.0/SHA256SUMS",
+          "label": "Checksums",
+          "verification": "bytes checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/VANILLAJS/tree/5cbb36099015dbc24bd08876a1548447e7d650a3",
+      "verification": "source pinned",
+      "evidence": [
+        "The source archive reproduced the tagged Git tree across 3,215 files. All 5 downloads matched GitHub’s SHA-256 digests. The published checksum list covered the other 4 files.",
+        "GitHub release 502628595 was published at 2026-12-29T15:53:07Z. The register pins the source revision, tree and selected file hashes.",
+        "agent.zip · 207,047 bytes · SHA-256 4f3225c0e220e72fc9314a7b99dc50f12af81ffadea080c5c4d7198fef93be32",
+        "authoring.zip · 33,218 bytes · SHA-256 4b9bdceab80ec8176c56f3fc5fa7a1567fffed6689fab4b41fba7d00476744ff",
+        "offline.zip · 11,463,038 bytes · SHA-256 7e29bfc5c6ca2b3fb1cc5e7c87e19a11451d6d84be8b1f2381fd414334835bb2",
+        "qualification.json · 17,099 bytes · SHA-256 a79bb66adabca6907c16dbef025726f7a8a25e3e44a5af436a2c1251bdef4be5",
+        "SHA256SUMS · 319 bytes · SHA-256 dc7eae9bb47cdd8f4cfe76560293a05af3cb82b40fa23fc8d1740b213d74d262"
+      ],
+      "licence": "Apache-2.0",
+      "rights": "Trent Slade / QSOL-IMC and contributors. The project notice describes source adaptations including the VOIDWARD campaign. Retain the dependency and demo notices. Third-party terms remain applicable.",
+      "limitations": [
+        "The published replay covers a particular command stream and runtime. Other engines and devices need their own checks.",
+        "The live page can change. The archive review checked file integrity without executing the downloads or repeating the project benchmarks. AI assisted with cataloguing and verification. There was no independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "WMF-200",
+      "title": "Weapon Model Foundry — The Arsenal",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-weapon-model-foundry",
+        "title": "Weapon Model Foundry — Game art and interchange"
+      },
+      "discipline": "Game art and interchange",
+      "classification": "Software",
+      "version": "2.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-29",
+      "registration_date": null,
+      "accession_date": "2026-12-30",
+      "summary": "Paint a fictional prop, check its silhouette at gameplay size and export an animated GLB for another renderer. The Arsenal includes nine original props, 40 silhouettes, Blender sources and an offline workshop.",
+      "keywords": [
+        "WEAPON-MODEL-FOUNDRY",
+        "v2.0.0",
+        "The Arsenal",
+        "Weapon Model Foundry",
+        "game props",
+        "GLB",
+        "Blender",
+        "Three.js",
+        "Godot",
+        "procedural art",
+        "26cd60fa79ad98a9b0575c8086210de5db332789",
+        "SOFTWARE-013"
+      ],
+      "subjects": [
+        "Game development",
+        "Game art and interchange",
+        "Reproducible software"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/WEAPON-MODEL-FOUNDRY",
+          "commit": "26cd60fa79ad98a9b0575c8086210de5db332789",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "ROADMAP.md",
+            "index.html",
+            "examples/NOTICE",
+            "art/README.md",
+            "arsenal.js",
+            "workbench/README.md"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "a89d11cea2841b2d589e0b5c1d6739fceb83ce99",
+          "paths": [
+            "research/evidence/SOFTWARE-013/README.md",
+            "research/evidence/SOFTWARE-013/releases.json",
+            "research/evidence/SOFTWARE-013/results.json",
+            "research/evidence/SOFTWARE-013/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/tag/v2.0.0",
+          "label": "WEAPON-MODEL-FOUNDRY v2.0.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://qsolkcb.github.io/WEAPON-MODEL-FOUNDRY/",
+          "label": "Open live project",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/download/v2.0.0/ASSETS.json",
+          "label": "Asset list",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/download/v2.0.0/Foundry-Blender-v2.0.0.zip",
+          "label": "Blender sources",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/download/v2.0.0/Foundry-offline.zip",
+          "label": "Offline ZIP",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/download/v2.0.0/Foundry-Qualification-v2.0.0.zip",
+          "label": "Qualification ZIP",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/download/v2.0.0/SHA256SUMS",
+          "label": "Checksums",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/download/v2.0.0/Weapon-Model-Foundry-v2.0.0.html",
+          "label": "Standalone HTML",
+          "verification": "bytes checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/tree/26cd60fa79ad98a9b0575c8086210de5db332789",
+      "verification": "source pinned",
+      "evidence": [
+        "The source archive reproduced the tagged Git tree across 345 files. All 6 downloads matched GitHub’s SHA-256 digests. The published checksum list covered the other 5 files.",
+        "GitHub release 502412159 was published at 2026-12-29T13:16:07Z. The register pins the source revision, tree and selected file hashes.",
+        "ASSETS.json · 952 bytes · SHA-256 e09d21b9561af17031f7f0e1cb297717456592f1c44e02eed4f24b0eba12ed00",
+        "Foundry-Blender-v2.0.0.zip · 6,360,945 bytes · SHA-256 ea588161ae9e5d5e41f32c155962a8af1f0880d326de64b4ba52d940b0898caf",
+        "Foundry-offline.zip · 18,057,060 bytes · SHA-256 77a9f7f53e626e3b9733738261774130058566a0b5036a5ea7a1f0fba2d58746",
+        "Foundry-Qualification-v2.0.0.zip · 4,617,725 bytes · SHA-256 5d3e3a316aaa2e78188bb0655910cf2a6f76d186b7a717f1315a80f31dc63e1f",
+        "SHA256SUMS · 455 bytes · SHA-256 26d053038deac79c31556486af3fea05446b663d42aa939602ea7cc427f8a02d",
+        "Weapon-Model-Foundry-v2.0.0.html · 6,020,045 bytes · SHA-256 32d7790086596babcd054fb21f43a61f81cf2863c1930ac1f7051de132d41cbd"
+      ],
+      "licence": "Apache-2.0",
+      "rights": "Trent Slade / QSOL-IMC and contributors. The workshop builds on PhaseOne. The examples preserve credits for FPSJS, VANILLAJS and the Three.js authors. Third-party terms remain applicable.",
+      "limitations": [
+        "The release reports a Godot sampling check at 120 Hz. At 30 and 60 Hz the same playback exceeded tolerance.",
+        "The live page can change. The archive review checked file integrity without executing the downloads or repeating the project benchmarks. AI assisted with cataloguing and verification. There was no independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "RSL-200",
+      "title": "Rail Shooter Lab — One Tick Later",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-railshooterlab",
+        "title": "Rail Shooter Lab — Game simulation"
+      },
+      "discipline": "Game simulation",
+      "classification": "Software",
+      "version": "2.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-29",
+      "registration_date": null,
+      "accession_date": "2026-12-30",
+      "summary": "Compare two runs in Pier Zero or Starwake to see how a single tick changes a dodge or a move into cover. One Tick Later brings replay and agent inspection to two campaigns with 18 stages and six bosses.",
+      "keywords": [
+        "RailShooterLab",
+        "v2.0.0",
+        "One Tick Later",
+        "Rail Shooter Lab",
+        "Pier Zero",
+        "Starwake",
+        "agent SDK",
+        "120 Hz",
+        "arcade",
+        "replay",
+        "226963f2c6d3226a65ed405ff7b77056a9965513",
+        "SOFTWARE-013"
+      ],
+      "subjects": [
+        "Game development",
+        "Game simulation",
+        "Reproducible software"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/RailShooterLab",
+          "commit": "226963f2c6d3226a65ed405ff7b77056a9965513",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "NOTICE",
+            "ROADMAP.md",
+            "site/index.html",
+            "docs/AGENT-SDK.md",
+            "docs/RELEASE-CHECKS.md",
+            "site/src/sim.js"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "a89d11cea2841b2d589e0b5c1d6739fceb83ce99",
+          "paths": [
+            "research/evidence/SOFTWARE-013/README.md",
+            "research/evidence/SOFTWARE-013/releases.json",
+            "research/evidence/SOFTWARE-013/results.json",
+            "research/evidence/SOFTWARE-013/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/RailShooterLab/releases/tag/v2.0.0",
+          "label": "RailShooterLab v2.0.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://qsolkcb.github.io/RailShooterLab/",
+          "label": "Open live project",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/RailShooterLab/releases/download/v2.0.0/RailShooterLab.html",
+          "label": "Standalone HTML",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/RailShooterLab/releases/download/v2.0.0/SHA256SUMS",
+          "label": "Checksums",
+          "verification": "bytes checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/RailShooterLab/tree/226963f2c6d3226a65ed405ff7b77056a9965513",
+      "verification": "source pinned",
+      "evidence": [
+        "The source archive reproduced the tagged Git tree across 207 files. Both downloads matched GitHub’s SHA-256 digests and the checksum file verified the standalone HTML.",
+        "GitHub release 502220755 was published at 2026-12-29T10:30:22Z. The register pins the source revision, tree and selected file hashes.",
+        "RailShooterLab.html · 2,706,858 bytes · SHA-256 1828a0c6a8be15f7c08833140cc9514f88dfc915b0b4978e73381342897cad0f",
+        "SHA256SUMS · 86 bytes · SHA-256 0dcb43fef0ba8ddcc5cb3ece70968fa351348cc7cc1666230e53cfa1e43abe85"
+      ],
+      "licence": "Apache-2.0",
+      "rights": "Trent Slade / QSOL-IMC and contributors. The project notice credits the adapted QSOL-IMC modules and records the use of OpenAI image generation for title art and distant scenery. Third-party terms remain applicable.",
+      "limitations": [
+        "Automated runs describe the tested policies and seeds. They cannot establish difficulty for human players.",
+        "The live page can change. The archive review checked file integrity without executing the downloads or repeating the project benchmarks. AI assisted with cataloguing and verification. There was no independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "OUTRUIN3D-200",
+      "title": "Outruin 3D — The Racing Line",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-outruin3d",
+        "title": "Outruin 3D — Vehicle dynamics and games"
+      },
+      "discipline": "Vehicle dynamics and games",
+      "classification": "Software",
+      "version": "2.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-29",
+      "registration_date": null,
+      "accession_date": "2026-12-30",
+      "summary": "Drive the Jackal GT through Cinder Pass, then compare braking and weight transfer on Mesa Slalom. The Racing Line combines arcade driving, pursuit, cockpit views and repeatable vehicle experiments at 120 ticks per second.",
+      "keywords": [
+        "Outruin3D",
+        "v2.0.0",
+        "The Racing Line",
+        "Outruin 3D",
+        "Jackal GT",
+        "Cinder Pass",
+        "Mesa Slalom",
+        "vehicle dynamics",
+        "pursuit",
+        "telemetry",
+        "9764dfc9c898e9b78ddd1e5baf7e44ebfa9d4198",
+        "SOFTWARE-013"
+      ],
+      "subjects": [
+        "Game development",
+        "Vehicle dynamics and games",
+        "Reproducible software"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/Outruin3D",
+          "commit": "9764dfc9c898e9b78ddd1e5baf7e44ebfa9d4198",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "NOTICE",
+            "ROADMAP.md",
+            "index.html",
+            "vendor/NOTICE",
+            "docs/ENGINEERING.md",
+            "src/pursuit.js",
+            "cli/src/main.rs"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "a89d11cea2841b2d589e0b5c1d6739fceb83ce99",
+          "paths": [
+            "research/evidence/SOFTWARE-013/README.md",
+            "research/evidence/SOFTWARE-013/releases.json",
+            "research/evidence/SOFTWARE-013/results.json",
+            "research/evidence/SOFTWARE-013/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/Outruin3D/releases/tag/v2.0.0",
+          "label": "Outruin3D v2.0.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://qsolkcb.github.io/Outruin3D/",
+          "label": "Open live project",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Outruin3D/releases/download/v2.0.0/ASSETS.json",
+          "label": "Asset list",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Outruin3D/releases/download/v2.0.0/Outruin3D-Offline-v2.0.0.zip",
+          "label": "Offline ZIP",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Outruin3D/releases/download/v2.0.0/SHA256SUMS",
+          "label": "Checksums",
+          "verification": "bytes checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/Outruin3D/tree/9764dfc9c898e9b78ddd1e5baf7e44ebfa9d4198",
+      "verification": "source pinned",
+      "evidence": [
+        "The source archive reproduced the tagged Git tree across 316 files. All 3 downloads matched GitHub’s SHA-256 digests. The published checksum list covered the other 2 files.",
+        "GitHub release 502301871 was published at 2026-12-29T11:42:28Z. The register pins the source revision, tree and selected file hashes.",
+        "ASSETS.json · 2,318 bytes · SHA-256 9072e913ea1c306aacc1ca612e2ea0768635b57943bbaa9e573e26aaa8eab0d9",
+        "Outruin3D-Offline-v2.0.0.zip · 520,784 bytes · SHA-256 6f253be233f7ad1ed82efa3a08342075387764e2919715bcbb2c962ad13544e7",
+        "SHA256SUMS · 173 bytes · SHA-256 de67bd9b7c7581d74b81bce76b170648a0c005a7c4b7453394734663ce54e840"
+      ],
+      "licence": "Apache-2.0",
+      "rights": "Trent Slade / QSOL-IMC and contributors. The notices describe the VANILLAJS pursuit adaptation and bundled components. The release credits GameTricks and Demolab for driving, graphics and sound work. Third-party terms remain applicable.",
+      "limitations": [
+        "The software renderer simplifies lighting and scenery. Frame rate and control feel depend on the device.",
+        "The live page can change. The archive review checked file integrity without executing the downloads or repeating the project benchmarks. AI assisted with cataloguing and verification. There was no independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
+    },
+    {
+      "id": "LEVEL-EDIT-200",
+      "title": "Level-Edit — The Blueprint",
+      "subtitle": null,
+      "authors": [
+        {
+          "name": "Trent Slade",
+          "orcid": "0009-0002-4515-9237",
+          "affiliation": "QSOL-IMC"
+        }
+      ],
+      "contributors": [],
+      "programme": {
+        "id": "software-level-edit",
+        "title": "Level-Edit — Level design and simulation"
+      },
+      "discipline": "Level design and simulation",
+      "classification": "Software",
+      "version": "2.0.0",
+      "doi": null,
+      "doi_status": "unknown",
+      "identifiers": [],
+      "publication_date": "2026-12-29",
+      "registration_date": null,
+      "accession_date": "2026-12-30",
+      "summary": "On Cinder Exchange a tougher enemy can make the short route easier by giving the player time to reload. The Blueprint lets designers locate the decisive turn, take control and compare routes in a browser or through the SDK.",
+      "keywords": [
+        "Level-Edit",
+        "v2.0.0",
+        "The Blueprint",
+        "Level Edit",
+        "Cinder Exchange",
+        "PhaseOne",
+        "Rainline",
+        "AI Kit",
+        "level editor",
+        "JavaScript SDK",
+        "Python SDK",
+        "e1b2ed6e285d60e750d6f644948851c39df47776",
+        "SOFTWARE-013"
+      ],
+      "subjects": [
+        "Game development",
+        "Level design and simulation",
+        "Reproducible software"
+      ],
+      "sources": [
+        {
+          "role": "software implementation",
+          "repository": "QSOLKCB/Level-Edit",
+          "commit": "e1b2ed6e285d60e750d6f644948851c39df47776",
+          "paths": [
+            "README.md",
+            "LICENSE",
+            "ROADMAP.md",
+            "index.html",
+            "tools/pair/NOTICE.txt",
+            "QUALIFICATION.md",
+            "SDK.md",
+            "src/engine.js"
+          ]
+        },
+        {
+          "role": "computational verification supplement",
+          "repository": "QSOLKCB/QSOL-IMC",
+          "commit": "a89d11cea2841b2d589e0b5c1d6739fceb83ce99",
+          "paths": [
+            "research/evidence/SOFTWARE-013/README.md",
+            "research/evidence/SOFTWARE-013/releases.json",
+            "research/evidence/SOFTWARE-013/results.json",
+            "research/evidence/SOFTWARE-013/replay.py"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "relation": "software implementation",
+          "target": "https://github.com/QSOLKCB/Level-Edit/releases/tag/v2.0.0",
+          "label": "Level-Edit v2.0.0 on GitHub",
+          "verification": "source pinned"
+        },
+        {
+          "relation": "references",
+          "target": "https://qsolkcb.github.io/Level-Edit/",
+          "label": "Open live project",
+          "verification": "metadata checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Level-Edit/releases/download/v2.0.0/Level-Edit-AI-Kit.zip",
+          "label": "AI kit",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Level-Edit/releases/download/v2.0.0/Level-Edit-Exporter.zip",
+          "label": "Exporter",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Level-Edit/releases/download/v2.0.0/Level-Edit-PhaseOne.zip",
+          "label": "PhaseOne kit",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Level-Edit/releases/download/v2.0.0/Level-Edit-Qualification.md",
+          "label": "Qualification",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Level-Edit/releases/download/v2.0.0/Level-Edit.html",
+          "label": "Standalone HTML",
+          "verification": "bytes checked"
+        },
+        {
+          "relation": "references",
+          "target": "https://github.com/QSOLKCB/Level-Edit/releases/download/v2.0.0/SHA256SUMS",
+          "label": "Checksums",
+          "verification": "bytes checked"
+        }
+      ],
+      "local_artifacts": "metadata only",
+      "external_full_text": "https://github.com/QSOLKCB/Level-Edit/tree/e1b2ed6e285d60e750d6f644948851c39df47776",
+      "verification": "source pinned",
+      "evidence": [
+        "The source archive reproduced the tagged Git tree across 188 files. All 6 downloads matched GitHub’s SHA-256 digests. The published checksum list covered the other 5 files.",
+        "GitHub release 502917737 was published at 2026-12-29T19:36:10Z. The register pins the source revision, tree and selected file hashes.",
+        "Level-Edit-AI-Kit.zip · 928,068 bytes · SHA-256 6599b8e437c187658446871e1db567acb2391a96749c07b2b2f816ae2256da43",
+        "Level-Edit-Exporter.zip · 943,929 bytes · SHA-256 51e1af909a1567730b5bed1adca828c028b5f2f25e8da2a2b369da52e7c80391",
+        "Level-Edit-PhaseOne.zip · 803,621 bytes · SHA-256 42b545c2759addb4e260d33bc65bdcb542797f51b8045e6c7865c563f8cc85ff",
+        "Level-Edit-Qualification.md · 15,953 bytes · SHA-256 3de161c3041a44badfd44f8aa39becf8eb7b31cd638c02a3439666eb71ed88fe",
+        "Level-Edit.html · 920,599 bytes · SHA-256 c161d2b0527a73051cb8e7f5b351f1f9e29e8aba08f00369896463af9c58727e",
+        "SHA256SUMS · 444 bytes · SHA-256 ec7260f98c4508819c96c4a96f11f2fa2b085cfa2f4cc927a5add2298f62fd64"
+      ],
+      "licence": "Apache-2.0",
+      "rights": "Trent Slade / QSOL-IMC and contributors. The paired editor includes PhaseOne Relay Lab with its Three.js notices. Selected artwork comes from Weapon Model Foundry. Third-party terms remain applicable.",
+      "limitations": [
+        "The Cinder Exchange observation applies to the published scenario and simulated players. Other maps and policies can change the outcome.",
+        "The live page can change. The archive review checked file integrity without executing the downloads or repeating the project benchmarks. AI assisted with cataloguing and verification. There was no independent peer review."
+      ],
+      "editorial_status": "reviewed metadata",
+      "visibility": "metadata only"
     }
   ]
 }

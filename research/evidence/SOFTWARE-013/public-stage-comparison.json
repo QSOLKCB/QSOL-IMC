@@ -1,0 +1,123 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "review": "SOFTWARE-013",
+  "baseline": {
+    "commit": "bea025cd785198f8e0a93cc9a4898afd1ed8baa2",
+    "tree": "bbacbebc7c56fb2c6029fe9f894118b321afe507",
+    "ledger_sha256": "8008503d140e5bb2c9b735e766c64508125a3f1716cb74e7a8d3e8201f3dbdc4",
+    "files": 2322
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "4116188ca26a98de7bd8adf2553e24800479fac14de4802971c26d428895f3b7",
+    "files": 2331,
+    "internal_links_checked": 42430
+  },
+  "comparison": {
+    "method": "Compared all staged paths and SHA-256 digests with main after PR #58. All 34 earlier accession records, reviews and reader pages are unchanged. The restored portable copy matched the full candidate ledger.",
+    "unchanged": 2311,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "app.js",
+        "before": "ec48dd1933fbf1683564b814d408bbc7cf831e27e5d8b62fb8607859761fd7ed",
+        "after": "cceb3994131d804f3c606928de277cefbd60441c494ee2fda8724fff235ca3e0"
+      },
+      {
+        "path": "index.html",
+        "before": "8c6c318df6f4fa9cd4123d31a414b09d2d23b8108a088721c111cc468131b2b7",
+        "after": "42b43f353bcdafbf25af1b0459cb3a4522042349712189e65813289372e94834"
+      },
+      {
+        "path": "research/accessions/index.html",
+        "before": "d76ad277a926c719d103551d19166bb4ec9a7464c5c8670a36e53bffa22b4763",
+        "after": "f94bd02736b788bf2c6510bb67800a93dcdf19ad2eb30e62f5ab694da79056b2"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "4822a90313f714bc7f177e39f1dccd7f3721b923aaa51c8b90dd7d0445add6ba",
+        "after": "0ee65ca279da1a1a13187c2c19b1a2cf2eeac9f052cb05030bc8b1ca06fc2df8"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "b7ac816e9f55cff89f37e9c6bd17b0fee100941573335ce02e2d6bdb5b7a6205",
+        "after": "80b0e1fa45d51c72dad3f86e9da8746fe68ea403cb86a56628223b783295f23f"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "44bae9b760a3827159d3e3049f1719493860f7769b4e74dd8fe837b331f3b201",
+        "after": "53d6509676ff79f2a7bb59d4b7ca441ece426a3271e08522381d583f721ae624"
+      },
+      {
+        "path": "research/find/search.js",
+        "before": "be65ba17ce69194b9bd5cece36574d5098353bf95629515125ba80809082c37f",
+        "after": "4f4ba611bfb711a9c477622820446be44c708c9cc7b0baab8795a2c2987fded5"
+      },
+      {
+        "path": "research/software/index.html",
+        "before": "55d9fad6b3c8286a843f0eb2c0d3bdca4e663bc89264134aa0792eb6d8629a76",
+        "after": "6c67958b620865ceb54b8ad8a2a0adf951b3791d4101d73d35fa62892ace1b5a"
+      },
+      {
+        "path": "research/software/projects.json",
+        "before": "cea881e8050972d1d26b42e608f3af013dc4e8ed00d17e5c972ed5e59f716486",
+        "after": "db4e6458073029df963e825c82970885c327a45ac0f094e3c95df0c4ad0d9920"
+      },
+      {
+        "path": "research/software/software.css",
+        "before": "aa58c22896eb468d832890b4cd8bbca3f8c7e5449278d948442dd4faccab0b3f",
+        "after": "9c9e2bec57d5825315e1656cfbe3af29a6b851500293ac08407db0245e6634d2"
+      },
+      {
+        "path": "sitemap.xml",
+        "before": "7cab3c22df0908d28a44978e5be0c0818abe4863e7bc536d8e98851478892c13",
+        "after": "1c7875faf04d52f3590f06590970ca9bc2d0408725386cae8d2e75154dfc37c5"
+      }
+    ],
+    "added": [
+      {
+        "path": "research/accessions/demolab-201/index.html",
+        "sha256": "ab4b4993e9c2df3412d537cfe65a2996aea39a52d1667e4fbb191be213aae02c"
+      },
+      {
+        "path": "research/accessions/gametricks-100/index.html",
+        "sha256": "cf45732b0b997200716852890159767c14266616fdfad266bbcefce9f7c08baf"
+      },
+      {
+        "path": "research/accessions/lab2d-200/index.html",
+        "sha256": "9b7a7b4344d0ae3acd1374fba1a108f09c839f781d6b6ba9022cc9eddeb1a036"
+      },
+      {
+        "path": "research/accessions/lab3d-200/index.html",
+        "sha256": "99b32035dc563368ff784cbb27f96fa5a579f4d8d3c05430f224875342b74df8"
+      },
+      {
+        "path": "research/accessions/level-edit-200/index.html",
+        "sha256": "c6a4271e9455543be72d94461c4f6a4bd886489ec8ce50238e5d07a8a212f0a5"
+      },
+      {
+        "path": "research/accessions/outruin3d-200/index.html",
+        "sha256": "97e7961ad75030e1bba9e9e27078525d72fecaf882e35be31438d8aa7c6e9d60"
+      },
+      {
+        "path": "research/accessions/rsl-200/index.html",
+        "sha256": "c66572d8ab34b64c2ace15a62f6a26c22f32d160475fac12250933abeba8bda6"
+      },
+      {
+        "path": "research/accessions/vanillajs-400/index.html",
+        "sha256": "a539b36c4615e7891c01ee9562f04d904503ef4ffd3d566a4bf7c1e069d67aef"
+      },
+      {
+        "path": "research/accessions/wmf-200/index.html",
+        "sha256": "5dc09e6ce93e5c1a8d7d292927e3d687fa4d6b273dfc7a28ad711cf2a4c0ec24"
+      }
+    ]
+  },
+  "portable": {
+    "members": 2331,
+    "internal_links_checked": 42430,
+    "bytes": 114201352,
+    "sha256": "f637faefdb4143a19b1f7957b6a6ed2e8d18c3958466762c3e9b8d4d2c0b5413",
+    "fresh_restoration": "PASS"
+  }
+}
