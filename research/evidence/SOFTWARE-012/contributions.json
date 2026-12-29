@@ -1,0 +1,63 @@
+{
+  "schema": "qsol.software.merges.v1",
+  "id": "YTDLP-20261229",
+  "observed_on": "2026-12-30",
+  "repository": "jbruchon/yt-dlp-enhanced",
+  "fork": "QSOLKCB/yt-dlp-enhanced",
+  "submitted_by": "EmergentMonk",
+  "merged_by": "jbruchon",
+  "branch": "master",
+  "previous": {
+    "tag": "2026.12.25-enh",
+    "commit": "84681450f2716094b01d9e7d513d99d8798d6716"
+  },
+  "pulls": [
+    {
+      "number": 28,
+      "issue": 27,
+      "label": "VK subtitle handling",
+      "summary": "Preserve video formats when a subtitle title is null. Skip unusable tracks so a broken entry cannot displace a working subtitle.",
+      "merged_at": "2026-12-29T19:10:34Z",
+      "head": "74c10ecec0115fcb5930652bd0660f7f522ec5b8",
+      "merge": "e62fc29ea51ed567de4de154d50c394e5e68d0cc",
+      "parent": "de951d114a010eb8dd619ef9a51b1f4e86cdf371",
+      "tree": "72cc21bd3bbf63d82e596053990f7628a690112e",
+      "ahead_of_tag": 7,
+      "files": {
+        "test/test_vk.py": "e71aedcca4324f1e1adafa3b7eb3cccc9a2d48ed7abfd4a336c5266ec4397e81",
+        "yt_dlp/extractor/vk.py": "4758ade0e16cf2678bee84f46d14a409a87e0aecacd8337fa9593cc7de75cfcd"
+      },
+      "runs": {
+        "Quick Test": 52593455906,
+        "Release (master)": 52593456002,
+        "Test and lint workflows": 52593456101,
+        "Core Tests": 52593455945
+      }
+    },
+    {
+      "number": 31,
+      "issue": 29,
+      "label": "Windows self-update",
+      "summary": "Compare numeric versions while keeping the -enh tag in download links. Check the Windows executable and publish missing update metadata without overwriting existing files.",
+      "merged_at": "2026-12-29T19:12:04Z",
+      "head": "6c5db249cff3e1c1fd914ed24efc52199236a03c",
+      "merge": "d4a7daa01496a13bbc9526a6dcfe4be97549d663",
+      "parent": "e62fc29ea51ed567de4de154d50c394e5e68d0cc",
+      "tree": "fd7473f0c832ff7ce2d5bf07504b72e4c95ec7da",
+      "ahead_of_tag": 8,
+      "files": {
+        ".github/workflows/enhanced-update.yml": "74a2d3ea5755925b3ddf92e317a1035d501fb81aeab20f1ccbf31a1616cfbbfe",
+        "devscripts/README.md": "0c5252d4db4f4904407b3eb1f8703723ad6bff7ba423654d2bc6833a9538353f",
+        "devscripts/enhanced_release.py": "c5567350ef3956d47c3da4b249580f3690149b1f6d00913068b2e6d1e665d44f",
+        "test/test_enhanced_release.py": "87387408cc70bf291b1094638e2caa3f7df4331017cb5bd413d2f593696d27cb",
+        "yt_dlp/update.py": "a2e87a4715ced39b81cb5c11c8cd0cd84c9521302fa58804b6248b205bd2fd70"
+      },
+      "runs": {
+        "Test and lint workflows": 52593721574,
+        "Release (master)": 52593721586,
+        "Quick Test": 52593721900,
+        "Core Tests": 52593721434
+      }
+    }
+  ]
+}

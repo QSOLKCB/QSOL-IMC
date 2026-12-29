@@ -1,0 +1,431 @@
+{
+  "schema": "qsol.software.push-checks.v1",
+  "repository": "jbruchon/yt-dlp-enhanced",
+  "observed_on": "2026-12-30",
+  "event": "push",
+  "branch": "master",
+  "checks": [
+    {
+      "merge": "e62fc29ea51ed567de4de154d50c394e5e68d0cc",
+      "name": "Quick Test",
+      "id": 52593455906,
+      "conclusion": "success",
+      "jobs": [
+        {
+          "id": 162740627451,
+          "name": "Core test",
+          "conclusion": "success",
+          "passed": 1943,
+          "skipped": 640,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        },
+        {
+          "id": 162740628196,
+          "name": "Code check",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "merge": "e62fc29ea51ed567de4de154d50c394e5e68d0cc",
+      "name": "Release (master)",
+      "id": 52593456002,
+      "conclusion": "skipped",
+      "jobs": [
+        {
+          "id": 162740630821,
+          "name": "Publish GitHub release",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 162740632763,
+          "name": "Publish to PyPI",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "merge": "e62fc29ea51ed567de4de154d50c394e5e68d0cc",
+      "name": "Test and lint workflows",
+      "id": 52593456101,
+      "conclusion": "success",
+      "jobs": [
+        {
+          "id": 162740628546,
+          "name": "Run zizmor",
+          "conclusion": "success"
+        },
+        {
+          "id": 162740628992,
+          "name": "Check workflows",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "merge": "e62fc29ea51ed567de4de154d50c394e5e68d0cc",
+      "name": "Core Tests",
+      "id": 52593455945,
+      "conclusion": "success",
+      "jobs": [
+        {
+          "id": 162740628044,
+          "name": "Core tests (ubuntu-latest, 3.14)",
+          "conclusion": "success",
+          "passed": 2409,
+          "skipped": 174,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        },
+        {
+          "id": 162740628350,
+          "name": "Core tests (ubuntu-latest, 3.15)",
+          "conclusion": "success",
+          "passed": 2409,
+          "skipped": 174,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        },
+        {
+          "id": 162740628383,
+          "name": "Core tests (windows-latest, 3.14)",
+          "conclusion": "success",
+          "passed": 2330,
+          "skipped": 253,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        },
+        {
+          "id": 162740628397,
+          "name": "Core tests (ubuntu-latest, 3.12)",
+          "conclusion": "success",
+          "passed": 2409,
+          "skipped": 174,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        },
+        {
+          "id": 162740628398,
+          "name": "Core tests (windows-latest, 3.11)",
+          "conclusion": "success",
+          "passed": 2330,
+          "skipped": 253,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        },
+        {
+          "id": 162740628417,
+          "name": "Core tests (ubuntu-latest, pypy-3.11)",
+          "conclusion": "success",
+          "passed": 2311,
+          "skipped": 272,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        },
+        {
+          "id": 162740628464,
+          "name": "Core tests (windows-latest, 3.12)",
+          "conclusion": "success",
+          "passed": 2330,
+          "skipped": 253,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        },
+        {
+          "id": 162740628476,
+          "name": "Core tests (windows-latest, pypy-3.11)",
+          "conclusion": "success",
+          "passed": 2292,
+          "skipped": 291,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        },
+        {
+          "id": 162740628518,
+          "name": "Core tests (ubuntu-latest, pypy-3.12)",
+          "conclusion": "success",
+          "passed": 2311,
+          "skipped": 272,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        },
+        {
+          "id": 162740628524,
+          "name": "Core tests (windows-latest, 3.15)",
+          "conclusion": "success",
+          "passed": 2330,
+          "skipped": 253,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        },
+        {
+          "id": 162740628525,
+          "name": "Core tests (windows-latest, pypy-3.12)",
+          "conclusion": "success",
+          "passed": 2294,
+          "skipped": 289,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        },
+        {
+          "id": 162740628530,
+          "name": "Core tests (ubuntu-latest, 3.13)",
+          "conclusion": "success",
+          "passed": 2409,
+          "skipped": 174,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        },
+        {
+          "id": 162740628634,
+          "name": "Core tests (windows-latest, 3.13)",
+          "conclusion": "success",
+          "passed": 2330,
+          "skipped": 253,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 0,
+          "reruns": 0
+        }
+      ]
+    },
+    {
+      "merge": "d4a7daa01496a13bbc9526a6dcfe4be97549d663",
+      "name": "Test and lint workflows",
+      "id": 52593721574,
+      "conclusion": "success",
+      "jobs": [
+        {
+          "id": 162741547601,
+          "name": "Check workflows",
+          "conclusion": "success"
+        },
+        {
+          "id": 162741548089,
+          "name": "Run zizmor",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "merge": "d4a7daa01496a13bbc9526a6dcfe4be97549d663",
+      "name": "Release (master)",
+      "id": 52593721586,
+      "conclusion": "skipped",
+      "jobs": [
+        {
+          "id": 162741618986,
+          "name": "Publish to PyPI",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 162741645447,
+          "name": "Publish GitHub release",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "merge": "d4a7daa01496a13bbc9526a6dcfe4be97549d663",
+      "name": "Quick Test",
+      "id": 52593721900,
+      "conclusion": "success",
+      "jobs": [
+        {
+          "id": 162742017825,
+          "name": "Core test",
+          "conclusion": "success",
+          "passed": 1951,
+          "skipped": 640,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        },
+        {
+          "id": 162742017872,
+          "name": "Code check",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "merge": "d4a7daa01496a13bbc9526a6dcfe4be97549d663",
+      "name": "Core Tests",
+      "id": 52593721434,
+      "conclusion": "success",
+      "jobs": [
+        {
+          "id": 162747218676,
+          "name": "Core tests (ubuntu-latest, pypy-3.11)",
+          "conclusion": "success",
+          "passed": 2319,
+          "skipped": 272,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        },
+        {
+          "id": 162747218968,
+          "name": "Core tests (ubuntu-latest, 3.15)",
+          "conclusion": "success",
+          "passed": 2417,
+          "skipped": 174,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        },
+        {
+          "id": 162747218970,
+          "name": "Core tests (windows-latest, 3.15)",
+          "conclusion": "success",
+          "passed": 2338,
+          "skipped": 253,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        },
+        {
+          "id": 162747219033,
+          "name": "Core tests (windows-latest, 3.12)",
+          "conclusion": "success",
+          "passed": 2338,
+          "skipped": 253,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        },
+        {
+          "id": 162747219035,
+          "name": "Core tests (ubuntu-latest, 3.14)",
+          "conclusion": "success",
+          "passed": 2417,
+          "skipped": 174,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        },
+        {
+          "id": 162747219094,
+          "name": "Core tests (windows-latest, 3.14)",
+          "conclusion": "success",
+          "passed": 2338,
+          "skipped": 253,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        },
+        {
+          "id": 162747219110,
+          "name": "Core tests (windows-latest, 3.13)",
+          "conclusion": "success",
+          "passed": 2338,
+          "skipped": 253,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        },
+        {
+          "id": 162747219132,
+          "name": "Core tests (ubuntu-latest, pypy-3.12)",
+          "conclusion": "success",
+          "passed": 2319,
+          "skipped": 272,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        },
+        {
+          "id": 162747219144,
+          "name": "Core tests (windows-latest, pypy-3.11)",
+          "conclusion": "success",
+          "passed": 2300,
+          "skipped": 291,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        },
+        {
+          "id": 162747219147,
+          "name": "Core tests (ubuntu-latest, 3.13)",
+          "conclusion": "success",
+          "passed": 2417,
+          "skipped": 174,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        },
+        {
+          "id": 162747219268,
+          "name": "Core tests (windows-latest, 3.11)",
+          "conclusion": "success",
+          "passed": 2338,
+          "skipped": 253,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        },
+        {
+          "id": 162747219301,
+          "name": "Core tests (ubuntu-latest, 3.12)",
+          "conclusion": "success",
+          "passed": 2417,
+          "skipped": 174,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        },
+        {
+          "id": 162747219883,
+          "name": "Core tests (windows-latest, pypy-3.12)",
+          "conclusion": "success",
+          "passed": 2302,
+          "skipped": 289,
+          "deselected": 5984,
+          "vk_passed": 5,
+          "enhanced_release_passed": 8,
+          "reruns": 0
+        }
+      ]
+    }
+  ]
+}
