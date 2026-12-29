@@ -3588,8 +3588,8 @@
       "discipline": "Computer science",
       "classification": "Software",
       "version": "1.0.0",
-      "doi": null,
-      "doi_status": "unknown",
+      "doi": "10.6084/m9.figshare.35508883.v1",
+      "doi_status": "assigned",
       "identifiers": [],
       "publication_date": "2026-12-29",
       "registration_date": null,
@@ -3688,13 +3688,15 @@
       "evidence": [
         "Local, CI and workstation runs matched all 20 decisions and first failures, reproducing the same 15,327-byte report. Four original cases passed and 16 altered cases failed at the expected check.",
         "The offline audit retained the earlier unsupported attempt and linked it to its successful correction. A fresh live replay also matched all 20 cases.",
-        "The release tree passed 110 regression tests. The portable kit SHA-256 is 2e94197fb85326355ff0907134cc62ac0ba4165976ff3f83c923cb4518f0ab47."
+        "The release tree passed 110 regression tests. The portable kit SHA-256 is 2e94197fb85326355ff0907134cc62ac0ba4165976ff3f83c923cb4518f0ab47.",
+        "The depositor confirmed four files in Figshare version 1: the v1.0.0 source archive, PQCR-006 replay kit, guide and SHA-256 checksums. The DOI resolves to Figshare software item 35508883. File checks cover the prepared copies."
       ],
       "licence": "MPL-2.0",
-      "rights": "Trent Slade / QSOL-IMC. The software is available under MPL-2.0. External standards, test data and provider libraries retain their respective terms.",
+      "rights": "Trent Slade / QSOL-IMC. The tagged source includes MPL-2.0. The depositor reports CC BY 4.0 for the Figshare item. External standards, test data and provider libraries retain their respective terms.",
       "limitations": [
         "The three successful records share the same provider binaries. The replay covers the public signed archive only. It does not repeat the other studies or certify deployment security.",
-        "AI assisted with metadata and verification. These checks have no independent peer review."
+        "AI assisted with metadata and verification. These checks have no independent peer review.",
+        "The Figshare file list and licence are depositor-reported. The hosted bytes have not been independently compared with the prepared files."
       ],
       "editorial_status": "reviewed metadata",
       "visibility": "metadata only"

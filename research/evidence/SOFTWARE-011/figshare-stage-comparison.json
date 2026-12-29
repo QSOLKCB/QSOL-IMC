@@ -1,0 +1,61 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "review": "SOFTWARE-011 · Figshare DOI",
+  "baseline": {
+    "commit": "156ccd79d9d7aa2c4fdacc21550e2784b6202e20",
+    "tree": "74293bfd41ff3e0a2796e026429321fe89271780",
+    "ledger_sha256": "dc80a4471ee70e434aeb0ae414943e06ad192879708cb698a504c47c89a47594",
+    "files": 2321
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "7d0690e134e709f40fcc6cdd79ddc42c84dddb6b1390c6104effcd503d5cfacb",
+    "files": 2321,
+    "internal_links_checked": 42160
+  },
+  "comparison": {
+    "method": "Compared every staged path and SHA-256 digest with merged PR #56. Only PQCR-100 changed among the 33 accession records, reviews and reader pages. The restored portable edition matches the candidate ledger.",
+    "unchanged": 2315,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "b0576a191167687481c301d769589cf3cc750a44d57ecc6d9653b415b82c2893",
+        "after": "e2e8f1d821a524942335c00d5ac220ac7464176b299e733559223ce4a2b1a5d0"
+      },
+      {
+        "path": "research/accessions/pqcr-100/index.html",
+        "before": "129039c2cff3bb0ea19b0a371aabaccbd076562574ec7ee91f5c3d5eaaebee62",
+        "after": "a44fbf5b220e6bb6678d5f37ffca70aa3e7e9bdabbb38b3e13c9311672c26365"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "dc6377b94c516323d9c325befea79f0bcb817ca3910e5b2b5aa88bed8351f786",
+        "after": "f10c5b3510dd3fd3efe058726c7784f9465e3b56ce8533f756b021b005f79b07"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "4711c505fb7051ecff7df2c88b83ab4cf4abcdfd41824fb798ab11547c85d555",
+        "after": "f85d8d0041bb3f2802f09b8282b2de2f18cce09afbc3e52aab04bfed9bfdffc4"
+      },
+      {
+        "path": "research/software/index.html",
+        "before": "554942faad8b96940427fa6bd3cacd8d5cfa98bb13561d8e529d277258e27782",
+        "after": "6b31bbecd79828da05284f62e325d811d0abf5e0edf6a80d4ae3a46c6f8dcb2c"
+      },
+      {
+        "path": "research/software/projects.json",
+        "before": "e5f4adcd8b7aed2c81f58c29fb640d25ad9d2bc0a7ac1381ef662adb1affe3c7",
+        "after": "8cfe84012effda58738f026fc8d8006f79fd7e8bf04d5aa86c94b5010e8738ce"
+      }
+    ],
+    "added": []
+  },
+  "portable": {
+    "members": 2321,
+    "internal_links_checked": 42160,
+    "bytes": 114129888,
+    "sha256": "a57b3edc3ae9dff7c961ecb7dfebc40ef71509a9fc338c3d5d28810f77423ac2",
+    "fresh_restoration": "PASS"
+  }
+}

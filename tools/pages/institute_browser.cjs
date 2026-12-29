@@ -424,6 +424,7 @@ async function checkSoftware(page, base, catalogue) {
   const checks = [];
   for (const [query, slug] of [['#100', 'gametricks'], ['100', 'gametricks'], ['#101', 'demolab'],
                               ['101', 'demolab'], ['#102', 'pqcr'], ['102', 'pqcr'],
+                              ['10.6084/m9.figshare.35508883.v1', 'pqcr'],
                               ['#74', '2dlab'], ['04', 'galaxy']]) {
     await input.fill(query);
     assert.deepEqual(await visible.evaluateAll(nodes => nodes.map(n => n.id)), [slug], query);
@@ -493,7 +494,13 @@ async function checkSoftware(page, base, catalogue) {
     for (const resource of release.resources || []) assert(urls.includes(resource.url));
     await article.getByRole('link', {name: 'Cite record', exact: true}).click();
     assert.equal(page.url(), new URL(release.path, base).href);
-    assert.equal(await page.locator('meta[name="citation_doi"]').count(), 0);
+    const citation = page.locator('meta[name="citation_doi"]');
+    if (release.doi) {
+      assert(urls.includes('https://doi.org/' + release.doi));
+      assert.equal(await citation.getAttribute('content'), release.doi);
+    } else {
+      assert.equal(await citation.count(), 0);
+    }
     await page.getByRole('link', {name: release.name + ' · Software observatory', exact: true}).click();
     await page.waitForURL(target + '#' + slug);
     await page.goto(search);
@@ -622,6 +629,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
               assert(files.has(destination), 'search points outside existing publication pages');
             }
             const required = {
+              '10.6084/m9.figshare.35508883.v1': 'PQCR-100',
               PQCR: 'PQCR-100', 'ML-DSA-65': 'PQCR-100', 'PQCR-006-R3': 'PQCR-100',
               Demolab: 'DEMOLAB-090', 'Ion trail': 'DEMOLAB-090', 'Relay Run': 'DEMOLAB-090',
               '2026.12.25-enh': 'YTDLP-20261225-ENH', LibreWolf: 'YTDLP-20261225-ENH',

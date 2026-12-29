@@ -1574,12 +1574,12 @@
       "policy_version": "1.0.0",
       "record_id": "PQCR-100",
       "scope": "ARCHIVE-008 Pages metadata only",
-      "record_sha256": "0fd7ce48e5335455e37669d466d7eadb66a3819246324115412eb18e555554b2",
+      "record_sha256": "abb5e7ec32d95c27ec6cd15333a7a80e5959c72a23587fc3a1dd955bd5d4d961",
       "checks": [
         {
           "id": "identity",
           "state": "pass",
-          "evidence": "GitHub release 501916804 identifies PQCR v1.0.0, published on 29 December 2026 UTC. The version DOI is unknown."
+          "evidence": "GitHub release 501916804 identifies PQCR v1.0.0, published on 29 December 2026 UTC. The depositor supplied 10.6084/m9.figshare.35508883.v1, which redirected to Figshare software item 35508883, version 1."
         },
         {
           "id": "attribution",
@@ -1589,12 +1589,12 @@
         {
           "id": "provenance",
           "state": "pass",
-          "evidence": "SOFTWARE-011 records the release commit and tree, 25 file digests and a separate verification commit."
+          "evidence": "SOFTWARE-011 records the release commit and tree, 25 file digests and a separate verification commit. The depositor confirmed the four-file software deposit. The hosted files were unavailable for comparison."
         },
         {
           "id": "rights",
           "state": "pass",
-          "evidence": "The tagged LICENSE specifies MPL-2.0. Pages carries metadata and external links only. Third-party terms remain separate."
+          "evidence": "The tagged LICENSE specifies MPL-2.0. The depositor reports a CC BY 4.0 selection on Figshare. Pages publishes metadata and links only. Third-party terms remain separate."
         },
         {
           "id": "privacy",

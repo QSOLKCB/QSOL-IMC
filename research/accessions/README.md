@@ -132,6 +132,6 @@ The record fingerprint uses sorted JSON object keys, unescaped UTF-8, compact se
 
 ## SOFTWARE-011 · PQCR v1.0.0 — THE REPRODUCIBLE ARCHIVE
 
-[PQCR-100](https://qsol-imc.com/research/accessions/pqcr-100/) identifies Trent Slade’s tagged software and research evidence. [Directory project #102](https://qsol-imc.com/research/software/#pqcr) links to the same edition. The local record carries metadata, with the public replay kit in the tagged source. The audit preserves the unsupported attempt, its correction and two further successful runs.
+[PQCR-100](https://qsol-imc.com/research/accessions/pqcr-100/) identifies Trent Slade’s tagged software and research evidence. [Figshare DOI 10.6084/m9.figshare.35508883.v1](https://doi.org/10.6084/m9.figshare.35508883.v1) identifies version 1 of the four-file software deposit. [Directory project #102](https://qsol-imc.com/research/software/#pqcr) links to the same edition. The local record carries metadata, with the public replay kit in the tagged source. The audit preserves the unsupported attempt, its correction and two further successful runs.
 
 [Attribution and replay](../evidence/SOFTWARE-011/README.md) · [Source hashes](../evidence/SOFTWARE-011/releases.json) · [Audit results](../evidence/SOFTWARE-011/results.json) · [Site comparison](../evidence/SOFTWARE-011/public-stage-comparison.json)

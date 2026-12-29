@@ -87,7 +87,7 @@ Find any of the **102 curated projects** in the [directory](https://qsol-imc.com
 
 **[#102 · PQCR v1.0.0 — THE REPRODUCIBLE ARCHIVE](https://qsol-imc.com/research/software/#pqcr)** asks whether another computer can reproduce a signed archive’s verification report. The local, CI and Ubuntu workstation runs agreed on all 20 decisions and first failures. Each reproduced the same 15,327 bytes using the same provider binaries. The audit also preserves the initial unsupported attempt and its correction.
 
-[Release](https://github.com/QSOLKCB/PQCR/releases/tag/v1.0.0) · [Cite PQCR-100](https://qsol-imc.com/research/accessions/pqcr-100/) · [Audit the four records offline](research/evidence/SOFTWARE-011/README.md)
+[Release](https://github.com/QSOLKCB/PQCR/releases/tag/v1.0.0) · [Figshare DOI 10.6084/m9.figshare.35508883.v1](https://doi.org/10.6084/m9.figshare.35508883.v1) · [Cite PQCR-100](https://qsol-imc.com/research/accessions/pqcr-100/) · [Audit the four records offline](research/evidence/SOFTWARE-011/README.md)
 
 **[Ten contributions to yt-dlp-enhanced](https://qsol-imc.com/research/software/#yt-dlp-enhanced)** · Jody Bruchon’s [2026.12.25-enh release](https://github.com/jbruchon/yt-dlp-enhanced/releases/tag/2026.12.25-enh) includes ten pull requests from Trent Slade (@EmergentMonk). Explore the changes from HTTP byte ranges to Linux LibreWolf profiles, [cite the contributions](https://qsol-imc.com/research/accessions/ytdlp-20261225-enh/) or [check the merge history](research/evidence/SOFTWARE-010/README.md).
 
