@@ -1,0 +1,57 @@
+{
+  "record_id": "DE-004",
+  "title": "SWARM IT! II: Eight Agents, One Polymath and a Very Nervous GitHub Account",
+  "version": "1.0.0",
+  "prepared": "2026-12-29",
+  "author": "Trent Slade (QSOL-IMC)",
+  "licence": "CC BY 4.0 covers original contributions. Third-party material, interface elements and fonts retain their own terms. See README.md in the research ZIP.",
+  "files": [
+    {
+      "name": "DE-004-SWARM-IT-II-v1.0.0.pdf",
+      "bytes": 1344404,
+      "sha256": "c53fb6f2356c0edf03916267446ae90b62619befb9373febef6913b80f67a80a"
+    },
+    {
+      "name": "DE-004-SWARM-IT-II-v1.0.0.zip",
+      "bytes": 1282901,
+      "sha256": "41083386b662d15abc5e74cb98bb018a8004120f3949f2abb5c2d94fb61d0ee1"
+    }
+  ],
+  "source": "The original DE-004 v1.0.0 research package supplies the preserved nine-page PDF, editable manuscript and evidence. The accompanying PDF supplied for cataloguing is recorded separately for comparison.",
+  "comparison_pdf": {
+    "bytes": 1369401,
+    "sha256": "67fd742712265eaccd4207ae1ee979013e722655ba9f9317c1dd52e0cdc68f0f"
+  },
+  "primary_sources": [
+    {
+      "id": "S",
+      "file": "evidence/desktop.webp",
+      "bytes": 168556,
+      "sha256": "be2d0eb0b8d2015b3da64e1b9979b72ce71498e86d93f809636153e771b0f4e7"
+    },
+    {
+      "id": "N",
+      "file": "evidence/field-record.md",
+      "bytes": 3167,
+      "sha256": "82ac1b07fc60a73074e1dd593f3caffcf9eeaac1a780fac8894678963cba65f8"
+    },
+    {
+      "id": "P",
+      "file": "evidence/pulls.json",
+      "bytes": 11923,
+      "sha256": "a66fb9de222ba3768638b5d618f4095c7f3dabd316ab68accdd4778a921952c6"
+    },
+    {
+      "id": "R",
+      "file": "evidence/review.json",
+      "bytes": 4992,
+      "sha256": "6ec0c920638c06803d15884125fa5ccc64eeb9dd56048611539df734b99d999f"
+    }
+  ],
+  "verification": [
+    "The report and Markdown manuscript matched the original ZIP members byte for byte. All 11 entries in SHA256SUMS passed. The comparison PDF differs in bytes. All nine pages matched in extracted text, link destinations and rendered pixels at 108 dpi using PyMuPDF 1.26.6.",
+    "Running python3 -B verify.py after extraction checked the desktop hash, eight terminal positions, the order of the eight briefs, 12 pull requests and the parent revisions of four implementation proposals.",
+    "The eight roadmap proposals were open together for 832 seconds. Their merges spanned 72 seconds. The four first implementation proposals overlapped in two pairs for 290 and 185 seconds. The cutoff was the end of the displayed minute, 10:30:59 ACDT.",
+    "The separate 2DLab #16 example links the successful job and review to the same commit. They are 114 seconds apart. Of 16 column counts for sixteen padded frames, one and sixteen exceed the 1,024-pixel limit. The verifier checks the recorded events and arithmetic offline. It does not rerun the browser test or measure model concurrency."
+  ]
+}
