@@ -1,0 +1,77 @@
+{
+  "schema": "qsol.software.releases.v1",
+  "observed_on": "2026-12-30",
+  "releases": [
+    {
+      "id": "PQCR-200",
+      "repository": "QSOLKCB/PQCR",
+      "title": "PQCR — Post-Quantum Cryptography Research: The Portable Crypto-Agility Record",
+      "version": "2.0.0",
+      "author": "Trent Slade",
+      "licence": "MPL-2.0",
+      "github_release_id": 503070221,
+      "tag": "v2.0.0",
+      "release_url": "https://github.com/QSOLKCB/PQCR/releases/tag/v2.0.0",
+      "published_at": "2026-12-29T21:45:44Z",
+      "commit": "d82742926a4534273084f61d7c86482a363daba7",
+      "tree": "d81d17335c75303d1786f0b5c21a05b5e3106c3a",
+      "assets": [
+        {
+          "name": "PQCR-202-v1.zip",
+          "bytes": 615825,
+          "sha256": "0590064e9be5333a98866b976300ae1a4bd4db6f1a00fa39841c66a0a22bac07",
+          "url": "https://github.com/QSOLKCB/PQCR/releases/download/v2.0.0/PQCR-202-v1.zip"
+        },
+        {
+          "name": "PQCR-202-verify.py",
+          "bytes": 10989,
+          "sha256": "f09c280328484fa46d002a25a50ce6457da92da5ad5606fdcb5ad850af48128b",
+          "url": "https://github.com/QSOLKCB/PQCR/releases/download/v2.0.0/PQCR-202-verify.py"
+        },
+        {
+          "name": "PQCR-v2.0.0-Operator-Kit.zip",
+          "bytes": 228785,
+          "sha256": "a75570bf217ef01cece9613767e33893f036b85bf6048e397be4a5a74d5b778a",
+          "url": "https://github.com/QSOLKCB/PQCR/releases/download/v2.0.0/PQCR-v2.0.0-Operator-Kit.zip"
+        },
+        {
+          "name": "PQCR-v2.0.0-Qualification.zip",
+          "bytes": 893435,
+          "sha256": "0d27ca752d315b6c285fa5387649f80f3c6a49ff53f07a93556767a6a8c0f7d0",
+          "url": "https://github.com/QSOLKCB/PQCR/releases/download/v2.0.0/PQCR-v2.0.0-Qualification.zip"
+        },
+        {
+          "name": "PQCR-v2.0.0-SHA256SUMS.txt",
+          "bytes": 447,
+          "sha256": "68cbf3dc4f338b487058b4e84ac8554d8428f349011decc3ea27ac4d3442c169",
+          "url": "https://github.com/QSOLKCB/PQCR/releases/download/v2.0.0/PQCR-v2.0.0-SHA256SUMS.txt"
+        },
+        {
+          "name": "PQCR-v2.0.0-Source.zip",
+          "bytes": 1456899,
+          "sha256": "cba250bbb09157f60a470cd8d3951c99f30080d73d2f9121a05c6443f998357a",
+          "url": "https://github.com/QSOLKCB/PQCR/releases/download/v2.0.0/PQCR-v2.0.0-Source.zip"
+        }
+      ],
+      "file_sha256": {
+        "LICENSE": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+        "README.md": "f2dbea58996c659a65bdf951bf09118e7e5efe06bceea0ce175f0df6d74e6197",
+        "CITATION.cff": "c1e6c0c143b1bbdd2e35a52e62b5c71b0d7449be29433379076a6c7a366af9ac",
+        "ROADMAP.md": "e390f67efd804949c02de60950d2140a888351ab8e5555fc1d4005146c2172bf",
+        "docs/DURABLE_RECORD.md": "adf2a2710d455043b88a2f205226e0859b9ce78d5b94fe1218dd1daecd802f0c",
+        "docs/INDEPENDENT_ARM64.md": "7f1e6a4f5954e44279e6e93b81b6e19dfa1bac4a64b8f6b187221f393f0a652c",
+        "docs/V2_WORKSTATION.md": "41b4b693b3de0cb405b126aa928c778f0d7794063beb6e3b4b2135bfa3aa0b94",
+        "docs/CHECKED_BOUNDARY_II.md": "36d0caba32aac1cf7a3c9f381fa3f5973069031888ad77d00e98e8a1c5df75b2",
+        "scripts/package.py": "f09c280328484fa46d002a25a50ce6457da92da5ad5606fdcb5ad850af48128b",
+        "scripts/workstation.py": "367c273b2cbc57b92151735ff00711611739522fb2f04817a94ae2357b6c70fe",
+        "terrain/r2.py": "f8638fab5a17987a1f0da66e1d817fd7a5e2883541ea1c148884aee9a785c25b",
+        "boundary/parity.py": "35bd27e16fdf2b98e2c27d9da558265ce052b0fa927df06f94fb7791f60c2b0e",
+        "durable/study.py": "1dd57ac5b7351f1bd666ae356acd2136ca83110e6ba63633ac41c58a92590da2",
+        "evidence/PQCR-202/PQCR-202-v1.zip": "0590064e9be5333a98866b976300ae1a4bd4db6f1a00fa39841c66a0a22bac07",
+        "evidence/PQCR-204-R2/local/verification.json": "98462e0b9d3c3f8a4d3781521e1c5f3c802a4c37ee62d5f2e641d347bd1f9fdf",
+        "evidence/PQCR-205-206/R1/proof.txt": "4bf5a049a38d593d5f4ae75c7869e709155116ca62231ef839feb1f434358e05",
+        "evidence/PQCR-205-206/R1/parity/summary.json": "628e89d2524e00830c0b91c9c231538323745f0b6ac101f161b0ca852158dff6"
+      }
+    }
+  ]
+}
