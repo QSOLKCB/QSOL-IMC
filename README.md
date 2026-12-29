@@ -2,8 +2,8 @@
 
 [![Release v2.6.0 — CREDIT WHERE IT’S DUE](https://img.shields.io/badge/release-v2.6.0-blue)](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.6.0)
 [![Pages verification and deployment](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/QSOLKCB/QSOL-IMC/actions/workflows/pages.yml?query=event%3Apush+branch%3Amain)
-[![Explore 101 curated projects](https://img.shields.io/badge/Projects-101-6556a8)](https://qsol-imc.com/#constellation-index)
-[![Search 1,406 research records](https://img.shields.io/badge/Research-1%2C406_records-087f8c)](https://qsol-imc.com/research/find/)
+[![Explore 102 curated projects](https://img.shields.io/badge/Projects-102-6556a8)](https://qsol-imc.com/#constellation-index)
+[![Search 1,407 research records](https://img.shields.io/badge/Research-1%2C407_records-087f8c)](https://qsol-imc.com/research/find/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
 
 **[QSOL-IMC.COM](https://qsol-imc.com/) · [Search the research](https://qsol-imc.com/research/find/) · [Software Observatory](https://qsol-imc.com/research/software/) · [v2.6.0 release notes](https://github.com/QSOLKCB/QSOL-IMC/releases/tag/v2.6.0)**
@@ -18,7 +18,7 @@ This release adds **18 citable records** to the archive, including 15 software r
 
 Who proposed the idea, and who built it? Sefray セーフ雷 proposed comparing a rolling coin in two reference frames. Trent Slade built the visualisation. Choose **Cite this record** on the [Coin Rotation Paradox Lab](https://qsol-imc.com/research/accessions/coin-100/) page to see both credits in plain text, BibTeX, RIS and CSL-JSON.
 
-- **Find a project by number.** Search the [101-project directory](https://qsol-imc.com/#constellation-index) for `#74` to open 2D Lab, `#100` for GameTricks or `#101` for Demolab.
+- **Find a project by number.** Search the [project directory](https://qsol-imc.com/#constellation-index) for `#74` to open 2D Lab, `#100` for GameTricks or `#101` for Demolab.
 - **Trace a contribution.** Follow [ten pull requests](https://qsol-imc.com/research/software/#yt-dlp-enhanced) from Trent Slade’s working fork to Jody Bruchon’s yt-dlp-enhanced release.
 - **Cite the work you used.** The [RES=RAG preprint](https://qsol-imc.com/research/accessions/res-rag-preprint/) and [CSNP-RP verifier suite](https://qsol-imc.com/research/accessions/res-rag-software/) each have a Figshare DOI and a local download.
 - **Read the new field notes.** [YOU’RE FIRED!](https://qsol-imc.com/research/accessions/de-002/) follows an AI handover on a livestream. [EAT YOUR WORDS!](https://qsol-imc.com/research/accessions/de-003/) pairs a listener’s letter with the reply from two AI hosts.
@@ -76,14 +76,18 @@ Both outputs were published on 22 December 2026. Cite the preprint for the frame
 | --- | ---: |
 | [Historical bibliography](https://qsol-imc.com/research/publications/) | 1,077 |
 | [Academia manuscript editions](https://qsol-imc.com/research/academia/) | 297 |
-| [Research accessions](https://qsol-imc.com/research/accessions/) | 32 |
-| **[Unified search](https://qsol-imc.com/research/find/)** | **1,406** |
+| [Research accessions](https://qsol-imc.com/research/accessions/) | 33 |
+| **[Unified search](https://qsol-imc.com/research/find/)** | **1,407** |
 
 Several records can describe different editions of the same work. The [original holdings inventory](https://qsol-imc.com/research/publications/statistics.json) counts 337 distinct files by SHA-256. The recovery reader lists original filenames separately, including four pairs with identical contents.
 
 ### Software Observatory
 
-Find any of the **101 curated projects** in the [directory](https://qsol-imc.com/#constellation-index) by name or number. Enter `#100` or `100` for GameTricks and `#101` or `101` for Demolab. The [Software Observatory](https://qsol-imc.com/research/software/) uses the same numbers for projects with a directory entry.
+Find any of the **102 curated projects** in the [directory](https://qsol-imc.com/#constellation-index) by name or number. Enter `#102` or `102` for PQCR. The [Software Observatory](https://qsol-imc.com/research/software/) uses the same numbers for projects with a directory entry.
+
+**[#102 · PQCR v1.0.0 — THE REPRODUCIBLE ARCHIVE](https://qsol-imc.com/research/software/#pqcr)** asks whether another computer can reproduce a signed archive’s verification report. The local, CI and Ubuntu workstation runs agreed on all 20 decisions and first failures. Each reproduced the same 15,327 bytes using the same provider binaries. The audit also preserves the initial unsupported attempt and its correction.
+
+[Release](https://github.com/QSOLKCB/PQCR/releases/tag/v1.0.0) · [Cite PQCR-100](https://qsol-imc.com/research/accessions/pqcr-100/) · [Audit the four records offline](research/evidence/SOFTWARE-011/README.md)
 
 **[Ten contributions to yt-dlp-enhanced](https://qsol-imc.com/research/software/#yt-dlp-enhanced)** · Jody Bruchon’s [2026.12.25-enh release](https://github.com/jbruchon/yt-dlp-enhanced/releases/tag/2026.12.25-enh) includes ten pull requests from Trent Slade (@EmergentMonk). Explore the changes from HTTP byte ranges to Linux LibreWolf profiles, [cite the contributions](https://qsol-imc.com/research/accessions/ytdlp-20261225-enh/) or [check the merge history](research/evidence/SOFTWARE-010/README.md).
 

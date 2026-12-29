@@ -22,7 +22,8 @@ RELEASE_BATCHES = ('research/evidence/SOFTWARE-004/releases.json',
                    'research/evidence/SOFTWARE-005/releases.json',
                    'research/evidence/SOFTWARE-006/releases.json',
                    'research/evidence/SOFTWARE-007/releases.json',
-                   'research/evidence/SOFTWARE-009/releases.json')
+                   'research/evidence/SOFTWARE-009/releases.json',
+                   'research/evidence/SOFTWARE-011/releases.json')
 HERE = Path(__file__).parent
 
 

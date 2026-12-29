@@ -115,7 +115,8 @@ const REPOS = Object.freeze([
   { name: "TrustMeBro", category: "Games", description: "A satirical terminal game about auditing big tech claims, gathering receipts and surviving bureaucracy." },
   { name: "ZERO-DAY-DREAD", category: "Games", description: "A satirical cybersecurity dashboard generating fictional advisories and absurd AI panic ratings." },
   { name: "GameTricks", category: "Games", description: "Explore 26 game tricks in browser labs covering graphics, vehicle physics and a C99 fast inverse square root." },
-  { name: "Demolab", category: "Audio", description: "Demolab v0.9.0 turns data into editable game audio with a curve editor, tracker, Rust CLI and offline WebAssembly studio." }
+  { name: "Demolab", category: "Audio", description: "Demolab v0.9.0 turns data into editable game audio with a curve editor, tracker, Rust CLI and offline WebAssembly studio." },
+  { name: "PQCR", category: "Security", description: "Post-quantum cryptography research. Replay a signed archive offline and compare all 20 decisions and report bytes." }
 ]);
 
 // Editorial importance: group order and name order are intentional, never alphabetical.
@@ -139,7 +140,7 @@ const PROJECT_GROUPS = Object.freeze([
   {
     id: "experiments", title: "Sound, play & experiments", code: "04",
     note: "Explore the rest: sonification, games, visualisation and assorted computational heresy.",
-    names: ["SPECTRAL", "SONIFICATION", "AIPAP", "res-rag-viz", "TONELAB", "SAW-1", "2DLab", "GAMES", "ARCADE", "QwakeTF", "CorpoWars", "BLOAT-OPS", "LOWBLOWLEGENDS", "QUICKSCOPER", "TrustMeBro", "ZERO-DAY-DREAD", "486", "RANDO", "QNTOY", "C64", "deepseekc64", "syn-son", "jitterbug", "SDMT-TATE-LAB", "VIZ", "GREEN_PR", "HERESY-API", "HERESY", "LCOS", "DORK", "WHOAMI-18437", "BRAINROTLLM", "GameTricks", "Demolab"]
+    names: ["SPECTRAL", "SONIFICATION", "AIPAP", "res-rag-viz", "TONELAB", "SAW-1", "2DLab", "GAMES", "ARCADE", "QwakeTF", "CorpoWars", "BLOAT-OPS", "LOWBLOWLEGENDS", "QUICKSCOPER", "TrustMeBro", "ZERO-DAY-DREAD", "486", "RANDO", "QNTOY", "C64", "deepseekc64", "syn-son", "jitterbug", "SDMT-TATE-LAB", "VIZ", "GREEN_PR", "HERESY-API", "HERESY", "LCOS", "DORK", "WHOAMI-18437", "BRAINROTLLM", "GameTricks", "Demolab", "PQCR"]
   }
 ]);
 const PRIORITY_NAMES = PROJECT_GROUPS.flatMap((group) => group.names);

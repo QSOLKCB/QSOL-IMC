@@ -1568,6 +1568,55 @@
           "evidence": "Report corrections with YTDLP-20261225-ENH and the affected PR number through QSOL-IMC issues. Preserve earlier evidence in Git."
         }
       ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
+      "record_id": "PQCR-100",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "0fd7ce48e5335455e37669d466d7eadb66a3819246324115412eb18e555554b2",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "GitHub release 501916804 identifies PQCR v1.0.0, published on 29 December 2026 UTC. The version DOI is unknown."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The release citation names Trent Slade, QSOL-IMC and ORCID 0009-0002-4515-9237."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "SOFTWARE-011 records the release commit and tree, 25 file digests and a separate verification commit."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The tagged LICENSE specifies MPL-2.0. Pages carries metadata and external links only. Third-party terms remain separate."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "The record describes public test fixtures and aggregate results. No secret keys, shared secrets or private workstation paths are included."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The replay compares the signed archive decisions and report bytes using shared provider binaries. The proof and performance studies have separate scopes."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "SOFTWARE-011/replay.py audited four records with the pinned kit. The three successful comparisons agree. The unsupported attempt remains linked to its correction."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Report the field and PQCR-100 to the QSOL-IMC issue tracker. Preserve prior metadata and reviews in Git."
+        }
+      ]
     }
   ]
 }

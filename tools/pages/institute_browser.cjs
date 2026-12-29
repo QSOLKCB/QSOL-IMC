@@ -376,12 +376,13 @@ async function checkDirectory(page) {
   const cards = page.locator('#repo-grid .repo-card');
   const search = page.locator('#repo-search');
   const numbers = cards.locator('.node-meta > span:first-child:visible');
-  const expected = Array.from({length: 101}, (_, i) => '#' + String(i + 1).padStart(2, '0'));
+  const expected = Array.from({length: 102}, (_, i) => '#' + String(i + 1).padStart(2, '0'));
   assert.equal(await cards.count(), expected.length);
   assert.deepEqual(await numbers.allTextContents(), expected, 'show every project number in directory order');
   const names = await cards.locator('h4').allTextContents();
-  assert.deepEqual(names.slice(99, 101), ['GameTricks', 'Demolab']);
+  assert.deepEqual(names.slice(99), ['GameTricks', 'Demolab', 'PQCR']);
   const terms = {'#100': 'GameTricks', '100': 'GameTricks', '#101': 'Demolab', '101': 'Demolab',
+    '#102': 'PQCR', '102': 'PQCR', PQCR: 'PQCR', 'post-quantum': 'PQCR',
     ' #01 ': names[0], '1': names[0], '74': '2DLab', '486': '486', Demolab: 'Demolab',
     GameTricks: 'GameTricks', '2D Lab': '2DLab', Sefray1: 'coin', IlyaSefray: 'coin', theronin42: 'BLOCH', 'QSOL-MAP': 'AIPAP',
     'formerly ChatGPT': 'QSOL-IMC-Desktop', 'res-rag-viz': 'res-rag-viz'};
@@ -422,7 +423,8 @@ async function checkSoftware(page, base, catalogue) {
   const visible = page.locator('.sw-project:visible');
   const checks = [];
   for (const [query, slug] of [['#100', 'gametricks'], ['100', 'gametricks'], ['#101', 'demolab'],
-                              ['101', 'demolab'], ['#74', '2dlab'], ['04', 'galaxy']]) {
+                              ['101', 'demolab'], ['#102', 'pqcr'], ['102', 'pqcr'],
+                              ['#74', '2dlab'], ['04', 'galaxy']]) {
     await input.fill(query);
     assert.deepEqual(await visible.evaluateAll(nodes => nodes.map(n => n.id)), [slug], query);
     assert.equal(await page.locator('.sw-tile:visible').getAttribute('href'), '#' + slug);
@@ -620,6 +622,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
               assert(files.has(destination), 'search points outside existing publication pages');
             }
             const required = {
+              PQCR: 'PQCR-100', 'ML-DSA-65': 'PQCR-100', 'PQCR-006-R3': 'PQCR-100',
               Demolab: 'DEMOLAB-090', 'Ion trail': 'DEMOLAB-090', 'Relay Run': 'DEMOLAB-090',
               '2026.12.25-enh': 'YTDLP-20261225-ENH', LibreWolf: 'YTDLP-20261225-ENH',
               GameTricks: 'GAMETRICKS-297DC59', 'fast inverse square root': 'GAMETRICKS-297DC59',
@@ -643,7 +646,7 @@ async function qualify(site, receipt, chrome, baselinePath) {
               const link = card.locator('h2 a');
               assert.equal(await link.getAttribute('href'), '../accessions/' + id.toLowerCase() + '/index.html');
               checks.discovery[q] = id;
-              if (['2D Lab', '2DLab', 'GameTricks', 'Demolab'].includes(q)) {
+              if (['2D Lab', '2DLab', 'GameTricks', 'Demolab', 'PQCR'].includes(q)) {
                 assert.equal(await page.locator('#software-matches a:visible').getAttribute('href'),
                   '../software/index.html#' + q.toLowerCase().replace(' ', ''));
               }
