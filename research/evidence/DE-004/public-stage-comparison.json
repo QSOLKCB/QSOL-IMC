@@ -1,0 +1,66 @@
+{
+  "schema": "qsol.archive.stage-comparison.v1",
+  "review": "DE-004",
+  "baseline": {
+    "commit": "f9831c2ad1a0bdf44351e85f5a9bcd127316e06f",
+    "tree": "cd9e95ae5e42c7bca9f2cab1a9b97532925809c9",
+    "ledger_sha256": "e51b06f53979b30e9ce081506885860bcb4e47fe62953fade32b6f7214afd6ed",
+    "files": 2319
+  },
+  "candidate": {
+    "python": "Python 3.12.16",
+    "ledger_sha256": "c9f19fe51f2767771678a077c157118a4522d17f676d1ba422d9a91b8d52da06",
+    "files": 2320,
+    "internal_links_checked": 42133
+  },
+  "comparison": {
+    "method": "Compared every staged path and SHA-256 with merged PR #54. All 31 prior accessions, reviews and reader pages are unchanged. A fresh portable restoration matched the candidate ledger byte for byte.",
+    "unchanged": 2313,
+    "deleted": 0,
+    "modified": [
+      {
+        "path": "index.html",
+        "before": "b0073e810ec823d781316bdd1ee9da3e9832bfcdea4dca5db3d832f5c298cb17",
+        "after": "48cca641b21d8ba5e91d93d8f7cff89dc8baa4aaf6b1fe55fec5998f608616e5"
+      },
+      {
+        "path": "research/accessions/index.html",
+        "before": "a60683f710909584ae973420e397418a766c5b176b4e6a484bebc9e1b043c2e6",
+        "after": "50e7665390e84d7473cf1058b571a19790e5b554c9d20ad8ec38cec761c074da"
+      },
+      {
+        "path": "research/accessions/manifest.json",
+        "before": "9272ba90037f6e62c35ed54ff1f501204014581be32f4c7cc835530004eb408c",
+        "after": "b4c44edb5fab6919f923e7ba0d8bb3e031a483cb6b557f9d4c06006599950e47"
+      },
+      {
+        "path": "research/catalogue.json",
+        "before": "345fab82340f2b10b4640d3ff28c4a02b71d3843a70f0b2149805da335aad864",
+        "after": "46e1e67d34a2d2192efa572d6ef21d70bfba1057eb5b94879b8783fff3769df6"
+      },
+      {
+        "path": "research/find/index.html",
+        "before": "1daa0aa81b02b5fe39098c4eaaec0dc657149a54d428d7382eac7b917c98dfe8",
+        "after": "4b2692de9cfa44d4e2b2151650485b7855f61c512052c36876211b0135f6207e"
+      },
+      {
+        "path": "sitemap.xml",
+        "before": "2e564c5e28ca90783d3d56a5bac6d841212654a5c82a6958b2505c20e1fa6677",
+        "after": "715359e26e53eed9ccadfad3ba36bfc44ae76228e9262d204e564efdadd75be2"
+      }
+    ],
+    "added": [
+      {
+        "path": "research/accessions/de-004/index.html",
+        "after": "fbeaf9e8c09041ab307889c3d8df835745b754016c0cdfe68c3609d2dd5c74fa"
+      }
+    ]
+  },
+  "portable": {
+    "members": 2320,
+    "internal_links_checked": 42133,
+    "bytes": 114121393,
+    "sha256": "dfffda948267cb44d5626d14888938af6ee27db22d0c635b999326f355131724",
+    "fresh_restoration": "PASS"
+  }
+}

@@ -739,6 +739,55 @@
     {
       "schema": "qsol.academic-review.v1",
       "policy_version": "1.0.0",
+      "record_id": "DE-004",
+      "scope": "ARCHIVE-008 Pages metadata only",
+      "record_sha256": "d804cc9145010e5932d645dc8d707f3ea2cb25b48bcd021c4146647284478279",
+      "checks": [
+        {
+          "id": "identity",
+          "state": "pass",
+          "evidence": "The report and package identify the fourth Digital Ethnography field note as DE-004 v1.0.0, prepared 29 December 2026. It has a distinct title and citation. No DOI is assigned."
+        },
+        {
+          "id": "attribution",
+          "state": "pass",
+          "evidence": "The byline, ORCID and affiliation match the report. Trent Slade operated the sessions and supplied the desktop image. The contributor entry discloses ChatGPT’s part in the exchange, research and writing."
+        },
+        {
+          "id": "provenance",
+          "state": "pass",
+          "evidence": "The pinned receipt identifies both files, the original screenshot, conversation extracts, pull requests and review timeline by byte count and SHA-256. The two PDF copies differ in bytes but match in text, links and rendered pixels across nine pages."
+        },
+        {
+          "id": "rights",
+          "state": "pass",
+          "evidence": "The report and package apply CC BY 4.0 to original contributions and retain separate terms for third-party material, interface elements and fonts. Pages carries metadata with links to the two pinned files."
+        },
+        {
+          "id": "privacy",
+          "state": "pass",
+          "evidence": "The report shows the operator’s own desktop overview. The ZIP contains the supplied screenshot, selected exchanges and public repository events. It excludes the complete private conversation, terminal logs and account credentials."
+        },
+        {
+          "id": "claims",
+          "state": "pass",
+          "evidence": "The field note distinguishes the operator’s account of eight sessions from measured overlap among pull requests. The later review is a selected example. No speedup, defect rate or independent peer review is claimed."
+        },
+        {
+          "id": "reproducibility",
+          "state": "pass",
+          "evidence": "All 11 checksums passed on extraction. The standalone report matches the ZIP member. The offline verifier checked the eight window assignments, twelve proposal records, overlap intervals, the separate review chronology and the sprite-sheet dimensions."
+        },
+        {
+          "id": "corrections",
+          "state": "pass",
+          "evidence": "Document corrections under DE-004 with the affected page, evidence ID or revision and date. Preserve the original edition and link a separately citable revision when appropriate."
+        }
+      ]
+    },
+    {
+      "schema": "qsol.academic-review.v1",
+      "policy_version": "1.0.0",
       "record_id": "RES-RAG-PREPRINT",
       "scope": "Pages metadata and exact download",
       "record_sha256": "e43bbbc03fd6daee4fb93311753834c07879fe61f5fbefd74b7e50e1cc043073",

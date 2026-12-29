@@ -2,6 +2,7 @@
 # Copyright (c) 2026 Trent Slade / QSOL-IMC
 """Test admission, publication boundaries and reader projections separately."""
 import copy
+from datetime import datetime
 import hashlib
 import json
 from pathlib import Path
@@ -213,13 +214,20 @@ class AccessionTests(unittest.TestCase):
         self.assertEqual([edge['target'] for edge in row['relationships'][:2]], targets)
 
     def test_de_002_has_its_own_citation_and_links_the_earlier_field_note(self):
-        self.check_field_note('DE-002', ['DE-001'], ['xQc', 'Claude', 'Astra', 'MITNC', 'StartLux-Prism'])
+        self.check_field_note('DE-002', [2026, 12, 27], ['DE-001'],
+                              ['xQc', 'Claude', 'Astra', 'MITNC', 'StartLux-Prism'])
 
     def test_de_003_has_its_own_citation_and_links_both_earlier_field_notes(self):
-        self.check_field_note('DE-003', ['DE-001', 'DE-002'],
+        self.check_field_note('DE-003', [2026, 12, 27], ['DE-001', 'DE-002'],
                               ['Gemini Notebook', 'ChatGPT', 'Astra', 'The Tape', 'transcription'])
 
-    def check_field_note(self, key, earlier, terms):
+    def test_de_004_has_its_own_citation_and_links_all_three_earlier_field_notes(self):
+        self.check_field_note('DE-004', [2026, 12, 29], ['DE-001', 'DE-002', 'DE-003'],
+                              ['Codex CLI', 'ChatGPT', 'xQc', 'GitHub', 'autoethnography',
+                               'GameTricks', '2DLab', '3DLab', 'Demolab', 'WEAPON-MODEL-FOUNDRY',
+                               'RailShooterLab', 'Outruin3D', 'VANILLAJS'])
+
+    def check_field_note(self, key, issued, earlier, terms):
         row = self.rows[key]
         page = self.stage[acc.path_for(key)]
         related = [e['target'] for e in row['relationships'] if e['relation'] == 'associated research']
@@ -236,7 +244,7 @@ class AccessionTests(unittest.TestCase):
             self.assertNotIn('doi.org/', value)
         csl, = json.loads(entries['json'])
         self.assertEqual((csl['id'], csl['version']), (key, '1.0.0'))
-        self.assertEqual(csl['issued']['date-parts'], [[2026, 12, 27]])
+        self.assertEqual(csl['issued']['date-parts'], [issued])
         self.assertEqual(csl['author'], [{'literal': 'Trent Slade'}])
         rows, _ = search_records(self.stage)
         result, = [item for item in rows if item['id'] == key]
@@ -260,6 +268,33 @@ class AccessionTests(unittest.TestCase):
                 self.assertEqual((len(data), hashlib.sha256(data).hexdigest()),
                                  (source['bytes'], source['sha256']))
             self.assertIn('evidence/reader.html', archive.namelist())
+
+    def test_de_004_pins_the_desktop_and_separates_the_follow_up_review(self):
+        release, path = self.check_field_note_release('DE-004', 'DE-004-SWARM-IT-II-v1.0.0')
+        with zipfile.ZipFile(path) as archive:
+            evidence = {s['id']: s for s in release['primary_sources']}
+            self.assertEqual({key: s['file'] for key, s in evidence.items()}, {
+                'S': 'evidence/desktop.webp', 'N': 'evidence/field-record.md',
+                'P': 'evidence/pulls.json', 'R': 'evidence/review.json'})
+            for source in evidence.values():
+                data = archive.read(source['file'])
+                self.assertEqual((len(data), hashlib.sha256(data).hexdigest()),
+                                 (source['bytes'], source['sha256']))
+            pulls = json.loads(archive.read(evidence['P']['file']))
+            case = json.loads(archive.read(evidence['R']['file']))
+        self.assertEqual(len(pulls), 12)
+        self.assertEqual(len({p['repo'] for p in pulls if p['role'] == 'plan'}), 8)
+        first = [p for p in pulls if p['role'] == 'first']
+        self.assertEqual(len(first), 4)
+        self.assertTrue(all(p['merged'] < case['opened'] for p in pulls))
+        self.assertEqual((case['repo'], case['number']), ('2DLab', 16))
+        self.assertNotIn(('2DLab', 16), [(p['repo'], p['id']) for p in pulls])
+        job, review = case['job_before'], case['review']
+        self.assertEqual((job['conclusion'], job['head_sha']), ('success', review['commit']))
+        reviewed = datetime.fromisoformat(review['created'].replace('Z', '+00:00'))
+        completed = datetime.fromisoformat(job['completed_at'].replace('Z', '+00:00'))
+        elapsed = reviewed - completed
+        self.assertEqual(elapsed.total_seconds(), 114)
 
     def check_field_note_release(self, key, stem):
         row = self.rows[key]
