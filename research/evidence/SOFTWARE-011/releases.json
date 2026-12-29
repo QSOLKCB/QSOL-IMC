@@ -41,7 +41,8 @@
         "evidence/PQCR-006/records/6539040e38eb54e211166d99e37854ccfcb2c60cddf1fab6948f62457e81c798.json": "6539040e38eb54e211166d99e37854ccfcb2c60cddf1fab6948f62457e81c798",
         "evidence/PQCR-006/records/a3db1b7d47a04bf0276f1086a5d664fde88d6b5dbd59a6aebde7572406401fff.json": "a3db1b7d47a04bf0276f1086a5d664fde88d6b5dbd59a6aebde7572406401fff",
         "evidence/PQCR-006/release.json": "2b65fa4d12b84fcb4b947c3e2f18bf6af87c81f18622cf23f865d936b4402f18"
-      }
+      },
+      "doi": "10.6084/m9.figshare.35508883.v1"
     }
   ]
 }

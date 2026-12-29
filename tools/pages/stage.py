@@ -245,8 +245,9 @@ def verify_site(site, expected, held, collection_dois):
     accession_dois = accessions.doi_scope(expected)
     held_references = held_reference_scope(expected)
     if observatory.PROJECTS in expected:
-        selected = {v['id'] for p in json.loads(expected[observatory.PROJECTS])['projects']
-                    for v in p['versions']}
+        catalogue = json.loads(expected[observatory.PROJECTS])
+        selected = {v['id'] for p in catalogue['projects'] for v in p['versions']}
+        selected.update(r['id'] for r in catalogue['source_releases'] if r.get('doi'))
         scoped = {r['doi'].casefold() for r in accessions.records(expected)
                   if r['id'] in selected and r['classification'] == 'Software' and r['doi']}
         for route in (observatory.INDEX, observatory.PROJECTS):

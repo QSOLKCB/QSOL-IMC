@@ -90,7 +90,9 @@ def source_profiles(evidence, admitted, names, *, snapshots=False):
                 and repo == 'QSOLKCB/' + name, 'invalid or duplicate source project')
         names.add(name.lower())
         require(row and row['classification'] == 'Software' and row['verification'] == 'source pinned'
-                and row['doi'] is None and row['doi_status'] == 'unknown' and not accessions.download(row)
+                and row['doi'] == source.get('doi') and (not snapshots or 'doi' not in source)
+                and row['doi_status'] == ('assigned' if row['doi'] else 'unknown')
+                and not accessions.download(row)
                 and row['title'] == source['title'] and row['licence'] == source['licence']
                 and [p['name'] for p in row['authors'] or []] == [source['author']]
                 and row['contributors'] == source.get('contributors', []),
@@ -117,6 +119,8 @@ def source_profiles(evidence, admitted, names, *, snapshots=False):
                     'source release or tag differs from accession')
             edition = dict(tag=source['tag'], issued=row['publication_date'],
                            **release_resources(source, row, name))
+            if row['doi']:
+                edition['doi'] = row['doi']
         profiles.append(dict(id=key, name=name, path=accessions.path_for(key), repository=repo,
                              commit=source['commit'], **edition,
                              discipline=row['discipline'], summary=row['summary'], licence=row['licence'],
@@ -345,6 +349,8 @@ def source_html(r):
     if 'tag' in r:
         kind, date = 'GitHub release', f'<time>{r["issued"]}</time> · '
         source = release_links(repo, r)
+        if r.get('doi'):
+            source += ' · DOI ' + anchor('https://doi.org/' + r['doi'], r['doi'])
     else:
         kind, date = 'Source snapshot', ''
         source = anchor(repo + '/tree/' + r['commit'], r['commit'][:12])

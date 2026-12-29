@@ -18,6 +18,7 @@ CREDITS = {'BLOCH-100': "罔 rō'nin (@theronin42)", 'COIN-100': 'Sefray セー�
 RELEASE_IDS = {*CREDITS, 'AIPAP-030', 'CULTOGRAPHY-100', 'QSOL-NEXUS-220', 'HERESY-700', 'LAB2D-100',
                'DEMOLAB-090', 'PQCR-100'}
 SNAPSHOT_IDS = {'GAMETRICKS-297DC59'}
+PQCR_DOI = '10.6084/m9.figshare.35508883.v1'
 CONTRIBUTION_IDS = {'YTDLP-20261225-ENH'}
 
 
@@ -135,7 +136,7 @@ class ObservatoryTests(unittest.TestCase):
             self.assertEqual(len(r['authors']), {'RES-RAG-SOFTWARE': 9, 'RSH-410': 2}.get(r['id'], 1))
             self.assertEqual(csl['author'], [{'literal': person['name']} for person in r['authors']])
             self.assertIn('TY  - COMP', entry['ris'])
-            if r['id'] in source_ids:
+            if r['id'] in source_ids - {'PQCR-100'}:
                 self.assertIsNone(r['doi'])
                 self.assertEqual(r['doi_status'], 'unknown')
                 self.assertNotIn('DOI', csl)
@@ -235,12 +236,17 @@ class ObservatoryTests(unittest.TestCase):
             self.assertEqual({e['target'] for e in row['relationships']
                               if e['relation'] == 'associated research'}, expected)
             head = Metadata(self.files[path])
-            self.assertNotIn('citation_doi', head.tags)
+            if key == 'PQCR-100':
+                self.assertEqual(head.tags['citation_doi'], [PQCR_DOI])
+                self.assertEqual(head.jsonld['sameAs'], 'https://doi.org/' + PQCR_DOI)
+            else:
+                self.assertNotIn('doi', p)
+                self.assertNotIn('citation_doi', head.tags)
+                self.assertNotIn('sameAs', head.jsonld)
             self.assertEqual(head.jsonld['@type'], 'SoftwareSourceCode')
             self.assertEqual(head.jsonld['codeRepository'],
                              f"https://github.com/{p['repository']}/tree/{p['commit']}")
             self.assertEqual(head.jsonld['datePublished'], p['issued'])
-            self.assertNotIn('sameAs', head.jsonld)
             self.assertIn(('software/index.html#' + p['name'].lower()).encode(), self.files[path])
             self.assertIn(('../accessions/' + key.lower() + '/index.html').encode(), self.files[sw.INDEX])
             release_url = f"https://github.com/{p['repository']}/releases/tag/{p['tag']}"
@@ -286,8 +292,16 @@ class ObservatoryTests(unittest.TestCase):
     def test_pqcr_release_and_replay_history(self):
         pkg, = [r for r in self.data['source_releases'] if r['id'] == 'PQCR-100']
         self.assertEqual(sw.directory_numbers(self.files)['PQCR'], 102)
+        self.assertEqual(pkg['doi'], PQCR_DOI)
+        self.assertIn(f'href="https://doi.org/{PQCR_DOI}"'.encode(), self.files[sw.INDEX])
+        source, = [r for r in accessions.records(self.files) if r['id'] == pkg['id']]
+        self.assertEqual(source['doi_status'], 'assigned')
+        self.assertEqual(citations(dict(source, accession_date='2030-01-01'), 'https://qsol-imc.com/'),
+                         citations(source, 'https://qsol-imc.com/'))
+        self.assertIn('CC BY 4.0', source['rights'])
         self.assertEqual((pkg['tag'], pkg['licence']), ('v1.0.0', 'MPL-2.0'))
         row, = [r for r in search_records(self.files)[0] if r['id'] == pkg['id']]
+        self.assertEqual(row['doi'], PQCR_DOI)
         self.assertTrue({'PQCR', 'ML-DSA-65', 'PQCR-006-R3'} <= set(row['terms']))
         evidence = ROOT / 'research/evidence/SOFTWARE-011'
         release, = self.inputs['research/evidence/SOFTWARE-011/releases.json']['releases']
@@ -308,6 +322,17 @@ class ObservatoryTests(unittest.TestCase):
         self.assertIn(pins[kit].encode(), page)
         for path in ('docs/WORKSTATION_REPLAY.md', kit):
             self.assertIn(f'https://github.com/QSOLKCB/PQCR/blob/{pkg["commit"]}/{path}'.encode(), page)
+
+    def test_release_doi_must_match_reviewed_accession(self):
+        for doi in (None, PQCR_DOI.removesuffix('.v1'), PQCR_DOI.replace('.v1', '.v2')):
+            inputs = copy.deepcopy(self.inputs)
+            release, = inputs['research/evidence/SOFTWARE-011/releases.json']['releases']
+            if doi is None:
+                del release['doi']
+            else:
+                release['doi'] = doi
+            with self.subTest(doi=doi), self.assertRaises(ValueError):
+                sw.join(inputs, self.selection, self.files)
 
     def test_reject_unreviewed_release_resources(self):
         for case in ('demo', 'missing', 'redirect', 'digest'):
