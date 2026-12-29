@@ -1,0 +1,498 @@
+{
+  "schema": "qsol.software.releases.v1",
+  "observed_on": "2026-12-30",
+  "releases": [
+    {
+      "id": "GAMETRICKS-100",
+      "repository": "QSOLKCB/GameTricks",
+      "title": "GameTricks — The Gauntlet",
+      "version": "1.0.0",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 501934416,
+      "tag": "v1.0.0",
+      "release_url": "https://github.com/QSOLKCB/GameTricks/releases/tag/v1.0.0",
+      "published_at": "2026-12-29T05:54:26Z",
+      "commit": "4f2cb8705929e9fa1681a0df31b4f0317bd52784",
+      "tree": "1344ada4cd597cfb51461de6b8d8b1117b4b1280",
+      "demo": "https://qsolkcb.github.io/GameTricks/",
+      "assets": [],
+      "file_sha256": {
+        "README.md": "a33875eeb363ba55facba9400114cdaf222e22bb3d649b96033fd0afd1b29640",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "ROADMAP.md": "b3b96ed1ebeb8acbc97070301d4593fe3ea05728ed2b595435fc75dbad0536b2",
+        "index.html": "f6c94501b001e61e7f1f7d5f994357838aabda0acad477b052318c361bdb0a41",
+        "docs/SOURCES.md": "a538293b08661cb0d0483535a3ecc5669a707df80effe392f79e4ca15d56a096",
+        "docs/RESULTS.md": "dd6e01555379051ae04cc0f78c3cbbe695b009eb4dab4307b8c8524ae9512390",
+        "docs/R006.md": "1db89135e0f7320db3f96e3035dd2d1e9aa763505fe62456b32fd727931a0212",
+        "src/app.js": "d71d855ecc46ed7a17ba081b39407e9cdd32636c81d4678cf79f32b47318e3d6",
+        "src/grip.js": "09103a698b8431204679173012036b9fd94b436c322ec40a1ba3776bba783029"
+      }
+    },
+    {
+      "id": "LAB2D-200",
+      "repository": "QSOLKCB/2DLab",
+      "title": "2D Lab — The Game Making Laboratory",
+      "version": "2.0.0",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 502123778,
+      "tag": "v2.0.0",
+      "release_url": "https://github.com/QSOLKCB/2DLab/releases/tag/v2.0.0",
+      "published_at": "2026-12-29T09:06:31Z",
+      "commit": "c68456334978c852c52258d2df84bbd3499beb19",
+      "tree": "d5dce9dc52288103e0f3f294ea9aab8dffc92564",
+      "demo": "https://qsolkcb.github.io/2DLab/",
+      "assets": [
+        {
+          "name": "2DLab-candidate.zip",
+          "bytes": 813962,
+          "sha256": "631e3bf62682d139ccc3e6ff56a4e2676d4441486258a33be27c9cc8668e6164",
+          "url": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/2DLab-candidate.zip"
+        },
+        {
+          "name": "2DLab-candidate.zip.sha256",
+          "bytes": 86,
+          "sha256": "24c3e53a4f469607f5051a7355b804f70d98975e9a63e1b83da6c23885393ab2",
+          "url": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/2DLab-candidate.zip.sha256"
+        },
+        {
+          "name": "2DLab-SDK-1.0.0.zip",
+          "bytes": 278654,
+          "sha256": "4cb013bd31095400886b6738c3fbddbb4349eb93530da860f87bdf235dfc8d84",
+          "url": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/2DLab-SDK-1.0.0.zip"
+        },
+        {
+          "name": "2DLab-SDK-Examples.html",
+          "bytes": 449776,
+          "sha256": "245fd00ac9644454c1f03fec2628a6758875b9a670397de4818bb27f52f5df19",
+          "url": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/2DLab-SDK-Examples.html"
+        },
+        {
+          "name": "2DLab.html",
+          "bytes": 1036984,
+          "sha256": "2c211347d30808e6ad1d8e226f34770c8356b3ac2aab251acee22e948afb8d0a",
+          "url": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/2DLab.html"
+        },
+        {
+          "name": "qualification.json",
+          "bytes": 1914,
+          "sha256": "a147cef84675cdf7e198581af425567eab9268213ce2299de145b0b0cb2ea954",
+          "url": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/qualification.json"
+        },
+        {
+          "name": "SHA256SUMS",
+          "bytes": 517,
+          "sha256": "7119dd28b0e8d0385c4b1299631e26ebd3771e09adf6d47439f282c71a5ea7e6",
+          "url": "https://github.com/QSOLKCB/2DLab/releases/download/v2.0.0/SHA256SUMS"
+        }
+      ],
+      "file_sha256": {
+        "README.md": "22f9713008e33e7bf4723c05561226a86ddbbbdb1ca6e13b5b920c55b020f23b",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "ef53980074cc8959c3a2c1a2527cb4c7480c21bd6642f9e69dda5003bc71093a",
+        "ROADMAP.md": "9eca5006895bb34a9a10941c378eac38d0364c05df6c45211d5f1b79141f4081",
+        "index.html": "3336c4fc0fc9664ea834cb7584c7d3543848da9f6cea4fe3ba949426a7af27c1",
+        "docs/SDK.md": "d3295d14ce95f609b5cf5461d25907693a660ff7b53bdf4b83711d5665734471",
+        "src/app.mjs": "3af30e1774d570c16ed769f9b33b83b1fb3c343f1f26f4f5476ffecb214bae4d",
+        "examples/sdk/index.html": "c987eb4c552b76f0d0fd498d186beeda506f0fb4d0b04e1358013484979198fe"
+      }
+    },
+    {
+      "id": "LAB3D-200",
+      "repository": "QSOLKCB/3DLab",
+      "title": "3D Lab — The Refinery",
+      "version": "2.0.0",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 502067923,
+      "tag": "v2.0.0",
+      "release_url": "https://github.com/QSOLKCB/3DLab/releases/tag/v2.0.0",
+      "published_at": "2026-12-29T08:15:38Z",
+      "commit": "b4d36108ecdd020bf985d882b47abc6d28d0f73d",
+      "tree": "9b1a3d090526a1ace26b93d4206215f392ffe818",
+      "demo": "https://qsolkcb.github.io/3DLab/",
+      "assets": [
+        {
+          "name": "3DLab-Game-Kit.zip",
+          "bytes": 60017,
+          "sha256": "5395cff68f34ee37ac73c56e1b19a8c1b4505d99a4501279269b2898f766ea7f",
+          "url": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/3DLab-Game-Kit.zip"
+        },
+        {
+          "name": "3DLab-Godot.zip",
+          "bytes": 1144319,
+          "sha256": "be6111603480b88c2c59719c6ff78456a6822a7ecac167f943f15e2129f3a224",
+          "url": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/3DLab-Godot.zip"
+        },
+        {
+          "name": "3DLab.html",
+          "bytes": 11066153,
+          "sha256": "06460195f456d8693e5f3bd5a61a9606de4ee998fd22a66acaa774eb25ef78ae",
+          "url": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/3DLab.html"
+        },
+        {
+          "name": "Kite.blend",
+          "bytes": 121050,
+          "sha256": "659afb1997c84261d20b6153aaa5b7f695a2b92367f39edb73f20bb420106cc0",
+          "url": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/Kite.blend"
+        },
+        {
+          "name": "lab3d-linux-x86_64.tar.gz",
+          "bytes": 2499772,
+          "sha256": "c699ea09f32e8d534485f43995aacd51bdb415ad62e60dd880422916837e0359",
+          "url": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/lab3d-linux-x86_64.tar.gz"
+        },
+        {
+          "name": "Portable.zip",
+          "bytes": 1207133,
+          "sha256": "19c736b02f922b1a4353d7146bd34e08cac73e6b09cd278d9f6c74886190f908",
+          "url": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/Portable.zip"
+        },
+        {
+          "name": "qualification.json",
+          "bytes": 1073,
+          "sha256": "48a80e949b57ed1ccce81247857bf56375db3e42c2c0070ed82fa95a05bd9e74",
+          "url": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/qualification.json"
+        },
+        {
+          "name": "SHA256SUMS",
+          "bytes": 577,
+          "sha256": "c7c2a1be3a46225b4896514c32c6795e01bd235c1abcca7ca8d9fdc217f2d6e9",
+          "url": "https://github.com/QSOLKCB/3DLab/releases/download/v2.0.0/SHA256SUMS"
+        }
+      ],
+      "file_sha256": {
+        "README.md": "f1c903a9b4db16b223ef1d06fbce972c984cbd5a1413170c0da491976ddd28a5",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "32e846e93afea601aa75dff52d0cc27c425eed757cbf968607445dc37b8e6713",
+        "ROADMAP.md": "5fe19d0ca8e998d9fc5a63c7e8885703228e32d1bc899477e743a0fd118271a5",
+        "site/index.html": "0087cd805b70ca592512e16e215cf39d383f8d456562d297b34d894ed7441214",
+        "docs/SOURCES.md": "cb6bd0a19bb09addf592cce186cc4da78c7db6a5ff3ad31848a36fd3ac66624c",
+        "docs/QUALIFICATION.md": "b19d553e03021a21af474f5e6058ee334b28cdd48e280ac58ac89e6297da57ee",
+        "cli/src/main.rs": "3357a1ff987a2b43558983d79a746b03f50da943703241488081a1538b99654a",
+        "site/src/app.js": "0568a34b6b2f58d0214bd3c69a4eb7716010858991dddb84f71b08f39aaf8af1"
+      }
+    },
+    {
+      "id": "DEMOLAB-201",
+      "repository": "QSOLKCB/Demolab",
+      "title": "Demolab — The Sound of Independence",
+      "version": "2.0.1",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 502108756,
+      "tag": "v2.0.1",
+      "release_url": "https://github.com/QSOLKCB/Demolab/releases/tag/v2.0.1",
+      "published_at": "2026-12-29T08:53:45Z",
+      "commit": "c7db817bc27b9d4e8434c5ff74847778ab21e912",
+      "tree": "a04c0176e83cbd0c8f963e5b5afed81974c3ae60",
+      "demo": "https://qsolkcb.github.io/Demolab/",
+      "assets": [
+        {
+          "name": "Demolab-v2.0.1-linux-x86_64.tar.gz",
+          "bytes": 5050869,
+          "sha256": "c24071ed87bf16b46d52fc1b6061db044dbe2cd4d9c9b220eb0f100242d4c175",
+          "url": "https://github.com/QSOLKCB/Demolab/releases/download/v2.0.1/Demolab-v2.0.1-linux-x86_64.tar.gz"
+        },
+        {
+          "name": "Demolab-v2.0.1-qualification.zip",
+          "bytes": 147683079,
+          "sha256": "e7d277966b651b62a24e24ee4a54900ac726ee49072b0068688428019061e6ba",
+          "url": "https://github.com/QSOLKCB/Demolab/releases/download/v2.0.1/Demolab-v2.0.1-qualification.zip"
+        },
+        {
+          "name": "Demolab-v2.0.1.html",
+          "bytes": 2434865,
+          "sha256": "9e4c8b172a645110660d861eeaffbe88a8019461ca54ebf40fc6763a250fcaee",
+          "url": "https://github.com/QSOLKCB/Demolab/releases/download/v2.0.1/Demolab-v2.0.1.html"
+        },
+        {
+          "name": "SHA256SUMS",
+          "bytes": 286,
+          "sha256": "f2cb260f6473c3034cd01dee7cc33fdfd0096b6ad7ddd7285e62acb53cc6781c",
+          "url": "https://github.com/QSOLKCB/Demolab/releases/download/v2.0.1/SHA256SUMS"
+        }
+      ],
+      "file_sha256": {
+        "README.md": "14c0d8b85a50cf89a00afffeb6170bf6bd8f0695bf4f4f970122157dabb3be40",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "406cf9a9011b57bda17b12b3371c4a95c65a4b534185916fc1ec51263bf12c78",
+        "ROADMAP.md": "5c453b13c0dd710b85f6b0254c29f80c7ca10d4f002170084f0615aa5afd98b7",
+        "index.html": "9e4c8b172a645110660d861eeaffbe88a8019461ca54ebf40fc6763a250fcaee",
+        "docs/QUALIFICATION.md": "386a2f70ac99d8c076acdcf1546c7c0b8076d9fc29db4a1593e36328ce467b24",
+        "Cargo.toml": "bb74eeacbc7a06fd9607aa98c53e983f6455139e9948ad09fd086f0865ee17f8",
+        "src/lib.rs": "fc9551fc48dfe4f26d282267a6c53d9b14b86bfe20bed148325f71d78eeeb677",
+        "sdk/demolab.js": "846f30e50f585fcd7f45ab4695fa4ff97f1d2fed2a941f6d5c9f130b80ece3d3"
+      }
+    },
+    {
+      "id": "VANILLAJS-400",
+      "repository": "QSOLKCB/VANILLAJS",
+      "title": "VANILLAJS — The Independent Engine",
+      "version": "4.0.0",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 502628595,
+      "tag": "v4.0.0",
+      "release_url": "https://github.com/QSOLKCB/VANILLAJS/releases/tag/v4.0.0",
+      "published_at": "2026-12-29T15:53:07Z",
+      "commit": "5cbb36099015dbc24bd08876a1548447e7d650a3",
+      "tree": "e70135dc055735e45d09fab8247a2983980ec111",
+      "demo": "https://qsolkcb.github.io/VANILLAJS/",
+      "assets": [
+        {
+          "name": "agent.zip",
+          "bytes": 207047,
+          "sha256": "4f3225c0e220e72fc9314a7b99dc50f12af81ffadea080c5c4d7198fef93be32",
+          "url": "https://github.com/QSOLKCB/VANILLAJS/releases/download/v4.0.0/agent.zip"
+        },
+        {
+          "name": "authoring.zip",
+          "bytes": 33218,
+          "sha256": "4b9bdceab80ec8176c56f3fc5fa7a1567fffed6689fab4b41fba7d00476744ff",
+          "url": "https://github.com/QSOLKCB/VANILLAJS/releases/download/v4.0.0/authoring.zip"
+        },
+        {
+          "name": "offline.zip",
+          "bytes": 11463038,
+          "sha256": "7e29bfc5c6ca2b3fb1cc5e7c87e19a11451d6d84be8b1f2381fd414334835bb2",
+          "url": "https://github.com/QSOLKCB/VANILLAJS/releases/download/v4.0.0/offline.zip"
+        },
+        {
+          "name": "qualification.json",
+          "bytes": 17099,
+          "sha256": "a79bb66adabca6907c16dbef025726f7a8a25e3e44a5af436a2c1251bdef4be5",
+          "url": "https://github.com/QSOLKCB/VANILLAJS/releases/download/v4.0.0/qualification.json"
+        },
+        {
+          "name": "SHA256SUMS",
+          "bytes": 319,
+          "sha256": "dc7eae9bb47cdd8f4cfe76560293a05af3cb82b40fa23fc8d1740b213d74d262",
+          "url": "https://github.com/QSOLKCB/VANILLAJS/releases/download/v4.0.0/SHA256SUMS"
+        }
+      ],
+      "file_sha256": {
+        "README.md": "ccf4726b5102e89ec68e1e6928a64f2ca74af673cf06887fcf784768627cfa0e",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "3e00b198d9b7e8cf9aba1b6095caf815dd276bd7cff6c3e517927bf690c2c302",
+        "ROADMAP.md": "8a96d4e0c9893378c8eaf16cf6e95d2b77a1a38d644f24b7676a9d9bc174ad3a",
+        "index.html": "1c1d6c38659b58b10787940d166b1b7b97ea4c2999635c4ae825f2f3b55ed93e",
+        "BUILD_A_GAME.md": "d9c107520f822dc797f0aa3b958eff519709a1b8415d54279218866eddc4669b",
+        "api/agent/index.js": "e13d6f574e6c1412a9e43ead4828e91423d3e24faa41728e33ada11aa472f929",
+        "api/README.md": "9ec530bec4831051e9f9aef16f6643a68489b3d36a75e3e5aed3ead3446a91f5"
+      }
+    },
+    {
+      "id": "WMF-200",
+      "repository": "QSOLKCB/WEAPON-MODEL-FOUNDRY",
+      "title": "Weapon Model Foundry — The Arsenal",
+      "version": "2.0.0",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 502412159,
+      "tag": "v2.0.0",
+      "release_url": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/tag/v2.0.0",
+      "published_at": "2026-12-29T13:16:07Z",
+      "commit": "26cd60fa79ad98a9b0575c8086210de5db332789",
+      "tree": "09d673f9f96487dd08f57419b54cb89d9aa8efb7",
+      "demo": "https://qsolkcb.github.io/WEAPON-MODEL-FOUNDRY/",
+      "assets": [
+        {
+          "name": "ASSETS.json",
+          "bytes": 952,
+          "sha256": "e09d21b9561af17031f7f0e1cb297717456592f1c44e02eed4f24b0eba12ed00",
+          "url": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/download/v2.0.0/ASSETS.json"
+        },
+        {
+          "name": "Foundry-Blender-v2.0.0.zip",
+          "bytes": 6360945,
+          "sha256": "ea588161ae9e5d5e41f32c155962a8af1f0880d326de64b4ba52d940b0898caf",
+          "url": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/download/v2.0.0/Foundry-Blender-v2.0.0.zip"
+        },
+        {
+          "name": "Foundry-offline.zip",
+          "bytes": 18057060,
+          "sha256": "77a9f7f53e626e3b9733738261774130058566a0b5036a5ea7a1f0fba2d58746",
+          "url": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/download/v2.0.0/Foundry-offline.zip"
+        },
+        {
+          "name": "Foundry-Qualification-v2.0.0.zip",
+          "bytes": 4617725,
+          "sha256": "5d3e3a316aaa2e78188bb0655910cf2a6f76d186b7a717f1315a80f31dc63e1f",
+          "url": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/download/v2.0.0/Foundry-Qualification-v2.0.0.zip"
+        },
+        {
+          "name": "SHA256SUMS",
+          "bytes": 455,
+          "sha256": "26d053038deac79c31556486af3fea05446b663d42aa939602ea7cc427f8a02d",
+          "url": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/download/v2.0.0/SHA256SUMS"
+        },
+        {
+          "name": "Weapon-Model-Foundry-v2.0.0.html",
+          "bytes": 6020045,
+          "sha256": "32d7790086596babcd054fb21f43a61f81cf2863c1930ac1f7051de132d41cbd",
+          "url": "https://github.com/QSOLKCB/WEAPON-MODEL-FOUNDRY/releases/download/v2.0.0/Weapon-Model-Foundry-v2.0.0.html"
+        }
+      ],
+      "file_sha256": {
+        "README.md": "416f652b73202d9802f06debb0c131a5bec5f323a69e2332ebc4fcfad2557e74",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "ROADMAP.md": "11d7a74271313177604195184f7c6e2c86634fd19625ae1f77812d4ee0c7515c",
+        "index.html": "32d7790086596babcd054fb21f43a61f81cf2863c1930ac1f7051de132d41cbd",
+        "examples/NOTICE": "8b4dd825128b70cac73d3d37ae8f6ed7aba380d00c4f77be056b0b0be0aa1870",
+        "art/README.md": "86d4ac91e5e02e6395c94b6b1d3a912ad57797a40e3625d2ae567ade9e57a88e",
+        "arsenal.js": "3465f13196ecc9a3b378ef5d5ce08d5889d9ea132cddccc36ca1af133df4296a",
+        "workbench/README.md": "47238257b16d341297fb7590713d010d3d0c5ed68bf2ada814e030ba257235ed"
+      }
+    },
+    {
+      "id": "RSL-200",
+      "repository": "QSOLKCB/RailShooterLab",
+      "title": "Rail Shooter Lab — One Tick Later",
+      "version": "2.0.0",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 502220755,
+      "tag": "v2.0.0",
+      "release_url": "https://github.com/QSOLKCB/RailShooterLab/releases/tag/v2.0.0",
+      "published_at": "2026-12-29T10:30:22Z",
+      "commit": "226963f2c6d3226a65ed405ff7b77056a9965513",
+      "tree": "f221ab8c8b7518908fd1272402400d481baceb19",
+      "demo": "https://qsolkcb.github.io/RailShooterLab/",
+      "assets": [
+        {
+          "name": "RailShooterLab.html",
+          "bytes": 2706858,
+          "sha256": "1828a0c6a8be15f7c08833140cc9514f88dfc915b0b4978e73381342897cad0f",
+          "url": "https://github.com/QSOLKCB/RailShooterLab/releases/download/v2.0.0/RailShooterLab.html"
+        },
+        {
+          "name": "SHA256SUMS",
+          "bytes": 86,
+          "sha256": "0dcb43fef0ba8ddcc5cb3ece70968fa351348cc7cc1666230e53cfa1e43abe85",
+          "url": "https://github.com/QSOLKCB/RailShooterLab/releases/download/v2.0.0/SHA256SUMS"
+        }
+      ],
+      "file_sha256": {
+        "README.md": "a701ed5ac6dc5d7d45277d3b4bf546d5a3cec9d7c13727de92df2964769fa3e2",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "5ed188cf96ecb14fca1f0968ce4c900961d06bad9d6d9acbc09cf9f073d0fba4",
+        "ROADMAP.md": "cd4fd8cfa2745f4e083de4e93d07f1ade95d8052bcdfd6e526dd847fd5b94aa3",
+        "site/index.html": "86631cc5c284e33bda1e6ca9b5c1889da6fee93f8840e33774abadaff6d32400",
+        "docs/AGENT-SDK.md": "8a0430bc8948c5949486b158effa3e9a8e990b049a92a7ea49768b029209e56f",
+        "docs/RELEASE-CHECKS.md": "4aa4f49cb030c7a5718002db72048c2f2be54fa75fc93b1b600ba601fe5b3c59",
+        "site/src/sim.js": "a686a44c25c27ad2730f791a017c5b7515b5f6615011d11c9459f28e72a7a5d1"
+      }
+    },
+    {
+      "id": "OUTRUIN3D-200",
+      "repository": "QSOLKCB/Outruin3D",
+      "title": "Outruin 3D — The Racing Line",
+      "version": "2.0.0",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 502301871,
+      "tag": "v2.0.0",
+      "release_url": "https://github.com/QSOLKCB/Outruin3D/releases/tag/v2.0.0",
+      "published_at": "2026-12-29T11:42:28Z",
+      "commit": "9764dfc9c898e9b78ddd1e5baf7e44ebfa9d4198",
+      "tree": "983ac9580d828ee67d6ca212ff9fd5a808ab13ec",
+      "demo": "https://qsolkcb.github.io/Outruin3D/",
+      "assets": [
+        {
+          "name": "ASSETS.json",
+          "bytes": 2318,
+          "sha256": "9072e913ea1c306aacc1ca612e2ea0768635b57943bbaa9e573e26aaa8eab0d9",
+          "url": "https://github.com/QSOLKCB/Outruin3D/releases/download/v2.0.0/ASSETS.json"
+        },
+        {
+          "name": "Outruin3D-Offline-v2.0.0.zip",
+          "bytes": 520784,
+          "sha256": "6f253be233f7ad1ed82efa3a08342075387764e2919715bcbb2c962ad13544e7",
+          "url": "https://github.com/QSOLKCB/Outruin3D/releases/download/v2.0.0/Outruin3D-Offline-v2.0.0.zip"
+        },
+        {
+          "name": "SHA256SUMS",
+          "bytes": 173,
+          "sha256": "de67bd9b7c7581d74b81bce76b170648a0c005a7c4b7453394734663ce54e840",
+          "url": "https://github.com/QSOLKCB/Outruin3D/releases/download/v2.0.0/SHA256SUMS"
+        }
+      ],
+      "file_sha256": {
+        "README.md": "9d1e242836765fc173c733081b7d3ed67151ef7c3afb2094980a58d693d35432",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "NOTICE": "06ca71cb1ae3b078aab54304be3eaf552db3476ce0b22c3fba811f101825ebcb",
+        "ROADMAP.md": "b3c08cdb11affa00cf33e4e77622265b3b190b26e7baba0fb2b6c5d43080e21a",
+        "index.html": "121e58db55d4f1d875f035f900dbb4c44c8e7315b2da5e230ec6e5a23167c894",
+        "vendor/NOTICE": "406cf9a9011b57bda17b12b3371c4a95c65a4b534185916fc1ec51263bf12c78",
+        "docs/ENGINEERING.md": "0937f3af1b378d3b55f50017e548658bee80e2e17e59bba02513af62e3427a63",
+        "src/pursuit.js": "616797a03c285a8102e19032a695de9a1fd36f4eb2df9f17ed5d6d5f3e9f058b",
+        "cli/src/main.rs": "8a483c7c3fd13e39aef71620bc67fc0cb4dfcb3e61d0e977de00fe5819615a84"
+      }
+    },
+    {
+      "id": "LEVEL-EDIT-200",
+      "repository": "QSOLKCB/Level-Edit",
+      "title": "Level-Edit — The Blueprint",
+      "version": "2.0.0",
+      "author": "Trent Slade",
+      "licence": "Apache-2.0",
+      "github_release_id": 502917737,
+      "tag": "v2.0.0",
+      "release_url": "https://github.com/QSOLKCB/Level-Edit/releases/tag/v2.0.0",
+      "published_at": "2026-12-29T19:36:10Z",
+      "commit": "e1b2ed6e285d60e750d6f644948851c39df47776",
+      "tree": "75f488f7457ba117351c504da944db569bc1653a",
+      "demo": "https://qsolkcb.github.io/Level-Edit/",
+      "assets": [
+        {
+          "name": "Level-Edit-AI-Kit.zip",
+          "bytes": 928068,
+          "sha256": "6599b8e437c187658446871e1db567acb2391a96749c07b2b2f816ae2256da43",
+          "url": "https://github.com/QSOLKCB/Level-Edit/releases/download/v2.0.0/Level-Edit-AI-Kit.zip"
+        },
+        {
+          "name": "Level-Edit-Exporter.zip",
+          "bytes": 943929,
+          "sha256": "51e1af909a1567730b5bed1adca828c028b5f2f25e8da2a2b369da52e7c80391",
+          "url": "https://github.com/QSOLKCB/Level-Edit/releases/download/v2.0.0/Level-Edit-Exporter.zip"
+        },
+        {
+          "name": "Level-Edit-PhaseOne.zip",
+          "bytes": 803621,
+          "sha256": "42b545c2759addb4e260d33bc65bdcb542797f51b8045e6c7865c563f8cc85ff",
+          "url": "https://github.com/QSOLKCB/Level-Edit/releases/download/v2.0.0/Level-Edit-PhaseOne.zip"
+        },
+        {
+          "name": "Level-Edit-Qualification.md",
+          "bytes": 15953,
+          "sha256": "3de161c3041a44badfd44f8aa39becf8eb7b31cd638c02a3439666eb71ed88fe",
+          "url": "https://github.com/QSOLKCB/Level-Edit/releases/download/v2.0.0/Level-Edit-Qualification.md"
+        },
+        {
+          "name": "Level-Edit.html",
+          "bytes": 920599,
+          "sha256": "c161d2b0527a73051cb8e7f5b351f1f9e29e8aba08f00369896463af9c58727e",
+          "url": "https://github.com/QSOLKCB/Level-Edit/releases/download/v2.0.0/Level-Edit.html"
+        },
+        {
+          "name": "SHA256SUMS",
+          "bytes": 444,
+          "sha256": "ec7260f98c4508819c96c4a96f11f2fa2b085cfa2f4cc927a5add2298f62fd64",
+          "url": "https://github.com/QSOLKCB/Level-Edit/releases/download/v2.0.0/SHA256SUMS"
+        }
+      ],
+      "file_sha256": {
+        "README.md": "b8ce926498ab2556c6f30b9d543424df5d124edf8e016659e0ee196dfc5ab757",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "ROADMAP.md": "229eb30cc532b350bd35bc50ff93378f6cb876eda65b243d872cf368167c036e",
+        "index.html": "3e199c32b6e03dca9bb435116aeac93862b79e532df85665de8992387b08a789",
+        "tools/pair/NOTICE.txt": "cc07b63696e8dc242a70c45e23d246c1e35fba469ddfac6e657696525bdba7b8",
+        "QUALIFICATION.md": "192e191fefd4f97f739818d5463b0d296caf1fda90ff1f92a8f6431e9478e2b3",
+        "SDK.md": "0e7a1ed998458d337621b974421554ab98ab0b59d6abd3710930330e7f2be2bc",
+        "src/engine.js": "8dff8ec051a0ea4a677ea78a8d7e0aca235a53d0be923f4433da391c4e21b153"
+      }
+    }
+  ]
+}

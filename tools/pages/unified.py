@@ -109,10 +109,10 @@ def apply_unified(files):
                          f'href="../software/index.html#{slug}">{p["name"]} · {edition} →</a>')
         for p in catalogue['source_snapshots']:
             links.append(f'<a hidden data-records="{p["id"]}" data-snapshot="{p["name"]}" '
-                         f'href="../software/index.html#{p["name"].lower()}">{p["name"]} · source snapshot →</a>')
+                         f'href="../software/index.html#{p["name"].lower()}">{p["name"]} · software and evidence →</a>')
         for p in catalogue['source_releases']:
             links.append(f'<a hidden data-records="{p["id"]}" data-release="{p["name"]}" '
-                         f'href="../software/index.html#{p["name"].lower()}">{p["name"]} · release and evidence →</a>')
+                         f'href="../software/index.html#{p["name"].lower()}">{p["name"]} · software and evidence →</a>')
         for p in catalogue['projects']:
             ids = ' '.join(r['id'] for r in [p['concept'], *p['versions']])
             links.append(f'<a hidden data-records="{ids}" href="../software/index.html#{p["name"].lower()}">'
